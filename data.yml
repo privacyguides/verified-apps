@@ -16897,6 +16897,19 @@ packages:
             issue: GH-7050
             apk:
               sha256: c64d0d26b724e9bedf8ea92f455778b15663b6729569b12ecb7e395d21975f25
+  - package: io.github.chrisimx.scanbridge
+    signature:
+      - fingerprint: 7D:86:5E:A1:BF:4E:AD:70:55:90:6B:E7:7A:C7:5D:CE:55:8F:5F:32:89:CB:FA:DB:93:B0:25:EA:B8:74:66:CC
+        sources:
+          - name: Direct APK Link
+            issue: GH-4189
+            apk:
+              sha256: 2460d0026375cc7e9f553f8ac813bda780f8ad86e1effd5c7bc176adcf80d99e
+              link: https://github.com/Chrisimx/ScanBridge/releases/download/v2.1.4/ScanBridge.apk
+          - name: F-Droid
+            issue: GH-4189
+            apk:
+              sha256: 2460d0026375cc7e9f553f8ac813bda780f8ad86e1effd5c7bc176adcf80d99e
   - package: io.github.devhyper.openvideoeditor
     signature:
       - fingerprint: 84:DF:64:4C:C5:DB:D4:EA:50:60:2B:9F:23:E4:FB:F3:B2:2E:E5:CD:21:82:43:7B:EF:72:C7:C7:99:F1:2D:B6
