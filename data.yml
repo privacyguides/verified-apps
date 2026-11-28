@@ -11103,6 +11103,19 @@ packages:
             issue: GH-1588
             apk:
               sha256: d052bef24cedb6f6286013129e3b46ed0058f835b3dc57b071637b2e8d14b09f
+  - package: com.roozbehzarei.filester
+    signature:
+      - fingerprint: 5E:C5:A2:E3:4B:05:32:99:51:1D:C0:87:79:B4:20:37:5A:44:6D:6B:91:EB:E2:B8:13:25:2E:46:CB:EE:CC:37
+        sources:
+          - name: Direct APK Link
+            issue: GH-4332
+            apk:
+              sha256: 6273d87f11572196dd34666b57e0436b6f18da3f29014fd2da03fc3ddebb7f2f
+              link: https://github.com/roozbehzarei/filester/releases/download/v3.1.1/filester-foss-universal.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4332
+            apk:
+              sha256: ddb79bf520136d00be5f5cef9ba5858fa58899c39f04d4e2774fb608dad23645
   - package: com.roundsalmon4.appverifier
     signature:
       - fingerprint: 1E:76:F1:A1:5C:BE:20:1F:0F:E2:6A:F2:7A:12:D9:1D:0D:34:81:FE:7D:CC:7D:89:E9:D2:05:69:30:F6:D5:A9
