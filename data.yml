@@ -14470,6 +14470,23 @@ packages:
             issue: GH-2861
             apk:
               sha256: d025acc9ad4efe02d1a405574aa0c22af2f9269628dcca8b4f50d08b0ff947ec
+  - package: de.michelinside.glucodatahandler
+    signature:
+      - fingerprint: 6B:D6:31:06:CC:91:CF:62:BF:0B:16:4A:28:E5:DB:23:A8:05:5E:87:D9:DB:DD:50:B2:DC:76:0B:B3:7B:33:71
+        sources:
+          - name: Direct APK Link
+            issue: GH-2972
+            apk:
+              sha256: e652c3c12c548f93af4ed80c319d10b1ef53944df53cfd607236ffec2ebd1b64
+              link: https://github.com/pachi81/GlucoDataHandler/releases/download/2.4/GlucoDataHandler_2.4.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2972
+            apk:
+              sha256: 4dd85e8127457e784987afb6ca415fd60d47aa8cfb871afd2f6c1725d03c97ab
+          - name: Google Play
+            issue: GH-2972
+            apk:
+              sha256: 69472f825cec6bff36296cd7ec218dbc35cf2bda0e8af67d7dafc40478676fb7
   - package: de.micmun.android.deufeitage
     signature:
       - fingerprint: 41:D6:F2:0F:09:C1:0C:38:11:76:D5:99:4E:AF:24:0D:8D:8B:0A:6B:4E:8D:E7:45:93:F0:10:46:4A:1D:DF:FC
