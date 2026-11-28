@@ -15561,6 +15561,23 @@ packages:
             issue: GH-237
             apk:
               sha256: 71e33a3cce10489f70696d12a5238c37b576bc1a9acb3ac908b0323262802654
+  - package: io.github.deweyreed.timer.other
+    signature:
+      - fingerprint: EF:A5:CF:CA:B9:66:9D:DC:25:35:BB:40:C8:47:03:95:DB:58:7E:8B:FF:5A:7A:DF:CD:DD:8E:22:66:F1:59:F0
+        sources:
+          - name: Direct APK Link
+            issue: GH-1399
+            apk:
+              sha256: 252cba14ca56d04a536a037a2919de85827e2e6b4b3560396d5fccba00b9b8d9
+              link: https://github.com/timer-machine/timer-machine-android/releases/download/7.8.0/TimeR.Machine-v7.8.0.7080001.-other-release.apk
+          - name: F-Droid
+            issue: GH-1399
+            apk:
+              sha256: 2a633f58e90c3ff74f95f5e09c465583e4010aaab6d74bda080a80c66d80da04
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1399
+            apk:
+              sha256: 252cba14ca56d04a536a037a2919de85827e2e6b4b3560396d5fccba00b9b8d9
   - package: io.github.divverent.aaaaxy
     signature:
       - fingerprint: 3A:03:6C:60:5F:89:04:73:71:B3:0A:78:D9:9F:45:C5:12:48:32:35:26:82:04:8C:72:18:03:B8:9D:EE:1F:C8
