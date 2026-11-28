@@ -18754,6 +18754,19 @@ packages:
             issue: GH-6387
             apk:
               sha256: eb5c652c5862e7e44acba51904977ad696fb55a87db692b63c2c91aaa02bf1c1
+  - package: org.nuclearfog.nitterify
+    signature:
+      - fingerprint: E1:A4:18:C5:1B:AA:82:99:17:DA:A2:E8:6D:75:09:A8:A1:04:70:E4:42:80:C2:01:46:B7:0E:A5:50:BF:E1:AB
+        sources:
+          - name: Direct APK Link
+            issue: CB-53
+            apk:
+              sha256: 81ca616b407973f2319030e4215739cf0f868d820110cb049a752ad13f30977f
+              link: https://codeberg.org/nuclearfog/Nittterify/releases/download/2.1.5/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: CB-53
+            apk:
+              sha256: 81ca616b407973f2319030e4215739cf0f868d820110cb049a752ad13f30977f
   - package: org.nutritionfacts.dailydozen
     signature:
       - fingerprint: 0D:96:B9:F0:31:6B:BA:F3:1B:CA:9F:F5:9A:44:61:8D:65:10:C9:2F:A9:1A:F1:15:EA:95:BD:C8:70:7A:73:8D
