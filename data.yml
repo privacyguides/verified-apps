@@ -3062,6 +3062,23 @@ packages:
             issue: GH-2741
             apk:
               sha256: a15a63ed4063be09e78e9e9edcf8d0aeabd240303ab8af577495e05be49b4d61
+  - package: com.bnyro.clock
+    signature:
+      - fingerprint: B3:BC:73:B1:17:DF:5D:FE:38:13:0C:6C:2B:94:68:52:AE:70:88:55:7F:E8:E4:33:F0:D9:98:3A:6B:55:CC:95
+        sources:
+          - name: Direct APK Link
+            issue: GH-1653
+            apk:
+              sha256: f98d80c94944088f632d5bb5f014fe895332f591e7020ac04d4ffca8655eb4e6
+              link: https://github.com/you-apps/ClockYou/releases/download/v10.2/app-release.apk
+          - name: F-Droid
+            issue: GH-1653
+            apk:
+              sha256: e2543ddb4b30c8f2480eb1b3732d0ad9043c6ab8ca86736baeb2c4270551f87d
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1653
+            apk:
+              sha256: e2543ddb4b30c8f2480eb1b3732d0ad9043c6ab8ca86736baeb2c4270551f87d
   - package: com.bnyro.translate
     signature:
       - fingerprint: B3:BC:73:B1:17:DF:5D:FE:38:13:0C:6C:2B:94:68:52:AE:70:88:55:7F:E8:E4:33:F0:D9:98:3A:6B:55:CC:95
