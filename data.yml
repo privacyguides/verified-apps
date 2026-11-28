@@ -19542,6 +19542,17 @@ packages:
             issue: GH-1345
             apk:
               sha256: a74638a481f93174da125dda197a7714c9617cac33282fcff1b4ec1dbb9d2393
+      - fingerprint: B0:47:6C:12:88:28:BE:04:7B:64:FE:43:F7:9B:1D:5F:2C:34:60:B0:72:6F:B3:99:33:B1:16:20:D8:95:46:22
+        sources:
+          - name: Direct APK Link
+            issue: GH-1557
+            apk:
+              sha256: 91461cdd17f50266ee929ba9ea1b3cba7236eb94fa6d0d694856743cb311677b
+              link: https://github.com/KashCal/KashCal/releases/download/v23.7.88/KashCal-23.7.88-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1557
+            apk:
+              sha256: dcca637cf46ba99e1d83c135a0bb67baac86367e37af069497531e3d8a3344ca
   - package: org.onionshare.android.fdroid
     signature:
       - fingerprint: 0D:EF:4C:8A:3C:5B:65:74:8F:37:DF:F6:DC:DF:FC:AF:3E:85:C7:80:9A:56:51:43:5C:29:09:FB:2B:A2:0B:F6
