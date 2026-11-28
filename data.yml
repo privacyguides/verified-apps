@@ -8102,6 +8102,19 @@ packages:
             issue: GH-3605
             apk:
               sha256: 20ece359ad187cd62fb46df1bfd69f89a13b13f402b5f10cfaa861f2ce9dda27
+  - package: com.leanbitlab.leantype
+    signature:
+      - fingerprint: AC:73:60:AE:31:1A:36:F2:CC:1C:AF:1D:AD:48:48:E1:8E:19:1C:55:AA:F1:28:83:8F:C3:4C:92:C6:83:80:16
+        sources:
+          - name: Direct APK Link
+            issue: GH-3073
+            apk:
+              sha256: 42c51dc47b2ed8bcd89e379e04e52959a58f8167df61128203f56a72c5d9b2fe
+              link: https://github.com/LeanBitLab/LeanType/releases/download/v3.9.4/1-LeanType_3.9.4-standard-release.apk
+          - name: F-Droid
+            issue: GH-3073
+            apk:
+              sha256: b69b7a837bdb1898bd17ad83a698cfb314903ba47ff5e071e98771297c87b0a8
   - package: com.leekleak.trafficlight
     signature:
       - fingerprint: 5D:C0:01:06:C7:7C:B2:85:C0:B2:C5:18:81:EE:E9:50:73:E5:DD:0C:5F:6D:9F:09:98:07:D7:A3:D7:AC:CF:37
