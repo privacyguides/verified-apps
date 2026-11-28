@@ -7802,6 +7802,19 @@ packages:
               sha256: 6e0fe0fb43ba589c209dc753bdbb1f2501cd8647d7d3212497d72383864de89e
           - name: HTTPS Verified Domain
             issue: GH-8297
+  - package: com.kaleedtc.privacium
+    signature:
+      - fingerprint: 5E:43:03:AF:D0:D8:C8:5E:2A:1B:0A:FD:76:41:97:A5:33:96:02:CF:29:14:09:34:1B:AD:DF:DF:23:43:60:34
+        sources:
+          - name: Direct APK Link
+            issue: GH-3557
+            apk:
+              sha256: 8d80130c0178f5547d70d686bc250f3a0a7c68ce3046ac13fa2d6f2ccd86c2aa
+              link: https://github.com/kaleedtc/Privacium/releases/download/v2.1.1/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3557
+            apk:
+              sha256: 2069c736cfd5fa97f45d7bcfa20173b5cbfc058229bd296825548c2d2b3f8b54
   - package: com.kamwithk.ankiconnectandroid
     signature:
       - fingerprint: 0D:95:A2:1C:C3:2A:64:BD:AD:FB:C5:EF:8F:7A:BF:57:DB:D7:C3:BC:22:65:F3:13:31:D0:C9:19:E5:F4:9F:D4
