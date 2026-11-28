@@ -10238,6 +10238,19 @@ packages:
             issue: GH-2539
             apk:
               sha256: 85b9f28b165d35ba376997dabcae66c8a8f3202e430f4074feaae367c5c12d09
+  - package: com.pgpony.android
+    signature:
+      - fingerprint: 44:6B:F9:E6:21:22:2A:40:C6:6C:D2:47:6E:1A:97:10:5C:CB:2A:9B:16:A0:1A:91:C1:C7:EB:90:76:5B:50:DC
+        sources:
+          - name: Direct APK Link
+            issue: GH-3231
+            apk:
+              sha256: 482edf9df3802740795de4b3b62a7cbab3bb8c74b2b0a996e1bef7c26a2042e6
+              link: https://github.com/norsehorse-dev/PGPonyAndroid/releases/download/v3.1.0/app-foss-release.apk
+          - name: F-Droid
+            issue: GH-3231
+            apk:
+              sha256: 94e63dde00c3e91f40bba57959402627e436d6f075d9acd573153a15b49dbd70
   - package: com.philips.lighting.hue2
     signature:
       - fingerprint: 1B:4B:51:67:E1:6F:D0:29:47:4B:C2:B2:94:79:02:AC:F9:EE:1E:20:E4:7C:F8:5A:B4:38:B6:2C:DE:A8:16:4A
