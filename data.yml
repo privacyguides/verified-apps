@@ -14264,6 +14264,23 @@ packages:
             issue: GH-2828
             apk:
               sha256: 1cc8357c0c3914b0d62a72eb882b22d585ef7c74906fa582c2370e580be78529
+  - package: deltazero.amarok.foss
+    signature:
+      - fingerprint: 89:22:83:81:6C:4D:FF:AE:83:75:A5:3A:BA:E3:49:D4:A5:74:32:C9:FC:CF:C0:61:E0:6D:37:A7:39:67:94:E6
+        sources:
+          - name: Direct APK Link
+            issue: GH-1516
+            apk:
+              sha256: 821c71eda949d0627393727a6462f2ac573c0381547ed384ce740096bd58a7c8
+              link: https://github.com/deltazefiro/Amarok-Hider/releases/download/v0.10.1/Amarok-v0.10.1-foss.apk
+          - name: F-Droid
+            issue: GH-1516
+            apk:
+              sha256: 468ec64e06ffc94c28f86eae4dc0ea18422d320c7a3dfd50c24b10f082548d88
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1516
+            apk:
+              sha256: 821c71eda949d0627393727a6462f2ac573c0381547ed384ce740096bd58a7c8
   - package: dev.acamol.qbit
     signature:
       - fingerprint: E2:FC:9B:D3:91:F7:D8:3B:52:31:20:59:08:B8:FB:4E:7B:19:4E:17:BF:58:FE:1B:87:6C:2B:CA:7E:B0:DF:D4
