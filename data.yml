@@ -21435,6 +21435,19 @@ packages:
             issue: GH-898
             apk:
               sha256: e530a697818961778eb7c5aec98a790067208384918cc48cb541fb33d6378b82
+  - package: rkr.tinykeyboard.inputmethod
+    signature:
+      - fingerprint: 12:F0:75:0B:F1:60:74:69:76:4F:8A:CF:0D:B6:7A:E1:CE:F3:A6:A5:E1:F0:97:50:4E:64:2E:6E:DB:D1:0E:4E
+        sources:
+          - name: Direct APK Link
+            issue: GH-3883
+            apk:
+              sha256: e6bd9b32327dc6a9d23283de06f4bfda4af7e05bdaf88749f8ad4830ce0e3c69
+              link: https://github.com/rkkr/tiny-keyboard/releases/download/12/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3883
+            apk:
+              sha256: e6bd9b32327dc6a9d23283de06f4bfda4af7e05bdaf88749f8ad4830ce0e3c69
   - package: ru.aleshin.timeplanner
     signature:
       - fingerprint: 87:06:F5:1A:36:65:C1:99:0C:7A:1C:BA:B0:9F:19:16:1C:F9:26:57:33:1E:3C:E4:42:77:CE:16:40:96:40:05
