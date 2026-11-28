@@ -7150,6 +7150,23 @@ packages:
             issue: GH-1444
             apk:
               sha256: e2da6978c346e7a7805d52186eefecc25d93d9fb8dec3054bdf509e2e596d6e5
+  - package: com.iyox.wormhole
+    signature:
+      - fingerprint: B7:0F:08:59:F9:BB:DE:82:0C:B3:DF:38:1F:C1:3B:65:BF:03:D8:A2:17:17:51:A7:5E:C1:59:48:19:42:42:4C
+        sources:
+          - name: Direct APK Link
+            issue: GH-1554
+            apk:
+              sha256: 2e3755921af4b327e281f6fecd2690c4b98f2ac78d9348277ae6bab33e78c7ce
+              link: https://github.com/iyox-studios/iyox-Wormhole/releases/download/0.2.8/app-arm64-v8a-release.apk
+          - name: F-Droid
+            issue: GH-1554
+            apk:
+              sha256: 2e3755921af4b327e281f6fecd2690c4b98f2ac78d9348277ae6bab33e78c7ce
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1554
+            apk:
+              sha256: 2e3755921af4b327e281f6fecd2690c4b98f2ac78d9348277ae6bab33e78c7ce
   - package: com.jabra.moments
     signature:
       - fingerprint: BC:EA:AD:9D:1C:34:9C:4C:9F:F5:B5:59:C5:B7:D1:A7:AF:35:00:CE:D8:E3:D0:89:9A:44:B9:27:02:82:1A:82
