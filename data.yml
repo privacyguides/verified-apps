@@ -6693,6 +6693,14 @@ packages:
             issue: GH-5029
             apk:
               sha256: 2f92f40ed3e4ac1ea4b7aec7ff2413042245d524b7d6135760ea04a6c5a9217f
+  - package: com.health.openscale
+    signature:
+      - fingerprint: FA:DF:EB:A2:EC:FF:3C:70:18:1A:7E:10:8F:99:2C:AC:D4:EB:7D:B1:44:B0:3A:88:67:E1:E5:F0:32:47:8D:BE
+        sources:
+          - name: F-Droid
+            issue: GH-1352
+            apk:
+              sha256: 9dfb9b276ff19c60e6ad8dd6923118f89521ecf121b0f3f47e4d87f0cec9a3e6
   - package: com.healthyminds
     signature:
       - fingerprint: DC:DB:68:52:1F:AF:50:E8:DC:D6:B5:A1:AB:83:CB:00:85:2B:D3:45:C5:AE:A5:17:2F:ED:B7:CC:2A:94:1B:B4
