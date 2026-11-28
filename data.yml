@@ -5132,6 +5132,19 @@ packages:
             issue: GH-1172
             apk:
               sha256: 20149dcda4ff8855115bb86666c32b4010508f029437e84439bb6d1d9cff300c
+  - package: com.fibelatti.photowidget
+    signature:
+      - fingerprint: 3A:36:30:F5:EB:47:82:43:49:46:9F:11:53:D7:2E:02:3A:15:29:39:50:60:44:A2:DB:EF:63:76:08:76:E4:5B
+        sources:
+          - name: Direct APK Link
+            issue: GH-2563
+            apk:
+              sha256: 55a15941e04c2d7872cfcd67d2bb6f18158a7bd95f26abeaa0f0d254c772bd09
+              link: https://github.com/fibelatti/photo-widget/releases/download/v1.43.0/com.fibelatti.photowidget-v1.43-1430000-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2563
+            apk:
+              sha256: cd66397579f33f819890accb75b5a434a412181060e557c6b5949b7f850cc91f
   - package: com.fidelity.android
     signature:
       - fingerprint: |-
