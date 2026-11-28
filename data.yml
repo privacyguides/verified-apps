@@ -20815,6 +20815,23 @@ packages:
             issue: GH-4911
             apk:
               sha256: 1f83ecbad9938c709235e139270b29d89003bdf5dbfafbf00d21061e9360b068
+  - package: yetzio.yetcalc
+    signature:
+      - fingerprint: D1:87:0C:69:5F:5C:BB:6E:2D:12:93:54:4B:25:60:EF:22:67:CB:F3:22:63:2D:50:F5:34:82:64:9A:6A:A4:21
+        sources:
+          - name: Direct APK Link
+            issue: GH-1518
+            apk:
+              sha256: 6b32bf73dac5440558026e022e41e81a9fecdac52215b0966ed49c9c9e0274ce
+              link: https://github.com/Yet-Zio/yetCalc/releases/download/2.0.8/yetCalc-v2.0.8.apk
+          - name: F-Droid
+            issue: GH-1518
+            apk:
+              sha256: 6b32bf73dac5440558026e022e41e81a9fecdac52215b0966ed49c9c9e0274ce
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1518
+            apk:
+              sha256: 6b32bf73dac5440558026e022e41e81a9fecdac52215b0966ed49c9c9e0274ce
   - package: zed.rainxch.githubstore
     signature:
       - fingerprint: B7:F2:8E:19:8E:48:C1:93:B0:38:C6:5D:92:DD:F7:BC:07:7B:0D:B5:9E:BC:9B:25:0A:6D:AC:48:C1:18:03:CA
