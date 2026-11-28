@@ -16757,6 +16757,23 @@ packages:
             issue: GH-3505
             apk:
               sha256: 5f046cdcad2929f983b196753edf99051f130bf84699ad0cd01ac37504b9605d
+  - package: io.github.jqssun.btremote
+    signature:
+      - fingerprint: 64:CA:1F:A3:9D:DF:9E:0E:89:C5:7D:73:FB:68:1D:2A:5B:35:AE:20:F0:71:77:1E:2E:B4:01:B5:03:2E:F1:A9
+        sources:
+          - name: Direct APK Link
+            issue: GH-2918
+            apk:
+              sha256: 1c90798063423f0f66473a1e36f0b5fb58bd99dde64fb0e0c1f90b4e22980eae
+              link: https://github.com/jqssun/android-bt-remote/releases/download/v0.0.7/app-default-release.apk
+          - name: F-Droid
+            issue: GH-2918
+            apk:
+              sha256: 1c90798063423f0f66473a1e36f0b5fb58bd99dde64fb0e0c1f90b4e22980eae
+          - name: Google Play
+            issue: GH-2918
+            apk:
+              sha256: cc343079b995cc7a4a41dc378df98e185f487aac490ce49d65e441fd710b0b41
   - package: io.github.jqssun.displaymirror
     signature:
       - fingerprint: 64:CA:1F:A3:9D:DF:9E:0E:89:C5:7D:73:FB:68:1D:2A:5B:35:AE:20:F0:71:77:1E:2E:B4:01:B5:03:2E:F1:A9
