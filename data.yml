@@ -5568,6 +5568,19 @@ packages:
             issue: GH-3069
             apk:
               sha256: 1703ff23debd436223e3f1502d294b52705b451f323dd0ec500e223aa0248c1e
+  - package: com.github.ghmxr.apkextractor
+    signature:
+      - fingerprint: 6A:F1:91:C7:AE:CC:78:39:A2:F8:95:BD:57:44:C4:9F:8E:39:D4:E1:52:71:5E:E4:74:52:63:FE:08:D5:39:21
+        sources:
+          - name: Direct APK Link
+            issue: GH-1486
+            apk:
+              sha256: 96174a57cdc4d6211f443ab47e3675bac72b381975386ab2260ab1d4a71582a6
+              link: https://github.com/ghmxr/apkextractor/releases/download/Build-16/Build-16.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1486
+            apk:
+              sha256: 96174a57cdc4d6211f443ab47e3675bac72b381975386ab2260ab1d4a71582a6
   - package: com.github.girator.rebooter
     signature:
       - fingerprint: 5A:3C:7D:DE:1A:0A:0B:20:4E:0A:AA:96:69:FD:5D:FE:25:37:B4:A1:B3:77:E3:4C:2E:D1:5B:E9:11:66:96:B2
