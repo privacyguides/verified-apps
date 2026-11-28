@@ -18834,6 +18834,14 @@ packages:
             issue: GH-3802
             apk:
               sha256: f868d2c665d439231e86abbb1401b16f24dbabc3470bdf7c57704c5097402043
+  - package: org.onekash.kashcal
+    signature:
+      - fingerprint: 72:0A:06:F7:97:D3:9F:66:69:F2:07:4A:C5:2D:6E:0C:FD:8D:99:BF:0B:59:E5:EA:1F:74:BB:B3:21:7F:55:95
+        sources:
+          - name: F-Droid
+            issue: GH-1345
+            apk:
+              sha256: a74638a481f93174da125dda197a7714c9617cac33282fcff1b4ec1dbb9d2393
   - package: org.onionshare.android.fdroid
     signature:
       - fingerprint: 0D:EF:4C:8A:3C:5B:65:74:8F:37:DF:F6:DC:DF:FC:AF:3E:85:C7:80:9A:56:51:43:5C:29:09:FB:2B:A2:0B:F6
