@@ -9917,6 +9917,19 @@ packages:
               sha256: a2e831a276acb24c1c8b7c92cd7a184f78a760c1ce2754f92324fee31ce84e24
           - name: HTTPS Verified Domain
             issue: GH-2584
+  - package: com.openappslabs.coffee
+    signature:
+      - fingerprint: D7:53:F0:B3:16:7E:CB:F2:AD:DF:BC:4F:D5:D1:52:C1:20:4C:9C:63:6B:BD:8D:CF:90:EC:89:40:6A:A6:BB:1C
+        sources:
+          - name: Direct APK Link
+            issue: GH-3740
+            apk:
+              sha256: 249b3d677eb8585939a1f839f0f9858550d31cd8ed367e59aa813571b029a3a6
+              link: https://github.com/OpenAppsLabs/Coffee/releases/download/v1.4.0/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3740
+            apk:
+              sha256: 08cd29b9861a75807dd2f3a69eed063ec7213559cf46995f382a8941a3fb832b
   - package: com.openappslabs.fiveg
     signature:
       - fingerprint: CA:C4:CC:2A:36:E0:B8:7E:5D:60:1D:90:C0:AC:15:E8:AB:4B:43:A2:D8:D9:CF:20:67:EB:19:50:0F:DE:C4:C7
