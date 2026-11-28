@@ -17290,6 +17290,19 @@ packages:
             issue: GH-7635
             apk:
               sha256: 182593076b8bc3390dd5ffdf1021bccba88bdc63e7adac5b190eef04287f3852
+  - package: me.weishu.kernelsu
+    signature:
+      - fingerprint: C3:71:06:1B:19:D8:C7:D7:D6:13:3C:6A:9B:AF:E1:98:FA:94:4E:50:C1:B3:1C:9D:8D:AA:8D:7F:1F:C2:D2:D6
+        sources:
+          - name: Direct APK Link
+            issue: GH-2352
+            apk:
+              sha256: 1417081413bf7ab1de8e440ecbcb62685037c8f28f048f0f8b79e305b31ab916
+              link: https://github.com/tiann/KernelSU/releases/download/v3.2.5/KernelSU_v3.2.5_32525-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2352
+            apk:
+              sha256: b4a059ace71de2fa65cc7f12b1c58d55fc23ab25e057ee4230ce779742abe450
   - package: me.zhanghai.android.files
     signature:
       - fingerprint: 87:3B:9B:60:C7:7C:F7:F3:CD:5F:AE:66:D0:FE:11:2C:4A:86:97:3E:11:8E:E8:A2:9C:34:6C:4C:67:3C:97:F0
