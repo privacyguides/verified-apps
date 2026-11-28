@@ -12568,6 +12568,19 @@ packages:
             issue: GH-2090
             apk:
               sha256: 34f43311b9649ec9d510c6364d127278fb7cb63847b01b46a4251668bd4b8d90
+  - package: com.vayunmathur.youpipe
+    signature:
+      - fingerprint: 17:6F:CB:25:25:57:3E:5B:E8:E1:CB:3A:49:6D:D9:7B:13:7E:81:CA:5B:88:7A:1D:32:CB:89:4B:4E:57:17:B4
+        sources:
+          - name: Direct APK Link
+            issue: GH-2091
+            apk:
+              sha256: 6a0305f2d28c67be8d78476ea162013faa374bc82744352dc2e81d24af92d991
+              link: https://github.com/vayun-mathur/Modern-Apps/releases/download/v2.5.4/youpipe-release.apk
+          - name: F-Droid
+            issue: GH-2091
+            apk:
+              sha256: c5e4897305a59af02d1c79e11d1e55a94aa5172f5b6e8827acb9794925fac034
   - package: com.venmo
     signature:
       - fingerprint: C7:7E:26:31:AC:04:51:C0:86:F2:5F:79:AE:25:82:38:AF:A4:00:96:1E:8D:59:9D:B7:8E:25:EA:DC:DC:C9:47
