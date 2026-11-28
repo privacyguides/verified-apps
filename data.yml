@@ -15634,6 +15634,19 @@ packages:
             issue: GH-3779
             apk:
               sha256: c10172411e7070bf193a6dd5cff522098022e1cf2c13fee42917c8b40ef35b3d
+  - package: io.github.anrinion.baseline
+    signature:
+      - fingerprint: 3A:82:D3:EF:19:A0:5C:AD:02:18:77:78:13:84:AA:A0:6E:17:D7:11:36:83:1A:7D:DE:C9:9C:FB:51:F9:91:14
+        sources:
+          - name: Direct APK Link
+            issue: GH-1522
+            apk:
+              sha256: 408c814d333ea092d6e1750bc80350831deb8b83b2ae0db8475bfc6f957221aa
+              link: https://github.com/anrinion/baseline/releases/download/v1.0.12-dev%2B105/app-arm64-v8a-release.apk
+          - name: F-Droid
+            issue: GH-1522
+            apk:
+              sha256: 2a250ca66e9b712015da8563a3b91cbc8eaf8940d081bd352d8a60ba9089ea83
   - package: io.github.benoitduffez.cupsprint
     signature:
       - fingerprint: 86:CA:30:07:16:94:6F:72:47:C5:92:CB:E7:65:03:64:36:85:61:89:EC:94:85:83:3F:63:71:F1:E3:01:02:68
