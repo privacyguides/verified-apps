@@ -16951,6 +16951,14 @@ packages:
             apk:
               sha256: d39dce38320d689d1841fb0c43dd559b174f5b672a6a554808f48a13d43018d4
               link: https://files.i2p.net/2.12.0/I2P-2.12.0.apk
+  - package: net.ibbaa.keepitup
+    signature:
+      - fingerprint: 00:A6:A7:72:94:C5:0D:88:FB:A2:6C:79:31:F2:7B:A8:EF:2E:27:1B:47:24:86:F3:CE:8B:F9:CE:36:03:A3:48
+        sources:
+          - name: F-Droid
+            issue: GH-1359
+            apk:
+              sha256: 7661ce2e93a4dfa04e6890225d8744df3d4d806ee3350ab9089dce6347d4cb93
   - package: net.ivpn.client
     signature:
       - fingerprint: 88:A6:B4:0F:C9:7F:DC:84:2F:23:1F:50:EB:12:DE:11:6F:5B:75:9E:3C:5B:38:AA:CC:AF:6A:7B:39:3C:85:BB
