@@ -15208,6 +15208,23 @@ packages:
             issue: GH-3054
             apk:
               sha256: 0e9f0b591857c41f26bfb64f1594a807205f7f61b5bdb10d08f50fe9ae237a92
+  - package: de.storchp.opentracks.osmplugin
+    signature:
+      - fingerprint: A3:FA:2A:B1:5D:34:07:94:C0:A0:A2:30:F7:D0:61:9C:6B:A3:5F:B8:D1:E7:DC:54:1F:5B:9C:EF:47:69:B6:D8
+        sources:
+          - name: Direct APK Link
+            issue: GH-4450
+            apk:
+              sha256: dced0666453c737a1370677eeacf2837ecc14b2e806e26b2293187715c089e0c
+              link: https://codeberg.org/OpenTracksApp/OSMDashboard/releases/download/v6.10.0/de.storchp.opentracks.osmplugin_6.10.0.apk
+          - name: F-Droid
+            issue: GH-4450
+            apk:
+              sha256: dced0666453c737a1370677eeacf2837ecc14b2e806e26b2293187715c089e0c
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4450
+            apk:
+              sha256: 2e4b591a24ee08d52b595e355cdb77e4b3bfad4b87f345147585a2ef55480d0d
   - package: de.swr.avp.ard
     signature:
       - fingerprint: 7D:96:7F:33:4D:C9:98:21:69:93:2C:C7:3A:C2:A0:E6:07:4F:81:59:44:AE:FA:A1:5C:0F:99:C3:F3:B1:68:1F
