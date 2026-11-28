@@ -6033,6 +6033,19 @@ packages:
             issue: GH-3069
             apk:
               sha256: 1703ff23debd436223e3f1502d294b52705b451f323dd0ec500e223aa0248c1e
+  - package: com.github.frimtec.android.pikettassist
+    signature:
+      - fingerprint: 2D:B0:F3:4F:37:5D:76:83:E7:2F:EA:3D:DB:F0:56:1C:79:B5:E6:B9:B0:A3:15:C1:0D:6F:1D:59:79:BE:00:DC
+        sources:
+          - name: Direct APK Link
+            issue: GH-4458
+            apk:
+              sha256: 5474c061f08c936c91baf071019a3f5dfec681815e5e99a853451669a2f418da
+              link: https://github.com/frimtec/pikett-assist/releases/download/3.0.4/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4458
+            apk:
+              sha256: 5474c061f08c936c91baf071019a3f5dfec681815e5e99a853451669a2f418da
   - package: com.github.ghmxr.apkextractor
     signature:
       - fingerprint: 6A:F1:91:C7:AE:CC:78:39:A2:F8:95:BD:57:44:C4:9F:8E:39:D4:E1:52:71:5E:E4:74:52:63:FE:08:D5:39:21
