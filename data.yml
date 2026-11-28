@@ -11006,6 +11006,19 @@ packages:
               sha256: 55aae2e08e439a42afc2ac6464e31bfdba34caf23505a7581caa7720eb4db126
           - name: HTTPS Verified Domain
             issue: GH-8228
+  - package: com.simplexray.an
+    signature:
+      - fingerprint: 7B:78:DB:F4:2E:D7:34:6F:51:C7:05:56:90:72:D6:CC:58:21:E5:48:72:18:61:77:EB:3F:4B:24:55:73:A2:7E
+        sources:
+          - name: Direct APK Link
+            issue: GH-1622
+            apk:
+              sha256: 53ad527834fd6da28a62de9bf006a77fc0f023945736d085b4d4ef975b0c29cb
+              link: https://github.com/lhear/SimpleXray/releases/download/v1.10.17/simplexray-arm64-v8a.apk
+          - name: F-Droid
+            issue: GH-1622
+            apk:
+              sha256: 4f0cb2965ddca413e2f4b9add42ff35c3898607746c7d92c93f0224474dd9f47
   - package: com.simplygood.ct
     signature:
       - fingerprint: CA:C0:4E:CE:1A:E1:F4:9A:CD:75:DA:F7:A3:45:1E:94:EA:5E:6F:DF:E2:8E:C3:EE:3E:D4:46:83:13:5E:07:D0
