@@ -15171,6 +15171,19 @@ packages:
             issue: GH-2751
             apk:
               sha256: 0f391d512e441e9e9e6e28495d2b2e9be6ffb77ddfcc2853c9ac67cacfa941db
+  - package: dev.bikram.filepipe.gh
+    signature:
+      - fingerprint: 64:37:E8:BE:94:51:BD:7D:02:21:55:11:D3:E5:04:A8:8C:50:BE:72:B6:DD:05:AC:4B:5B:87:F5:A2:05:B6:87
+        sources:
+          - name: Direct APK Link
+            issue: GH-2991
+            apk:
+              sha256: 1bf65f5c178885179895e6df897d468812b9f4bf4f77ac6bba3f31f9024a4e81
+              link: https://github.com/bikram-agarwal/FilePipe/releases/download/v3.8.8/filepipe-v3.8.8-fdroid.apk
+          - name: F-Droid
+            issue: GH-2991
+            apk:
+              sha256: f84a2018608b28a0764a8b3b0599898a1974d289aad9be6766c7b195f5f61812
   - package: dev.brgr.outspoke
     signature:
       - fingerprint: 1E:E2:43:3E:BF:79:58:42:00:FB:FC:F0:1C:F3:23:E5:87:6F:D4:91:39:57:0F:E6:90:44:8E:7C:33:04:E3:88
