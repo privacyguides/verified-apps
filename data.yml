@@ -12482,6 +12482,19 @@ packages:
             issue: GH-7430
             apk:
               sha256: ae1da4f5844d17b18a5da4b59d40aa7eb5f365a65da946f2ad0b49ac0ac5fac8
+  - package: com.vayunmathur.games.chess
+    signature:
+      - fingerprint: 17:6F:CB:25:25:57:3E:5B:E8:E1:CB:3A:49:6D:D9:7B:13:7E:81:CA:5B:88:7A:1D:32:CB:89:4B:4E:57:17:B4
+        sources:
+          - name: Direct APK Link
+            issue: GH-2083
+            apk:
+              sha256: a76964a557f83d9dea88917f138b142b02229e195cbb1cd53a5f749eb04ae544
+              link: https://github.com/vayun-mathur/Modern-Apps/releases/download/v2.5.4/chess-release.apk
+          - name: F-Droid
+            issue: GH-2083
+            apk:
+              sha256: e226f1fbae999ce41626dcc9fae29458949d14699de35fca1bf89f9885f60df0
   - package: com.vayunmathur.pdf
     signature:
       - fingerprint: 17:6F:CB:25:25:57:3E:5B:E8:E1:CB:3A:49:6D:D9:7B:13:7E:81:CA:5B:88:7A:1D:32:CB:89:4B:4E:57:17:B4
