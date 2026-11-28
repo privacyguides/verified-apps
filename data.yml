@@ -14764,6 +14764,19 @@ packages:
             issue: GH-3917
             apk:
               sha256: 619e753060606420c640e06ad47e7e3b8fe6274f6041a7f6c741bb8150f8bfd1
+  - package: eu.fulldisclosure.android.luks
+    signature:
+      - fingerprint: CA:A3:C5:3F:C6:3E:9B:D7:B4:11:78:BC:55:68:17:A0:82:99:F7:D1:4B:D9:94:BE:35:06:D0:63:01:C8:93:D2
+        sources:
+          - name: Direct APK Link
+            issue: GH-1485
+            apk:
+              sha256: b6cb3e9a43f78f46501a0ae9bbf416a95e7c214d9b7bd90a53515d15c0f14381
+              link: https://github.com/full-disclosure/android-luks/releases/download/v.1.1/android_luks_v1.1.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1485
+            apk:
+              sha256: b6cb3e9a43f78f46501a0ae9bbf416a95e7c214d9b7bd90a53515d15c0f14381
   - package: eu.heili.wormhole
     signature:
       - fingerprint: 57:F6:F8:E7:72:92:E1:61:5D:E2:3D:43:49:7F:00:7E:25:68:5A:B1:54:69:6D:31:BD:10:32:96:ED:65:35:18
