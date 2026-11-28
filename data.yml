@@ -14791,6 +14791,23 @@ packages:
             issue: GH-8152
             apk:
               sha256: f7fca2dae64536b8900cf1c04463cdc103c6cbb86e7d4a64252ec9451e91d93a
+  - package: de.tu_darmstadt.seemoo.nfcgate
+    signature:
+      - fingerprint: A4:7C:A9:74:D0:E5:40:26:5F:FB:84:38:B5:77:93:6C:CF:0C:BF:1C:BF:C9:89:16:D1:DD:F0:04:E7:7B:2C:3D
+        sources:
+          - name: Direct APK Link
+            issue: GH-2671
+            apk:
+              sha256: 02e6e35f1991dc45762d08f3a97b01288deae7151bcbbcb2bb843d62d8cb7271
+              link: https://github.com/nfcgate/nfcgate/releases/download/v2.6.1/NFCGate.2.6.1.apk
+          - name: F-Droid
+            issue: GH-2671
+            apk:
+              sha256: 02e6e35f1991dc45762d08f3a97b01288deae7151bcbbcb2bb843d62d8cb7271
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2671
+            apk:
+              sha256: 02e6e35f1991dc45762d08f3a97b01288deae7151bcbbcb2bb843d62d8cb7271
   - package: de.tutao.calendar
     signature:
       - fingerprint: B4:54:C1:76:F9:0A:1E:A0:57:29:87:D3:82:72:3B:5C:D7:4F:94:2A:79:37:A2:A0:B9:9A:36:80:69:14:88:50
