@@ -7289,6 +7289,23 @@ packages:
             issue: GH-3529
             apk:
               sha256: bdf43cbdde6af2d96dac3c9a68818d79a7090d1f16e8265d83fc2fbcc1f9350b
+  - package: com.kaajjo.libresudoku
+    signature:
+      - fingerprint: 4E:04:0A:7F:5F:27:DD:49:EB:97:1C:92:1E:5A:AD:C4:57:D1:57:3B:AC:D1:D6:82:18:5C:75:2D:CD:31:42:4E
+        sources:
+          - name: Direct APK Link
+            issue: GH-1378
+            apk:
+              sha256: 1e93d2be2e234cdb2e38c79c539542a72cbe0330a0d1da1eeb0c8ce544e12d57
+              link: https://github.com/kaajjo/LibreSudoku/releases/download/v2.0.2/libresudoku-FOSS-v2.0.2.apk
+          - name: F-Droid
+            issue: GH-1378
+            apk:
+              sha256: 1e93d2be2e234cdb2e38c79c539542a72cbe0330a0d1da1eeb0c8ce544e12d57
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1378
+            apk:
+              sha256: 1e93d2be2e234cdb2e38c79c539542a72cbe0330a0d1da1eeb0c8ce544e12d57
   - package: com.kagi.search
     signature:
       - fingerprint: 35:13:AD:99:DB:D7:E5:65:B6:08:C9:C6:23:BE:E3:EE:B8:34:B7:5F:4B:15:DB:66:A3:C4:71:6F:9F:B9:59:B0
