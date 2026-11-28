@@ -3558,6 +3558,19 @@ packages:
             issue: GH-8326
             apk:
               sha256: 4821f684efda6f2461acffe5f41e0597fe791201c1df5da3fb5316cebe49fe77
+  - package: com.chiller3.basicsync
+    signature:
+      - fingerprint: 08:F8:26:7B:BD:88:27:EA:AF:C6:F4:32:94:E5:FB:13:E8:E3:6E:0B:B2:AF:26:48:D4:E7:B9:06:CA:E7:13:FA
+        sources:
+          - name: Direct APK Link
+            issue: GH-1523
+            apk:
+              sha256: 53ce7069f8ca1d00df8a228e347cf7620a73c467eda8cccb2a3a83ab7f2424f9
+              link: https://github.com/chenxiaolong/BasicSync/releases/download/v2.2/BasicSync-2.2-arm64-v8a-release.apk
+          - name: F-Droid
+            issue: GH-1523
+            apk:
+              sha256: 84f4219ceef7b678abdb10f004cc2d635c03435517e6cac69d60a68c468c2367
   - package: com.chiller3.rsaf
     signature:
       - fingerprint: B2:50:64:99:BE:A1:C5:A6:E6:58:F0:7B:E6:77:3F:E4:86:99:9D:C1:24:20:4C:65:22:AF:74:07:50:3A:C9:F9
