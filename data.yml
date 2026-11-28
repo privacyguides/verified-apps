@@ -4252,6 +4252,19 @@ packages:
             issue: GH-2022
             apk:
               sha256: 11bc5e2aa5ef74e423c01f2cc264e03c928c123a5f147740f06e2db746bdb129
+  - package: com.dking.crocapp
+    signature:
+      - fingerprint: 73:AA:29:BF:43:61:23:E6:76:52:33:D1:1F:05:ED:82:D8:EE:72:D4:D3:F8:D9:A0:0E:D6:A2:70:BE:9A:29:6A
+        sources:
+          - name: Direct APK Link
+            issue: GH-1497
+            apk:
+              sha256: 0e592e1d34b8ca139b77897132708d75df0fbc278e7b89d7306e997ab1b03110
+              link: https://github.com/Dking08/croc-app/releases/download/v4.1.0/croc-app.apk
+          - name: F-Droid
+            issue: GH-1497
+            apk:
+              sha256: e88116315af129e1a326255f23202d17f82303139282e4a6625580f55ed67909
   - package: com.dolby.dolby234
     signature:
       - fingerprint: 0D:08:DE:C2:D2:CF:EC:EE:4F:BA:35:E8:9B:E4:29:65:E7:66:40:9E:B0:5E:7E:F0:43:78:F9:EB:15:50:B1:40
