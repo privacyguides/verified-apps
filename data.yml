@@ -15867,6 +15867,17 @@ packages:
               sha256: aed58d6028f70822bf7d50d2f279447b02d96ab128bc939f8931a68ce2667863
   - package: io.github.muntashirakon.AppManager
     signature:
+      - fingerprint: 32:0C:0C:0F:E8:CE:F8:73:F2:B5:54:CB:88:C8:37:F1:51:25:89:DC:CE:D5:0C:5B:25:C4:3C:04:59:67:60:AB
+        sources:
+          - name: Direct APK Link
+            issue: GH-1507
+            apk:
+              sha256: 19d8adc99d22cd9ebc08786b7982744be94daccc9b3f1725812a776789278f0d
+              link: https://github.com/MuntashirAkon/AppManager/releases/download/v4.0.5/AppManager_v4.0.5.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1507
+            apk:
+              sha256: 2540d6d9352acd8b04d6210140630a380abb1bc46ad4745c89ad97603dee3c40
       - fingerprint: B6:8E:93:49:10:C0:05:80:14:A0:6A:2E:14:47:29:F9:AA:11:3F:C5:D9:E0:DF:F5:29:EC:BF:1D:1F:61:2D:13
         sources:
           - name: F-Droid
