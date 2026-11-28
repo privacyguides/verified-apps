@@ -10445,6 +10445,19 @@ packages:
             issue: GH-4160
             apk:
               sha256: 3ade350111d3eed684d35b3d7741c7f2c333b5c934dfd3cfe00efb6347e0b059
+  - package: com.raival.compose.file.explorer
+    signature:
+      - fingerprint: 83:01:66:B8:BE:A6:0C:42:C6:78:54:59:04:3A:DC:1F:B3:B3:05:37:A5:6A:7C:90:A5:95:CB:9E:08:12:6C:26
+        sources:
+          - name: Direct APK Link
+            issue: GH-2572
+            apk:
+              sha256: 49ffa960bb52876d03b29c21576becff391a59e847c7d56e07117d4ee946dc0f
+              link: https://github.com/Raival-e/Prism-File-Explorer/releases/download/v1.3.2/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2572
+            apk:
+              sha256: 49ffa960bb52876d03b29c21576becff391a59e847c7d56e07117d4ee946dc0f
   - package: com.rarlab.rar
     signature:
       - fingerprint: 1F:0C:AD:82:53:A5:07:E9:18:A1:B1:44:C9:62:4B:8D:EB:70:EB:BF:4E:B2:B7:E2:79:9A:1C:7C:2B:B0:6B:91
