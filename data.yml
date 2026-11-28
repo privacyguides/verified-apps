@@ -18427,6 +18427,19 @@ packages:
         sources:
           - name: F-Droid
             issue: GH-36
+  - package: net.kollnig.missioncontrol
+    signature:
+      - fingerprint: 7F:48:F7:47:81:63:20:67:CA:E3:34:73:4F:F2:BD:F5:4E:B2:A9:77:C0:61:A3:27:49:9C:A9:10:92:02:D6:80
+        sources:
+          - name: Direct APK Link
+            issue: GH-3765
+            apk:
+              sha256: a6a90cabe1b3ec99280818a262542e9171171c1d29a2577a42025a2e8f2371c6
+              link: https://github.com/TrackerControl/tracker-control-android/releases/download/2026072702/TrackerControl-githubRelease-latest.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3765
+            apk:
+              sha256: e12262fb1a60c5658ea8c39ca71fa8969a94768e44e981a76b65312fe636a239
   - package: net.kollnig.missioncontrol.fdroid
     signature:
       - fingerprint: D5:4D:E7:92:E8:B6:8C:B2:2D:3D:AD:7B:5C:9F:37:31:64:89:72:4C:E6:FB:21:57:24:63:EE:5D:4E:07:4F:01
