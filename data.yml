@@ -9323,6 +9323,23 @@ packages:
             issue: GH-8329
             apk:
               sha256: cad2a3fc0320402883024841194d238e3ccfb6b8e6a82dfc61c927e7ac0fc4aa
+  - package: com.opengps.altlocationservices
+    signature:
+      - fingerprint: 17:6F:CB:25:25:57:3E:5B:E8:E1:CB:3A:49:6D:D9:7B:13:7E:81:CA:5B:88:7A:1D:32:CB:89:4B:4E:57:17:B4
+        sources:
+          - name: Direct APK Link
+            issue: GH-1484
+            apk:
+              sha256: 8cca2b6c6f5599a2da24609a59b85dd332936f37f489536f9bdee74ea4ed599d
+              link: https://github.com/vayun-mathur/Alternative-Location-Services/releases/download/1.1/app-release.apk
+          - name: F-Droid
+            issue: GH-1484
+            apk:
+              sha256: 8cca2b6c6f5599a2da24609a59b85dd332936f37f489536f9bdee74ea4ed599d
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1484
+            apk:
+              sha256: 8cca2b6c6f5599a2da24609a59b85dd332936f37f489536f9bdee74ea4ed599d
   - package: com.opennotes
     signature:
       - fingerprint: 73:C5:1F:64:F5:96:9F:1F:E9:CB:AF:4E:DE:A2:14:9B:DD:5B:19:C9:38:50:0D:C2:34:A3:B0:CB:20:29:51:DC
