@@ -13448,6 +13448,19 @@ packages:
             issue: GH-2499
             apk:
               sha256: 09c719de42b00750da2d1d4c58ab7e9563821ec400155bca61822a3f3a0a86db
+  - package: com.zell_mbc.medilog.fdroid
+    signature:
+      - fingerprint: 29:E7:94:D3:8B:45:DF:C7:DF:03:93:2A:92:CF:69:E0:EF:03:7E:E1:CD:6E:35:06:DC:82:89:5F:CF:37:9F:0F
+        sources:
+          - name: Direct APK Link
+            issue: GH-2500
+            apk:
+              sha256: 7a8714659f4585125f7620d9934a160a9041029aedb034b07ac7152b8108e9a6
+              link: https://codeberg.org/toz/MediLog/releases/download/v3.6.5/MediLog-fdroid-3.6.5.apk
+          - name: F-Droid
+            issue: GH-2500
+            apk:
+              sha256: 434e4eaa77c57c5bb3f193e4265c8ea933dc3dd52b84a08cec4807dcb486e009
   - package: com.zen.application
     signature:
       - fingerprint: F1:9E:57:31:57:60:98:19:36:A4:CB:C8:DF:CE:7A:35:4D:53:D2:B3:84:67:94:B1:5E:D5:56:90:6E:60:5E:73
