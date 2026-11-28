@@ -12500,6 +12500,19 @@ packages:
             issue: GH-2085
             apk:
               sha256: 5560f0a9f2cc70cd2d100d4a7f6aac4125159c1643e1aa5226581fddcd77c594
+  - package: com.vayunmathur.email
+    signature:
+      - fingerprint: 17:6F:CB:25:25:57:3E:5B:E8:E1:CB:3A:49:6D:D9:7B:13:7E:81:CA:5B:88:7A:1D:32:CB:89:4B:4E:57:17:B4
+        sources:
+          - name: Direct APK Link
+            issue: GH-2086
+            apk:
+              sha256: c07bfbf3f2f940b053671b90e7c99e8a0f33e9d2e6fcee36d1b71e5ae84c110e
+              link: https://github.com/vayun-mathur/Modern-Apps/releases/download/v2.5.4/email-release.apk
+          - name: F-Droid
+            issue: GH-2086
+            apk:
+              sha256: 825475bc5c0bdc57609229f13022982df7ede870e8d85fdac32cdbc0df2f5416
   - package: com.vayunmathur.findfamily
     signature:
       - fingerprint: 17:6F:CB:25:25:57:3E:5B:E8:E1:CB:3A:49:6D:D9:7B:13:7E:81:CA:5B:88:7A:1D:32:CB:89:4B:4E:57:17:B4
