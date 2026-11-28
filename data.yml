@@ -20319,6 +20319,19 @@ packages:
             issue: GH-906
             apk:
               sha256: 821ae8cdec30397120c3c49c14de9c568b1a6a12bbde8e6149acddcb2f6ff324
+  - package: org.owntracks.android
+    signature:
+      - fingerprint: 1F:C4:DE:52:D0:DA:A3:3A:9C:0E:3D:67:21:7A:77:C8:95:B4:62:66:EF:02:0F:AD:0D:48:21:6A:6A:D6:CB:70
+        sources:
+          - name: Direct APK Link
+            issue: GH-3260
+            apk:
+              sha256: 289915fdad44f81b9d7556544292673c2681f91e173ab28e02a0c2d629cfe257
+              link: https://github.com/owntracks/android/releases/download/v2.5.9/owntracks-release-gms-420509001.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3260
+            apk:
+              sha256: 4881b2fd0484b6246c0a9bd4aaebf7bc2f4cd11dc9833486cfa2c845dbff1973
   - package: org.oxycblt.auxio
     signature:
       - fingerprint: 65:B3:E6:2A:2B:57:BF:73:23:5B:E6:D2:D4:2A:E5:46:FC:B0:2F:D1:7F:62:CD:14:50:0D:1C:41:2A:28:59:72
