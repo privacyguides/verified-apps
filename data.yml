@@ -6898,6 +6898,23 @@ packages:
             issue: GH-4186
             apk:
               sha256: cecba7ca0cf981576cfb51cf1331e5d866b74b51b53a3bf0159e89c0ea83b4a9
+  - package: com.iiordanov.freeaRDP
+    signature:
+      - fingerprint: 8D:A4:6E:51:38:4B:C9:94:FC:6A:DE:6A:CA:E2:A5:0A:4C:A9:E4:51:AA:D7:A7:77:C7:1B:A1:B2:F8:D7:C9:FE
+        sources:
+          - name: Direct APK Link
+            issue: GH-1487
+            apk:
+              sha256: 25727a96929778830461c9b4ddb67ea4dc0a23c7e5fe70af05dc4c7ab4161042
+              link: https://github.com/iiordanov/remote-desktop-clients/releases/download/RELEASE-v6.4.2/freeaRDP-v6.4.2_0-arm64-v8a.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1487
+            apk:
+              sha256: 19f8c4294364ef4cbf5f6246f4b57fecad09397647869ba0fd2e65564d186f34
+          - name: Google Play
+            issue: GH-1487
+            apk:
+              sha256: d10766afcfb0a4382e95de9cff80babe960ce815e314593cb063d829e3b7fe06
   - package: com.imangi.templerun2
     signature:
       - fingerprint: F5:F6:53:1C:BD:88:53:16:5E:64:81:4F:8F:D8:C9:28:72:CE:DB:85:AB:AF:29:85:EE:54:93:68:17:21:9E:A6
