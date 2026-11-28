@@ -17387,6 +17387,19 @@ packages:
             issue: GH-2779
             apk:
               sha256: 79588927ddf0da3849b2ccc6ca0ab9b4fb530ab4dc3e6307130e4a22411bebdf
+  - package: nodomain.synapp.neurocalm
+    signature:
+      - fingerprint: 91:ED:EB:AA:58:30:3C:EE:E2:5C:79:C8:F0:B9:90:2C:28:53:96:52:9C:33:EC:B6:A2:73:F5:D1:C3:0D:81:B0
+        sources:
+          - name: Direct APK Link
+            issue: CB-52
+            apk:
+              sha256: 0b1e5c7a8f952486a356b76a7e78d847d2ed7954db89a1bd256675ec018db232
+              link: https://github.com/synapp009/NeuroCalm/releases/download/1.0.5/neurocalm-1.0.5.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: CB-52
+            apk:
+              sha256: 0b1e5c7a8f952486a356b76a7e78d847d2ed7954db89a1bd256675ec018db232
   - package: nodomain.xabd.privacyscanner
     signature:
       - fingerprint: FC:E0:AE:50:FC:D2:1B:03:B9:6F:8F:E7:4C:F7:4C:76:FC:05:13:72:C0:79:80:D8:82:4C:01:CF:5C:75:CE:E5
