@@ -7728,6 +7728,23 @@ packages:
             issue: GH-4789
             apk:
               sha256: 45c51e0c46f34e8f1ae7cf50f9023051f110ccfd0b214c95355884df5cba15ca
+  - package: com.keshav.capturesposed
+    signature:
+      - fingerprint: 72:40:69:45:4A:F6:6F:5B:11:D1:61:ED:A2:2F:C4:7D:A9:9C:5A:44:9B:A6:3D:F0:6D:2C:4A:33:68:56:93:0B
+        sources:
+          - name: Direct APK Link
+            issue: GH-2668
+            apk:
+              sha256: 517af993e1e3f706058c59a4435d065d9125422f49ffdb414ec997c13fc60f8a
+              link: https://github.com/99keshav99/CaptureSposed/releases/download/1.1.0/CaptureSposed-1.1.0.apk
+          - name: F-Droid
+            issue: GH-2668
+            apk:
+              sha256: 517af993e1e3f706058c59a4435d065d9125422f49ffdb414ec997c13fc60f8a
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2668
+            apk:
+              sha256: 517af993e1e3f706058c59a4435d065d9125422f49ffdb414ec997c13fc60f8a
   - package: com.ketchapp.stack
     signature:
       - fingerprint: 9F:E9:CA:4B:85:42:41:96:AB:D9:53:37:7B:88:AA:A2:E8:9D:86:DA:81:7E:FD:06:CA:7C:CE:58:FE:B0:45:C1
