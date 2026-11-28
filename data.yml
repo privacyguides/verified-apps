@@ -18774,6 +18774,23 @@ packages:
             issue: GH-1223
             apk:
               sha256: 0de00a58a0dbb4c4b6befc9fe1f5e53800993484baab955824798f46fbf3338e
+  - package: org.akanework.gramophone
+    signature:
+      - fingerprint: F4:51:19:7A:D7:B8:0B:D1:BC:98:1B:A3:8A:2C:49:D4:71:85:6F:B3:8B:CC:33:36:76:D6:E8:F8:F3:CE:5D:6E
+        sources:
+          - name: Direct APK Link
+            issue: GH-3010
+            apk:
+              sha256: db1dd3db93046aeec92f9796dd0a1290d4cebf9532a12483c576448a8b834e68
+              link: https://github.com/FoedusProgramme/Gramophone/releases/download/1.1.0/Gramophone-1.1.0-release.apk
+          - name: F-Droid
+            issue: GH-3010
+            apk:
+              sha256: fe36158a4ba3829f74aa43c50f3048c26f0a9e15635460b9d823cf01dbff034c
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3010
+            apk:
+              sha256: fe36158a4ba3829f74aa43c50f3048c26f0a9e15635460b9d823cf01dbff034c
   - package: org.alberto97.aodtoggle
     signature:
       - fingerprint: 9C:D9:0A:5C:DF:81:1C:56:1F:02:FF:2E:98:FC:8C:6F:AC:B2:DC:B0:ED:6F:1B:9E:C5:86:1A:84:07:F0:3D:A6
