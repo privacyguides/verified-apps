@@ -10999,6 +10999,19 @@ packages:
             issue: GH-5791
             apk:
               sha256: 06190656900e5ac9a8f0c8f05d0108baba3ce344b435476b0778457628318494
+  - package: com.rve.systemmonitor
+    signature:
+      - fingerprint: 01:21:7B:9A:05:E1:7F:CA:03:4B:88:B8:5B:B5:21:77:B6:2D:6E:B2:8F:73:42:C2:EC:25:9C:F8:35:D5:5A:67
+        sources:
+          - name: Direct APK Link
+            issue: GH-3704
+            apk:
+              sha256: 06c38dd052c774c2a2680e8375f67a6e971e28edb3b4f7bdc4920937037981ec
+              link: https://github.com/Rve27/RvSystem-Monitor/releases/download/0.8-beta/app-fdroid-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3704
+            apk:
+              sha256: 8ff84495eeb293a1f4a5fb66c2f1b94bb1349c166137ed4826f3934b02fdc3b8
   - package: com.ryanair.cheapflights
     signature:
       - fingerprint: 7B:95:CA:16:5B:9D:E6:03:8E:B9:F1:CC:77:BC:54:2C:22:33:DE:A1:43:EE:32:38:69:3A:3F:55:B8:1A:01:E9
