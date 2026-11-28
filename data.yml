@@ -19839,6 +19839,27 @@ packages:
             issue: GH-6387
             apk:
               sha256: eb5c652c5862e7e44acba51904977ad696fb55a87db692b63c2c91aaa02bf1c1
+  - package: org.nsh07.pomodoro
+    signature:
+      - fingerprint: 07:BE:F3:05:81:BA:EE:8F:45:EC:93:E4:7E:E6:8E:F2:08:74:E5:0E:F5:70:9C:78:B2:EE:67:AC:86:BE:4C:3D
+        sources:
+          - name: Direct APK Link
+            issue: GH-2579
+            apk:
+              sha256: 08079f1e0795bc85047a487df30f27d0feadd2bb2a024b374a124fa183109671
+              link: https://github.com/nsh07/Tomato/releases/download/v1.8.5/tomato-v1.8.5-release.apk
+          - name: F-Droid
+            issue: GH-2579
+            apk:
+              sha256: 36aa0e28055f6fadc8c634d2b94b024acc6ab52c2944f62f97227ccad5317892
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2579
+            apk:
+              sha256: 36aa0e28055f6fadc8c634d2b94b024acc6ab52c2944f62f97227ccad5317892
+          - name: Google Play
+            issue: GH-2579
+            apk:
+              sha256: 9605a9d8cf611c0673f7028de1a9cc6bda08bde60f0a62e66f32ddc2ae13d000
   - package: org.nuclearfog.nitterify
     signature:
       - fingerprint: E1:A4:18:C5:1B:AA:82:99:17:DA:A2:E8:6D:75:09:A8:A1:04:70:E4:42:80:C2:01:46:B7:0E:A5:50:BF:E1:AB
