@@ -19115,6 +19115,23 @@ packages:
             apk:
               sha256: 41ffc0fd35c217120fab45645b857f6da31d68c192508673bea076351db705ef
               link: https://github.com/connectbot/connectbot/releases/download/v1.10.7/ConnectBot-v1.10.7-oss.apk
+  - package: org.courville.nova
+    signature:
+      - fingerprint: 05:AF:68:04:BC:AD:9E:7E:6D:22:D2:FF:C3:9F:CA:18:57:A4:AE:B4:38:50:97:CA:D9:1B:11:E5:BA:C1:F6:15
+        sources:
+          - name: Direct APK Link
+            issue: GH-3364
+            apk:
+              sha256: 4ec9dc9b38530dda5c1398c3339438fc61ff348e3099f78b96369a1fd59f94da
+              link: https://github.com/nova-video-player/aos-AVP/releases/download/v6.4.40/org.courville.nova-2663205-6.4.40-20260628.2232-arm64-v8a-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3364
+            apk:
+              sha256: b01d33e02e3a049b97036484e5b574a32b4bb306ed65b5ea0fc4e3547dfaadea
+          - name: Google Play
+            issue: GH-3364
+            apk:
+              sha256: 7e5e7d871c2eeb4b066a249cf2f07efb706fc80982a9d04dcdae69e5ea183c2a
   - package: org.cromite.cromite
     signature:
       - fingerprint: 63:3F:A4:1D:82:11:D6:D0:91:6A:81:9B:89:66:8C:6D:E9:2E:64:23:2D:A6:7F:9D:16:FD:81:C3:B7:E9:23:FF
