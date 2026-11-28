@@ -7251,6 +7251,19 @@ packages:
             issue: GH-1352
             apk:
               sha256: 9dfb9b276ff19c60e6ad8dd6923118f89521ecf121b0f3f47e4d87f0cec9a3e6
+  - package: com.health.openscale.sync
+    signature:
+      - fingerprint: 4C:A8:8C:DD:20:B4:02:EA:ED:FA:9D:1E:CD:F9:A1:CC:3E:07:66:F8:EC:93:35:EA:28:34:F9:39:87:E8:3F:81
+        sources:
+          - name: Direct APK Link
+            issue: GH-4398
+            apk:
+              sha256: c7496ff06f24c77f8db45c815778654abfb94175e244c76e094b9bcb9c47f6c5
+              link: https://github.com/oliexdev/openScale-sync/releases/download/v0.6.1/openScale-sync-0.6.1-release.apk
+          - name: F-Droid
+            issue: GH-4398
+            apk:
+              sha256: 89e4cb6fbf3174de2c61b26dd85809a3e3f71e82e94692c52abda7658190b971
   - package: com.healthyminds
     signature:
       - fingerprint: DC:DB:68:52:1F:AF:50:E8:DC:D6:B5:A1:AB:83:CB:00:85:2B:D3:45:C5:AE:A5:17:2F:ED:B7:CC:2A:94:1B:B4
