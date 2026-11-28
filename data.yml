@@ -19002,6 +19002,19 @@ packages:
             issue: GH-3846
             apk:
               sha256: 72ee40d3c143d16882ea0d82eea8cd48abc5748e781330d6a04d2b2075fbe68c
+  - package: org.listenbrainz.android
+    signature:
+      - fingerprint: 51:B0:14:11:17:BF:7F:8C:C8:94:6C:89:E6:16:9E:23:A5:FB:2A:74:05:A3:39:0A:E5:57:61:19:60:8B:4E:24
+        sources:
+          - name: Direct APK Link
+            issue: GH-1562
+            apk:
+              sha256: ad4113af65bb3d14131c8c0fd3b0f6fe96f695d11a38d4eb0bd71aaccbeddde2
+              link: https://github.com/metabrainz/listenbrainz-android/releases/download/v2.15.1.0/app-github-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1562
+            apk:
+              sha256: 6ac435cec43c900c52d2ab8183579caf224e39d50865e2d61fba82cf7a43b4b7
   - package: org.localsend.localsend_app
     signature:
       - fingerprint: 32:20:C3:53:A7:3C:FB:D0:C2:F3:05:24:71:C4:45:32:4C:F4:52:BC:BA:26:DE:1C:47:3A:52:FE:5C:44:E1:D6
