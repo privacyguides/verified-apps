@@ -15991,6 +15991,23 @@ packages:
             issue: GH-1078
             apk:
               sha256: 34616ae0f6b13987b097b7f92fe3dcfe5ab630c2000d832449f72426a19499a4
+  - package: io.github.dorumrr.privacyflip
+    signature:
+      - fingerprint: 67:BD:90:CA:F5:7E:BC:3C:94:7F:03:7C:B2:62:EB:F6:BD:18:82:93:DB:C9:07:C9:2D:51:92:4F:CF:2B:99:75
+        sources:
+          - name: Direct APK Link
+            issue: GH-1871
+            apk:
+              sha256: a6bc1d617c3aba30a410beabaa13216f6863677d1af2fc0778feafbe6b5f5617
+              link: https://github.com/dorumrr/privacyFlip/releases/download/v2.1.2/PrivacyFlip-v2.1.2-release.apk
+          - name: F-Droid
+            issue: GH-1871
+            apk:
+              sha256: 25a7c475de640bf5ceb5c1ef3d0a2c65cbfc049a4fb06125840d9046be62b301
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1871
+            apk:
+              sha256: 25a7c475de640bf5ceb5c1ef3d0a2c65cbfc049a4fb06125840d9046be62b301
   - package: io.github.exclude0122.xivpn
     signature:
       - fingerprint: D9:79:10:0B:C8:CB:B6:58:43:F8:E5:20:05:C4:29:85:6F:D5:FA:AF:3D:94:ED:64:04:3B:F7:96:AB:FE:9B:18
