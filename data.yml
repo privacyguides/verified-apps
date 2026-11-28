@@ -10639,6 +10639,19 @@ packages:
             issue: GH-4771
             apk:
               sha256: 1aca2d07caaf3d84a6ec4dc2a6f7eec93703b419b6084c4e1d1e8d90f03ebd57
+  - package: com.richardluo.globalIconPack
+    signature:
+      - fingerprint: 4B:28:52:59:D2:9E:7F:E0:E5:AC:7C:A0:E0:98:74:45:99:2D:8F:EA:A4:8E:30:54:E5:79:D9:70:05:D6:16:B3
+        sources:
+          - name: Direct APK Link
+            issue: GH-2663
+            apk:
+              sha256: df10395241d1b045f85c97d0d8d8043c35931d4739821f990644727111e33c57
+              link: https://github.com/RichardLuo0/global-icon-pack-android/releases/download/0.5.10/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2663
+            apk:
+              sha256: 9b34043b101c2622534a89c942f0c21eb6f00235ac82e2b552f65b63871ec07b
   - package: com.ringapp
     signature:
       - fingerprint: C6:37:07:C9:00:14:1B:80:77:49:C6:03:8E:21:5C:9B:21:71:26:2B:0D:A9:AF:C5:75:FA:60:AB:C4:D6:8D:EB
