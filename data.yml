@@ -1718,6 +1718,19 @@ packages:
             issue: GH-7073
             apk:
               sha256: 119ce3d518085663064c515b4e4ef3eca616deabe55595fb094aa69de44a0025
+  - package: com.adeeteya.font_gallery
+    signature:
+      - fingerprint: 08:DE:22:C9:2A:23:1A:11:B3:60:EB:56:A2:BD:7B:ED:9A:8B:D2:D6:03:AE:CB:65:6E:6E:54:79:87:F3:4D:FA
+        sources:
+          - name: Direct APK Link
+            issue: GH-3419
+            apk:
+              sha256: 75e7cf7affb14315f4e6bf24ba0acff0c400619a5b58f0625c8e139391483be8
+              link: https://github.com/adeeteya/FontGallery/releases/download/1.3.0/FontGallery-Android.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3419
+            apk:
+              sha256: 75e7cf7affb14315f4e6bf24ba0acff0c400619a5b58f0625c8e139391483be8
   - package: com.adguard.vpn
     signature:
       - fingerprint: D2:A1:52:9C:DF:F9:3B:EF:67:E5:02:59:32:6F:24:8F:82:F0:E0:BC:84:43:E7:14:EE:DB:87:A0:5A:CA:24:15
