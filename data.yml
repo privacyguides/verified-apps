@@ -14901,6 +14901,19 @@ packages:
             issue: GH-1949
             apk:
               sha256: 51e7593bfc8c8842a7c0b8cd0cd3816245b6f79763c957b34e6548420d40727a
+  - package: dev.easonhuang.heartwood
+    signature:
+      - fingerprint: BB:25:E0:66:72:2C:1B:AF:E1:96:0F:A1:1F:17:E8:EB:D3:D6:48:A5:FE:CA:01:2A:12:66:E5:E4:C1:7F:F5:19
+        sources:
+          - name: Direct APK Link
+            issue: GH-2495
+            apk:
+              sha256: e741f37d6fba62b23fb44acd9e5b179fa9f1e11e5d40a45a8e134693169b92be
+              link: https://github.com/GuyOnWifi/heartwood/releases/download/v1.0.0/heartwood-v1.0.0.apk
+          - name: F-Droid
+            issue: GH-2495
+            apk:
+              sha256: 9744a4ba2af78a692f92cc1404772de5b7b107e1712f302e4808922458524fb3
   - package: dev.goodwy.contacts
     signature:
       - fingerprint: F0:57:35:AE:2C:02:CD:43:70:E4:BB:E6:0F:28:65:2E:D5:F0:3A:82:BB:2F:17:D2:B1:FE:A2:52:6B:EB:BD:E8
