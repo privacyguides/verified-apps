@@ -5863,6 +5863,14 @@ packages:
             issue: GH-3745
             apk:
               sha256: 48340298dbe2bb06eefe5988293928b5af4682a7029ea36687cf6035590a4870
+  - package: com.github.msx80.turnsofwar
+    signature:
+      - fingerprint: 3D:9A:62:97:4A:5C:5E:BD:18:2D:28:D0:D2:E3:EC:73:0A:BA:8D:21:7D:58:C1:94:81:AD:3D:72:48:0F:3C:65
+        sources:
+          - name: F-Droid
+            issue: CB-131
+            apk:
+              sha256: 0675529a7bfc042caa9bb534d0deda458be461f4bb6f149949755f83cdc1fae4
   - package: com.github.muellerma.coffee
     signature:
       - fingerprint: 70:B1:60:C0:F6:57:4E:BE:9F:FE:B0:F3:AE:93:48:71:41:52:22:4A:BE:7D:DC:48:1C:CB:84:3E:84:F6:99:12
