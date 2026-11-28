@@ -1079,6 +1079,19 @@ packages:
             issue: GH-3597
             apk:
               sha256: f9ed99684ae8cdef41d471a2b6ef3b315dbc9860a0d463b6bc8a8bc3b9223dcb
+  - package: ca.cmetcalfe.locationshare
+    signature:
+      - fingerprint: AF:BE:44:48:05:EF:95:59:8D:56:8B:A9:D2:4F:93:89:10:9F:8B:29:32:27:A7:A3:8A:9F:BE:60:F0:C3:DB:A1
+        sources:
+          - name: Direct APK Link
+            issue: GH-1937
+            apk:
+              sha256: e9bb6243834c981daa1f0385376abf67058e1b6a7561c4cc066500dd6f7a9668
+              link: https://github.com/pR0Ps/LocationShare/releases/download/v1.4.2/ca.cmetcalfe.locationshare_9.apk
+          - name: F-Droid
+            issue: GH-1937
+            apk:
+              sha256: e9bb6243834c981daa1f0385376abf67058e1b6a7561c4cc066500dd6f7a9668
   - package: ca.ilianokokoro.umihi.music
     signature:
       - fingerprint: F1:F8:3F:A5:EB:F5:A4:3E:E0:F4:AB:C8:D0:AD:D8:9D:94:34:38:0E:A4:E7:F2:96:FF:E8:4E:1A:66:10:C5:BB
