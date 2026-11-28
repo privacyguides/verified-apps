@@ -7146,6 +7146,23 @@ packages:
             issue: GH-2609
             apk:
               sha256: a3769b6b501e21ded7966c1048477666e527c02298e39a663cddc2e0084cea94
+  - package: com.hardbacknutter.sshd
+    signature:
+      - fingerprint: DF:97:1C:E7:D5:8D:3C:DF:37:7C:32:E0:E2:F5:3D:65:99:BD:7F:13:0A:50:C0:52:9C:45:58:3D:DC:12:A0:08
+        sources:
+          - name: Direct APK Link
+            issue: GH-4303
+            apk:
+              sha256: a599dcaf24b034f61a5a63f970ff766cbb8fe3103cc7e49b589c94210fdad328
+              link: https://github.com/tfonteyn/Sshd4a/releases/download/v1.13.0/Sshd4a-1.13.0.apk
+          - name: F-Droid
+            issue: GH-4303
+            apk:
+              sha256: c6a0026e224b7dd7aac2672a3f14c724e3bc1c4f8e3a1dbd81ccf6b139486974
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4303
+            apk:
+              sha256: c6a0026e224b7dd7aac2672a3f14c724e3bc1c4f8e3a1dbd81ccf6b139486974
   - package: com.hassaneltantawy.hisnelmoslem
     signature:
       - fingerprint: C4:65:5F:DE:AC:77:E5:10:E7:1E:73:8D:23:B8:E2:32:21:CF:6B:BA:C8:D8:95:88:C8:55:65:A6:F0:B1:59:38
