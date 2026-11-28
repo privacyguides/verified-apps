@@ -19009,6 +19009,19 @@ packages:
               sha256: abcc10c8cc26bf03325d758f88da724b62fb370479de6dddaf3ae39ecdfd6844
           - name: HTTPS Verified Domain
             issue: GH-7981
+  - package: org.mian.gitnex
+    signature:
+      - fingerprint: C3:89:63:36:D7:25:98:51:96:86:5A:9F:80:DD:A4:02:C0:C3:65:6A:A9:08:AA:37:D5:CA:6E:41:58:A1:86:86
+        sources:
+          - name: Direct APK Link
+            issue: GH-1546
+            apk:
+              sha256: d5bc3d180efe0a7692e7539fa45689ed6aee4a90632680d2f726f44f7bf2d1ea
+              link: https://codeberg.org/gitnex/GitNex/releases/download/13.0.1/13.0.1.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1546
+            apk:
+              sha256: 283f8492a1a6c4e3b80b2caf407914f4f9b20f83308fbfd9927c03851181ad31
   - package: org.mlm.mages
     signature:
       - fingerprint: 4A:ED:2F:69:1D:F6:4A:7B:0F:EA:25:A6:B8:C8:01:83:C6:DC:52:0E:04:9D:AC:01:78:DE:FA:1D:64:72:22:8F
