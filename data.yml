@@ -12041,6 +12041,23 @@ packages:
             issue: GH-7954
             apk:
               sha256: 17a4dc300b16d4bd7b1f38faed09462752901078e207f184ba1b8da0cf46e8c3
+  - package: com.uc.caffeine
+    signature:
+      - fingerprint: C7:6C:C0:7E:F9:6D:4A:42:AB:C6:E4:2A:CF:EC:B5:5C:6A:17:57:4F:5D:55:72:08:FA:02:4B:FC:1B:74:E1:2A
+        sources:
+          - name: Direct APK Link
+            issue: GH-1528
+            apk:
+              sha256: 65c0e0b3b1d7a3620892a29102d0c63d50de7b235b56bdf05f4be6ba8628aa8b
+              link: https://github.com/ohuc/CaffeineHealth/releases/download/v2.2.2/app-release.apk
+          - name: F-Droid
+            issue: GH-1528
+            apk:
+              sha256: ccde93a8fcd201a98c133ecba4a17937fc8f5bdaefa5160d3599bf62988b22a8
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1528
+            apk:
+              sha256: ccde93a8fcd201a98c133ecba4a17937fc8f5bdaefa5160d3599bf62988b22a8
   - package: com.unciv.app
     signature:
       - fingerprint: 7D:6E:6B:EA:76:81:61:C3:D8:DA:8B:3F:B0:0D:EF:53:77:EF:FE:65:DC:72:68:48:2F:8F:77:9B:B4:FC:6E:2E
