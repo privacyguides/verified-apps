@@ -22447,6 +22447,19 @@ packages:
             apk:
               sha256: 75d9804c39287f11b3f71805765f6781c96326b3eef7a43a9682bb83b40b0106
               link: https://github.com/NextAlone/Nagram/releases/download/1236/Nagram-v12.6.4.1236-arm64-v8a.apk
+  - package: xyz.philei.ddnsupdater
+    signature:
+      - fingerprint: F6:86:9C:A4:7C:BF:0C:34:15:57:AD:A4:0E:B9:B1:63:00:D5:2D:E6:F1:BC:51:7F:1B:8E:0F:4D:5F:8F:68:52
+        sources:
+          - name: Direct APK Link
+            issue: GH-4302
+            apk:
+              sha256: f2a5790ce6131f157095b46a74a30d0421c44b8215f5d7d32b91f84bde88aa15
+              link: https://codeberg.org/phileix/ddns-android/releases/download/v0.6.0/ddns-updater-v0.6.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4302
+            apk:
+              sha256: c888d9ac86d2f2efef0d5891722d47e4cfff6c42273319f6f87fede306f66065
   - package: xyz.zedler.patrick.doodle
     signature:
       - fingerprint: 64:50:87:9B:2C:3E:90:FF:37:99:03:A7:2A:ED:74:F2:E4:63:F7:96:43:3C:CC:B0:30:F6:BE:D7:78:43:78:B1
