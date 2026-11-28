@@ -12555,6 +12555,19 @@ packages:
             issue: GH-2088
             apk:
               sha256: d31115f3473fb4fbfae8233c9800394e8d6f7044ada3e22bb00d1b88b9e79efa
+  - package: com.vayunmathur.weather
+    signature:
+      - fingerprint: 17:6F:CB:25:25:57:3E:5B:E8:E1:CB:3A:49:6D:D9:7B:13:7E:81:CA:5B:88:7A:1D:32:CB:89:4B:4E:57:17:B4
+        sources:
+          - name: Direct APK Link
+            issue: GH-2090
+            apk:
+              sha256: 315df45c0b00ae83c0222a6bb8158d42105c4d8b3783f3b453510363c51ca2a5
+              link: https://github.com/vayun-mathur/Modern-Apps/releases/download/v2.5.4/weather-release.apk
+          - name: F-Droid
+            issue: GH-2090
+            apk:
+              sha256: 34f43311b9649ec9d510c6364d127278fb7cb63847b01b46a4251668bd4b8d90
   - package: com.venmo
     signature:
       - fingerprint: C7:7E:26:31:AC:04:51:C0:86:F2:5F:79:AE:25:82:38:AF:A4:00:96:1E:8D:59:9D:B7:8E:25:EA:DC:DC:C9:47
