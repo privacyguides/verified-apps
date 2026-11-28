@@ -14357,6 +14357,19 @@ packages:
             issue: CB-77
             apk:
               sha256: 8af1b4ed2e15867aafee1e481aec4f8e35013e3eb704959572c82de857f63b9c
+  - package: de.maniac103.squeezeclient
+    signature:
+      - fingerprint: 8F:89:C3:9D:81:5A:A8:47:6D:60:F2:92:57:3B:A7:08:C7:B0:DA:6D:4D:AF:82:E0:AE:FB:63:39:8A:54:BB:A9
+        sources:
+          - name: Direct APK Link
+            issue: GH-2687
+            apk:
+              sha256: c138ab86fdc83c196dd14a8adf3da12bf72e4b6bf76f46102b3c2362f731bca9
+              link: https://github.com/maniac103/squeezeclient/releases/download/2.3/squeezeclient-2.3-foss.apk
+          - name: F-Droid
+            issue: GH-2687
+            apk:
+              sha256: ddbc0cf24c7ac722d392caab7cadc3ea6c5ed8dcd04a788d1b46552b969fda53
   - package: de.markusfisch.android.binaryeye
     signature:
       - fingerprint: 9E:CD:BF:06:77:DD:50:60:9C:76:C2:BA:05:DB:E3:62:23:23:27:B1:0A:1C:37:CD:58:72:29:93:D9:FE:5D:57
