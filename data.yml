@@ -3678,6 +3678,14 @@ packages:
             issue: GH-5033
             apk:
               sha256: 47404936e7767c4609fc8b3e837e3c6f695e1a567421f69162c001c1e7a72773
+  - package: com.cliffracertech.soundaura
+    signature:
+      - fingerprint: 58:EC:AE:E6:83:4C:C6:EE:AD:62:AE:10:B0:21:CF:DA:6D:FE:47:BE:FF:1E:C8:60:72:CC:47:32:8C:D9:B9:20
+        sources:
+          - name: F-Droid
+            issue: GH-1461
+            apk:
+              sha256: a6b09d4091e76e1f9a8ef80b19bbf969ded6236989b5c9a736a17f11381bda0d
   - package: com.clivebryant.camflip
     signature:
       - fingerprint: 63:9D:A2:07:73:AF:CE:9E:3B:7D:4C:E0:0D:30:8D:A2:5A:8C:B2:69:5A:64:3A:37:8A:43:6D:59:C9:15:D0:26
