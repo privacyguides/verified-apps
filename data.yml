@@ -5943,6 +5943,19 @@ packages:
             issue: GH-1446
             apk:
               sha256: ba990648e44739d9b0171ddafebfe215e626a0e832cd3bc795f699a1537e6590
+  - package: com.github.digitallyrefined.androidipcamera
+    signature:
+      - fingerprint: 11:11:BE:81:C8:61:E1:99:C6:48:5D:36:7C:37:68:0C:4B:77:8F:BA:30:19:80:D2:F0:F9:A2:80:0F:77:F7:0A
+        sources:
+          - name: Direct APK Link
+            issue: GH-4298
+            apk:
+              sha256: 01ed283173bd47caadcefd7494c323765833a380769d9bc02e5cc27e7cadd106
+              link: https://github.com/DigitallyRefined/android-ip-camera/releases/download/v0.9.1/androidipcamera-0.9.1-arm64-v8a-release.apk
+          - name: F-Droid
+            issue: GH-4298
+            apk:
+              sha256: c36e7981ba5208cdad5ab4610084b1bab7d491b5814b7eee5fccda8567a439c2
   - package: com.github.dyhkwong.sagernet
     signature:
       - fingerprint: E9:FE:39:E1:CE:25:4C:50:C2:F9:47:0A:75:7B:37:8C:0B:7C:C5:36:11:98:67:F7:69:14:05:B5:92:E6:99:4B
