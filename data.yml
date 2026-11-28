@@ -22252,6 +22252,23 @@ packages:
             issue: GH-4911
             apk:
               sha256: 1f83ecbad9938c709235e139270b29d89003bdf5dbfafbf00d21061e9360b068
+  - package: xyz.zood.george
+    signature:
+      - fingerprint: DF:2D:B6:20:47:67:57:70:ED:2C:0D:A0:BC:AD:C2:24:48:BA:09:2D:EE:9D:3F:61:A7:D4:F2:A7:F6:E9:05:10
+        sources:
+          - name: Direct APK Link
+            issue: GH-3723
+            apk:
+              sha256: 32763604999254184c6585069e279ee75b8aa8b1f4d2cbbcc9eee6642b0825e7
+              link: https://github.com/zood/george/releases/download/v0.66/zood-github-0.66.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3723
+            apk:
+              sha256: 4282b1a4d4eb75c063354ed2ba4b032a24852ac6984413460f976060d55a93a2
+          - name: Google Play
+            issue: GH-3723
+            apk:
+              sha256: cfc76658905c78d6312223b77e041abddea8b68deac685b89c7478a0ea5bfa8f
   - package: yetzio.yetcalc
     signature:
       - fingerprint: D1:87:0C:69:5F:5C:BB:6E:2D:12:93:54:4B:25:60:EF:22:67:CB:F3:22:63:2D:50:F5:34:82:64:9A:6A:A4:21
