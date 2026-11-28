@@ -13285,6 +13285,14 @@ packages:
             issue: GH-2340
             apk:
               sha256: 215f005994efed4a55e10708132ae41543ab7af48d5409d38c634090cfa15768
+  - package: com.waist.line
+    signature:
+      - fingerprint: B8:01:3A:1F:3F:02:E1:BB:5D:00:3F:25:4D:2D:27:48:E8:2A:52:EA:11:E7:66:F4:39:6D:FC:B8:E5:A0:C6:0D
+        sources:
+          - name: F-Droid
+            issue: CB-210
+            apk:
+              sha256: 7b60de91f2bd4d37f1330499101c436a2ceddbcee1fd7ff37e54b750f339cb5a
   - package: com.wakdev.wdnfc
     signature:
       - fingerprint: EE:B2:E2:36:CC:CF:B7:10:1C:4A:E8:66:F5:B2:01:58:5D:C7:42:EE:7B:BD:FD:72:E7:90:19:B3:FE:13:61:1F
