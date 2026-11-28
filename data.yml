@@ -4080,6 +4080,19 @@ packages:
             issue: GH-2840
             apk:
               sha256: 612e701ef006ab18c8cc65ad99863b001caf821044e2c658f675800978378d67
+  - package: com.concealnetwork.concealmobile
+    signature:
+      - fingerprint: 90:DC:C6:23:57:30:8C:EE:4D:D6:2D:24:B1:50:15:42:72:BA:B6:C5:0B:30:56:CA:4F:06:C9:BB:C3:4A:A7:4B
+        sources:
+          - name: Direct APK Link
+            issue: GH-4326
+            apk:
+              sha256: b7644f116379981f183ba45f9dcb37c2d8da008c5dd2d9abe06fed1576521a78
+              link: https://github.com/ConcealNetwork/conceal-wallet-cordova/releases/download/v6.0.2-f-droid/Conceal_Mobile-v6.0.2-java21.apk
+          - name: F-Droid
+            issue: GH-4326
+            apk:
+              sha256: 96eb56fbbeb0651da8d3410ef8537163e94d55700fdec42719db408986cbb6af
   - package: com.condenast.wired
     signature:
       - fingerprint: 4B:DC:50:A9:08:CB:47:76:7F:FD:9E:63:7E:7D:C1:28:36:A8:73:4C:2A:BB:D4:E1:11:66:D6:03:E4:09:2C:41
