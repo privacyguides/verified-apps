@@ -9234,6 +9234,19 @@ packages:
             issue: GH-194
             apk:
               sha256: b40b42a67e647746bd5c77465e305e4f13772ca5bbe17fa9a8ea5ac60f289992
+  - package: com.notcvnt.rknhardering
+    signature:
+      - fingerprint: 44:11:85:67:21:B2:87:62:00:BF:EE:9C:50:C4:A4:BA:30:50:E7:47:85:B3:51:8A:98:6B:BF:1A:1A:7C:DD:CA
+        sources:
+          - name: Direct APK Link
+            issue: GH-1624
+            apk:
+              sha256: 69407319289c25f4f4d8f6ae27433e83b63f4940f0ba0768227e041c48e58a2d
+              link: https://github.com/xtclovver/RKNHardering/releases/download/v2.9.0/RKNHardering-v2.9.0.apk
+          - name: F-Droid
+            issue: GH-1624
+            apk:
+              sha256: 77d64f300534f9068fb8441fc62d8baa97698d2cf5e7b04e5133f0736399fc59
   - package: com.nutomic.syncthingandroid
     signature:
       - fingerprint: 03:E7:17:F5:B7:50:C9:AD:44:BC:06:5E:7E:52:50:81:77:6E:73:8B:4F:91:74:F7:D0:55:35:5A:BC:5A:56:4B
