@@ -2065,6 +2065,23 @@ packages:
             issue: GH-1807
             apk:
               sha256: 83016ab7269aeb32a2e7612948276d9aaeea5903e453e342a20e467de0a2e14c
+  - package: com.amnesica.kryptey
+    signature:
+      - fingerprint: 8E:3B:3B:FB:83:08:FA:4C:D1:4B:9A:32:DE:B3:1E:0B:15:10:6D:25:EB:62:58:B6:E2:5C:96:3B:EB:F8:B3:EE
+        sources:
+          - name: Direct APK Link
+            issue: GH-1560
+            apk:
+              sha256: 8011876dfdab6bcca9d0baf00914bc90b555f84fca8d9966082c3998967e5679
+              link: https://github.com/amnesica/KryptEY/releases/download/v0.1.5/com.amnesica.kryptey_v0.1.5-release.apk
+          - name: F-Droid
+            issue: GH-1560
+            apk:
+              sha256: 8011876dfdab6bcca9d0baf00914bc90b555f84fca8d9966082c3998967e5679
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1560
+            apk:
+              sha256: 8011876dfdab6bcca9d0baf00914bc90b555f84fca8d9966082c3998967e5679
   - package: com.amrdeveloper.linkhub
     signature:
       - fingerprint: 2B:9B:77:34:5E:B3:CA:D8:CE:36:B3:D6:DE:15:2A:57:05:E5:E7:BF:52:E8:02:64:F8:2A:8A:E6:F3:15:06:66
