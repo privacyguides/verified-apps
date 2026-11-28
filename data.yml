@@ -20427,6 +20427,19 @@ packages:
             issue: GH-6091
             apk:
               sha256: 75272ac31893a893c94619d8ab153b81c8a4da4c4ae540780e1a3ec87c565406
+  - package: sexy.lyrics
+    signature:
+      - fingerprint: FA:C8:99:A6:14:90:C1:D5:87:43:1F:85:F5:83:BF:2B:31:D9:F1:0D:6E:50:74:DE:CF:71:53:A3:83:C7:1D:B6
+        sources:
+          - name: Direct APK Link
+            issue: GH-1564
+            apk:
+              sha256: 0f85e696daa888b4810e40e1526e5d7db59ddb7566ba3dd86c4e52b802cf33ad
+              link: https://github.com/cvzi/Lyrics/releases/download/v11.1/lyrics18.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1564
+            apk:
+              sha256: 0f85e696daa888b4810e40e1526e5d7db59ddb7566ba3dd86c4e52b802cf33ad
   - package: sh.haven.app
     signature:
       - fingerprint: EA:05:A8:94:31:96:1B:8A:C5:3C:36:72:54:52:67:3C:2B:E1:C2:D7:B6:E4:87:71:61:7B:97:4E:60:92:B3:32
