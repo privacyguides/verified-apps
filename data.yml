@@ -9836,6 +9836,19 @@ packages:
             issue: GH-1624
             apk:
               sha256: 77d64f300534f9068fb8441fc62d8baa97698d2cf5e7b04e5133f0736399fc59
+  - package: com.novadial.phone
+    signature:
+      - fingerprint: FA:F2:7F:E0:B3:7E:52:05:74:C1:AC:A0:7B:82:10:98:20:96:F0:78:09:A9:E5:CC:79:57:10:40:75:18:46:AE
+        sources:
+          - name: Direct APK Link
+            issue: GH-4341
+            apk:
+              sha256: 539d7d6a335802fd369780c62d112531c7066395600ac946f8671e872dae3336
+              link: https://github.com/dhilipmpms/NovaDial/releases/download/v1.3.3/NovaDial-v1.3.3.apk
+          - name: F-Droid
+            issue: GH-4341
+            apk:
+              sha256: 276da52735f17dff2fe3e24b17d8f0de2d752cad8470d1d9d93285f6288bd008
   - package: com.nutomic.syncthingandroid
     signature:
       - fingerprint: 03:E7:17:F5:B7:50:C9:AD:44:BC:06:5E:7E:52:50:81:77:6E:73:8B:4F:91:74:F7:D0:55:35:5A:BC:5A:56:4B
