@@ -1139,6 +1139,23 @@ packages:
             issue: GH-2476
             apk:
               sha256: 53319b1cfc7f0155e73d1b6a488d3c327ed6e9709824ae721c7f1e58cba11702
+  - package: ch.pocketpc.nearbyglasses
+    signature:
+      - fingerprint: 3E:F5:9D:2B:F9:3C:75:64:21:5B:7C:01:6A:D1:DC:28:96:4E:CB:D3:09:5D:FA:56:61:17:4F:B0:01:04:EB:A4
+        sources:
+          - name: Direct APK Link
+            issue: GH-1572
+            apk:
+              sha256: ea5ac5a92ff3aa10ca30a78a1c699517b2e697a4cde5bc7a68995a7ac267fd55
+              link: https://github.com/yjeanrenaud/yj_nearbyglasses/releases/download/v1.0.7/yj_nearbyglasses_1.0.7-izziFdroid.apk
+          - name: F-Droid
+            issue: GH-1572
+            apk:
+              sha256: c398fef906d6f55ae876f26e304ca9c79907b6ab5f38c2fbbc6aedc252e6dda1
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1572
+            apk:
+              sha256: c398fef906d6f55ae876f26e304ca9c79907b6ab5f38c2fbbc6aedc252e6dda1
   - package: ch.protonmail.android
     signature:
       - fingerprint: DC:C9:43:9E:C1:A6:C6:A8:D0:20:3F:34:23:EE:42:BC:C8:B9:70:62:8E:53:CB:73:A0:39:3F:39:8D:D5:B8:53
