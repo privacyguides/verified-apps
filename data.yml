@@ -4454,6 +4454,15 @@ packages:
             issue: GH-1497
             apk:
               sha256: e88116315af129e1a326255f23202d17f82303139282e4a6625580f55ed67909
+  - package: com.dobby.vpn
+    signature:
+      - fingerprint: C3:F0:41:4A:74:01:20:60:D7:C6:AA:3A:3D:9D:AC:0A:A1:3C:1B:D2:3B:75:12:EE:FD:86:0F:B8:65:E6:79:33
+        sources:
+          - name: Direct APK Link
+            issue: GH-2513
+            apk:
+              sha256: 2a620c930d1761401f1fc08a7a4044792fb473a2123878e3d0322705d540d9fa
+              link: https://github.com/DobbyVPN/DobbyVPN/releases/download/v1.3.5/DobbyVPN-v1.3.5-sign.apk
   - package: com.dolby.dolby234
     signature:
       - fingerprint: 0D:08:DE:C2:D2:CF:EC:EE:4F:BA:35:E8:9B:E4:29:65:E7:66:40:9E:B0:5E:7E:F0:43:78:F9:EB:15:50:B1:40
