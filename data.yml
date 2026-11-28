@@ -17287,6 +17287,19 @@ packages:
             issue: GH-3910
             apk:
               sha256: c5245ef0c81e7eb2070d35160565edd46df490329e0a71d17875209b4ce68724
+  - package: io.github.tommygeenexus.usbdonglecontrol
+    signature:
+      - fingerprint: E9:3B:0B:2E:AF:EE:95:0D:EF:8B:E0:48:98:D3:45:25:22:13:41:57:B0:35:ED:EC:7E:84:F4:2E:F5:F9:38:E6
+        sources:
+          - name: Direct APK Link
+            issue: GH-4173
+            apk:
+              sha256: 21f25e3e59e072c8653c7060486f87b99a9f15559f945cf30a03e22afe9aae21
+              link: https://github.com/Tommy-Geenexus/usb-dongle-control/releases/download/v3.3.0/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4173
+            apk:
+              sha256: 21f25e3e59e072c8653c7060486f87b99a9f15559f945cf30a03e22afe9aae21
   - package: io.github.toolicious.labler
     signature:
       - fingerprint: 2E:ED:22:2A:C7:B3:C3:9B:36:7A:17:E3:D4:A7:04:0D:8B:91:71:53:8E:C0:FC:13:20:D2:E4:18:4C:82:7A:5E
