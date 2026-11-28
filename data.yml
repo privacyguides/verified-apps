@@ -8343,6 +8343,23 @@ packages:
             issue: GH-1847
             apk:
               sha256: d5b9c156fd2fa3f3bce47365e950b66393b077ab5cb8cbeafa8e3a2ba9d78590
+  - package: com.mardous.booming
+    signature:
+      - fingerprint: 97:1E:4E:A0:1B:40:12:0D:F0:23:D0:0E:72:11:13:25:DC:D8:02:DE:F7:A1:E5:E5:DB:DD:19:2F:3C:60:D7:D7
+        sources:
+          - name: Direct APK Link
+            issue: GH-2519
+            apk:
+              sha256: a9b87f8ccba1ef123280ff50b2079076ed6c8d54f856b1f7b719722e0dc06ecc
+              link: https://github.com/mardous/BoomingMusic/releases/download/v1.3.0/BoomingMusic-1.3.0-fdroid-arm64-v8a.apk
+          - name: F-Droid
+            issue: GH-2519
+            apk:
+              sha256: 6fe48fda97111301904f2a32b91175642a49cc9740aca8af4dc63e5f506c8c8b
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2519
+            apk:
+              sha256: e0cd36ccb33c49d0bf0feb8f71f34bd3b302c21b1c375d5e6bd709381a6aa407
   - package: com.marotoweb.cajuscan_app
     signature:
       - fingerprint: B1:BD:4E:B1:30:22:A2:5B:6B:0A:C9:B0:79:EA:25:5F:EA:C1:09:D7:A6:13:C9:44:8C:28:7E:E8:22:AB:19:B2
