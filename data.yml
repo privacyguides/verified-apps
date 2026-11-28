@@ -21894,6 +21894,19 @@ packages:
             issue: GH-1606
             apk:
               sha256: c400508d9efdd6de91af697950975215766969210f2406d98ac8643d98769516
+  - package: stasis.client.android
+    signature:
+      - fingerprint: D8:22:0A:5C:18:8C:48:64:FE:23:AE:1F:5F:78:B7:DC:9D:F2:D5:3F:A1:8B:C2:F7:AC:02:05:49:BF:F3:A2:C8
+        sources:
+          - name: Direct APK Link
+            issue: GH-3995
+            apk:
+              sha256: 3807ccbba68b3c6e2a2c280d3d93a6ded1a8653101d61e6e7a5862b729b429ac
+              link: https://github.com/sndnv/stasis/releases/download/v1.7.5/stasis-client-android-v1.7.5.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3995
+            apk:
+              sha256: 3807ccbba68b3c6e2a2c280d3d93a6ded1a8653101d61e6e7a5862b729b429ac
   - package: sushi.hardcore.droidfs
     signature:
       - fingerprint: 1B:89:34:D4:93:31:0A:34:2B:29:BB:E0:3B:C2:05:E0:D3:D5:86:59:D1:AB:AF:17:95:77:D9:47:45:24:99:D6
