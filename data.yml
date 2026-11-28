@@ -14423,6 +14423,23 @@ packages:
             issue: GH-7710
             apk:
               sha256: 5b977ac9e9f425a2dcaeff03ab12312d77d4eacbc775b37e805fa29b3706534d
+  - package: de.jrpie.android.launcher
+    signature:
+      - fingerprint: 0B:5E:E0:40:00:B2:AB:F0:B2:C3:F8:2C:DA:9D:9A:3F:61:5F:36:43:BB:91:7F:F4:E5:16:27:0A:B5:DC:AF:12
+        sources:
+          - name: Direct APK Link
+            issue: GH-3477
+            apk:
+              sha256: f67124dad5009016dd1fce379d79b20ea93a46cefb5759002f3fa149d50b018f
+              link: https://github.com/jrpie/launcher/releases/download/0.2.12/app-release.apk
+          - name: F-Droid
+            issue: GH-3477
+            apk:
+              sha256: 89079186536ac93b6f80bdade245a539dd50eff8d2137b3785f9d7a6fddf4473
+          - name: Google Play
+            issue: GH-3477
+            apk:
+              sha256: 5f588e83f45bce8baa501ea843c95726423d12ba140b61256df8ee0b77277aca
   - package: de.jrpie.android.launcher.accrescent
     signature:
       - fingerprint: FA:B0:CF:11:32:91:4F:AD:12:A2:53:61:6B:9B:B6:CC:AB:87:B2:07:97:D2:58:95:0E:28:EE:AB:E4:21:0C:B1
