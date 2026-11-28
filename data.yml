@@ -7549,6 +7549,19 @@ packages:
             issue: GH-1923
             apk:
               sha256: bedb547b7b0dbf931e60533c084fe6c9b64c9dad0a5d5400d944e4de46fdb325
+  - package: com.jucktion.healthlog
+    signature:
+      - fingerprint: 7E:B0:90:B7:CA:92:FC:AD:02:D5:E7:07:D6:BF:7C:07:AD:24:56:89:C3:24:CE:77:6B:1B:BE:B8:64:BD:3E:72
+        sources:
+          - name: Direct APK Link
+            issue: GH-2491
+            apk:
+              sha256: b0583984380b9343521ca377c200907c5d43a31ee9808b5c33ad80206a632486
+              link: https://github.com/jucktion/healthlog/releases/download/v0.33.2/Healthlog-arm64.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2491
+            apk:
+              sha256: b0583984380b9343521ca377c200907c5d43a31ee9808b5c33ad80206a632486
   - package: com.junkfood.seal
     signature:
       - fingerprint: 44:93:58:2A:41:48:DF:38:FC:26:90:73:C8:78:7C:31:C4:31:ED:5B:6D:62:71:08:92:A0:40:6F:F5:0C:4D:67
