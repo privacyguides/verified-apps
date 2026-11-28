@@ -22213,6 +22213,19 @@ packages:
             apk:
               sha256: 883f205e15b2793a872de0d24b6c33c3ef48794d0afb04f3643337fea4e8c65c
               link: https://github.com/CypherpunkArmory/UserLAnd/releases/download/v2.8.3/app-release.apk
+  - package: tech.xvanturing.freeproxy
+    signature:
+      - fingerprint: 1D:DC:10:DC:11:D6:C2:41:63:88:44:17:34:23:95:23:65:61:5F:2E:64:1F:DF:E9:A8:DA:00:1E:86:48:10:21
+        sources:
+          - name: Direct APK Link
+            issue: GH-4429
+            apk:
+              sha256: 61f9ee047bdaf7c267fae4a1357b2af85d901e376c0e4fc4ae5e5255d7da2bc1
+              link: https://github.com/xVanTuring/free-proxy/releases/download/v1.0.3/FreeProxy-1.0.3.apk
+          - name: F-Droid
+            issue: GH-4429
+            apk:
+              sha256: 61f9ee047bdaf7c267fae4a1357b2af85d901e376c0e4fc4ae5e5255d7da2bc1
   - package: tibarj.tranquilstopwatch
     signature:
       - fingerprint: FE:13:FD:FA:89:1C:C1:84:26:E6:A3:61:F2:83:90:67:20:1A:67:2B:5C:AD:D2:BB:DD:EA:8C:E2:5D:39:A1:99
