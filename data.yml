@@ -2223,6 +2223,19 @@ packages:
             issue: GH-1621
             apk:
               sha256: 78df2597b9ce123ee6eedb841c90ba3329c186172790195e95c73c195eff7af6
+  - package: com.androidcrypt
+    signature:
+      - fingerprint: 5A:B7:10:5F:F6:90:E5:07:BE:6D:86:5C:1F:7F:22:2A:32:1D:6B:61:89:E9:39:7F:B3:04:D8:84:2A:26:80:26
+        sources:
+          - name: Direct APK Link
+            issue: GH-2443
+            apk:
+              sha256: 5a5a48792b3e62be1e9dd3ef46a2af7504f52f77dc7b16a200bc451fd50b1531
+              link: https://github.com/jmccoy600/androidCrypt/releases/download/1.0.13/app-release.apk
+          - name: F-Droid
+            issue: GH-2443
+            apk:
+              sha256: 6f9291c9ead42646e69f6096413ffa11b5b121ff1c6ca0df1fee9441e5a502d0
   - package: com.anindra.messages
     signature:
       - fingerprint: CF:86:0E:C3:45:A6:81:02:30:62:9E:24:A6:6A:DA:A5:8C:31:1E:F2:DA:E2:D7:7D:A0:2B:85:D4:02:2B:F6:08
