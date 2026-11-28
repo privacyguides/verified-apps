@@ -15901,6 +15901,14 @@ packages:
             issue: GH-1412
             apk:
               sha256: cca674ba96e065d3ed9290c0b9478c8e2b7e57d1685610cee19e6272d8c26148
+  - package: io.bloco.snowflake
+    signature:
+      - fingerprint: 85:36:5A:AF:13:60:C8:8E:7C:81:A2:B8:73:82:E4:C9:2E:AA:41:4E:D3:61:17:F6:5E:D3:0E:A7:FF:6E:48:98
+        sources:
+          - name: F-Droid
+            issue: GH-2325
+            apk:
+              sha256: 96299640e80dd6e95b08feb5f29a5ae9b05fe522ba3e1541f366224787aec3fa
   - package: io.cardijey.schulrechner
     signature:
       - fingerprint: 68:AB:65:2B:4D:4F:AB:1A:68:90:CC:B4:49:B1:F7:9E:6C:6C:B0:A0:81:07:CB:43:6A:25:90:38:18:76:50:98
