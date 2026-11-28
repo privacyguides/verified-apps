@@ -8839,6 +8839,14 @@ packages:
             issue: GH-1209
             apk:
               sha256: 5cdf3d865afde5125aac24aa15e45cc3eed7f6d4cc5cc57d9558efe4ee9086f2
+  - package: com.nextcloud.talk2
+    signature:
+      - fingerprint: 57:09:57:6F:9D:6C:6A:76:87:DD:5D:56:B2:69:D1:FA:5E:37:97:02:B9:1B:C8:3F:39:FD:7B:7C:59:7C:1B:83
+        sources:
+          - name: F-Droid
+            issue: GH-1349
+            apk:
+              sha256: b14698c03ca6bc44c0e4504ecc80eff6df597ab5629b42f4dcce4f7393f38bba
   - package: com.nfcarchiver.banana_split
     signature:
       - fingerprint: 37:67:29:F4:72:5C:06:37:A4:2C:0D:C9:8B:E7:CD:D6:5C:28:3B:37:9C:3C:90:3F:87:5D:FB:09:6F:C6:D0:02
