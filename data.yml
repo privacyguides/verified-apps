@@ -11731,6 +11731,19 @@ packages:
             issue: CB-338
             apk:
               sha256: cbea1c2567266add2ab6a0befea8cbd74063d2093a7e68c5d75bb9c1f1ccdca5
+  - package: com.talsk.amadz
+    signature:
+      - fingerprint: FE:46:5D:DA:E7:96:DD:D3:11:F9:C6:29:58:25:08:29:92:1F:ED:B3:D5:97:58:68:23:43:D2:E2:40:5A:C5:D9
+        sources:
+          - name: Direct APK Link
+            issue: GH-2542
+            apk:
+              sha256: 91bf3014d8ee793f1d46757660c9ff33af541749d6b101ba2673ae2eb14f8af7
+              link: https://github.com/msusman1/Amadz/releases/download/1.1.5/amadz.apk
+          - name: F-Droid
+            issue: GH-2542
+            apk:
+              sha256: db3f49d2547890ac20abc435d0a8568d22fce5fd6b70810b78b9225378ca091b
   - package: com.taran.mybus
     signature:
       - fingerprint: 48:30:60:7F:D2:C4:2A:FD:77:6D:80:A7:76:22:D0:55:05:DB:BE:F4:FC:64:C6:24:5F:31:C1:84:58:F5:6D:4C
