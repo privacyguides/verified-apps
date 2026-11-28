@@ -13487,6 +13487,23 @@ packages:
             issue: GH-232
             apk:
               sha256: 314610ddc52887329347be7b1774638ee135fb64a0d7a1ec2a402a0ab42baa94
+  - package: de.dbauer.expensetracker
+    signature:
+      - fingerprint: 34:30:FD:44:CF:AF:69:5F:56:4C:EB:43:25:4B:AE:2A:7B:D7:75:83:6A:77:AD:80:7D:6C:31:31:DF:DB:83:41
+        sources:
+          - name: Direct APK Link
+            issue: GH-1657
+            apk:
+              sha256: c13f55f5e3f2275411d139f73a1cf0aa6079c7ca4852b74930bfc4845c151159
+              link: https://github.com/DennisBauer/RecurringExpenseTracker/releases/download/v0.21.2/RecurringExpenseTracker_0.21.2.apk
+          - name: F-Droid
+            issue: GH-1657
+            apk:
+              sha256: 2d35bae930bde045967449c76c09ca33b322669e292c33c48a0eb7074316dbec
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1657
+            apk:
+              sha256: 2d35bae930bde045967449c76c09ca33b322669e292c33c48a0eb7074316dbec
   - package: de.dennisguse.opentracks
     signature:
       - fingerprint: 47:74:E9:91:7C:E0:5A:20:71:B5:C3:39:E8:E6:FA:A8:01:BF:C9:1B:9D:CC:C4:80:45:58:CF:8A:E6:55:5C:74
