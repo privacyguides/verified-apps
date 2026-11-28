@@ -19595,6 +19595,19 @@ packages:
             issue: GH-3504
             apk:
               sha256: b42ac400dd34afb0d00b8de6e05e5e4f70dc88534e4335029f060ff7a3638227
+  - package: org.librefit.app
+    signature:
+      - fingerprint: CF:48:61:D4:B5:AD:28:51:2A:0F:56:E6:C3:40:4E:E9:C5:AB:82:E6:CE:C2:AC:76:15:D2:0E:5A:26:B5:93:92
+        sources:
+          - name: Direct APK Link
+            issue: GH-2561
+            apk:
+              sha256: 971eaf7754ad86d84d21dec1f7bed7b1ba8213ac986253e7b39ec6f5fe8262e5
+              link: https://github.com/LibreFitOrg/LibreFit/releases/download/v0.3.1/LibreFit.apk
+          - name: F-Droid
+            issue: GH-2561
+            apk:
+              sha256: 0af2ba2e6bd85fc5ca3715ed5fa0f48f653188802aa9869fa60a4dacde740e1b
   - package: org.lichess.mobileV2
     signature:
       - fingerprint: 49:6E:D2:C1:54:28:92:A0:94:A2:A6:E2:6D:59:CD:07:FB:7E:8C:71:13:55:87:6D:AD:38:59:EA:82:F8:AF:62
