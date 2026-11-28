@@ -15230,6 +15230,23 @@ packages:
             issue: GH-211
             apk:
               sha256: fbab1c450c807f44e45e90f02b95ed8733866faaa6df33d54bdaae3fb59d1856
+  - package: dev.itsvic.parceltracker
+    signature:
+      - fingerprint: 35:87:8A:7B:D1:03:9F:1D:8D:FE:6B:1F:D4:ED:5D:F2:9A:FC:93:1B:3E:56:1C:D0:65:44:8D:5E:E0:BD:77:62
+        sources:
+          - name: Direct APK Link
+            issue: GH-2766
+            apk:
+              sha256: 8c7102fe52f684ef85777cff4671524c3150b52464be04b5d63aa6f8b601c266
+              link: https://github.com/itsvic-dev/deliveries/releases/download/v1.5.1/app-release.apk
+          - name: F-Droid
+            issue: GH-2766
+            apk:
+              sha256: 8c7102fe52f684ef85777cff4671524c3150b52464be04b5d63aa6f8b601c266
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2766
+            apk:
+              sha256: 8c7102fe52f684ef85777cff4671524c3150b52464be04b5d63aa6f8b601c266
   - package: dev.jdtech.jellyfin
     signature:
       - fingerprint: EC:C1:20:86:DB:DD:B5:FA:A3:E1:B6:50:D1:61:FB:62:3F:5F:24:18:89:92:C1:17:33:39:CD:5A:8B:2F:86:89
