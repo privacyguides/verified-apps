@@ -10028,6 +10028,23 @@ packages:
             issue: GH-7851
             apk:
               sha256: 08af3188f6fed5a8c0fea718296e03ac76848bde1005b2200d04bff862a788f3
+  - package: com.password.monitor
+    signature:
+      - fingerprint: 22:A6:B9:EC:F3:FC:79:8B:A6:CC:2D:F1:88:3A:7F:D4:BE:91:C6:79:66:E9:04:83:01:90:62:B5:7C:ED:9B:93
+        sources:
+          - name: Direct APK Link
+            issue: GH-2773
+            apk:
+              sha256: 3730c8f3ba52a731a02d9863ea709447681d11574d91e2f5ad5223376387882f
+              link: https://github.com/StellarSand/Password-Monitor/releases/download/v1.0.6/PasswordMonitor_v1.0.6.apk
+          - name: F-Droid
+            issue: GH-2773
+            apk:
+              sha256: 1f34634ef95c87facf4d9a1dcde35791914a69ed4cf69be0a0f36bed5b119bde
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2773
+            apk:
+              sha256: 1f34634ef95c87facf4d9a1dcde35791914a69ed4cf69be0a0f36bed5b119bde
   - package: com.patreon.android
     signature:
       - fingerprint: 58:47:49:64:02:54:70:A3:B9:5E:2A:1E:31:90:79:A7:87:18:08:78:AF:89:15:F8:1A:2D:1E:77:68:3A:E2:3A
