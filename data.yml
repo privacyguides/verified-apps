@@ -16876,6 +16876,19 @@ packages:
             issue: GH-3779
             apk:
               sha256: c10172411e7070bf193a6dd5cff522098022e1cf2c13fee42917c8b40ef35b3d
+  - package: io.github.alessioc42.sph
+    signature:
+      - fingerprint: 03:A8:17:CD:87:FC:5D:CC:CF:6E:54:27:04:01:3C:46:BD:09:A1:00:3D:A5:0F:7D:B5:79:FA:C7:B1:DA:F7:07
+        sources:
+          - name: Direct APK Link
+            issue: GH-4203
+            apk:
+              sha256: ec9ae604f0ec6fd86ad0dd7f5f97f025c3d541fe2985ec27664f2a6bba84d38c
+              link: https://github.com/lanis-mobile/lanis/releases/download/v4.0.6%2B90/app-arm64-v8a-release-selfsigned.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4203
+            apk:
+              sha256: c2880c0202272ed3f221d21e5139c898bfa7c33d81302a94a4aebf0c14584466
   - package: io.github.anrinion.baseline
     signature:
       - fingerprint: 3A:82:D3:EF:19:A0:5C:AD:02:18:77:78:13:84:AA:A0:6E:17:D7:11:36:83:1A:7D:DE:C9:9C:FB:51:F9:91:14
