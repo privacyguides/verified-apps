@@ -15094,6 +15094,19 @@ packages:
             issue: CB-126
             apk:
               sha256: c2e8257f3c7a449d731f5a3a9aec05a910771d8a577a225763f9f49e04a12217
+  - package: dev.bg.octo
+    signature:
+      - fingerprint: 39:56:53:3C:54:22:18:34:9B:5F:3F:7F:3D:3A:69:26:06:0C:1A:0C:DF:32:D6:E5:8E:A1:DE:3A:36:C2:12:13
+        sources:
+          - name: Direct APK Link
+            issue: GH-2751
+            apk:
+              sha256: 63e13f840917642f923e3f0bb91182be3e364523f07628094ee766caa35bdd92
+              link: https://codeberg.org/bg443/Octo/releases/download/v1.2.1/Octo-arm64-v8a-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2751
+            apk:
+              sha256: 0f391d512e441e9e9e6e28495d2b2e9be6ffb77ddfcc2853c9ac67cacfa941db
   - package: dev.brgr.outspoke
     signature:
       - fingerprint: 1E:E2:43:3E:BF:79:58:42:00:FB:FC:F0:1C:F3:23:E5:87:6F:D4:91:39:57:0F:E6:90:44:8E:7C:33:04:E3:88
