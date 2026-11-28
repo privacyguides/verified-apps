@@ -22365,6 +22365,19 @@ packages:
             issue: GH-1353
             apk:
               sha256: 31416b4ff9ff2a2b7bf943e6b5e3163695c6cc05e8a65088ffe4939f9c3627e7
+  - package: xyz.metiq
+    signature:
+      - fingerprint: 66:B3:79:7D:A8:8C:1E:26:76:B6:D3:40:56:F6:CE:A8:2D:7E:A5:9C:00:07:43:B0:F2:03:F7:EF:F8:8C:05:81
+        sources:
+          - name: Direct APK Link
+            issue: GH-4196
+            apk:
+              sha256: 340f54a45ffd5af06cbe09764c7431293871445185c512434e6f7f45ee96cd3d
+              link: https://github.com/metiq-xyz/android-app/releases/download/v0.17.0/fdroid.apk
+          - name: F-Droid
+            issue: GH-4196
+            apk:
+              sha256: f8bdd8536652113ebd83dbd4de5408ffe4cd70944f6591ea0820c4c27df5b580
   - package: xyz.nextalone.nagram
     signature:
       - fingerprint: 88:A8:AF:E3:CC:BE:E0:80:C1:3B:73:83:2A:AB:8C:98:A9:F1:9D:1C:65:F3:BC:FD:50:B8:D0:1C:0B:C8:0E:9E
