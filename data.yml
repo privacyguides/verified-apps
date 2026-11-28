@@ -4330,6 +4330,19 @@ packages:
             issue: GH-1410
             apk:
               sha256: b677b39772926321a1d118947cfa63e1f6c23ee2bd4d12724d8a140e48272b0f
+  - package: com.deliacheminot.mona
+    signature:
+      - fingerprint: BC:40:9D:AC:FB:EC:35:69:9B:8C:E9:37:51:DA:85:92:34:19:A2:A1:E7:1B:3C:50:09:B6:79:AE:FD:FA:56:F9
+        sources:
+          - name: Direct APK Link
+            issue: CB-212
+            apk:
+              sha256: 516fd8cf469386b759e608acdd06d6ad82a05ef4561c48f095a69b1a020aa897
+              link: https://github.com/mona-hrt/mona/releases/download/v1.15.0/mona-store-arm64-v8a.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: CB-212
+            apk:
+              sha256: a4abad6ed03fbd99bfaa75fffd3748af944d5a12b0d3da14527f2dd2aad2361a
   - package: com.delta.mobile.android
     signature:
       - fingerprint: DC:BE:F3:76:6B:C1:AA:52:28:EB:75:AC:A9:C7:AE:02:3C:FE:BB:43:83:90:CB:73:75:85:28:0A:26:DE:AA:11
