@@ -17,6 +17,19 @@ packages:
             issue: GH-198
             apk:
               sha256: 56b3ddc154322975a721290fc89f401fc368a70a522057fbba754198e942f60e
+  - package: SVS.pdfinspector
+    signature:
+      - fingerprint: 12:CA:DF:B6:9F:BA:E3:99:41:A2:35:CA:28:D8:80:D2:D2:FE:F3:B9:BD:16:99:A6:CF:20:E4:BB:32:29:5F:B0
+        sources:
+          - name: Direct APK Link
+            issue: GH-1898
+            apk:
+              sha256: a47e6f7db8154d19a87ffc98596ef7d307149fc1677ab9edc5372584c3c26ca0
+              link: https://github.com/shardulvs/pdfinspector-android/releases/download/v0.3.2/pdfinspector-0.3.2.apk
+          - name: F-Droid
+            issue: GH-1898
+            apk:
+              sha256: a47e6f7db8154d19a87ffc98596ef7d307149fc1677ab9edc5372584c3c26ca0
   - package: ai.ai1min.application
     signature:
       - fingerprint: 9D:F8:CA:9E:3C:77:1A:B6:81:F8:2B:6F:BF:F7:FC:29:D3:2C:0E:6B:DB:38:8A:CA:AF:77:FA:74:7F:44:7E:44
