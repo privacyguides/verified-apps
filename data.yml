@@ -14943,6 +14943,19 @@ packages:
             issue: GH-1193
             apk:
               sha256: b594bc1ac098c9ceb8b01afd4c68d3a7960d539bdc74f52c99fbeab49f0acf26
+  - package: eu.darken.apl
+    signature:
+      - fingerprint: 63:86:6B:8A:A6:9D:26:93:83:2A:2F:49:71:90:23:13:09:79:FE:30:1A:7F:53:11:F4:A1:29:CC:76:30:8A:9A
+        sources:
+          - name: Direct APK Link
+            issue: GH-1688
+            apk:
+              sha256: db40581d69003a4ae8a9ee40aebb4b4cc8c13e8d7191a296323abf93c64a4540
+              link: https://github.com/d4rken-org/airplanes-live-app/releases/download/v0.8.1-rc0/eu.darken.apl-v0.8.1-rc0-801000-FOSS-RELEASE.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1688
+            apk:
+              sha256: a7ed300e70a9305c2ecda2c7d932288308ebd8a9c9d3ce2f45333a90685dea24
   - package: eu.darken.capod
     signature:
       - fingerprint: 67:29:F9:DE:72:B4:FC:A9:96:15:B2:2F:98:44:00:AD:1F:3D:AA:24:11:D8:B1:E0:9F:32:1B:03:8F:AC:85:ED
