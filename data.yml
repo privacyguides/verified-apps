@@ -14984,6 +14984,23 @@ packages:
             issue: GH-542
             apk:
               sha256: 8532183018801665d9d6e6957805450a58ecade97bf866924a49329cf48f467d
+  - package: dev.cognitivity.chronal
+    signature:
+      - fingerprint: 40:27:26:26:D1:86:0B:44:F3:8A:DD:83:8F:EA:D1:94:5B:6F:FB:CB:95:FB:A0:B7:D9:55:9E:D4:79:23:4C:1F
+        sources:
+          - name: Direct APK Link
+            issue: GH-2550
+            apk:
+              sha256: 6e1263ca9b7a3a819dd8c2ca9cc25f6b4f3a0c73e437650f3543cf609c8fd587
+              link: https://github.com/cognitivitydev/Chronal/releases/download/v1.1.2/Chronal-v1.1.2.apk
+          - name: F-Droid
+            issue: GH-2550
+            apk:
+              sha256: 1d0963f2469889e3020b223f60448facbacadadc2306a10ceaf1e71a8eecf35d
+          - name: Google Play
+            issue: GH-2550
+            apk:
+              sha256: e203b682f743fd4fb587fb6247f05b8c59759068784253e43a19a1f4a625d690
   - package: dev.davidv.translator
     signature:
       - fingerprint: 2B:38:06:E7:45:D8:09:01:8A:51:BE:58:D0:63:5F:FC:74:CC:97:33:43:94:07:AB:1E:D0:42:4A:4D:B3:E1:FB
