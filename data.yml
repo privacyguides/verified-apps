@@ -4289,6 +4289,19 @@ packages:
             issue: GH-3005
             apk:
               sha256: 16627aa189118159eba7f5e10d8104ed9e8d0658010cc6b76141d12cc40decfc
+  - package: com.dergoogler.mmrl
+    signature:
+      - fingerprint: 10:2C:25:79:A1:77:57:90:73:DF:C6:9B:DF:88:9A:D0:4D:E9:E7:C5:37:26:A9:9D:65:87:3E:C1:22:18:38:60
+        sources:
+          - name: Direct APK Link
+            issue: GH-2357
+            apk:
+              sha256: ec259dae03336bd93b97c52198a4a6ab3ac8de8f76fa50b36522b569eb00dd3b
+              link: https://github.com/MMRLApp/MMRL/releases/download/v34296/MMRL-v34296-release-official.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2357
+            apk:
+              sha256: ec259dae03336bd93b97c52198a4a6ab3ac8de8f76fa50b36522b569eb00dd3b
   - package: com.desmos.scientific
     signature:
       - fingerprint: F8:E2:EF:7A:35:35:E3:A2:DE:70:65:46:F5:32:5F:0E:8B:74:7C:CC:88:1A:67:79:3D:BA:71:FC:B3:6E:4C:54
