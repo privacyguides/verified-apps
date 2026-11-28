@@ -8181,6 +8181,19 @@ packages:
               sha256: aa820a76a12a2443d7c092736fa24a7e1fc5ce00d86e164296431fa9be9a59a4
           - name: HTTPS Verified Domain
             issue: GH-2711
+  - package: com.kryptos.android
+    signature:
+      - fingerprint: 64:70:24:69:92:ED:C4:A4:44:78:D4:0C:B8:4F:CB:2B:B0:81:38:16:27:94:C4:AE:95:1F:5D:4B:8F:AF:8E:54
+        sources:
+          - name: Direct APK Link
+            issue: GH-4330
+            apk:
+              sha256: 4432bc651e923901a0dc401b87de201204293317f7078472703311ac96eef369
+              link: https://github.com/swisslite/Kryptos/releases/download/v2.3.1/Kryptos.apk
+          - name: F-Droid
+            issue: GH-4330
+            apk:
+              sha256: 00c6a3565959498709a4458f30e540df3f9125d63c55ba4706f44e17d854f492
   - package: com.kumple
     signature:
       - fingerprint: 15:0B:91:EF:25:64:50:55:28:14:28:9A:4B:23:DA:94:71:28:C1:82:A0:CF:8B:F7:F7:8F:C3:33:79:05:7F:BC
