@@ -15064,6 +15064,19 @@ packages:
             issue: GH-1906
             apk:
               sha256: d67626a059f5b7bb7b91c61b3207d41649e13859cf785d8c09813eacf1f493eb
+  - package: fe.linksheet
+    signature:
+      - fingerprint: C2:A8:B1:8C:32:8D:FB:39:C8:96:49:17:57:ED:11:C1:45:D3:AC:CA:43:21:2F:A3:DE:36:24:33:C4:16:AA:A9
+        sources:
+          - name: Direct APK Link
+            issue: GH-1561
+            apk:
+              sha256: aa8872f38e03b4b0262935bf370e9aac3e21c110bbe00778acf7d634f2ab339f
+              link: https://github.com/LinkSheet/LinkSheet/releases/download/0.0.33/LinkSheet-0.0.33.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1561
+            apk:
+              sha256: aa8872f38e03b4b0262935bf370e9aac3e21c110bbe00778acf7d634f2ab339f
   - package: fe.linksheet.nightly
     signature:
       - fingerprint: 3F:CF:76:75:BC:90:E2:39:89:2C:72:62:49:9D:CC:9F:8C:E6:A5:2B:7E:58:D0:2B:56:AA:60:CA:66:9D:67:01
