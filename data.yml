@@ -1689,6 +1689,19 @@ packages:
             issue: GH-6215
             apk:
               sha256: f10482c2337a654900d4681c165b634c0845d06dc2cc132dd913f70dfe7e408c
+  - package: com.activitytrace
+    signature:
+      - fingerprint: E9:A8:AA:01:71:43:0A:2C:E7:DD:4D:0D:5B:14:E8:88:0F:F5:D3:43:60:30:CA:7A:D8:35:C1:80:A4:49:DE:0D
+        sources:
+          - name: Direct APK Link
+            issue: GH-2901
+            apk:
+              sha256: 0ed15db27ff6eff71c4b22e1eff3d37a2a45c4d88b1ad13df9458555a5963399
+              link: https://github.com/DavidNeurieder/ActivityTrace/releases/download/v0.7.0/ActivityTrace_v0.7.0.apk
+          - name: F-Droid
+            issue: GH-2901
+            apk:
+              sha256: 7fd0e3a3f36bdda2df53a117ed8d4483062dff0ae1200b20e678317309a4e5b9
   - package: com.actureunlock
     signature:
       - fingerprint: EF:08:4C:EF:24:52:EF:AE:1B:4A:EC:E5:39:65:B3:ED:31:9B:4A:DE:A8:C8:2C:2A:B6:E3:3C:31:5B:F2:5B:4F
