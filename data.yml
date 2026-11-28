@@ -19860,6 +19860,23 @@ packages:
             issue: GH-2579
             apk:
               sha256: 9605a9d8cf611c0673f7028de1a9cc6bda08bde60f0a62e66f32ddc2ae13d000
+  - package: org.nsh07.wikireader
+    signature:
+      - fingerprint: 07:BE:F3:05:81:BA:EE:8F:45:EC:93:E4:7E:E6:8E:F2:08:74:E5:0E:F5:70:9C:78:B2:EE:67:AC:86:BE:4C:3D
+        sources:
+          - name: Direct APK Link
+            issue: GH-2581
+            apk:
+              sha256: 7a32f66a9ca261d109b320065c4c34cc2f309bef2df6d01289b1026a52e1db37
+              link: https://github.com/nsh07/WikiReader/releases/download/v2.5.4/wikireader-v2.5.4-release.apk
+          - name: F-Droid
+            issue: GH-2581
+            apk:
+              sha256: 0c06e5fc45eabccbbe2a8d287bc65ae13e3d797d4dd41e637c98d946a4895444
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2581
+            apk:
+              sha256: 0c06e5fc45eabccbbe2a8d287bc65ae13e3d797d4dd41e637c98d946a4895444
   - package: org.nuclearfog.nitterify
     signature:
       - fingerprint: E1:A4:18:C5:1B:AA:82:99:17:DA:A2:E8:6D:75:09:A8:A1:04:70:E4:42:80:C2:01:46:B7:0E:A5:50:BF:E1:AB
