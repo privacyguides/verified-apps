@@ -14591,6 +14591,23 @@ packages:
             issue: GH-1112
             apk:
               sha256: 22a4d7e5e16f7128093f62fe2b76754e6c760e872cbfa83e37b052a7d0db928c
+  - package: dev.bg.jetbird
+    signature:
+      - fingerprint: 39:56:53:3C:54:22:18:34:9B:5F:3F:7F:3D:3A:69:26:06:0C:1A:0C:DF:32:D6:E5:8E:A1:DE:3A:36:C2:12:13
+        sources:
+          - name: Direct APK Link
+            issue: CB-126
+            apk:
+              sha256: 64fba70cc1fc7bc9a0c1ae36bff668e4e78ac6f46e2e5a9fb3c1e3f74ef997bf
+              link: https://codeberg.org/bg443/JetBird/releases/download/v1.7.1/JetBird-arm64-v8a-release.apk
+          - name: F-Droid
+            issue: CB-126
+            apk:
+              sha256: 35adf177b805aa31b1799343d9aec456006b5429302853af972328ceb8b416d1
+          - name: F-Droid (IzzyOnDroid)
+            issue: CB-126
+            apk:
+              sha256: c2e8257f3c7a449d731f5a3a9aec05a910771d8a577a225763f9f49e04a12217
   - package: dev.brgr.outspoke
     signature:
       - fingerprint: 1E:E2:43:3E:BF:79:58:42:00:FB:FC:F0:1C:F3:23:E5:87:6F:D4:91:39:57:0F:E6:90:44:8E:7C:33:04:E3:88
