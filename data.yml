@@ -5020,6 +5020,19 @@ packages:
             issue: GH-5036
             apk:
               sha256: 89ba8f67dddb6f1b2c699740e09551f1b5cc2d59f0edce35dc005d5639b8f6f7
+  - package: com.eliasbuenosdias.geogas
+    signature:
+      - fingerprint: 1D:D1:C0:AC:17:D1:90:6D:8F:77:02:49:81:BC:5C:D8:19:2F:76:41:C9:B8:8C:9C:1C:24:55:ED:30:B5:94:2B
+        sources:
+          - name: Direct APK Link
+            issue: GH-4459
+            apk:
+              sha256: 525540b36da20cfc790fda4f63597ff8272687edefdc6db357da3c9619150aaa
+              link: https://github.com/eliasbuenosdias/GeoGas/releases/download/v1.0.3/GeoGas-1.0.3.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4459
+            apk:
+              sha256: 525540b36da20cfc790fda4f63597ff8272687edefdc6db357da3c9619150aaa
   - package: com.elishaazaria.sayboard
     signature:
       - fingerprint: E3:80:35:CE:AB:EF:2A:77:21:E0:7F:DF:0E:C6:FA:3F:19:14:DA:56:69:D6:6A:11:02:0E:DC:AE:4E:41:4A:3E
