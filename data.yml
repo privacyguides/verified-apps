@@ -4882,6 +4882,19 @@ packages:
             issue: GH-5036
             apk:
               sha256: 89ba8f67dddb6f1b2c699740e09551f1b5cc2d59f0edce35dc005d5639b8f6f7
+  - package: com.elishaazaria.sayboard
+    signature:
+      - fingerprint: E3:80:35:CE:AB:EF:2A:77:21:E0:7F:DF:0E:C6:FA:3F:19:14:DA:56:69:D6:6A:11:02:0E:DC:AE:4E:41:4A:3E
+        sources:
+          - name: Direct APK Link
+            issue: GH-3285
+            apk:
+              sha256: 7500d7fcbe5cc302b2b1d6eddc2df038bfa3ef16190efb4ba02376eb35196e51
+              link: https://github.com/ElishaAz/Sayboard/releases/download/v4.2.1/Sayboard_Universal.apk
+          - name: F-Droid
+            issue: GH-3285
+            apk:
+              sha256: 60ced4454d13dbc837955cd95ccbf0614c9fbd1f42b33fb08be1f8956d116fa6
   - package: com.emirates.ek.android
     signature:
       - fingerprint: 04:E4:8B:97:C2:75:7E:BE:EE:D9:4D:8A:1C:5E:F3:F0:05:E5:43:7E:1E:76:5C:5F:7B:61:11:4E:D4:60:11:BE
