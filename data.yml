@@ -13175,6 +13175,23 @@ packages:
             issue: GH-5027
             apk:
               sha256: e204cd954698313999bed0a77d5a5d7c315a6cf03d554ca988b36345f1aac0ca
+  - package: com.xayah.databackup.foss
+    signature:
+      - fingerprint: 7F:B9:EC:20:77:05:A0:FB:B9:CA:61:25:3E:59:63:64:C7:27:62:86:8A:83:81:52:39:E7:CA:19:23:AC:B3:9F
+        sources:
+          - name: Direct APK Link
+            issue: GH-2461
+            apk:
+              sha256: 3a7b9ab820ea33d02a84ee5403d99dc8e35c73b7c3705615bfa371c958f57b4e
+              link: https://github.com/XayahSuSuSu/Android-DataBackup/releases/download/2.0.12/DataBackup-2.0.12-arm64-v8a-foss-release.apk
+          - name: F-Droid
+            issue: GH-2461
+            apk:
+              sha256: 3a7b9ab820ea33d02a84ee5403d99dc8e35c73b7c3705615bfa371c958f57b4e
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2461
+            apk:
+              sha256: 1593e2888e1cc9a9511e350b72a68803ee7acbdc0f64fb65140e68b1b096c8bc
   - package: com.xfinity.digitalhome
     signature:
       - fingerprint: 95:3F:5A:4C:22:E7:FD:16:AD:C3:F1:2E:B0:38:68:2A:AD:37:7F:EF:9A:18:B9:D1:2C:1A:BE:A7:89:11:C7:49
