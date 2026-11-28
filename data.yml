@@ -14558,6 +14558,19 @@ packages:
             issue: GH-2343
             apk:
               sha256: 2eb1a967585b98ed3c77d012a644cd8d3859b43bf1f29ca84d5e154bcaaaf860
+  - package: dev.patrickgold.florisboard
+    signature:
+      - fingerprint: 0B:80:71:64:50:8E:AF:EB:1F:BB:81:5B:E7:A2:3C:77:FE:68:9D:94:B1:43:75:C9:9B:DA:A9:B6:57:7F:D6:D6
+        sources:
+          - name: Direct APK Link
+            issue: GH-1544
+            apk:
+              sha256: 139624e579018e7fb28fc946cd7740096d964d4b97d88f65ffd37e1b23d20de0
+              link: https://github.com/florisboard/florisboard/releases/download/v0.5.2/florisboard-0.5.2-stable.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1544
+            apk:
+              sha256: 139624e579018e7fb28fc946cd7740096d964d4b97d88f65ffd37e1b23d20de0
   - package: dev.patrickgold.florisboard.beta
     signature:
       - fingerprint: 0B:80:71:64:50:8E:AF:EB:1F:BB:81:5B:E7:A2:3C:77:FE:68:9D:94:B1:43:75:C9:9B:DA:A9:B6:57:7F:D6:D6
