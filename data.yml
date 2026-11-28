@@ -15673,6 +15673,23 @@ packages:
             issue: GH-1808
             apk:
               sha256: e19896b4e74642b8de05f91231466a16758dc12d1d0ba12f8d1cd109684971a7
+  - package: eu.darken.myperm
+    signature:
+      - fingerprint: A9:AD:5C:88:55:01:4D:4B:CA:1C:3D:4E:60:A0:83:AE:36:2D:19:77:89:7B:9A:C3:BE:20:82:FD:DF:0D:9C:7F
+        sources:
+          - name: Direct APK Link
+            issue: GH-3197
+            apk:
+              sha256: 2eef56f8eba6855791ab0270b0933906608e17b18fb0b4e8b2740d220f760b3c
+              link: https://github.com/d4rken-org/permission-pilot/releases/download/v2.2.0-rc0/eu.darken.myperm-v2.2.0-rc0-20200000-FOSS-RELEASE.apk
+          - name: F-Droid
+            issue: GH-3197
+            apk:
+              sha256: 281ade294d8ff89bd6f58906be6399d113930cf2e5b5920e655228e43c40cc10
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3197
+            apk:
+              sha256: 281ade294d8ff89bd6f58906be6399d113930cf2e5b5920e655228e43c40cc10
   - package: eu.darken.sdmse
     signature:
       - fingerprint: F4:90:03:2B:E5:38:3F:55:90:04:95:FA:7F:C2:07:EC:E2:E7:86:A5:C2:C6:CC:52:02:7B:99:54:8A:9C:E9:38
