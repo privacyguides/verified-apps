@@ -3750,6 +3750,19 @@ packages:
             issue: GH-6799
             apk:
               sha256: 1ef0bbda297b8674d0a3b1218a6a89b33b7ae92956a26befa34696d73bf784ce
+  - package: com.chenyifaer.fafarunner
+    signature:
+      - fingerprint: C7:70:B9:72:29:E8:FE:D0:99:DA:09:16:4F:CD:0E:54:37:A6:2D:60:4A:DD:A9:1C:F4:A2:3F:16:ED:E5:37:24
+        sources:
+          - name: Direct APK Link
+            issue: GH-4325
+            apk:
+              sha256: 6180946aa79d2d3b5aebccdcf0ba5884add918439a52322beebb63bc0e43abd4
+              link: https://github.com/fafarunner/fafarunner/releases/download/v3.2.2.397/FaFaRunner-3.2.2.397.apk
+          - name: F-Droid
+            issue: GH-4325
+            apk:
+              sha256: 6180946aa79d2d3b5aebccdcf0ba5884add918439a52322beebb63bc0e43abd4
   - package: com.cheogram.android
     signature:
       - fingerprint: 51:F6:B6:65:F6:6C:CE:94:A7:F7:AF:5F:10:B5:F2:CE:13:55:DB:13:82:6E:C7:D8:D9:8C:58:EA:84:2E:2E:94
