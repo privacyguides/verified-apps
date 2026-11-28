@@ -4193,6 +4193,23 @@ packages:
             issue: GH-6927
             apk:
               sha256: 16ec0870b35adefc6869ad57d1474d2764f399b1f22824f7fc316d60b7e0fdea
+  - package: com.dessalines.thumbkey
+    signature:
+      - fingerprint: EA:71:95:CF:CE:63:8A:E6:B1:A8:00:2D:DC:0D:48:63:36:60:95:EA:5B:8D:95:C1:CD:5E:25:DB:0F:E2:E7:C3
+        sources:
+          - name: Direct APK Link
+            issue: GH-1534
+            apk:
+              sha256: 56db7acdac14b5960b4147d21fdb8757764fa55e509c56f5cfec3d1d72287cea
+              link: https://github.com/dessalines/thumb-key/releases/download/5.1.9/app-release.apk
+          - name: F-Droid
+            issue: GH-1534
+            apk:
+              sha256: 136028d484e09d5e0f0eee52b653c4bdd26ec7bb06fd0b9d8af9a75be6427dda
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1534
+            apk:
+              sha256: 136028d484e09d5e0f0eee52b653c4bdd26ec7bb06fd0b9d8af9a75be6427dda
   - package: com.deutschebahn.bahnbonus
     signature:
       - fingerprint: 73:4A:18:E9:3E:C2:D1:A5:82:DD:7D:17:CB:92:4E:79:0A:A5:E2:A2:83:0B:02:03:B9:5E:D6:F7:5B:6D:88:9F
