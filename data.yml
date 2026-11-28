@@ -3951,6 +3951,23 @@ packages:
             issue: GH-6032
             apk:
               sha256: 5b8f5b35eda6cd0a1968f42878021ffebc07e0bd1af8b5ef5e5e8dc0e388899b
+  - package: com.daniebeler.pfpixelix
+    signature:
+      - fingerprint: 6A:23:D7:A3:47:02:AD:D1:C0:69:FA:F3:81:B6:0F:20:49:E2:38:53:7C:E7:6C:6D:CC:89:B7:C6:36:F5:92:28
+        sources:
+          - name: Direct APK Link
+            issue: CB-56
+            apk:
+              sha256: 6dd3b0bbaf490207d2df1d713f80ec5cf7c2a41e8212402b18c3c128dab4a6ff
+              link: https://github.com/ghostbyte-dev/pixelix/releases/download/v4.4.1/pixelix_v4.4.1.apk
+          - name: F-Droid
+            issue: CB-56
+            apk:
+              sha256: e54dcd20d22b4ffcdfdafd7d4ef0a7a28646e8c8b0c34e9dc32ae7ee860949d3
+          - name: F-Droid (IzzyOnDroid)
+            issue: CB-56
+            apk:
+              sha256: e54dcd20d22b4ffcdfdafd7d4ef0a7a28646e8c8b0c34e9dc32ae7ee860949d3
   - package: com.darkempire78.opencalculator
     signature:
       - fingerprint: 21:05:0F:D6:D3:67:98:D9:75:8B:6C:A5:20:2A:EB:50:A5:BB:BD:C7:56:14:1D:94:E3:6F:6C:8C:16:8C:09:59
