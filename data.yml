@@ -15487,6 +15487,19 @@ packages:
             issue: GH-7315
             apk:
               sha256: 37a5ae3bbf0a974d3f2616a6d034cf860d30848a80d9d3809c4648c45735338a
+  - package: dev.mi6e4ka.openstore
+    signature:
+      - fingerprint: 57:F7:EA:8B:41:B7:2E:6E:CF:C5:08:46:AF:ED:12:01:47:1A:8D:37:8E:18:D7:6A:AD:AC:BD:9F:B2:19:DF:98
+        sources:
+          - name: Direct APK Link
+            issue: GH-3454
+            apk:
+              sha256: 6fcf908a6a7594af2a4875b8020d1fbe0cedcdc06ee86483b7f584c906d545f8
+              link: https://codeberg.org/mi6e4ka/openstore/releases/download/2.2.2/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3454
+            apk:
+              sha256: 13661479f984ab5ac48f06932e7d77b7fb0799afa3d60889dd37bc130e760fcf
   - package: dev.octoshrimpy.quik
     signature:
       - fingerprint: 52:8B:89:A6:7E:25:86:35:BE:21:29:A7:4E:27:44:F9:02:0B:0B:12:27:08:F8:09:1B:5F:D3:CA:0C:1D:2D:DF
