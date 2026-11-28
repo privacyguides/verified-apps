@@ -4403,6 +4403,19 @@ packages:
             issue: GH-1410
             apk:
               sha256: b677b39772926321a1d118947cfa63e1f6c23ee2bd4d12724d8a140e48272b0f
+  - package: com.defname.localshare
+    signature:
+      - fingerprint: 27:C0:A6:21:96:70:8E:C7:0B:3C:9B:76:99:D4:21:A0:6F:24:CF:6A:A1:FA:37:01:68:72:A6:3F:52:93:D6:03
+        sources:
+          - name: Direct APK Link
+            issue: GH-4327
+            apk:
+              sha256: 368f136aee07c07d84dd765fc3def1085841fa348a799ee23a5bc72053acc559
+              link: https://github.com/defname/LocalShare/releases/download/v0.2.10/LocalShare-v0.2.10.apk
+          - name: F-Droid
+            issue: GH-4327
+            apk:
+              sha256: 368f136aee07c07d84dd765fc3def1085841fa348a799ee23a5bc72053acc559
   - package: com.deliacheminot.mona
     signature:
       - fingerprint: BC:40:9D:AC:FB:EC:35:69:9B:8C:E9:37:51:DA:85:92:34:19:A2:A1:E7:1B:3C:50:09:B6:79:AE:FD:FA:56:F9
