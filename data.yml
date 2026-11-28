@@ -6885,6 +6885,19 @@ packages:
             issue: CB-245
             apk:
               sha256: c5145e6477b19661c881464c19e1e86312a022a09cb8bd8ebbd9a9e4608b1249
+  - package: com.gurkenwerfer.calyx
+    signature:
+      - fingerprint: 3C:FC:0F:59:06:3D:D9:E8:CC:56:FC:FA:C6:30:2E:E0:1C:80:4D:E5:C2:27:01:F4:50:75:91:29:24:69:D5:51
+        sources:
+          - name: Direct APK Link
+            issue: GH-2480
+            apk:
+              sha256: d2894bec690d36be97c3a4990d1d7716d9b72fa7900f74076e099fb076aadb91
+              link: https://github.com/stefexec/Calyx/releases/download/v1.2.3/Calyx-v1.2.3-signed.apk
+          - name: F-Droid
+            issue: GH-2480
+            apk:
+              sha256: f7e413700ac1cddf2e326be8c131e6a80126bf6605aa72569f89ac9133616099
   - package: com.gwitko.conduit
     signature:
       - fingerprint: 4E:D2:01:42:CD:62:20:59:8A:57:3D:2D:F2:92:7B:5F:23:9D:B2:62:CE:2D:6C:84:CD:AC:50:7A:A5:B3:2C:5F
