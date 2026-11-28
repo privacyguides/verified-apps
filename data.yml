@@ -15152,6 +15152,19 @@ packages:
             issue: GH-2550
             apk:
               sha256: e203b682f743fd4fb587fb6247f05b8c59759068784253e43a19a1f4a625d690
+  - package: dev.davidv.motionsickness
+    signature:
+      - fingerprint: 2B:38:06:E7:45:D8:09:01:8A:51:BE:58:D0:63:5F:FC:74:CC:97:33:43:94:07:AB:1E:D0:42:4A:4D:B3:E1:FB
+        sources:
+          - name: Direct APK Link
+            issue: GH-2758
+            apk:
+              sha256: 683efacc92aa3973e861a2b86f2564f76d004dd9d331d43e8d9feeb682fa2700
+              link: https://github.com/DavidVentura/motion-sickness-app/releases/download/v0.0.3/motion-sickness-release.apk
+          - name: F-Droid
+            issue: GH-2758
+            apk:
+              sha256: 683efacc92aa3973e861a2b86f2564f76d004dd9d331d43e8d9feeb682fa2700
   - package: dev.davidv.translator
     signature:
       - fingerprint: 2B:38:06:E7:45:D8:09:01:8A:51:BE:58:D0:63:5F:FC:74:CC:97:33:43:94:07:AB:1E:D0:42:4A:4D:B3:E1:FB
