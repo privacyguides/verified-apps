@@ -356,6 +356,19 @@ packages:
             issue: GH-3171
             apk:
               sha256: 28cf11361c6601f5d5f8be45c7e2bdfa76c633cb7ded03e908338120424e0bed
+  - package: app.iremote
+    signature:
+      - fingerprint: 4A:ED:2F:69:1D:F6:4A:7B:0F:EA:25:A6:B8:C8:01:83:C6:DC:52:0E:04:9D:AC:01:78:DE:FA:1D:64:72:22:8F
+        sources:
+          - name: Direct APK Link
+            issue: GH-1362
+            apk:
+              sha256: 21cb7ed7d1b25683a106a680a5393d23d11b724d25a19272ef96cde4a036892f
+              link: https://github.com/mlm-games/IRemote/releases/download/3.4.4/iremote-3.4.4-universal.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1362
+            apk:
+              sha256: 21cb7ed7d1b25683a106a680a5393d23d11b724d25a19272ef96cde4a036892f
   - package: app.jointribe
     signature:
       - fingerprint: 6E:94:7F:96:CE:9D:42:48:D8:93:88:61:18:26:C8:67:9D:12:8B:35:3E:A3:FC:A0:83:A3:7C:8E:AF:51:A4:E9
