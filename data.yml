@@ -12542,6 +12542,19 @@ packages:
             issue: GH-553
             apk:
               sha256: 3d19d7492f25e88afb166dfb5ff216fa7d1a909a4de6c62028227c2566c2461a
+  - package: com.vayunmathur.photos
+    signature:
+      - fingerprint: 17:6F:CB:25:25:57:3E:5B:E8:E1:CB:3A:49:6D:D9:7B:13:7E:81:CA:5B:88:7A:1D:32:CB:89:4B:4E:57:17:B4
+        sources:
+          - name: Direct APK Link
+            issue: GH-2088
+            apk:
+              sha256: 1d288a4a6ab1c4020a6ec7984c794a2c0e01d3df03618e2249e1095961d5875e
+              link: https://github.com/vayun-mathur/Modern-Apps/releases/download/v2.5.4/photos-release.apk
+          - name: F-Droid
+            issue: GH-2088
+            apk:
+              sha256: d31115f3473fb4fbfae8233c9800394e8d6f7044ada3e22bb00d1b88b9e79efa
   - package: com.venmo
     signature:
       - fingerprint: C7:7E:26:31:AC:04:51:C0:86:F2:5F:79:AE:25:82:38:AF:A4:00:96:1E:8D:59:9D:B7:8E:25:EA:DC:DC:C9:47
