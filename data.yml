@@ -15809,6 +15809,19 @@ packages:
             issue: GH-7198
             apk:
               sha256: ad70a6e272b3e73c18608739f8a69168abc66c94b7199a310450938148ebe79b
+  - package: eu.pkgsoftware.babybuddywidgets
+    signature:
+      - fingerprint: 0C:34:C4:31:6F:9B:0A:D0:7A:9E:24:D8:A1:B1:BC:FA:DB:0F:5E:72:D4:75:AA:A3:A1:C6:67:AC:DF:40:D3:C5
+        sources:
+          - name: Direct APK Link
+            issue: GH-3001
+            apk:
+              sha256: 1357e6f3c564d0e0886556eef142dbeb6bf542c867870b7687ab69e2dc68eb99
+              link: https://github.com/babybuddy/babybuddy-for-android/releases/download/v2.6.4/babybuddy-for-android-v2.6.4.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3001
+            apk:
+              sha256: 1357e6f3c564d0e0886556eef142dbeb6bf542c867870b7687ab69e2dc68eb99
   - package: eu.siacs.conversations
     signature:
       - fingerprint: 9C:2E:57:C8:5C:27:9E:5E:1A:42:7F:6E:87:92:7F:C1:E2:27:8F:62:D6:1D:7F:CE:FD:E9:34:6E:56:8C:CF:86
