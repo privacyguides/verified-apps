@@ -14032,6 +14032,19 @@ packages:
             issue: GH-6409
             apk:
               sha256: 3b5fb3924d6061a38c16cb6b0e1c591580e07a968110555fba2bba0946bbf29f
+  - package: de.benibela.videlibri
+    signature:
+      - fingerprint: 38:89:88:E3:A5:3B:6F:91:D1:AE:39:78:4E:A4:B5:F1:A1:2B:22:D3:4F:8E:33:63:E5:C7:F7:0A:1C:57:A6:F4
+        sources:
+          - name: Direct APK Link
+            issue: GH-3341
+            apk:
+              sha256: 914b1990348d21d3751352f308e7362a002911acb7da4fd0472a805f9fbaf5c6
+              link: https://github.com/benibela/videlibri/releases/download/VIDELIBRI_2.960/android-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3341
+            apk:
+              sha256: 914b1990348d21d3751352f308e7362a002911acb7da4fd0472a805f9fbaf5c6
   - package: de.blau.android
     signature:
       - fingerprint: AC:5D:0C:28:7A:06:0C:1F:D0:51:F1:D2:03:C4:CE:33:FF:70:08:73:5F:2D:38:D1:95:1A:90:0C:BD:67:39:69
