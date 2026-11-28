@@ -1183,6 +1183,23 @@ packages:
             issue: CB-1
             apk:
               sha256: 322ec20b57f7d9679b7b665ad725ef7de6f29380596cdf1fd7a742e7de28f5db
+  - package: ch.martinstoeckli.silentnotes
+    signature:
+      - fingerprint: C5:AE:2E:60:1E:53:70:23:C3:50:2F:76:A4:E7:56:7B:4D:B3:E5:35:F0:D3:C6:B0:15:82:5A:91:01:3A:28:DC
+        sources:
+          - name: Direct APK Link
+            issue: GH-4321
+            apk:
+              sha256: e55fa807933d09b33260eecaac0bc02a406d0342d33748eb9ef936f6aad34f77
+              link: https://github.com/martinstoeckli/SilentNotes/releases/download/v8.8.4/silentnotes.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4321
+            apk:
+              sha256: 4e0be12ddbbac6f9dce627573cc76a138255cc7bcc24704f5084eed8ef58e1fd
+          - name: Google Play
+            issue: GH-4321
+            apk:
+              sha256: 2b865da787f9556949a09f025296ea6e53bd70a74c60429ed52645b5887f59b8
   - package: ch.nilsgrob.android.bluemoon
     signature:
       - fingerprint: 97:AE:14:99:40:80:6C:A0:D6:37:6A:5B:6F:05:A4:F1:15:A2:23:63:06:27:3A:28:38:7C:B9:D3:C7:51:44:2F
