@@ -13299,6 +13299,19 @@ packages:
             issue: GH-3074
             apk:
               sha256: 8304acf99f861691e4419d11228045871d061108a54fae530a14633dd53c1d43
+  - package: com.vpnhood.client.android.web
+    signature:
+      - fingerprint: 07:49:1D:8A:65:47:05:80:71:69:1E:5D:5D:FF:C1:A8:B2:C2:58:4E:11:F2:78:57:F4:9B:58:D0:A6:BB:7B:F4
+        sources:
+          - name: Direct APK Link
+            issue: GH-3927
+            apk:
+              sha256: 1e89c1a5f50ab40f80c5dba698fc3841450872f2a8c1e323ae034c8b9aa22b31
+              link: https://github.com/vpnhood/VpnHood/releases/download/v8.1.838/VpnHoodClient-android-web-arm64.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3927
+            apk:
+              sha256: 94c1fbe91b30f27a6f9f12700646cf4a2258f767e2cabfd69c1a01c5dc418a51
   - package: com.vrem.wifianalyzer
     signature:
       - fingerprint: 17:EA:63:A0:60:1C:E9:E2:46:F4:25:58:0D:81:2E:7F:5D:41:5B:76:85:D4:97:10:3B:B3:82:AF:52:D3:5D:59
