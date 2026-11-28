@@ -4210,6 +4210,19 @@ packages:
             issue: GH-1198
             apk:
               sha256: 2642613868a8a80f0ce963a4863bc153e7281b97b3bbdf36ca92a99dded7134a
+  - package: com.darusc.mousedroid
+    signature:
+      - fingerprint: 50:CD:CD:3E:18:A3:55:0E:AB:E5:28:64:C2:FA:E9:07:9D:4C:28:24:56:D4:A2:FF:ED:50:CA:A5:8C:5D:4A:22
+        sources:
+          - name: Direct APK Link
+            issue: GH-3164
+            apk:
+              sha256: 83952916beb5792c588bb89eddcd06ded1d52920c5ff5c0007f9d44ca6d215a2
+              link: https://github.com/darusc/Mousedroid/releases/download/v1.5/Mousedroid.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3164
+            apk:
+              sha256: 83952916beb5792c588bb89eddcd06ded1d52920c5ff5c0007f9d44ca6d215a2
   - package: com.dasp.worldcup2026
     signature:
       - fingerprint: BC:B5:58:12:4D:78:E9:8E:85:BF:BA:A6:D3:05:9B:FF:FE:40:97:69:46:D9:51:8F:77:65:54:C7:8B:20:17:92
