@@ -10015,6 +10015,14 @@ packages:
             issue: CB-269
             apk:
               sha256: 930c184e600e56016f493bb0bf4af94040270295fac3680fc3e06dc65f1e6f24
+  - package: com.readrops.app
+    signature:
+      - fingerprint: CD:1C:41:CF:78:0E:7D:37:26:66:FC:73:AC:09:EA:1D:C5:21:47:ED:85:3A:AA:29:38:19:72:8C:BE:9C:49:C7
+        sources:
+          - name: F-Droid
+            issue: GH-1350
+            apk:
+              sha256: 8572c49aa1a484cd871eec268d4c712ec296a43a2a427a6780f747ef7b935aa6
   - package: com.red.by.dufry
     signature:
       - fingerprint: 65:04:0D:BD:5D:6C:5A:C1:98:31:74:B9:DE:B4:F2:56:E2:EF:21:10:50:35:4B:58:85:90:C4:55:CA:2D:7F:26
