@@ -12474,6 +12474,19 @@ packages:
             issue: GH-5148
             apk:
               sha256: 2fc8362b0b5494ef36778ecd6f13472ce9c5f2922d007f52c96bbc65bd572d21
+  - package: com.vayunmathur.clock
+    signature:
+      - fingerprint: 17:6F:CB:25:25:57:3E:5B:E8:E1:CB:3A:49:6D:D9:7B:13:7E:81:CA:5B:88:7A:1D:32:CB:89:4B:4E:57:17:B4
+        sources:
+          - name: Direct APK Link
+            issue: GH-2084
+            apk:
+              sha256: 2f499d23d7fee96d8daf0cf1c6e2ce527278b6ca53bed601443e4c6fb241f60c
+              link: https://github.com/vayun-mathur/Modern-Apps/releases/download/v2.5.4/clock-release.apk
+          - name: F-Droid
+            issue: GH-2084
+            apk:
+              sha256: 143f8f74374864347a8f4ebcbc063d37b5a6ffb29c8f58b2c5d6ee302d7cf335
   - package: com.vayunmathur.findfamily
     signature:
       - fingerprint: 17:6F:CB:25:25:57:3E:5B:E8:E1:CB:3A:49:6D:D9:7B:13:7E:81:CA:5B:88:7A:1D:32:CB:89:4B:4E:57:17:B4
