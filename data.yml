@@ -2165,6 +2165,23 @@ packages:
             issue: GH-986
             apk:
               sha256: eb69deac0c1105750caba22f328a66937eb12c015e4e4ef50993e65e756b62b6
+  - package: com.ammar.wallflow.plus
+    signature:
+      - fingerprint: 15:46:A9:C1:FF:A4:48:25:04:FA:41:C8:B4:D6:6E:BA:A3:87:B9:6B:D8:7C:EA:2A:14:81:33:87:6E:D8:7D:D4
+        sources:
+          - name: Direct APK Link
+            issue: GH-4258
+            apk:
+              sha256: 647ce579597385293384cfef8b15b9ed86d36a4413d1e1217594807ef6a003e4
+              link: https://github.com/ammargitham/WallFlow/releases/download/v2.5.0/app-plus-arm64-v8a-release-signed.apk
+          - name: F-Droid
+            issue: GH-4258
+            apk:
+              sha256: 647ce579597385293384cfef8b15b9ed86d36a4413d1e1217594807ef6a003e4
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4258
+            apk:
+              sha256: 647ce579597385293384cfef8b15b9ed86d36a4413d1e1217594807ef6a003e4
   - package: com.amnesica.clearclipboard
     signature:
       - fingerprint: 8E:3B:3B:FB:83:08:FA:4C:D1:4B:9A:32:DE:B3:1E:0B:15:10:6D:25:EB:62:58:B6:E2:5C:96:3B:EB:F8:B3:EE
