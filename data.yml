@@ -19234,6 +19234,19 @@ packages:
         sources:
           - name: Direct APK Link
             issue: GH-879
+  - package: org.client.scrcpy
+    signature:
+      - fingerprint: 42:F5:2B:52:51:54:44:A6:C3:61:CB:9E:72:02:78:41:E4:E2:30:53:B5:E5:37:B6:83:47:70:EA:74:C3:EF:40
+        sources:
+          - name: Direct APK Link
+            issue: GH-3882
+            apk:
+              sha256: f6c48dacd39372ca0432ad172b062bdcd768b17f0c973f913cc94d53e2d56c72
+              link: https://github.com/zwc456baby/ScrcpyForAndroid/releases/download/v1.5.1/scrcpy-26-07-29.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3882
+            apk:
+              sha256: 3aaa8f791bcf75c5cd9057721b519c26befe1d559dbf0c41a93946998be0b248
   - package: org.connectbot
     signature:
       - fingerprint: 08:78:9B:AD:18:CE:8E:C7:B6:63:7B:5E:70:24:5A:76:3A:E5:02:4F:4D:49:AC:85:32:40:47:FB:06:B5:DA:8A
