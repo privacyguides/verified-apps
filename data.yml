@@ -6019,6 +6019,19 @@ packages:
             issue: GH-2056
             apk:
               sha256: 80cc5836d46877148880e23671c079ceefc53b6b4e4b43dcff225c6c1bced5ba
+  - package: com.github.warren_bank.mock_location
+    signature:
+      - fingerprint: 7C:2A:9C:3E:54:CF:F3:CB:E6:F9:F7:29:3A:EE:C4:65:40:3B:23:50:E0:3F:F8:5C:D0:DD:32:A2:3D:00:1C:EE
+        sources:
+          - name: Direct APK Link
+            issue: GH-2648
+            apk:
+              sha256: 78694da03410074f918734b66443683f9d1e889f94c503872844e156a34a41a8
+              link: https://github.com/warren-bank/Android-Mock-Location/releases/download/service%2Fv02.05.02/Mock-my-GPS-002.05.02-09API-withAllLanguageTranslations-withAospLocationProviders-withBackupRestoreFileChooser-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2648
+            apk:
+              sha256: 3ba44532c3f165c5c9973d27ccc2a7729adda7c9ece1925a98f739570f88edcc
   - package: com.github.warren_bank.mock_location.service.microg_nlp_backend
     signature:
       - fingerprint: 7C:2A:9C:3E:54:CF:F3:CB:E6:F9:F7:29:3A:EE:C4:65:40:3B:23:50:E0:3F:F8:5C:D0:DD:32:A2:3D:00:1C:EE
