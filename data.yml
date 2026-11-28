@@ -14644,6 +14644,12 @@ packages:
               sha256: 253b94c233585f98a1624a253347f507690fc6379d9177b9d5545d3747192efb
   - package: de.mm20.launcher2.release
     signature:
+      - fingerprint: 85:19:29:66:B7:CF:C3:0A:27:08:84:50:66:26:7D:BD:31:2E:42:55:56:31:FB:71:9B:A5:0B:FD:92:31:79:C3
+        sources:
+          - name: F-Droid
+            issue: GH-3572
+            apk:
+              sha256: a83264c6fb437aad083c61206a4e79dba555300dbd4578fa17c0c43f55798739
       - fingerprint: BF:65:BB:D6:17:99:73:97:80:0D:02:E0:AC:2E:45:CE:E1:53:15:15:18:54:5C:23:EF:66:B3:CB:2C:FD:F7:BC
         sources:
           - name: Direct APK Link
