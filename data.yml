@@ -4480,6 +4480,19 @@ packages:
             issue: GH-802
             apk:
               sha256: c394abbbbf65422b0b1bf062ce2c63ccbf238f32a77ba01578c4416b0d9d69ff
+  - package: com.dhangofa.networktoggle
+    signature:
+      - fingerprint: B5:53:09:BA:4B:15:82:03:BA:43:0E:34:AD:E4:66:18:F3:87:64:2A:BD:34:6E:F6:B4:16:D3:E7:53:B1:56:11
+        sources:
+          - name: Direct APK Link
+            issue: GH-3934
+            apk:
+              sha256: c1f63f01c4e6d78660703ade59089e95d9a560ab06785a3ea1632f837b5e9162
+              link: https://github.com/Dhangofa/NetToggle/releases/download/v1.0.31/NetToggle.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3934
+            apk:
+              sha256: 45a8cdf438f3a47dbff3b262dfc106b090ec882ff9aab734d5864bce0d106819
   - package: com.digibites.accubattery
     signature:
       - fingerprint: 64:A5:40:DE:F3:35:EF:35:08:80:CB:66:08:C9:26:5B:B4:CB:F7:FB:DE:40:D3:D8:C0:6A:EB:99:7C:27:63:5E
