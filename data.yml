@@ -16049,6 +16049,17 @@ packages:
             issue: GH-2811
             apk:
               sha256: 7a0aac6054ec8a72fc4609936e23d53ac2bd5905b52a472f46f2c80135c9ac71
+      - fingerprint: B6:A5:16:99:94:B5:C7:4F:7B:FB:39:33:81:83:00:BD:91:DE:5F:FC:67:E5:C2:25:25:A5:9B:47:D0:24:95:02
+        sources:
+          - name: Direct APK Link
+            issue: GH-2810
+            apk:
+              sha256: 343ab85f2f0c3b1ad29888cf7d5cd18ef74b59acdbe384b1b7edce21d2d07ef2
+              link: https://github.com/SimonMarquis/SleepTimer/releases/download/1.6.3/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2810
+            apk:
+              sha256: 343ab85f2f0c3b1ad29888cf7d5cd18ef74b59acdbe384b1b7edce21d2d07ef2
   - package: fr.vinted
     signature:
       - fingerprint: A0:6A:61:7E:8C:14:A1:EA:65:F6:4D:6E:79:30:39:9B:45:1A:00:1C:A8:87:C1:4C:A4:09:D1:87:8E:1B:2E:5B
