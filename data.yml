@@ -8912,6 +8912,14 @@ packages:
             issue: GH-1053
             apk:
               sha256: a4d762c72cec6f9fcf898df5efbc27bde7fb00817c1d454b2a26d9dbea4e13f7
+  - package: com.noaisu.loliSnatcher
+    signature:
+      - fingerprint: E1:B0:CF:8C:F5:1B:1F:3A:DB:6B:CE:08:43:AE:C4:10:A1:D8:EE:03:7B:1D:19:73:BB:F7:5C:45:1B:2B:80:CB
+        sources:
+          - name: F-Droid (IzzyOnDroid)
+            issue: CB-50
+            apk:
+              sha256: c4e4745bd761ded9bdce92217a7391ec1bfac43d4e04a5140f8585dd69da50b1
   - package: com.noctuasoftware.stellarium_free
     signature:
       - fingerprint: 89:E9:25:32:1F:51:3C:34:68:AA:47:7B:29:FA:5E:59:6D:C4:46:71:74:77:F1:49:70:45:64:09:65:03:28:A8
