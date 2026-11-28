@@ -3756,6 +3756,19 @@ packages:
             issue: GH-8342
             apk:
               sha256: 1c66eeab950d1c069267385ff7adb89ce8b174162c57fd282eb459a96ed5da82
+  - package: com.codesail.market_monk
+    signature:
+      - fingerprint: 01:1E:E1:A6:E4:E5:EC:D6:75:F6:7F:BF:3D:78:AD:82:61:4A:7A:7A:3F:24:ED:71:CC:9C:41:71:54:A0:F0:FD
+        sources:
+          - name: Direct APK Link
+            issue: GH-1567
+            apk:
+              sha256: 98bdc6932e932b6ea89cb31db535ebae36a9287955165f5b95fd24752ba848a1
+              link: https://github.com/brandonp2412/MarketMonk/releases/download/v1.0.55/app-arm64-v8a-release.apk
+          - name: F-Droid
+            issue: GH-1567
+            apk:
+              sha256: 314d182a00127e36f74226efb0093f7691a40604e31d1a5031a3c0e751c53b7d
   - package: com.coinbase.android
     signature:
       - fingerprint: 41:6A:E0:CE:11:21:E9:C6:A6:B0:B7:C6:B5:D1:D9:BA:2B:9B:23:A1:4F:4F:1B:9A:87:E0:3B:49:8E:20:CF:3B
