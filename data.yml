@@ -12088,6 +12088,19 @@ packages:
             issue: GH-2053
             apk:
               sha256: 81ffff3d8bfbcec3fd8e1ab33c282bb20d6769e4bdf172560e30c3304e5f61ad
+  - package: com.trustdevice.android.demo
+    signature:
+      - fingerprint: 31:EF:11:B9:CB:3B:56:EA:0F:CC:47:B4:ED:4F:91:58:1B:73:8B:4F:17:C0:74:BF:4D:71:60:31:88:B8:D3:72
+        sources:
+          - name: Direct APK Link
+            issue: GH-1866
+            apk:
+              sha256: 39e3e03e306700460fb4eaa80a26d060ffd66c64dfb919a699742ef8bbda36a2
+              link: https://github.com/trustdecision/trustdevice-android/releases/download/1.1.4/TrustDevice-release-1.1.4.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1866
+            apk:
+              sha256: c77cc0db9c14890c6b63d63038e986fac555bcb28fcc4f7983c0c7a0528e469d
   - package: com.tryhackme.mobileapp
     signature:
       - fingerprint: 06:6E:11:96:74:2F:1C:BA:3D:27:26:83:D5:37:F1:B8:A1:5C:FC:D8:06:1D:4E:33:AD:7C:CD:84:8F:FF:55:96
