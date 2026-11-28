@@ -7055,6 +7055,19 @@ packages:
             issue: CB-458
             apk:
               sha256: c5ece5e07338286347ee1987c92e3f4ab8546619ff5965501bc9ebed0d7ad3ed
+  - package: com.hjiangsu.thunder
+    signature:
+      - fingerprint: 61:92:D8:DD:87:05:13:3B:AE:A6:55:E2:48:83:D6:AF:61:86:06:82:D3:2B:3D:C9:0B:8C:2E:A3:0B:02:B5:96
+        sources:
+          - name: Direct APK Link
+            issue: GH-2634
+            apk:
+              sha256: 295650b8df38cd7ce31da3330388abc0670e719c4a4e3b1c2858392cd595b0d6
+              link: https://github.com/thunder-app/thunder/releases/download/0.8.6/thunder-v0.8.6-arm64-v8a.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2634
+            apk:
+              sha256: 295650b8df38cd7ce31da3330388abc0670e719c4a4e3b1c2858392cd595b0d6
   - package: com.hp.printercontrol
     signature:
       - fingerprint: F9:77:2B:17:CD:87:2E:EA:3E:21:4E:A2:80:8F:EB:FC:FD:18:22:F8:72:EB:2E:38:16:33:9D:04:B0:54:45:0E
