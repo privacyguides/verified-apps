@@ -17,7 +17,7 @@
 #            A served key that matches/overlaps the block (key-rotation lineage) is kept; a
 #            served key that matches NO recorded block, app-not-found, and download/tool errors
 #            are reported informationally and left untouched (never auto-deleted). signing-key
-#            "covered" = equal OR overlap, the same semantics as _import_common.fingerprint_covered.
+#            "covered" = equal OR overlap.
 #            A removal that empties a package surfaces as a "Package eviction" in the report/PR.
 #
 # The script only mutates the data files and writes a report; the workflow opens the PR.
@@ -498,10 +498,9 @@ reconcile_perpkg() { # pkg store sname allow_add
     # A store serves ONE signature. Classify each recorded block by whether the served set is the
     # SAME signing identity: equal, OR sharing >=1 certificate (a key-rotation lineage — apksigner
     # reports the whole lineage, so a base block and its rotated superset each "cover" the other).
-    # covered[i]=1 marks blocks the store still attests; those are never deletion candidates. This
-    # mirrors the repo's existing fingerprint_covered() = equal OR overlap semantics
-    # (.github/scripts/_import_common.py). Strict set-equality here wrongly split lineage pairs and
-    # could evict a legitimate block (verified live on com.fidelity.android) — do NOT reintroduce it.
+    # covered[i]=1 marks blocks the store still attests; those are never deletion candidates.
+    # Strict set-equality here wrongly split lineage pairs and could evict a legitimate block
+    # (verified live on com.fidelity.android) — do NOT reintroduce it.
     local -a covered=()
     for ((i = 0; i < n; i++)); do
       fp=$(model_fp "$pkg" "$i")
