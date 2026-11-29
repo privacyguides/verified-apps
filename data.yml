@@ -14950,6 +14950,19 @@ packages:
             issue: GH-3646
             apk:
               sha256: 35bceb28943880ad155b157f8c95686c3e6d0c01e9e621d14350c5bee1e0c651
+  - package: com.tomfong.simpleqr
+    signature:
+      - fingerprint: E5:0C:A8:5D:7D:60:F3:5C:37:F3:1C:BF:14:FF:B8:85:58:A4:BF:B6:B8:0B:91:1D:DC:67:CD:D1:E2:E1:75:1D
+        sources:
+          - name: Direct APK Link
+            issue: CB-378
+            apk:
+              sha256: bbd71edd7eb4a94788e157e6e897b72bf9ff56d981cc59aa9f8660bd2b6526f8
+              link: https://github.com/tomfong/simple-qr/releases/download/v5.1.1/com.tomfong.simpleqr-50101-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: CB-378
+            apk:
+              sha256: b04ae308115d6d81c773a50efb6f2621337f112cd58229ffad78dc097402dbc7
   - package: com.tophat.android.app
     signature:
       - fingerprint: EC:13:50:43:A0:EC:19:B1:02:33:F9:D1:DF:53:3D:8F:C7:2E:3B:00:87:E1:74:69:E8:DD:74:FF:EF:12:A3:80
