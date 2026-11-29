@@ -26482,6 +26482,14 @@ packages:
             apk:
               sha256: 810c430a358724647921b0056a0c9f398054f6da4207757366ed44a802503c12
               link: https://github.com/spaceapi-community/my-hackerspace/releases/download/v2.3.1/MyHackerspace-2.3.1.apk
+  - package: io.strongapp.strong
+    signature:
+      - fingerprint: 3C:A9:43:D6:8D:E8:E7:37:A6:04:C8:1B:BB:C4:72:D0:9B:BF:BE:B7:61:8C:36:5F:4B:B5:7C:99:5A:C0:DD:47
+        sources:
+          - name: Google Play
+            issue: GH-8672
+            apk:
+              sha256: 832de1140cf8e0eeeba53326ebaab9ea1748e3dafea1eb4fc28d492dc9a59255
   - package: io.telda.app
     signature:
       - fingerprint: 05:97:53:D6:54:64:EA:AB:D6:95:E3:40:9E:E6:DD:25:7D:72:E2:B4:AC:24:B8:23:49:05:22:F1:2E:7F:12:1E
