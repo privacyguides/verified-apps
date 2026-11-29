@@ -14234,6 +14234,23 @@ packages:
             issue: GH-2282
             apk:
               sha256: e4b0c25ecd1cc73a0703fca37c11a2efb4ba0d73b4d55c1938603eda237dbd92
+  - package: com.thomaskuenneth.mintime
+    signature:
+      - fingerprint: 7D:6B:D0:ED:4E:9E:4A:1E:6E:3D:A0:CC:2D:78:3A:25:F7:21:A3:96:1C:7D:A3:15:53:6C:45:19:D8:55:45:B2
+        sources:
+          - name: Direct APK Link
+            issue: GH-5654
+            apk:
+              sha256: f97375101ae562d551e3c21063e0d08fae791092ce89a403d43eca18fd5e0c95
+              link: https://codeberg.org/tkuenneth/mintime/releases/download/2.0.3/app-release.apk
+          - name: F-Droid
+            issue: GH-5654
+            apk:
+              sha256: 32e53717425b890603bd75526cc0feb80a1044b2a5940653b7d0ac8f7b947334
+          - name: Google Play
+            issue: GH-5654
+            apk:
+              sha256: 3b059a2b38da45fb0d9108157b181e4d7eaacbf83d175aabccf62efb0fbe6315
   - package: com.threesixtyentertainment.nesn
     signature:
       - fingerprint: B8:AC:76:C8:AB:8C:BD:34:A2:9C:71:E0:42:EF:6E:05:8A:7A:77:37:77:F3:FF:CB:3D:6C:59:BE:F6:A0:7C:42
