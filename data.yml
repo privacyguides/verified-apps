@@ -6035,6 +6035,19 @@ packages:
             issue: GH-7248
             apk:
               sha256: f3b60ef556d7a06896f381565339ffe7e5949e167aac3a941a068b582c2f8088
+  - package: com.galagidae.broadboard
+    signature:
+      - fingerprint: C6:04:17:74:8A:33:68:27:EA:2A:3B:6F:D6:31:C6:F8:8B:21:D6:AC:0F:2B:DC:DD:11:C9:86:00:53:E1:1D:FA
+        sources:
+          - name: Direct APK Link
+            issue: GH-4831
+            apk:
+              sha256: 9bcbae22187ce64a936e750729ba4c1172715fb7043ec2943e0284573712770a
+              link: https://github.com/galagidae/broadboard/releases/download/v2.1/broadboard-v2.1-signed.apk
+          - name: F-Droid
+            issue: GH-4831
+            apk:
+              sha256: 20eb6df6613c9631b22b3b58a2cf1992a40d6fc9c5e7edc6388ee3b4484e61b9
   - package: com.game.asteroids_revenge
     signature:
       - fingerprint: 41:8B:E8:50:04:4B:7B:CF:23:6A:B4:FB:2F:41:47:26:8C:49:A9:7C:D3:CF:23:2B:3D:35:CF:37:93:D2:09:97
