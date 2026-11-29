@@ -23351,6 +23351,19 @@ packages:
             apk:
               sha256: a1ef0017bb495e331738e984a65f1d3f5f8dc4785e1afa018972035dcb4135cd
               link: https://github.com/psanford/wormhole-william-mobile/releases/download/v2.1.0/wormhole-william.release.apk
+  - package: io.silentsuite.android
+    signature:
+      - fingerprint: 80:35:A4:FF:15:11:E2:04:5C:57:9C:90:5D:26:E9:3A:F6:00:9B:23:9E:74:1E:F7:85:42:AE:04:E7:A7:CA:79
+        sources:
+          - name: Direct APK Link
+            issue: GH-7142
+            apk:
+              sha256: 92f4ae1a5a5c8546ade65f8dc5d30bd455e2bc186c6f8c334ef88e3425bdb771
+              link: https://github.com/silent-suite/silentsuite/releases/download/v0.5.13-beta/silentsuite-android-v0.5.13-beta.apk
+          - name: F-Droid
+            issue: GH-7142
+            apk:
+              sha256: 79865f995741815826c085915d2b01181d81854868fa790a5315f0fd0da4ec64
   - package: io.simplelogin.android
     signature:
       - fingerprint: 3E:A1:BE:55:8A:BA:9D:0C:8C:AA:AA:75:EA:91:7A:DB:A4:6A:5E:8B:BF:82:BC:7E:69:48:6B:EB:7C:54:C0:01
