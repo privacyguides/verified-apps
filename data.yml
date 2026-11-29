@@ -30532,6 +30532,19 @@ packages:
             issue: GH-6688
             apk:
               sha256: a5804fd405b1185baee293625898de342c3051362542fb6361a2ef0b2c774350
+  - package: wtf.chihuahua.huallet
+    signature:
+      - fingerprint: A1:6C:15:EA:F7:75:73:34:24:54:C9:A7:5B:02:A2:1A:16:BC:A9:17:E4:DB:44:DB:2D:57:EA:F2:FC:88:1A:70
+        sources:
+          - name: Direct APK Link
+            issue: GH-7541
+            apk:
+              sha256: cedcec068dbb1f1ee1a6067211d1aaeff31190cfeab1878a59e1cd4ac0fe0e10
+              link: https://github.com/ChihuahuaChain/huallet/releases/download/v1.3.6/huallet-android-1.3.6.apk
+          - name: F-Droid
+            issue: GH-7541
+            apk:
+              sha256: e4e8e296d3f945080ef65f41502526a891aad39affc89bd5e697907685f5d4b3
   - package: wtf.riedel.onesec
     signature:
       - fingerprint: 2B:77:53:46:BE:30:D0:6D:FD:99:AB:C1:50:FB:D1:CE:B1:5A:50:6B:D6:FF:B7:04:0B:50:11:63:82:DE:1E:DA
