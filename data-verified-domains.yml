@@ -1666,6 +1666,16 @@ domains:
       - package: com.vanguard
         fingerprints:
           - A8:4F:AD:5E:DC:57:E4:31:41:89:AC:64:CC:AA:04:B4:4E:8D:A7:68:46:8C:A2:93:9B:CD:C2:15:DF:AE:3C:F7
+  - domain: vault.koofr.net
+    method: https
+    issue:
+      - GH-8671
+    checked: "2026-11-29T09:06:21Z"
+    packages:
+      - package: net.koofr.vault
+        fingerprints:
+          - 55:96:58:FE:68:62:1F:F6:E1:51:4C:96:0B:BA:19:E5:88:AD:A6:DB:F0:F3:EF:93:35:7A:F7:3B:94:EE:97:8A
+          - FD:0C:2C:82:EE:EC:E5:12:34:C3:7B:AC:32:85:FC:98:68:7A:41:33:6F:65:B5:3B:B5:9A:43:DE:62:B5:FD:F5
   - domain: venmo.com
     method: https
     issue:

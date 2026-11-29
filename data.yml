@@ -27904,6 +27904,14 @@ packages:
             issue: GH-4251
             apk:
               sha256: 463e9d52a1347915760c38b08a1af15eb3dd6d9043a1fc1815e2505678447d08
+      - fingerprint: FD:0C:2C:82:EE:EC:E5:12:34:C3:7B:AC:32:85:FC:98:68:7A:41:33:6F:65:B5:3B:B5:9A:43:DE:62:B5:FD:F5
+        sources:
+          - name: Google Play
+            issue: GH-8671
+            apk:
+              sha256: affa10a5494aad9e31fe25973a3b865a4ad1a4b0ce0d0e8a5cb58966fb52fb5f
+          - name: HTTPS Verified Domain
+            issue: GH-8671
   - package: net.leodesouza.blitz
     signature:
       - fingerprint: 6D:7F:D2:71:5E:D2:1C:FF:64:08:6D:C5:FC:F8:82:0A:68:5A:79:3E:BD:07:D9:72:16:3D:86:17:2B:AB:BA:75
