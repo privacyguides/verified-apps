@@ -22485,6 +22485,19 @@ packages:
             issue: GH-2110
             apk:
               sha256: 8005eb8319969e27507a77d179fa1d3ab5d52d47a7e7ba5f8d9d914e0af70009
+  - package: hpl.apps.android.math
+    signature:
+      - fingerprint: 2E:3A:19:A3:D2:89:8F:DE:51:35:35:A0:01:8F:33:82:1A:D8:10:15:FF:7C:0D:17:76:7E:70:7E:A5:CE:E0:0F
+        sources:
+          - name: Direct APK Link
+            issue: GH-7557
+            apk:
+              sha256: 2bc08df01ac6fb3ff482db03fd0db79dd868924d4456e8774b3f4929186a67d1
+              link: https://github.com/hobby-projects-lab/simple-calculator/releases/download/v1.0.2/simple_calculator_v1.0.2.apk
+          - name: F-Droid
+            issue: GH-7557
+            apk:
+              sha256: 2bc08df01ac6fb3ff482db03fd0db79dd868924d4456e8774b3f4929186a67d1
   - package: hu.webvalto.bkkfutar
     signature:
       - fingerprint: D5:F6:99:F5:5B:E2:80:47:00:FF:00:9A:9E:16:18:B4:00:23:DD:A9:73:B8:3D:DE:AD:8E:9E:C3:31:DC:3D:3C
