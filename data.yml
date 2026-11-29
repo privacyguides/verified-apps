@@ -7738,6 +7738,19 @@ packages:
             issue: GH-6681
             apk:
               sha256: 0bff6b31036b982b936051007859a804bb0c7d5913f05ae88a365188b3fbb46f
+  - package: com.hackerapps.jargon
+    signature:
+      - fingerprint: FD:7D:80:37:10:A1:D4:3E:48:C3:C5:DF:4C:6A:49:0E:62:73:BF:7D:33:3C:98:DC:26:CB:BD:02:D1:48:49:2E
+        sources:
+          - name: Direct APK Link
+            issue: GH-5263
+            apk:
+              sha256: b8311ea085b4239b51ebbffc9fea69a4c4713380d5c0c45a5bbe95f16abbb2c6
+              link: https://github.com/AnalogGhost/jargon/releases/download/v1.1.0/app-release.apk
+          - name: F-Droid
+            issue: GH-5263
+            apk:
+              sha256: 1e201d741e9a6a80e2f0989be0a0f9904bec6600243cfce72770cfb89630516d
   - package: com.halfbrick.dantheman
     signature:
       - fingerprint: 23:06:A3:6B:A1:8E:93:1C:0F:0A:A9:5B:D4:7A:7B:F5:7B:A6:AF:9C:17:2E:2F:81:85:F0:F6:AC:2E:8B:4C:CB
