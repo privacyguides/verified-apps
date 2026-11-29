@@ -23646,6 +23646,19 @@ packages:
             issue: GH-2467
             apk:
               sha256: 3634dfc04ec89bb03be2a1ec3a33956f3c51834405aea392e3657c67336761bc
+  - package: net.pgaskin.batterytile
+    signature:
+      - fingerprint: 08:D4:69:17:A8:18:AD:0C:47:97:33:B4:58:AC:B7:48:8A:4C:C3:9F:0A:5A:20:CC:C6:A3:91:81:B2:FB:8F:55
+        sources:
+          - name: Direct APK Link
+            issue: GH-6473
+            apk:
+              sha256: 052df382feceee74e5dafbd6e681c63ceb328ae92560ee461e9e6ae0a94e301e
+              link: https://github.com/pgaskin/batterytile/releases/download/v5/BatteryTile.apk
+          - name: F-Droid
+            issue: GH-6473
+            apk:
+              sha256: 052df382feceee74e5dafbd6e681c63ceb328ae92560ee461e9e6ae0a94e301e
   - package: net.pgaskin.cmus.android
     signature:
       - fingerprint: 08:D4:69:17:A8:18:AD:0C:47:97:33:B4:58:AC:B7:48:8A:4C:C3:9F:0A:5A:20:CC:C6:A3:91:81:B2:FB:8F:55
