@@ -25156,6 +25156,19 @@ packages:
             issue: GH-5505
             apk:
               sha256: 9a90146555df32edb6ae2e7a08cf86e2a41caeefabd47443378706ad8a86823b
+  - package: io.github.yazanj082.momiji
+    signature:
+      - fingerprint: D0:E5:EF:0D:66:27:E1:17:7B:7A:CB:9F:F1:C1:28:86:95:77:0B:F2:FE:BD:60:71:15:47:9B:7B:B7:C9:C5:B8
+        sources:
+          - name: Direct APK Link
+            issue: GH-7916
+            apk:
+              sha256: 35ca29e01eaaf3fa4505ee19cb68d875d52f52f269a6f5ad5b03c1c680f61c56
+              link: https://github.com/yazanj082/momiji/releases/download/v1.1.2/momiji-1.1.2.apk
+          - name: F-Droid
+            issue: GH-7916
+            apk:
+              sha256: 73aac7fa4baa66d312183d7f364a273953e82dfcab1688c432c6469dd9bd51bc
   - package: io.gitlab.libre_librivox_listener
     signature:
       - fingerprint: 5A:23:99:44:CC:A0:F2:45:13:03:BD:03:15:88:DD:0D:D0:BC:63:F1:17:83:E6:2F:39:B7:9A:A3:7B:D5:F0:7C
