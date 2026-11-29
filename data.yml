@@ -19313,6 +19313,19 @@ packages:
             issue: GH-3779
             apk:
               sha256: c10172411e7070bf193a6dd5cff522098022e1cf2c13fee42917c8b40ef35b3d
+  - package: io.github.akarimarisa.tumblrdownloader
+    signature:
+      - fingerprint: B8:51:97:50:DE:10:B9:C6:55:19:C0:BB:FA:77:3E:DA:01:70:0A:EB:7E:46:5F:66:09:B4:00:6D:87:D6:E6:F4
+        sources:
+          - name: Direct APK Link
+            issue: GH-5553
+            apk:
+              sha256: 79b3267ae3011a6dd1b6fd22be7bab57e7696a694b1383f9c2f34f40e35ba23c
+              link: https://github.com/AkariMarisa/Tumblr-Downloader/releases/download/v1.0.6/app-release.apk
+          - name: F-Droid
+            issue: GH-5553
+            apk:
+              sha256: f9b89bf362e1b6c2448f65b58fb05c8bffea300530ba8a2940bfe497a8710ea0
   - package: io.github.alessioc42.sph
     signature:
       - fingerprint: 03:A8:17:CD:87:FC:5D:CC:CF:6E:54:27:04:01:3C:46:BD:09:A1:00:3D:A5:0F:7D:B5:79:FA:C7:B1:DA:F7:07
