@@ -14447,6 +14447,19 @@ packages:
             issue: GH-6041
             apk:
               sha256: 4a13a1382bb432ad7ac6f037a3c60e5ea9e1c45c5ec2ea9d61bcd8e4610f1dc0
+  - package: com.reteget
+    signature:
+      - fingerprint: 9F:98:92:2B:44:4F:3C:51:88:D7:F7:8C:F7:3C:4C:F8:36:0B:DB:B3:98:89:7C:3A:25:58:BF:28:DB:A6:4D:52
+        sources:
+          - name: Direct APK Link
+            issue: GH-7569
+            apk:
+              sha256: f00eb62b8b95e47438fa18e95831012066d21d79b5298e7827f2dace9cdbc2e6
+              link: https://github.com/rubidus-api/reteget_apk/releases/download/v0.6.0/reteget-0.6.0.apk
+          - name: F-Droid
+            issue: GH-7569
+            apk:
+              sha256: f00eb62b8b95e47438fa18e95831012066d21d79b5298e7827f2dace9cdbc2e6
   - package: com.retekey
     signature:
       - fingerprint: 9E:DF:10:F8:08:8E:6E:EE:CE:98:31:68:7F:DE:92:DC:B7:37:C7:74:F1:D3:9E:C3:7C:59:69:05:AE:02:0C:35
