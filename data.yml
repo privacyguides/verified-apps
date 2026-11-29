@@ -12993,6 +12993,14 @@ packages:
             issue: CB-183
             apk:
               sha256: e5c7985029e760fa56cf76aa2ad693109e39b2a1dbecbf79c33fa3df162ae1df
+  - package: com.naviapp
+    signature:
+      - fingerprint: 59:2A:13:A3:9B:01:68:EE:BA:DC:5F:18:42:44:2B:48:03:15:96:0C:F0:E4:4D:CB:21:B8:A8:13:53:CF:18:98
+        sources:
+          - name: Google Play
+            issue: GH-8461
+            apk:
+              sha256: d13ffe25d391452be10933e7a393b0b05928ecee01f1efdc9e7617079580168f
   - package: com.navitime.inbound.walk
     signature:
       - fingerprint: BC:2E:DD:D7:A9:FF:50:30:41:5F:DE:27:2D:D7:70:3C:86:C4:63:09:C0:C0:8B:46:54:B0:C1:FD:AE:99:CF:59
