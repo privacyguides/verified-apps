@@ -8554,6 +8554,19 @@ packages:
             issue: GH-5764
             apk:
               sha256: 314510f723973b4ca5444a9e909d4e3b500cc5a95989402bfc8c25fce95b2c65
+  - package: com.github.vauvenal5.yaga
+    signature:
+      - fingerprint: 70:CD:1E:A0:F1:8E:B5:55:35:A5:94:E5:79:4D:90:E6:B9:3E:F2:5F:C4:1F:69:0A:A3:60:77:85:CB:5B:BD:23
+        sources:
+          - name: Direct APK Link
+            issue: GH-8206
+            apk:
+              sha256: 8b3283ab8a2ab4c7572c0724ea975fe326d1ba0f572df423b9544da0a6a67e0e
+              link: https://github.com/vauvenal5/yaga/releases/download/v1.0.4/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-8206
+            apk:
+              sha256: 8f1fd7ca0f92258cfe8bdb004fe9ec659e1ad6542f47e0ff6fd4da6a746a323a
   - package: com.github.warren_bank.exoplayer_airplay_receiver
     signature:
       - fingerprint: 7C:2A:9C:3E:54:CF:F3:CB:E6:F9:F7:29:3A:EE:C4:65:40:3B:23:50:E0:3F:F8:5C:D0:DD:32:A2:3D:00:1C:EE
