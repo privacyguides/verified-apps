@@ -6786,6 +6786,14 @@ packages:
             issue: GH-3461
             apk:
               sha256: 90c5a58b5f539323fee6f91845481e1456c7634b194e50873c0ee3fb18a25a42
+  - package: com.dtgibson.snowraven
+    signature:
+      - fingerprint: 26:5A:89:0C:F1:B2:AE:00:3C:36:01:F8:65:96:61:1F:B0:A6:E3:DF:F1:99:41:A1:BB:DC:6F:4D:67:5B:97:CA
+        sources:
+          - name: F-Droid
+            issue: GH-8631
+            apk:
+              sha256: 080ebf9c0fb1732755bae0d50ae662739e248f60683bf0f1d4b4f6c1e0b98e40
   - package: com.duckduckgo.mobile.android
     signature:
       - fingerprint: BB:7B:B3:1C:57:3C:46:A1:DA:7F:C5:C5:28:A6:AC:F4:32:10:84:56:FE:EC:50:81:0C:7F:33:69:4E:B3:D2:D4
