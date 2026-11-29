@@ -14840,6 +14840,19 @@ packages:
             issue: GH-7362
             apk:
               sha256: c9e23095cacc502e9f65011b9e148018c9d495389be56194f0f4a350590d5501
+  - package: de.fampopprol.dhbwhorb
+    signature:
+      - fingerprint: 79:3E:F7:80:12:18:84:36:3F:90:CF:84:10:C9:86:A5:3C:82:FF:84:08:F8:ED:C9:EF:95:0C:B5:24:CB:5F:62
+        sources:
+          - name: Direct APK Link
+            issue: GH-4723
+            apk:
+              sha256: 646f48e88e004b564190200e9ba76734580b79b41f9c080c69ac1844d50a61af
+              link: https://github.com/Joinsider/dhbw/releases/download/v3.0.0/dhbw-student-app-release-v3.0.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4723
+            apk:
+              sha256: 8d43b005daaaf8c88f54a679234264f4f412fc2fe6baa74475e98dcf4f5d5f60
   - package: de.felixnuesse.disky
     signature:
       - fingerprint: 17:EB:5F:E8:5B:9D:3B:A5:F5:E1:D2:61:7D:C8:06:96:05:FD:C9:1F:A3:44:5C:0C:08:E7:00:F7:04:5B:96:7C
