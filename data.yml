@@ -28094,6 +28094,19 @@ packages:
             issue: GH-4227
             apk:
               sha256: c2712822ba7be3bd76415127daa39b55afa3b1bae6d3a2a759636c11ccf647ef
+  - package: org.supersane.wgcontrol
+    signature:
+      - fingerprint: 89:4E:BA:EC:62:6C:03:90:7A:68:88:0F:93:ED:06:F7:77:58:8D:D4:A8:59:8E:96:58:A7:5D:86:93:4E:73:27
+        sources:
+          - name: Direct APK Link
+            issue: GH-7420
+            apk:
+              sha256: 117107c8d6a1d26a1a29ef0ae02d747a0c43c452482e46f03e3b16b03150e8df
+              link: https://codeberg.org/FadeFX/WGControl/releases/download/WGControl-1.47.61910/WGControl-1.47.61910.apk
+          - name: F-Droid
+            issue: GH-7420
+            apk:
+              sha256: ba44cb0328de91d89e9ed4bb7c5e51c020312924f25e58c6b12e3627a32d9be7
   - package: org.tasks
     signature:
       - fingerprint: 9F:78:EE:B2:7C:90:2A:98:1B:3B:FB:51:F6:FE:78:90:49:A0:0C:C1:AA:F0:83:B4:ED:16:B9:85:4B:3D:28:83
