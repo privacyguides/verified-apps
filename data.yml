@@ -24739,6 +24739,19 @@ packages:
             apk:
               sha256: 469e9066dc54c739e2e5313e81e00cf7c5ffc24f4a0b767fcf6db774259ebcc4
               link: https://github.com/ldeso/blitz/releases/download/v2.0.8/net.leodesouza.blitz_208.apk
+  - package: net.megaproxy487
+    signature:
+      - fingerprint: 8A:01:4A:2A:55:8A:75:B5:F9:00:EE:0C:33:CD:50:F2:4B:74:32:73:49:12:40:66:99:FC:08:86:67:47:F8:22
+        sources:
+          - name: Direct APK Link
+            issue: GH-7140
+            apk:
+              sha256: bd07c1ae7f5175d7cdd85786209973464bb6f3ca792c17d73eabf056ef884575
+              link: https://github.com/andre487/AndroidMegaProxy/releases/download/v1.1.3/mega-proxy-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7140
+            apk:
+              sha256: 2cedee39db8d7329a8f68e6eaa8f86d1cf01d1d2dfe13552caad29998797aad6
   - package: net.meshmapper.app
     signature:
       - fingerprint: E9:BF:9C:74:ED:96:F4:E6:CA:AE:69:D2:95:99:E7:73:33:58:FB:E4:02:A3:81:CE:28:DF:31:F5:40:18:8F:FA
