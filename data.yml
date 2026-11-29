@@ -21199,6 +21199,19 @@ packages:
             issue: GH-861
             apk:
               sha256: 081772cb77bf8f5d7a1afac4e4846ff104d83becc558ffc7f625af6fba5dade9
+  - package: eu.sportwetter.app
+    signature:
+      - fingerprint: 42:21:6B:6D:6C:85:91:25:D2:77:B2:3F:D1:E4:E6:C0:DC:E0:BE:D4:F7:9F:E8:1D:DB:4F:68:98:56:28:13:51
+        sources:
+          - name: Direct APK Link
+            issue: GH-7155
+            apk:
+              sha256: 4e0acd60f063f36097cc24cdbfa0131f05b2036aa0a9e4cd6ade74f97bdcb331
+              link: https://codeberg.org/kNew3/sportwetter-android/releases/download/v0.4.0/eu.sportwetter.app_5.apk
+          - name: F-Droid
+            issue: GH-7155
+            apk:
+              sha256: 0220cc1ee683179d4367bb2c5ada0659b09f3c3716574365500c6d2d105ca8de
   - package: eu.toldi.infinityforlemmy
     signature:
       - fingerprint: 5A:B1:45:57:3E:05:D3:D5:57:E6:83:5C:A8:0D:12:69:39:FD:32:9F:08:86:FC:62:56:24:A5:24:DD:8F:84:CB
