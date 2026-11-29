@@ -5868,6 +5868,23 @@ packages:
               sha256: 89de621a9de2d840917581aa7be189eb94fa99b6e02faad0c804eb6ae7a7bf68
           - name: HTTPS Verified Domain
             issue: GH-6692
+  - package: com.deepanjanxyz.notepad
+    signature:
+      - fingerprint: E4:99:5A:CE:98:1E:95:53:C4:93:A7:68:B1:9D:BC:E4:4D:66:BC:F2:75:A9:40:50:27:E3:CF:34:32:4C:AC:FD
+        sources:
+          - name: Direct APK Link
+            issue: GH-7755
+            apk:
+              sha256: 36da597e583d16bd47844f2b1cc0a55644066267d33460557acdebccda87fbbd
+              link: https://github.com/deepanjanxyz/notepad/releases/download/v1.0.26/EliteMemoPro-v1.0.26-26-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7755
+            apk:
+              sha256: b613fad53ddc6ea4b22f468c5cb0d1a4a0e75b5f522519e448db9280a7f59b48
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7755
+            apk:
+              sha256: b613fad53ddc6ea4b22f468c5cb0d1a4a0e75b5f522519e448db9280a7f59b48
   - package: com.deepl.mobiletranslator
     signature:
       - fingerprint: EF:ED:F6:6E:64:29:F7:F0:C6:79:6F:64:AD:08:A6:D1:F0:55:82:BF:21:48:36:56:DE:B4:00:65:1D:1E:F5:BE
