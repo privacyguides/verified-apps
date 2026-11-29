@@ -18534,6 +18534,19 @@ packages:
             issue: GH-7050
             apk:
               sha256: c64d0d26b724e9bedf8ea92f455778b15663b6729569b12ecb7e395d21975f25
+  - package: io.github.buildsbyben.shoppinglistcalc
+    signature:
+      - fingerprint: 01:D8:15:E4:F5:5F:81:F6:1A:CE:0B:29:16:4D:95:7F:EF:C5:29:3C:F8:62:C1:63:7F:2F:21:5C:75:1C:ED:D3
+        sources:
+          - name: Direct APK Link
+            issue: GH-5204
+            apk:
+              sha256: 65c365c08a3685a99e5ab4b91f096160f7556fb128610a1ac614a22f9208acce
+              link: https://github.com/buildsbyben/shopping-list-calc/releases/download/v1.12/shopping-list-calculator-v1.12.apk
+          - name: F-Droid
+            issue: GH-5204
+            apk:
+              sha256: d5a1e434bd54270dadee55217758568c05c3f89f93693d9a9c2e8a065b9690ee
   - package: io.github.chrisimx.scanbridge
     signature:
       - fingerprint: 7D:86:5E:A1:BF:4E:AD:70:55:90:6B:E7:7A:C7:5D:CE:55:8F:5F:32:89:CB:FA:DB:93:B0:25:EA:B8:74:66:CC
