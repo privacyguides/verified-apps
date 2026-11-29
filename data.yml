@@ -14649,6 +14649,19 @@ packages:
             issue: GH-1528
             apk:
               sha256: ccde93a8fcd201a98c133ecba4a17937fc8f5bdaefa5160d3599bf62988b22a8
+  - package: com.uli.bokyfivavahana2
+    signature:
+      - fingerprint: 04:18:CE:4C:99:08:76:96:90:35:E7:BA:E5:2E:C7:B1:D9:A5:AD:FD:38:14:72:26:87:88:8C:55:5F:CF:02:DD
+        sources:
+          - name: Direct APK Link
+            issue: GH-5573
+            apk:
+              sha256: 9cc52a81c0e8ced0f16a10515b33de4ff3bf0a7352f37213f562171aaa1ae64f
+              link: https://github.com/ulightm111/boky-fivavahana-ion/releases/download/v2.5.0/boky-fivavahana2.apk
+          - name: F-Droid
+            issue: GH-5573
+            apk:
+              sha256: 3c327cb3a15b30828a934b5270896c2b3ef6bd4a1515bb47591d90b16d4a69ac
   - package: com.unciv.app
     signature:
       - fingerprint: 7D:6E:6B:EA:76:81:61:C3:D8:DA:8B:3F:B0:0D:EF:53:77:EF:FE:65:DC:72:68:48:2F:8F:77:9B:B4:FC:6E:2E
