@@ -13144,6 +13144,19 @@ packages:
             issue: GH-1912
             apk:
               sha256: 6dfab1a037a10ba6faef2b60641636689e3ffc29ef7656fb3272bcbb2a60f382
+  - package: com.owen282000.lifedashboard
+    signature:
+      - fingerprint: 27:14:06:D5:BA:F7:90:50:6E:91:4D:82:AC:A2:53:33:36:AE:08:3D:01:C7:9F:BA:CB:00:15:F4:2E:4F:F6:1F
+        sources:
+          - name: Direct APK Link
+            issue: GH-7449
+            apk:
+              sha256: 51f59c0721efd292ffb3146a4135be156b4c5134061d2b5912c91542c4b6d449
+              link: https://github.com/owen282000/life-dashboard-companion-app/releases/download/1.28.0/app-release.apk
+          - name: F-Droid
+            issue: GH-7449
+            apk:
+              sha256: 767840e511ecd81732e4836ac4b260f09f5f29933e5153b4ded54c144d6c1a26
   - package: com.paget96.batteryguru
     signature:
       - fingerprint: 93:1A:E1:2B:B8:80:A1:3D:7D:89:0C:7C:57:9F:56:BE:97:62:E0:D7:C8:20:AF:18:FA:9D:74:EF:29:E8:86:4B
