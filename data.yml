@@ -23651,6 +23651,19 @@ packages:
             issue: GH-724
             apk:
               sha256: a0326caebd3a6839e24188d5e9152904b9c7861936df8b7425286ec1c32b7474
+  - package: neion.nlchr2
+    signature:
+      - fingerprint: D2:DF:D0:AC:22:D6:2E:D7:81:98:89:F4:CC:38:F0:01:15:6D:3E:ED:5A:E0:98:E4:16:AF:27:7C:55:FC:1B:FA
+        sources:
+          - name: Direct APK Link
+            issue: GH-6647
+            apk:
+              sha256: f35e8dea26268ff5e475667f9c3ba943aecf79b156208c553dd0bed981465d78
+              link: https://github.com/Neionssss/NeionLauncher/releases/download/v1.3/app-release.apk
+          - name: F-Droid
+            issue: GH-6647
+            apk:
+              sha256: f35e8dea26268ff5e475667f9c3ba943aecf79b156208c553dd0bed981465d78
   - package: net.activote.app
     signature:
       - fingerprint: AA:DA:BF:DA:6E:60:FF:8D:1E:18:43:AA:B9:AC:29:02:DA:91:EC:CE:AE:40:1B:A1:E4:9C:79:F3:5A:D5:E0:34
