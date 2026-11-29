@@ -11586,6 +11586,19 @@ packages:
             issue: GH-5986
             apk:
               sha256: 35ae9665a999512c8176beffe093090d8d5e885460482a7e56d6809269169852
+  - package: com.porter.tvremote
+    signature:
+      - fingerprint: 4E:23:35:AF:A6:5E:6A:6F:0B:42:A3:0E:F9:1F:32:FC:AD:61:C9:5D:8A:E1:53:69:6F:32:93:FD:F8:CB:F5:63
+        sources:
+          - name: Direct APK Link
+            issue: GH-5293
+            apk:
+              sha256: d7eff8730515f6d8b60698f884dc4a6f34d6379b81a90020b4e44fa93fd56834
+              link: https://github.com/Legvan/tv-remote/releases/download/v1.5/tv-remote-v1.5.apk
+          - name: F-Droid
+            issue: GH-5293
+            apk:
+              sha256: 5acd5bc03f8208552de2d4407b185c92c5765f333d879f700f2d1cbc13f48c09
   - package: com.portfoliopersonal.app
     signature:
       - fingerprint: 3D:66:69:41:6A:66:D9:9B:C2:06:E6:9E:94:F1:F8:F0:D7:B6:07:2A:68:9A:80:62:EF:11:6D:80:78:2E:1B:A9
