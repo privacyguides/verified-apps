@@ -5492,6 +5492,23 @@ packages:
             issue: GH-7110
             apk:
               sha256: 9066f08baf749c7ef30d11c27bc6a0f2f34e298389bff22a35151486d38b150c
+  - package: com.f0x1d.logfox
+    signature:
+      - fingerprint: 74:1F:81:9A:4C:21:3B:A4:38:05:31:34:89:0B:40:E2:58:77:4F:CE:55:A7:78:84:6E:C5:C6:7A:1C:92:70:9F
+        sources:
+          - name: Direct APK Link
+            issue: GH-5088
+            apk:
+              sha256: 34bd7ff3e367f16cf36a299adb1872da34a5ed8934514d3c73687bf8633ccdc4
+              link: https://github.com/F0x1d/LogFox/releases/download/v2.1.10-79/LogFox-2.1.10-release.apk
+          - name: F-Droid
+            issue: GH-5088
+            apk:
+              sha256: 34bd7ff3e367f16cf36a299adb1872da34a5ed8934514d3c73687bf8633ccdc4
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5088
+            apk:
+              sha256: 34bd7ff3e367f16cf36a299adb1872da34a5ed8934514d3c73687bf8633ccdc4
   - package: com.facebook.katana
     signature:
       - fingerprint: |-
