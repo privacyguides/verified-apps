@@ -13556,6 +13556,19 @@ packages:
             issue: GH-4918
             apk:
               sha256: c399ab6d243ee61d759bc866183188ba49e22d8b0853c8045b70cdb08a6a301c
+  - package: com.streak.app
+    signature:
+      - fingerprint: 27:B5:48:F1:8D:F7:18:1C:F5:74:23:EA:F0:BC:0C:CF:AA:35:58:BD:90:BC:16:F1:2E:C8:D3:C6:2D:8A:E9:56
+        sources:
+          - name: Direct APK Link
+            issue: GH-5481
+            apk:
+              sha256: dd361844852878316d6b075400922889b93e36976ec7e1f429c01a21e953915b
+              link: https://github.com/InlitX/streak/releases/download/v1.9.0/Streak-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-5481
+            apk:
+              sha256: b9469d9e8e3601b3eab8bb4d78c9b761e6a4df4204fbb3d427f692179d491bf6
   - package: com.streetwriters.notesnook
     signature:
       - fingerprint: 23:AF:C1:F8:ED:5F:BB:D0:85:2A:37:22:2D:DC:E0:6F:92:92:71:02:F0:12:6F:99:6A:56:23:F5:27:74:C6:90
