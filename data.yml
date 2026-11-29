@@ -4207,6 +4207,23 @@ packages:
             issue: GH-7247
             apk:
               sha256: 76e5a4d70e3150d5bb9821d773be92a5876164724c5088c09200e3b6443cc6e0
+  - package: com.bivouac.app
+    signature:
+      - fingerprint: 7F:EA:90:2A:AC:6F:8C:F4:9A:5B:7B:0E:F8:60:27:3D:9B:37:F5:32:7C:04:9E:4A:C7:29:58:9E:CC:6F:E3:C2
+        sources:
+          - name: Direct APK Link
+            issue: GH-7602
+            apk:
+              sha256: ab890c8674b19fe9684044fc0c06a1b2ee40dcfadcb84a5b26a7c48367ac88cc
+              link: https://github.com/sebastienraison/Bivouac/releases/download/v2.7.1/Bivouac-2.7.1.apk
+          - name: F-Droid
+            issue: GH-7602
+            apk:
+              sha256: ea5b51ea99474727ccd45b5e67a53f6bb76faa2d4a274bd1b0a87e48da10941a
+          - name: Google Play
+            issue: GH-7602
+            apk:
+              sha256: 2204fe4ff830ceb1b6031cf7ec24c2374085b5fcef7be60c555c4c157becb682
   - package: com.blackbox.app
     signature:
       - fingerprint: C9:22:94:BE:CD:63:10:23:FE:84:A4:1C:98:6D:BB:DD:EF:5A:40:BE:FE:A6:FE:ED:AA:0F:FF:2E:A8:5A:06:48
