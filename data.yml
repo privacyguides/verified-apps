@@ -5720,6 +5720,19 @@ packages:
             issue: GH-1198
             apk:
               sha256: 2642613868a8a80f0ce963a4863bc153e7281b97b3bbdf36ca92a99dded7134a
+  - package: com.darkrockstudios.apps.fasttrack
+    signature:
+      - fingerprint: 66:A4:DA:23:C9:00:C2:A5:7C:11:7C:02:60:59:EB:13:52:A0:4E:8A:7D:C0:0B:39:3B:BD:DB:CC:7E:13:83:B6
+        sources:
+          - name: Direct APK Link
+            issue: GH-7770
+            apk:
+              sha256: 829f857d37928a6af9535d40f2aab2ef0d1ec9b719b3acc12435ae0713d54153
+              link: https://github.com/Darkrock-Studios/FastTrack/releases/download/v5.1.1/app-release.apk
+          - name: F-Droid
+            issue: GH-7770
+            apk:
+              sha256: 829f857d37928a6af9535d40f2aab2ef0d1ec9b719b3acc12435ae0713d54153
   - package: com.darusc.mousedroid
     signature:
       - fingerprint: 50:CD:CD:3E:18:A3:55:0E:AB:E5:28:64:C2:FA:E9:07:9D:4C:28:24:56:D4:A2:FF:ED:50:CA:A5:8C:5D:4A:22
