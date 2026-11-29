@@ -7031,6 +7031,19 @@ packages:
             issue: GH-2056
             apk:
               sha256: 80cc5836d46877148880e23671c079ceefc53b6b4e4b43dcff225c6c1bced5ba
+  - package: com.github.trivialloop.scorehub
+    signature:
+      - fingerprint: 46:23:4F:83:42:C0:BF:D3:DB:14:91:0B:DE:0F:8A:81:27:0B:B6:DC:51:DB:36:F9:39:B5:6D:2E:3D:A6:3C:F6
+        sources:
+          - name: Direct APK Link
+            issue: GH-5764
+            apk:
+              sha256: b04bbfadd0fe9e871d22f5c6da084da377daff1562a497866f5984058b17aa29
+              link: https://github.com/trivialloop/scorehub/releases/download/v1.15.0/scorehub-v1.15.0.apk
+          - name: F-Droid
+            issue: GH-5764
+            apk:
+              sha256: 314510f723973b4ca5444a9e909d4e3b500cc5a95989402bfc8c25fce95b2c65
   - package: com.github.warren_bank.mock_location
     signature:
       - fingerprint: 7C:2A:9C:3E:54:CF:F3:CB:E6:F9:F7:29:3A:EE:C4:65:40:3B:23:50:E0:3F:F8:5C:D0:DD:32:A2:3D:00:1C:EE
