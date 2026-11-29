@@ -5,8 +5,9 @@ inputs:
     description: Android application ID (its namespace is reversed to derive candidate domains)
     required: true
   packageSignature:
-    description: Submitter-provided SHA-256 fingerprint(s) to look up in the record
-    required: true
+    description: Submitter-provided SHA-256 fingerprint(s) to look up in the record. Leave empty to only find the record; status is then "none".
+    required: false
+    default: ""
 outputs:
   found:
     description: "true when a verification record was located for the package's domain"
