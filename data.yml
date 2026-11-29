@@ -47,6 +47,19 @@ packages:
             issue: GH-4801
             apk:
               sha256: 9061eed86234e794a84f3560457056c93886c0092e87639f6791edd29e6efd99
+  - package: ac.stresa.uturn
+    signature:
+      - fingerprint: CD:13:28:FB:5C:2C:CF:50:CB:99:E3:FF:07:6E:B5:FE:88:29:8F:E2:83:66:98:9D:CF:9D:98:99:D5:EB:69:40
+        sources:
+          - name: Direct APK Link
+            issue: GH-4803
+            apk:
+              sha256: d018a8c849bc8c965523b284a6cbbb029b0432b26bd7ec86cd1c37262adc0917
+              link: https://github.com/XilinJia/UT.urn/releases/download/v1.1.1/UT.urn-1.1.1.apk
+          - name: F-Droid
+            issue: GH-4803
+            apk:
+              sha256: f328acb7b89781e892615d0a487f9c7dc44e172c9d1c0eff0beb96b9988714d6
   - package: ai.ai1min.application
     signature:
       - fingerprint: 9D:F8:CA:9E:3C:77:1A:B6:81:F8:2B:6F:BF:F7:FC:29:D3:2C:0E:6B:DB:38:8A:CA:AF:77:FA:74:7F:44:7E:44
