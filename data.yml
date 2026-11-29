@@ -24409,6 +24409,19 @@ packages:
             issue: GH-3744
             apk:
               sha256: 2c1735d92bbebb4c3a5414c22642afd240edd34183c08e8f4d784bc9ee4936e0
+  - package: ru.iska9der.flabr
+    signature:
+      - fingerprint: E3:94:18:15:21:7A:5C:E8:58:B4:80:17:A4:75:AD:4F:FC:86:3C:BC:B0:0E:E7:D9:85:7D:DD:BE:36:18:BB:AD
+        sources:
+          - name: Direct APK Link
+            issue: GH-5414
+            apk:
+              sha256: ea60226769decaea55443772e6e9ca11e0c80ae825434aa51d1bb782e3950220
+              link: https://github.com/iska9der/flabr/releases/download/v1.2.8/flabr_v1.2.8_armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-5414
+            apk:
+              sha256: 728c8b436b225890bc1bc06daa82b653c0a61da50868dd09a65427da857a9370
   - package: ru.ozon.app.android
     signature:
       - fingerprint: C8:FE:81:75:2C:60:F8:67:F7:80:1E:40:59:A9:98:9C:66:03:51:D4:59:32:3F:22:D9:BC:94:91:82:FD:6D:61
