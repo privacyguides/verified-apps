@@ -2220,6 +2220,19 @@ packages:
             issue: GH-5328
             apk:
               sha256: 3098114e035aec1df480f6fc2220a415cfee50f604f17c4374cb4b46d2fe9928
+  - package: com.aicodix.shredpix
+    signature:
+      - fingerprint: B6:8F:F5:24:82:73:A1:D8:61:6C:64:F6:B9:6C:18:9A:06:2A:1F:6E:2E:29:66:AA:C7:1E:9D:19:18:A2:ED:74
+        sources:
+          - name: Direct APK Link
+            issue: GH-6173
+            apk:
+              sha256: 6a63f24e2d8001d86828f990064a262bbe411325bf22fde059742425a204ad57
+              link: https://github.com/aicodix/shredpix/releases/download/v1.22/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6173
+            apk:
+              sha256: 6a63f24e2d8001d86828f990064a262bbe411325bf22fde059742425a204ad57
   - package: com.aidungeon
     signature:
       - fingerprint: 66:A5:A0:96:CB:94:79:90:BA:9C:67:49:35:F7:37:CD:57:AC:CB:E2:F3:C4:D1:AD:12:AE:74:79:AE:2B:C0:9B
