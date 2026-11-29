@@ -25532,6 +25532,19 @@ packages:
             issue: GH-4787
             apk:
               sha256: 25d27b59aefa5f5efc0f53f90fcdc142ab1bab87543ea6998b675f9dc2439258
+  - package: xtr.keymapper
+    signature:
+      - fingerprint: 38:7D:EF:27:F3:81:5A:C2:A6:7D:37:4C:57:9B:FF:96:06:F9:3C:86:D9:54:3A:7B:49:14:AF:43:84:0C:48:9D
+        sources:
+          - name: Direct APK Link
+            issue: GH-5547
+            apk:
+              sha256: 722d8cf5a4efe693cbe88910e56aaa789eb2a3650b64362c7ee0e1e468f71277
+              link: https://github.com/Xtr126/XtMapper/releases/download/v2.5.0/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5547
+            apk:
+              sha256: 76c375362ab443fae7e66e463b453a67d1b53ca3059008d7f0645a7316ed2ea4
   - package: xyz.blueskyweb.app
     signature:
       - fingerprint: 40:05:8E:C6:8A:35:55:21:D0:8D:F2:49:98:CF:99:A7:14:91:33:5C:65:D7:58:85:03:9E:80:C0:25:AA:DD:FF
