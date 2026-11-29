@@ -520,6 +520,19 @@ packages:
             issue: GH-7659
             apk:
               sha256: 1d8194c36dabfdd30259ca5d99158aa4e3c1e21a0022e7d28d6c582276b305d3
+  - package: app.mcevoy.syncrecordapp
+    signature:
+      - fingerprint: C2:60:10:4D:6E:4B:B2:F1:4E:2E:76:B7:E1:4D:14:E5:F8:4D:CD:66:E3:B1:16:27:34:DF:DF:10:53:B7:6C:87
+        sources:
+          - name: Direct APK Link
+            issue: GH-4826
+            apk:
+              sha256: c1e0b69bbb176752b7a63f87121a422bc70fbfdbd31cce83c8ec30766fb753de
+              link: https://github.com/PadraicMCE/SyncRecord_fdroid/releases/download/v1.1.0/app-release.apk
+          - name: F-Droid
+            issue: GH-4826
+            apk:
+              sha256: c1e0b69bbb176752b7a63f87121a422bc70fbfdbd31cce83c8ec30766fb753de
   - package: app.mihon
     signature:
       - fingerprint: 9A:DD:65:5A:78:E9:6C:4E:C7:A5:3E:F8:9D:CC:B5:57:CB:5D:76:74:89:FA:C5:E7:85:D6:71:A5:A7:5D:4D:A2
