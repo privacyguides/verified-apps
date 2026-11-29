@@ -9549,6 +9549,19 @@ packages:
             issue: GH-6466
             apk:
               sha256: ccac27cc952ead2866063e482abbda7ef18dbb830bf029577e5744994a222fb9
+  - package: com.iwadjp.wollight
+    signature:
+      - fingerprint: D5:4D:46:FE:99:D0:6A:24:D4:9B:62:28:8A:07:53:46:C0:AC:35:FE:24:21:1B:94:9F:CD:DD:B3:EA:52:D2:31
+        sources:
+          - name: Direct APK Link
+            issue: GH-7172
+            apk:
+              sha256: a3f4d7fdd7beecabbe965101c0e816388136afdca836ee5a8949ee0c68d7e7a2
+              link: https://github.com/iwadjp/wol-light/releases/download/v1.0.6/wol-light-v1.0.6-android.apk
+          - name: F-Droid
+            issue: GH-7172
+            apk:
+              sha256: c5906702fc386b7f50ef5b046f7aba1cecb9101d751a2d01f158d16289ac7e70
   - package: com.iyox.wormhole
     signature:
       - fingerprint: B7:0F:08:59:F9:BB:DE:82:0C:B3:DF:38:1F:C1:3B:65:BF:03:D8:A2:17:17:51:A7:5E:C1:59:48:19:42:42:4C
