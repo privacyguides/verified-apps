@@ -17254,6 +17254,19 @@ packages:
             issue: GH-1234
             apk:
               sha256: 1aa7285999119cf38e221fed3fe307513cc5b469a47632e48d84d820241833dd
+  - package: dev.gpxit.app
+    signature:
+      - fingerprint: B1:10:CF:9D:0E:27:AF:C5:02:FD:28:E8:23:7B:5C:52:A6:10:68:E0:13:1D:6C:D7:ED:76:D7:15:3F:DB:CF:97
+        sources:
+          - name: Direct APK Link
+            issue: GH-5326
+            apk:
+              sha256: 3e87604c99890aa53efe9b58f92ae3de63297abfb7ed9643f97f1d5c873bbceb
+              link: https://github.com/7FM/GPXIT/releases/download/v0.2.2/app-foss-release.apk
+          - name: F-Droid
+            issue: GH-5326
+            apk:
+              sha256: a44807d076fe025f0f38c978f0849e062b30fae714c99f9fcf9ac457232d75a0
   - package: dev.imranr.obtainium
     signature:
       - fingerprint: B3:53:60:1F:6A:1D:5F:D6:60:3A:E2:F5:0B:E8:0C:F3:01:36:7B:86:B6:AB:8B:1F:66:24:3D:A9:6C:D5:73:62
