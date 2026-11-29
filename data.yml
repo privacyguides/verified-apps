@@ -23804,6 +23804,19 @@ packages:
             issue: GH-7050
             apk:
               sha256: c64d0d26b724e9bedf8ea92f455778b15663b6729569b12ecb7e395d21975f25
+  - package: io.github.bropines.tailscaled
+    signature:
+      - fingerprint: 6B:E5:BE:F7:D0:C5:1E:B2:68:63:E6:E5:BB:82:B2:98:0A:E1:E0:FD:00:96:C1:55:24:CF:65:A8:BF:94:52:CB
+        sources:
+          - name: Direct APK Link
+            issue: GH-7825
+            apk:
+              sha256: e80fc68a4e256d7103ba6d1cd2332d3993e334c24f1a23915fe8a3d7a349cc0a
+              link: https://github.com/bropines/tailsocks/releases/download/v5.6.0/TailSocks-v5.6.0-arm64-v8a-release.apk
+          - name: F-Droid
+            issue: GH-7825
+            apk:
+              sha256: 878a7efc1d829d48811d8bf968302e3941143e15a169870c9daa63c5cb54b0e7
   - package: io.github.buerlino.apodroid
     signature:
       - fingerprint: B7:DD:5A:CE:7B:31:7F:91:CD:34:7D:14:7B:88:20:5D:D9:A5:2D:1C:1E:36:A4:0C:59:96:D6:70:B0:0D:C5:38
