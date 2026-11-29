@@ -28065,6 +28065,19 @@ packages:
             issue: GH-6549
             apk:
               sha256: e2de5bcd9e0382b5a418053eec16cf23f2313e6473151538792bbb34a6f7f728
+  - package: remix.myplayer
+    signature:
+      - fingerprint: C7:CF:09:40:EF:65:A0:15:35:AA:59:28:05:23:D1:F2:72:3C:34:7F:F9:B3:5E:C9:6C:B6:8B:AA:D2:48:2F:F7
+        sources:
+          - name: Direct APK Link
+            issue: GH-7040
+            apk:
+              sha256: e85eba075153135f2a0ba96307be3aeddaa5a1f484311ceedf6bc49795bdbdfa
+              link: https://github.com/rRemix/APlayer/releases/download/v2.1.2.1/2-APlayer-v2.1.2.1-foss-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7040
+            apk:
+              sha256: f34811eb1dd4adbe631e79aae24381fe5dc7e7648c585b728633b9b30b0c7b33
   - package: ridewithvia.rgrtarochester
     signature:
       - fingerprint: 44:29:8F:DF:D9:CD:9D:AF:6E:4C:59:0D:55:B3:02:41:BF:BA:D3:A0:29:CB:1B:2A:33:76:C6:4E:CD:E8:5A:D1
