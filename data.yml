@@ -18285,6 +18285,23 @@ packages:
             issue: GH-870
             apk:
               sha256: 7cc5cb78483c0c95270cb25181f353339a77f0a0df4417628b2be01dfe8a73e5
+  - package: ir.ammari.nodelook
+    signature:
+      - fingerprint: A9:C5:8D:56:A4:E3:08:00:B7:2D:C8:E0:A7:11:87:76:93:0D:40:E1:58:B0:35:77:5E:2F:B4:94:23:07:BD:B5
+        sources:
+          - name: Direct APK Link
+            issue: GH-4755
+            apk:
+              sha256: 63bd6a76ae499155bc05741c90705e18f1d64c2deac220207f83c3be45369b36
+              link: https://github.com/nodelook/android/releases/download/v1.5.0/ir.ammari.nodelook_6.apk
+          - name: F-Droid
+            issue: GH-4755
+            apk:
+              sha256: 63bd6a76ae499155bc05741c90705e18f1d64c2deac220207f83c3be45369b36
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4755
+            apk:
+              sha256: 63bd6a76ae499155bc05741c90705e18f1d64c2deac220207f83c3be45369b36
   - package: is.walt.app
     signature:
       - fingerprint: |-
