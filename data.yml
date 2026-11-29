@@ -17197,6 +17197,19 @@ packages:
             issue: GH-5917
             apk:
               sha256: 2fb4b81ff8aa373ffce565c85457c7446a7b9a779e26063fd6261933436672df
+  - package: de.herk.kfzd
+    signature:
+      - fingerprint: 7B:9A:30:78:4D:E8:29:EF:34:24:C9:EB:95:0A:F3:DB:11:7A:03:28:A2:77:77:E8:8A:56:F6:1C:8F:AC:CD:17
+        sources:
+          - name: Direct APK Link
+            issue: GH-6145
+            apk:
+              sha256: c1f691d906f87d9f3c3da251738cd049c2cdb9bf50e1d052a80b19cbf1cdda5f
+              link: https://github.com/HerkDev/KFZ-D/releases/download/v1.0.3/KFZ-D-1.0.3.apk
+          - name: F-Droid
+            issue: GH-6145
+            apk:
+              sha256: 0ab23302912b0b3ccd81c6124c5d2647cd65cf3d0b9860ee3c03561842119420
   - package: de.indie42.guessiron
     signature:
       - fingerprint: 4F:00:A2:EF:3A:49:69:96:98:64:F8:9F:59:AF:BB:B8:6E:12:F6:0A:7D:15:01:42:00:1A:10:01:AB:8A:29:FD
