@@ -21877,6 +21877,23 @@ packages:
             issue: GH-3410
             apk:
               sha256: b648cbc15f2aa1b07ccd328cc68cc6a29bf899ee03b15a2b06de494f33c41ad8
+  - package: org.mqvpn.app
+    signature:
+      - fingerprint: F1:C5:D8:18:AE:C5:EA:4F:28:7B:44:CE:CC:1E:41:A0:AD:F2:B9:04:C8:EB:12:B3:41:F2:69:4F:BA:AB:B0:42
+        sources:
+          - name: Direct APK Link
+            issue: GH-4936
+            apk:
+              sha256: 09daeb746a071b3f07e5df50012a5c6ddf4dfdd18abb910188c0f8f5fb2c4ead
+              link: https://github.com/mp0rta/mqvpn/releases/download/v0.16.2/mqvpn_0.16.2_android.apk
+          - name: F-Droid
+            issue: GH-4936
+            apk:
+              sha256: 0e650ded60fd35092a5245ad9c39370b15cdb6c62790dc99cf3f2c226ef8fbbf
+          - name: Google Play
+            issue: GH-4936
+            apk:
+              sha256: 322ba5a9732d82cbfbf143d60f06b0b53f7299911a18b2f3e8f5e8878147fdb5
   - package: org.nqmgaming.aneko
     signature:
       - fingerprint: 7E:54:67:45:82:B3:DA:8A:2C:0F:B5:58:10:06:E6:1C:25:2E:10:24:02:8F:C6:AB:60:9C:28:A4:C3:83:D8:08
