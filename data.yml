@@ -27925,6 +27925,19 @@ packages:
               sha256: 05408fa35f058fb4c47499886ca2765ff533207bc4845a9d1cba821b9ed50e7d
           - name: HTTPS Verified Domain
             issue: GH-3208
+  - package: pl.lambada.songsync
+    signature:
+      - fingerprint: 56:B1:3A:09:9D:CD:24:F1:D3:C5:3B:3C:7A:C0:FC:65:EA:1E:30:A3:F7:E4:3F:C7:13:C9:59:36:13:B7:15:F0
+        sources:
+          - name: Direct APK Link
+            issue: GH-7039
+            apk:
+              sha256: f372118c0ed17cb2cb1d5e5e25fcef64144f5a8d1e6c3add8e9b859e00be61b0
+              link: https://github.com/Lambada10/SongSync/releases/download/v4.3.3/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7039
+            apk:
+              sha256: f372118c0ed17cb2cb1d5e5e25fcef64144f5a8d1e6c3add8e9b859e00be61b0
   - package: pl.lebihan.authnkey
     signature:
       - fingerprint: BB:F5:D7:BE:D8:2B:5B:9B:9F:8D:98:25:E6:20:46:4C:8A:28:ED:6C:7A:1E:B0:98:DF:C1:F9:72:DF:9C:58:0B
