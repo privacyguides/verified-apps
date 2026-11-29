@@ -14913,6 +14913,19 @@ packages:
             issue: GH-6707
             apk:
               sha256: b4949a2ff9530f9ac1c64f9e5ea73843910a03286a1bb540496c3cf8e1c630cb
+  - package: com.steel101.musicplayer
+    signature:
+      - fingerprint: 87:5E:F7:0F:6A:6D:FE:2E:64:10:98:F5:95:C3:92:7F:CC:D3:0E:3A:A2:7E:92:C6:F1:94:DC:68:AE:79:94:C6
+        sources:
+          - name: Direct APK Link
+            issue: GH-6632
+            apk:
+              sha256: 2bbc71b435b5a1341260e768031c6b51a01af884edb5a8bc3cf1f40e52909098
+              link: https://github.com/steel101/music-player-/releases/download/v1.0.17/app-release-unsigned-signed.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6632
+            apk:
+              sha256: 2bbc71b435b5a1341260e768031c6b51a01af884edb5a8bc3cf1f40e52909098
   - package: com.steel101.wearsyncforbreezy
     signature:
       - fingerprint: DB:23:37:FA:AD:5D:BC:4C:28:D0:93:6F:6B:A5:1A:8E:CB:25:9F:CB:E9:E2:02:60:C6:E7:68:56:A2:96:DA:80
