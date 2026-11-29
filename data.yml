@@ -28325,6 +28325,16 @@ packages:
             issue: GH-3441
             apk:
               sha256: 294854c717334fe46d11360fe2fc659b761f282c72dc7fcd8ce3501606710963
+  - package: no.nrk.yr
+    signature:
+      - fingerprint: |-
+          80:BE:6C:C2:60:B0:47:E5:F3:89:AC:E3:5F:7E:18:92:F5:74:E8:FE:78:D9:F8:DB:97:75:B5:F5:54:E7:E8:1E
+          D0:89:50:3A:8C:A2:3D:1A:79:67:62:F0:7D:1D:D4:D2:D7:E4:E2:A1:B9:FA:29:D1:13:CE:48:E9:29:97:0B:1E
+        sources:
+          - name: Google Play
+            issue: GH-8506
+            apk:
+              sha256: c1e885ef7789994ca5b5c9f4b188ca264f258de073b174e052652b75fe37e88b
   - package: no.sparebank1.mobilbank
     signature:
       - fingerprint: 91:7D:45:47:28:FA:C4:BE:93:6D:F8:86:61:1E:73:1B:D0:A7:C7:3E:9C:63:F1:1C:B1:84:7B:BF:14:97:B6:C2
