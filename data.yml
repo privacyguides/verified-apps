@@ -14866,6 +14866,23 @@ packages:
             issue: GH-843
             apk:
               sha256: 26d26764682f361fade5e73087fe40acd0ba40ef0260627fb47bcd1674b99e0f
+  - package: com.wangjinli.carvita
+    signature:
+      - fingerprint: FA:87:3F:42:5F:12:EA:FF:F3:36:32:C5:33:34:02:63:E4:11:47:A7:C3:30:25:59:F5:8C:32:DD:96:39:1E:F8
+        sources:
+          - name: Direct APK Link
+            issue: GH-5297
+            apk:
+              sha256: 4ab639801b18bccf3e8efb1888f5cd7d9a368f4d906b75fdec0e34f42ed1d40f
+              link: https://github.com/JeziL/carvita/releases/download/v1.2.3%2B12/app-release.apk
+          - name: F-Droid
+            issue: GH-5297
+            apk:
+              sha256: 4ab639801b18bccf3e8efb1888f5cd7d9a368f4d906b75fdec0e34f42ed1d40f
+          - name: Google Play
+            issue: GH-5297
+            apk:
+              sha256: 718fc2f424cbbacb8a1fea69bb04c67edc6e6ba6b0161396aabbd0b15e82d8b2
   - package: com.washingtonpost.android
     signature:
       - fingerprint: F2:28:36:00:A2:E1:1E:CF:30:EF:B5:C7:56:AC:8A:BB:74:45:F2:74:78:7B:67:E9:1B:E5:53:53:12:B4:5E:5D
