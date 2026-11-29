@@ -22682,6 +22682,19 @@ packages:
             issue: GH-5707
             apk:
               sha256: 744abf03fa94f3210e68f5bd04681df4e764158e2f6ecaeef7d11db969f62d61
+  - package: fr.kooksession.app
+    signature:
+      - fingerprint: C8:35:68:CF:12:E6:DD:03:81:FA:97:CD:64:17:27:44:FD:44:7B:50:76:76:E3:FD:60:4E:60:E1:26:D4:F3:0E
+        sources:
+          - name: Direct APK Link
+            issue: GH-7760
+            apk:
+              sha256: ca4ee0552c73f520563a580619e09267c363f27d2f3132cf2e8329a54d408149
+              link: https://codeberg.org/badscooter/kook-session/releases/download/android-v1.4.1/kooksession-1.4.1.apk
+          - name: F-Droid
+            issue: GH-7760
+            apk:
+              sha256: c62e66da9231d697ae34dced9594d4691a1cf92f8b082e5a94f5801b6427710f
   - package: fr.laposte.idn
     signature:
       - fingerprint: 33:F9:B8:8A:9F:7B:93:29:30:0F:7E:72:E1:A5:97:0E:8F:75:29:D3:B1:94:EE:E3:10:9F:1B:69:5C:72:E0:1E
