@@ -4897,6 +4897,19 @@ packages:
             apk:
               sha256: 7b5326614c47266c5cd1bf0dcf0db1601fcde3f12330e31b311fdecbe8441b14
               link: https://github.com/CappielloAntonio/tempo/releases/download/3.9.0/app-tempo-release.apk
+  - package: com.capybara.calculator
+    signature:
+      - fingerprint: FF:67:17:CA:A2:F3:BC:88:24:F9:75:7C:4C:B8:06:03:06:DF:A9:89:0A:68:91:D4:84:82:E1:43:3C:FC:CC:19
+        sources:
+          - name: Direct APK Link
+            issue: GH-7811
+            apk:
+              sha256: 624732f84fdacd0a9e550274d5ff5dacf39607e3876ba974be0ca9be7259276c
+              link: https://github.com/rajput-hemant/calculator/releases/download/v0.3.2/Calculator-v0.3.2-armeabi-v7a-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7811
+            apk:
+              sha256: f9fea43ab0e77809c630d95d8ed529ea199de9837273d2052b8fe8d70fca2e23
   - package: com.capyreader.app
     signature:
       - fingerprint: 67:43:73:75:A1:61:F4:20:21:9D:DF:F1:F2:81:DF:29:2C:CB:5F:05:7A:A0:CA:F5:65:68:A7:82:B2:81:64:65
