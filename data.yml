@@ -24286,6 +24286,19 @@ packages:
             issue: GH-3931
             apk:
               sha256: 1106679ba342fa8818460218c32e70c591560cf74252eafc23e8b279bf0ef91d
+  - package: si.jakobkreft.ontime
+    signature:
+      - fingerprint: D1:31:E4:CE:C0:BA:CD:42:DC:3F:66:77:2B:32:39:5F:0D:EE:70:33:45:C8:F6:84:B0:84:5E:10:9D:CF:21:75
+        sources:
+          - name: Direct APK Link
+            issue: GH-5305
+            apk:
+              sha256: 8595fc55a39c2aa617db24443b78353428094d870fd045bc474f92b71671b284
+              link: https://github.com/jakobkreft/OnTime/releases/download/v3.0/OnTime-3.0.apk
+          - name: F-Droid
+            issue: GH-5305
+            apk:
+              sha256: 5c76b292b4e1d94f473910c34e719123f56179d37156e6806483dc3b1257ec0d
   - package: sk.styk.martin.apkanalyzer
     signature:
       - fingerprint: 4F:BD:F1:4A:FD:9C:5F:C8:37:ED:BE:61:BC:C4:5F:63:47:99:4F:F3:8E:4E:F3:26:29:F0:8F:13:FA:54:FC:BC
