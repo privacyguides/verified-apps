@@ -6379,6 +6379,14 @@ packages:
             issue: GH-116
             apk:
               sha256: 83895d3276c12172da1b8ab063e1507e97c0229ab4ff148271695a4ce877000c
+  - package: com.digilocker.android
+    signature:
+      - fingerprint: 5C:B0:D9:0E:40:4D:F4:79:49:4F:F4:6A:35:50:A9:3D:71:F3:70:C4:E4:9C:AD:65:9E:C7:A6:F0:09:D6:D9:F0
+        sources:
+          - name: Google Play
+            issue: GH-8452
+            apk:
+              sha256: c5d5c14b99e98f8b313d5ee8bbd08172cc2af31847b50c6a425ab978849f6070
   - package: com.digitalextremes.warframemobile
     signature:
       - fingerprint: CD:37:9E:48:D5:29:BD:71:EE:5E:9D:B2:B1:7F:BD:3D:72:BC:32:5F:CD:73:A6:CF:4E:7C:21:29:4B:AC:F3:AF
