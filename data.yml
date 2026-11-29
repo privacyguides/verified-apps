@@ -2866,6 +2866,19 @@ packages:
             issue: GH-7852
             apk:
               sha256: a4b6fa30a02db7af7f21b064eb7a844ef8394facfd4515d11b552df2bf9a0828
+  - package: com.autopi
+    signature:
+      - fingerprint: 4C:F7:6D:A7:C5:37:60:6E:D1:6B:F4:46:55:34:A4:9A:81:7C:CB:CF:5C:B2:FC:F2:A0:26:6C:22:0B:8A:F8:0A
+        sources:
+          - name: Direct APK Link
+            issue: GH-4574
+            apk:
+              sha256: d51b42716f5205d73a4392fbbdaed4dc998e1ec1d8a83fd2810996f1a64e3bce
+              link: https://github.com/cryptrr/AutoPie/releases/download/v0.16.0-beta/AutoPie-v0.16.0-beta-aarch64.apk
+          - name: F-Droid
+            issue: GH-4574
+            apk:
+              sha256: 66035a3b888b9f7b119369139fe976a3427a567de69dfe4944d75f600666f987
   - package: com.autowashco.autowash
     signature:
       - fingerprint: 66:CB:86:A5:1E:A9:6B:36:E3:F4:CC:34:2A:21:74:32:7C:36:76:2E:CB:81:14:12:F1:5B:76:BF:5B:C4:12:C3
