@@ -16116,6 +16116,19 @@ packages:
             issue: GH-5595
             apk:
               sha256: e14d140bac072a62923c407eef4c200954908d6edc0fa195e61bafab584f74a4
+  - package: com.sidhant.periodictable
+    signature:
+      - fingerprint: 5E:4C:34:03:E1:6C:C6:02:17:D2:9E:89:77:3E:31:65:6A:A7:7F:40:7F:1F:32:10:BD:80:C3:70:E5:41:33:79
+        sources:
+          - name: Direct APK Link
+            issue: GH-8022
+            apk:
+              sha256: d747ecf17dd61b918f21cecab50d7150fe5abf26c7ea8c01c1fb7ef3f51f55ef
+              link: https://github.com/sidhant947/PeriodicTable/releases/download/V1.0.3/app-armeabi-v7a-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-8022
+            apk:
+              sha256: 3d79610f6683ebe9a0f68c6a8c8baf998ca4361b5a0c11def0d320d5508a3fd0
   - package: com.sidhant.wallet
     signature:
       - fingerprint: 89:DA:6C:B3:D0:C1:1C:36:59:D5:C0:F6:37:C4:9C:70:90:C2:71:0F:DB:25:3F:D9:0F:A1:D9:7E:B0:38:C7:D5
