@@ -12131,6 +12131,19 @@ packages:
             issue: GH-3555
             apk:
               sha256: 0d8d4cd19a0bc6ef7b883c51f6904c34c79b775d023ccef69a6c4bb2a67512b6
+  - package: com.rama.mako
+    signature:
+      - fingerprint: 8D:29:CC:EC:70:F0:C1:AD:6F:F5:FC:C2:3B:C2:49:D4:20:47:6D:B9:F3:A0:48:18:E9:11:26:BA:9A:D2:A9:78
+        sources:
+          - name: Direct APK Link
+            issue: GH-5546
+            apk:
+              sha256: 293d75045df9da369ac86d4655abfd0901f82651b9eb9fe719d8c039cf852b0c
+              link: https://github.com/rama-io/mako/releases/download/2026.53/mako_2026.53.apk
+          - name: F-Droid
+            issue: GH-5546
+            apk:
+              sha256: e80a6ae487f18d8abd523f76f6291b94b73a09c005bd56ce982e4d412884c8e2
   - package: com.rarlab.rar
     signature:
       - fingerprint: 1F:0C:AD:82:53:A5:07:E9:18:A1:B1:44:C9:62:4B:8D:EB:70:EB:BF:4E:B2:B7:E2:79:9A:1C:7C:2B:B0:6B:91
