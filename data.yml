@@ -6078,6 +6078,19 @@ packages:
             issue: GH-2920
             apk:
               sha256: 9c336bd133db0743ac065b20a358a5df42a9591c39a15a7977e657c0326b35e2
+  - package: com.exner.tools.fototimer
+    signature:
+      - fingerprint: 3F:15:74:55:61:AF:AE:58:A2:F7:3F:F9:7A:51:73:03:EB:A0:59:B7:C6:08:AA:C5:76:FA:B7:46:5D:F2:78:43
+        sources:
+          - name: Direct APK Link
+            issue: GH-6428
+            apk:
+              sha256: 455cad67f7326c515f9773a536e5fc5b3b00c384bb4c22d583b3f066d3937331
+              link: https://codeberg.org/jexner/FotoTimerAndroid/releases/download/v1.4.2/Foto_Timer_release_1.4.2_19.apk
+          - name: F-Droid
+            issue: GH-6428
+            apk:
+              sha256: 455cad67f7326c515f9773a536e5fc5b3b00c384bb4c22d583b3f066d3937331
   - package: com.expedia.bookings
     signature:
       - fingerprint: 8E:41:EC:3B:8E:F3:18:5B:BB:FE:D4:21:27:11:7C:E6:0B:3D:A4:1C:4B:49:B7:E2:99:CD:31:23:73:41:EE:6B
