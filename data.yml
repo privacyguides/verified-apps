@@ -24700,6 +24700,19 @@ packages:
             issue: GH-7151
             apk:
               sha256: 56124fa536ca4846d14890f4a3338d396c7b285fbf09a14651e42b822a8b091d
+  - package: io.github.mgdx.potable
+    signature:
+      - fingerprint: 1A:60:E2:39:38:A4:3F:CC:DA:3C:30:46:B0:9A:94:0D:11:4D:A8:A9:86:DD:EE:DA:50:1A:D0:D3:03:E3:C8:2D
+        sources:
+          - name: Direct APK Link
+            issue: GH-8044
+            apk:
+              sha256: 4e2a1477fb9ea3ec0a20d51934ac8eace88483e5ee196f5f397555fab703d329
+              link: https://github.com/mgdx/Potable/releases/download/v1.1.0/potable-1.1.0.apk
+          - name: F-Droid
+            issue: GH-8044
+            apk:
+              sha256: 4e2a1477fb9ea3ec0a20d51934ac8eace88483e5ee196f5f397555fab703d329
   - package: io.github.mgdx.rouelibre
     signature:
       - fingerprint: 1D:E5:86:D6:80:F3:29:6F:2D:1A:A0:5D:D5:14:7F:D3:DE:18:7A:5D:A1:5A:1F:5D:88:7D:0A:82:A1:E6:ED:89
