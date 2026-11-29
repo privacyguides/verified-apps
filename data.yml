@@ -3472,6 +3472,19 @@ packages:
             issue: GH-5190
             apk:
               sha256: 0bc92762c4feadb6c01a6a2dc4c0624f58928ffb367d8530b97a4300b114cc01
+  - package: com.awagam.android
+    signature:
+      - fingerprint: 05:97:AE:6F:8C:8C:E4:E5:AE:28:9E:03:48:D1:A0:3D:5B:82:78:93:00:BC:E0:BD:94:50:68:09:9C:3D:51:05
+        sources:
+          - name: Direct APK Link
+            issue: GH-6550
+            apk:
+              sha256: e291eb641b1bcdefcadb5f27b4bb56d2cdae9ead4716a1c3cccaae8de4573c2d
+              link: https://github.com/iadefensa/awagam-android/releases/download/v1.0.0/awagam-1.0.0.apk
+          - name: F-Droid
+            issue: GH-6550
+            apk:
+              sha256: 7f80153a81d196ad1dc88fabfc91dc286b35904303578a915bde02112dc58706
   - package: com.axiel7.anihyou
     signature:
       - fingerprint: 99:6C:E0:9E:45:E3:C1:43:9B:2E:82:C7:86:AB:5F:8A:61:B5:EA:29:39:0A:4E:BF:C9:A4:6A:10:B8:EC:7D:B0
