@@ -13603,6 +13603,19 @@ packages:
             issue: GH-917
             apk:
               sha256: 0448cf0086e1670e6ff2bb31901f33597acfd5bb45758c70540d8e01ef623069
+  - package: com.plum0.jabralibre
+    signature:
+      - fingerprint: 9D:C5:56:9C:52:36:DC:1C:41:3D:CF:46:CF:FF:47:98:3D:EF:45:24:5E:45:62:54:0B:E4:BA:7F:B4:81:58:7B
+        sources:
+          - name: Direct APK Link
+            issue: GH-7447
+            apk:
+              sha256: b60c4c8cbdb4d38cf71bf9bebf25a81c4117a31e84eb5eeb916736d6ea9c9b18
+              link: https://github.com/pLum0/JabraLibre/releases/download/v0.3.7/JabraLibre-0.3.7.apk
+          - name: F-Droid
+            issue: GH-7447
+            apk:
+              sha256: b60c4c8cbdb4d38cf71bf9bebf25a81c4117a31e84eb5eeb916736d6ea9c9b18
   - package: com.pnc.ecommerce.mobile
     signature:
       - fingerprint: 5B:40:6C:C9:BE:5F:5C:6D:01:F3:1A:4C:A9:71:73:95:B9:45:EB:63:A5:88:E7:40:F3:62:7C:C7:25:7B:21:DD
