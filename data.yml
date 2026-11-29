@@ -11588,6 +11588,19 @@ packages:
               sha256: 40d192e0becb2e2d9a6f4ad9d984d9eb1fe40a5f24718f43953f73dbd2211f09
           - name: HTTPS Verified Domain
             issue: GH-2332
+  - package: com.redtrigger
+    signature:
+      - fingerprint: 08:0A:41:5C:66:B4:2F:6C:F1:99:68:C1:A1:E1:CF:7F:80:89:C4:E1:1D:B5:6C:20:D0:99:D4:B5:C0:86:5B:C2
+        sources:
+          - name: Direct APK Link
+            issue: GH-5083
+            apk:
+              sha256: 2574e6847916877735417dc0163b13443db221a74cb76ff1b7061ea93da4611a
+              link: https://github.com/zampierilucas/RedTrigger/releases/download/v3.0.15/RedTrigger-v3.0.15.apk
+          - name: F-Droid
+            issue: GH-5083
+            apk:
+              sha256: 2574e6847916877735417dc0163b13443db221a74cb76ff1b7061ea93da4611a
   - package: com.reincubate.camo
     signature:
       - fingerprint: A8:70:E6:47:54:C2:CF:29:E8:54:48:4E:FD:1A:2C:5F:F8:89:7A:57:06:3F:CC:E5:6C:94:7E:3A:62:F6:6D:FE
