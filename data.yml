@@ -6844,6 +6844,19 @@ packages:
             issue: GH-1810
             apk:
               sha256: 71d3cecd69b644da81682d95fd0030caad4ce90227859236486250d885f2d67e
+  - package: com.frabon.captainslog
+    signature:
+      - fingerprint: 65:00:E3:7C:3C:B2:C6:DD:C1:8C:1C:3A:29:A0:A4:EC:94:E6:3E:13:AF:79:10:7D:80:D2:5F:BA:26:F1:B7:89
+        sources:
+          - name: Direct APK Link
+            issue: GH-6757
+            apk:
+              sha256: 427799b4f8abb6071428915e663e326c60febc623ebbc67a2cff97f9d43c40af
+              link: https://github.com/francescobonesi/CaptainsLog/releases/download/v1.1/app-release.apk
+          - name: F-Droid
+            issue: GH-6757
+            apk:
+              sha256: 427799b4f8abb6071428915e663e326c60febc623ebbc67a2cff97f9d43c40af
   - package: com.freeftp.app
     signature:
       - fingerprint: 48:7A:89:F8:44:21:E7:6A:CD:81:69:5C:4F:83:8E:EF:E1:EF:A8:CD:DC:B9:01:2E:11:D7:39:B0:7A:4A:29:A0
