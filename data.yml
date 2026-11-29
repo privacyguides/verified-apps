@@ -3707,6 +3707,19 @@ packages:
             issue: GH-3067
             apk:
               sha256: e137dc4bf99adba15f5012e90ce56e0d01452fbcb7cb8de0c3d3d8e7fa49529a
+  - package: com.brokenpip3.fatto
+    signature:
+      - fingerprint: 61:BE:3C:72:53:48:A5:CD:F0:27:E9:A1:22:D8:31:9D:1E:BD:AE:0D:39:C8:22:4F:43:6A:8B:9F:F0:47:54:34
+        sources:
+          - name: Direct APK Link
+            issue: GH-5120
+            apk:
+              sha256: ebbbd217837d7bb9f93d766e124571b3ae8742aafb02227e3693c0344adef54d
+              link: https://github.com/brokenpip3/fatto/releases/download/v0.10.0/fatto-v0.10.0-arm64-v8a-fdroid.apk
+          - name: F-Droid
+            issue: GH-5120
+            apk:
+              sha256: 5219f10d3fbbcace415c89da04bca684203054994c9d2981da89f0ea92a07699
   - package: com.brother.printservice
     signature:
       - fingerprint: 3B:53:F5:3B:91:B5:D0:53:5A:A3:D6:A6:5B:C1:42:69:86:52:2A:C9:DE:28:D8:71:57:2D:D5:11:7F:7D:4D:14
