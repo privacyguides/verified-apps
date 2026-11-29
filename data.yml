@@ -6681,6 +6681,19 @@ packages:
             issue: GH-466
             apk:
               sha256: d573dbc7ce7a649880739eab5e8287e2418b16a7fbac90e473ab2f6658aa318a
+  - package: com.eden.alarmplus
+    signature:
+      - fingerprint: 69:8F:B1:58:32:58:EB:52:25:EE:FC:17:44:92:57:CB:D9:DC:8E:4E:33:23:6F:9A:7B:A7:E6:0A:06:1A:66:88
+        sources:
+          - name: Direct APK Link
+            issue: GH-7829
+            apk:
+              sha256: cce6670e231eb456e1f6b92febc8bbda51a92e75ba8a8b9f79467fbfd66c1efe
+              link: https://github.com/someone-s/alarm-plus/releases/download/v1.0.5/v1.0.5_signed.apk
+          - name: F-Droid
+            issue: GH-7829
+            apk:
+              sha256: d58d8a1c15e6c95876d52d14f5621561e15469e78f70b35b2e6d166a01e1542f
   - package: com.eero.android
     signature:
       - fingerprint: D5:BC:3E:11:83:AA:8B:29:E4:55:CE:33:56:77:BA:6F:32:B2:04:7A:15:F5:AA:E8:36:B2:A8:8D:D5:52:D6:86
