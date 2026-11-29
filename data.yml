@@ -19340,6 +19340,23 @@ packages:
             issue: GH-4703
             apk:
               sha256: cd775a02e5cb717fc0d36e09ef24e875aa4eb09a5886293238ed9c2585e12553
+  - package: dev.n4n5.sms2call
+    signature:
+      - fingerprint: 73:7B:94:A6:7C:43:72:28:46:90:48:D6:C8:A5:42:B7:FD:EA:7C:0D:12:BA:42:8D:19:D8:5A:8C:F2:90:29:D9
+        sources:
+          - name: Direct APK Link
+            issue: GH-6380
+            apk:
+              sha256: 36e0645398241cbc4df3826a8d6935bbf86c483bfe7fdbea6befaf670ac5e9cb
+              link: https://github.com/Its-Just-Nans/sms2call/releases/download/1.0.11/sms2call-1.0.11.apk
+          - name: F-Droid
+            issue: GH-6380
+            apk:
+              sha256: 36e0645398241cbc4df3826a8d6935bbf86c483bfe7fdbea6befaf670ac5e9cb
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6380
+            apk:
+              sha256: 36e0645398241cbc4df3826a8d6935bbf86c483bfe7fdbea6befaf670ac5e9cb
   - package: dev.octoshrimpy.quik
     signature:
       - fingerprint: 52:8B:89:A6:7E:25:86:35:BE:21:29:A7:4E:27:44:F9:02:0B:0B:12:27:08:F8:09:1B:5F:D3:CA:0C:1D:2D:DF
