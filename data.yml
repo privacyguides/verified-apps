@@ -21927,6 +21927,19 @@ packages:
             issue: GH-6745
             apk:
               sha256: d600d084836b369159c857e01cf324cf6fd30786d1cc34db2fba1518e3f558b0
+  - package: dk.cocode.parvaz
+    signature:
+      - fingerprint: 2A:3A:B8:8A:9C:9E:21:67:37:9C:4C:DB:FE:F8:D0:10:B6:A9:1F:A6:FF:EA:17:8B:15:7E:AA:60:BD:D0:DE:F1
+        sources:
+          - name: Direct APK Link
+            issue: GH-7762
+            apk:
+              sha256: d9bdac8a8120209a21e0c4a126cb554d8d8ec470cd56954fbdf7c41094012cc6
+              link: https://github.com/cocodedk/parvaz/releases/download/v0.1.18/Parvaz.apk
+          - name: F-Droid
+            issue: GH-7762
+            apk:
+              sha256: d9bdac8a8120209a21e0c4a126cb554d8d8ec470cd56954fbdf7c41094012cc6
   - package: dk.tacit.android.foldersync.lite
     signature:
       - fingerprint: 2D:20:10:1D:3A:40:63:16:AB:43:31:F7:5E:12:92:E6:1B:79:81:DC:36:E8:08:4B:2D:25:97:EC:40:7C:3E:05
