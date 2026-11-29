@@ -12941,6 +12941,19 @@ packages:
             issue: GH-705
             apk:
               sha256: 23dc88fc08549d8794d8f4db0bbff2b7920e5fb8a277a72de15223350c521fb0
+  - package: com.paperlessnative.mobile
+    signature:
+      - fingerprint: 85:0E:A0:FA:08:1D:5B:81:41:66:9E:75:16:FA:CB:FE:72:B2:EC:02:E2:BA:33:54:9C:F4:85:8C:5B:7D:23:97
+        sources:
+          - name: Direct APK Link
+            issue: GH-7166
+            apk:
+              sha256: fd222b976f02b910cb8b7fa346935b3d224bc1f1797b75f64fb49e8f95c9339f
+              link: https://github.com/afoni95/react-native-paperless/releases/download/1.3.5/PaperlessNative-1.3.5-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7166
+            apk:
+              sha256: 9366b7e946b931cb43497566e24c96c5d9e10ab338254f644be1373fb3ed02f4
   - package: com.paranoid.privacylock
     signature:
       - fingerprint: 3F:C8:DA:10:D3:94:C5:75:8C:71:3F:9A:D8:E1:FB:68:0D:84:8F:A7:D6:21:87:62:E1:58:3D:09:69:BB:FC:46
