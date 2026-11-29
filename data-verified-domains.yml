@@ -783,6 +783,16 @@ domains:
         fingerprints:
           - 84:CE:21:FA:4F:62:1E:83:8C:BC:8C:4D:2C:D6:01:0F:EC:19:AF:DC:B4:97:89:26:A3:F1:FD:37:A3:AE:16:76
           - E6:FA:3B:83:99:77:95:D7:89:0F:1F:60:8C:A1:A7:C9:11:E0:68:5B:AF:23:0F:91:2C:F5:E4:8C:D3:A2:4E:1D
+  - domain: grammarly.com
+    method: https
+    issue:
+      - GH-8455
+    checked: "2026-11-29T08:35:24Z"
+    packages:
+      - package: com.grammarly.android.keyboard
+        fingerprints:
+          - 8D:80:E7:E8:28:27:C9:B8:B1:37:4D:39:CA:B0:45:96:EC:B5:72:6F:26:73:4E:38:4D:61:C1:6C:4D:F7:D9:E3
+          - E8:9D:A9:A7:A6:9D:24:A9:93:4F:2C:DF:96:37:A5:AB:34:25:E0:17:86:C8:F3:C7:5F:DC:25:14:C0:16:F1:4B
   - domain: groupme.com
     method: https
     issue:

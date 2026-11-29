@@ -9606,6 +9606,16 @@ packages:
             issue: GH-4873
             apk:
               sha256: 6e246c1cef9f5b2fdcbfd73a6b286080b67aac4be81a29d0839f861e5de512dc
+  - package: com.grammarly.android.keyboard
+    signature:
+      - fingerprint: E8:9D:A9:A7:A6:9D:24:A9:93:4F:2C:DF:96:37:A5:AB:34:25:E0:17:86:C8:F3:C7:5F:DC:25:14:C0:16:F1:4B
+        sources:
+          - name: Google Play
+            issue: GH-8455
+            apk:
+              sha256: 5d6039848f9ed5233d15f2d9d4577ce4998d46ce5f726bec6b140edb06d3031b
+          - name: HTTPS Verified Domain
+            issue: GH-8455
   - package: com.grappim.hateitorrateit.fdroid
     signature:
       - fingerprint: 84:EF:A8:2B:2C:2A:84:E0:FC:15:4A:36:C8:B6:7F:90:1A:9A:70:D1:01:8D:75:C1:1C:D5:96:62:02:11:05:D4
