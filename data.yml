@@ -14145,6 +14145,19 @@ packages:
             issue: CB-416
             apk:
               sha256: 2569924fcb71d96699f48cbc06620bb5708b88b36624df72c4badb7a2c6ebbcb
+  - package: com.pierspad.betterlauncher
+    signature:
+      - fingerprint: 21:5B:0F:09:B8:33:49:11:F8:E2:83:FA:9C:CE:3D:3C:40:01:99:D4:CC:B2:2B:DF:01:AC:28:36:C6:A9:7A:E8
+        sources:
+          - name: Direct APK Link
+            issue: GH-7928
+            apk:
+              sha256: e666ec197528bde8c3f5a01213c943fd1d407a1660eb325be0b9358371053108
+              link: https://github.com/pierspad/BetterLauncher/releases/download/v1.6.2/betterlauncher-release.apk
+          - name: F-Droid
+            issue: GH-7928
+            apk:
+              sha256: 69f1433daddd24a18ca96a9205759b3600d213457863021434d043091492762e
   - package: com.pikasim.esim
     signature:
       - fingerprint: C2:25:ED:7E:98:03:23:CE:42:3D:83:9B:3A:DF:C1:2A:5E:F8:89:40:4E:E4:9C:0C:BF:1A:ED:DB:DB:DF:E7:11
