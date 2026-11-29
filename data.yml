@@ -16678,6 +16678,19 @@ packages:
             issue: GH-3075
             apk:
               sha256: c496c9da6bca5766d42c83c7deef5948927e05a8abc35996a4df8c21dbfb1fcb
+  - package: com.z3itt.feels
+    signature:
+      - fingerprint: 82:B4:57:9C:97:56:B6:7E:82:CF:D8:B0:59:61:79:54:DD:24:FD:07:57:8D:8B:3A:3E:53:35:4F:54:0F:FB:03
+        sources:
+          - name: Direct APK Link
+            issue: GH-6274
+            apk:
+              sha256: 03228418b761458631110b3ad913423adecd43cceafa30e58fea0af0428e4abe
+              link: https://github.com/z3itt/FeelS/releases/download/v1.0.2/FeelS-1.0.2.apk
+          - name: F-Droid
+            issue: GH-6274
+            apk:
+              sha256: 22abe8813ce02950b7ad23227851b6f3c7f16c46a0ffead17736cef5f8793f0f
   - package: com.zaelio.app
     signature:
       - fingerprint: CF:4F:45:E5:54:0E:0A:77:38:18:B3:07:FE:81:43:09:E7:97:70:CB:A6:86:33:B5:00:9E:E0:AD:24:D8:60:E3
