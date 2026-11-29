@@ -19323,6 +19323,19 @@ packages:
             issue: GH-6143
             apk:
               sha256: 8aa4bc241abf8fe6bd8f354a1838be7849da2d0b30f9b2293a3962f368933a2b
+  - package: dev.kerballone.spamblocker
+    signature:
+      - fingerprint: 47:CC:F8:8F:FC:29:85:ED:AE:38:96:5E:DF:77:0A:33:8D:85:8F:A5:D1:AE:8B:80:DD:F7:20:F7:44:E4:8C:F3
+        sources:
+          - name: Direct APK Link
+            issue: GH-6477
+            apk:
+              sha256: f2e463959dec12a9a22055a537f725cf23588d0b6db07a1850e97f85cf4bcacc
+              link: https://github.com/KerballOne/SpamBlocker-Extended/releases/download/v6.1.4/SpamBlocker-Extended-6.1.4-no-internet.apk
+          - name: F-Droid
+            issue: GH-6477
+            apk:
+              sha256: 8eb0e140be0ea0780559ee106e5615f3e5b674834a52212ebf2d2ad10c58ebb4
   - package: dev.lbeernaert.youhavemail
     signature:
       - fingerprint: 1B:B4:B3:43:AA:70:5F:49:B7:3B:3E:F4:89:C9:87:DD:2E:2F:68:4C:C1:B6:EB:49:F6:25:BC:BF:6C:8F:01:EE
