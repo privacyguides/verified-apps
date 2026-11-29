@@ -17155,6 +17155,19 @@ packages:
             issue: GH-559
             apk:
               sha256: fdab93454ac98c7e8841815678264e4ef7ee65a3b0d9fd6928a1e7512639fe76
+  - package: de.singular.recorder
+    signature:
+      - fingerprint: C7:05:75:BC:C7:4C:4D:CF:6A:55:FC:2A:26:D0:D3:E8:CA:D8:C2:3D:B7:D5:5F:7C:15:D0:0D:FC:EA:B4:D2:29
+        sources:
+          - name: Direct APK Link
+            issue: GH-5636
+            apk:
+              sha256: fb27eb363c8d04e2472b29ca936c4ed6a9b8aa6dbb6d5639b57591ece6704561
+              link: https://github.com/mkay/TitleTrack/releases/download/v0.4/TitleTrack-0.4.apk
+          - name: F-Droid
+            issue: GH-5636
+            apk:
+              sha256: c56852a798861b1fda4d790d1061a1d71acaa3132725595b02102ad3acf3db77
   - package: de.sipgate.app.satellite
     signature:
       - fingerprint: 83:8D:FC:31:2F:F5:9D:28:2F:F7:44:E4:E1:DE:91:86:01:3A:06:14:D0:73:7F:80:58:38:E5:97:DF:A7:06:D5
