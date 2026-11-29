@@ -1460,6 +1460,14 @@ packages:
             issue: GH-4340
             apk:
               sha256: 682b10b3903e4a7c2792f1b800e634368e49ea25910528f9c1deca2d18ab6475
+  - package: bbc.mobile.news.ww
+    signature:
+      - fingerprint: FD:76:B3:B8:DF:5F:E8:FD:59:09:57:EB:0F:78:A9:96:96:7D:D3:C8:BD:87:AF:F4:1F:47:E7:79:9D:06:5D:C7
+        sources:
+          - name: Google Play
+            issue: GH-8422
+            apk:
+              sha256: b296b0f5b389dc79a847af1b8c2d7728ff2085a54ae6f78ee28837c85a33a325
   - package: be.chvp.nanoledger
     signature:
       - fingerprint: 54:1F:AD:2A:B1:6C:1F:D8:D4:64:B2:8E:E7:03:18:49:EA:13:33:A8:E8:E3:01:6C:D4:60:FE:22:CB:DE:2B:61
