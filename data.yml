@@ -23235,6 +23235,19 @@ packages:
             issue: GH-394
             apk:
               sha256: ed0db6705108a41e96e11df12c3b4362355d1a1e96b727c9d2065380572949cf
+  - package: id.thony.android.quranlite
+    signature:
+      - fingerprint: 3F:C6:78:5E:62:06:60:9D:F5:6F:AF:30:1A:50:2B:53:9F:61:0B:BC:D1:36:A6:E2:03:BF:5C:4A:87:05:95:54
+        sources:
+          - name: Direct APK Link
+            issue: GH-7813
+            apk:
+              sha256: 8771337cce42395aa931b6df8884ac2ea7fb50f4912488f0478a7e74f75c9653
+              link: https://github.com/fathonyfath/quran-lite-android/releases/download/v1.7.0/quran-lite-v1.7.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7813
+            apk:
+              sha256: 8771337cce42395aa931b6df8884ac2ea7fb50f4912488f0478a7e74f75c9653
   - package: idm.internet.download.manager
     signature:
       - fingerprint: 9F:48:B6:B2:74:1F:E7:E4:F7:8E:A7:37:5F:46:9E:99:08:6C:07:F4:5A:6C:7F:38:40:7F:04:83:D2:45:1C:E7
