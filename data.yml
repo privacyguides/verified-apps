@@ -4603,6 +4603,14 @@ packages:
               sha256: b9a8b3f656de37c1e8b249b91d9ff5613e6091a0c46cbffd917cf009267dd119
           - name: HTTPS Verified Domain
             issue: GH-2310
+  - package: com.bookpine
+    signature:
+      - fingerprint: 5B:B9:7C:9F:20:91:0B:56:98:83:A1:AB:5C:76:67:F8:2F:BE:3E:D5:2F:E8:DA:0A:EE:DC:E5:7B:13:1F:4F:A8
+        sources:
+          - name: Google Play
+            issue: GH-8650
+            apk:
+              sha256: e55e681230c53b65d72d95e118efd020329b251e7018e24a35e830ff90cf8ea3
   - package: com.bootiq2.gtsisic
     signature:
       - fingerprint: D9:5A:A7:48:C5:24:F0:7B:03:46:CB:61:06:86:48:6A:45:7E:2E:71:FF:B5:1D:32:E7:56:0F:A1:B4:73:32:53
