@@ -28579,6 +28579,19 @@ packages:
             issue: GH-602
             apk:
               sha256: 21d156cbcff6cc6755dde7f0eba4d58163bfd80d8ef26f22bc732697c540fc80
+  - package: pt.tiago.blocknight
+    signature:
+      - fingerprint: 8D:DB:CA:68:7D:31:F9:39:28:EB:4D:78:A0:24:7B:23:23:83:C8:9E:D1:C1:D4:65:58:CC:2C:9C:DA:7D:33:FA
+        sources:
+          - name: Direct APK Link
+            issue: GH-7281
+            apk:
+              sha256: c8c5a3834a687c87ad3965921206e5e53b4c0b051cc9881a3c8f083843d38b3d
+              link: https://github.com/SyscallBrain/block-night/releases/download/v0.3.10/block-night-0.3.10.apk
+          - name: F-Droid
+            issue: GH-7281
+            apk:
+              sha256: c8c5a3834a687c87ad3965921206e5e53b4c0b051cc9881a3c8f083843d38b3d
   - package: pt.tiago.bubblenight
     signature:
       - fingerprint: 11:A0:E3:D3:0E:C9:07:26:CB:D3:D0:9B:A9:9F:C4:44:D9:F5:1D:BF:76:CC:04:1C:BA:B9:81:A4:9E:09:70:6B
