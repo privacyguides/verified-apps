@@ -9300,6 +9300,14 @@ packages:
             issue: GH-8139
             apk:
               sha256: 144b8eb7c438b9bb6f8f9add51f93bd83d7f0e8ebdb32efcd7ad1950e69b3d1e
+  - package: com.google.android.apps.subscriptions.red
+    signature:
+      - fingerprint: E3:57:F0:22:AB:8E:DB:77:1E:37:4E:58:68:08:E2:68:C9:14:EB:34:DC:6C:7A:06:8C:0E:0A:05:C8:12:89:53
+        sources:
+          - name: Google Play
+            issue: GH-8680
+            apk:
+              sha256: ecc85b574b7aa6e2ae3344d3ac4bdf573f151162309cb8c7d44d8e4b0896e181
   - package: com.google.android.apps.tachyon
     signature:
       - fingerprint: |-
