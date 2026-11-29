@@ -1978,6 +1978,25 @@ packages:
             issue: GH-4857
             apk:
               sha256: 36bc5f0c2aee2c3b552f4a374c8a1936b415e41fe7e8554d4b3eae26cfdbd174
+  - package: co.adityarajput.fileflow
+    signature:
+      - fingerprint: 56:0A:30:9B:4F:01:AC:3D:28:65:EA:C6:E3:C3:35:59:EC:C7:E9:AD:8E:A7:9E:CD:58:D2:56:B4:B6:45:8A:0E
+        sources:
+          - name: Direct APK Link
+            issue: GH-7186
+            apk:
+              sha256: 1b0bea43de4cdb9b42d390ff9d029c24d54f9d47314fb5f214eb2698de16e1d5
+              link: https://github.com/BURG3R5/FileFlow/releases/download/v1.10.0/FileFlow_v1.10.0.apk
+          - name: F-Droid
+            issue: GH-7186
+            apk:
+              sha256: 1b0bea43de4cdb9b42d390ff9d029c24d54f9d47314fb5f214eb2698de16e1d5
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7186
+            apk:
+              sha256: 1b0bea43de4cdb9b42d390ff9d029c24d54f9d47314fb5f214eb2698de16e1d5
+          - name: HTTPS Verified Domain
+            issue: GH-7186
   - package: co.adityarajput.notifilter
     signature:
       - fingerprint: 56:0A:30:9B:4F:01:AC:3D:28:65:EA:C6:E3:C3:35:59:EC:C7:E9:AD:8E:A7:9E:CD:58:D2:56:B4:B6:45:8A:0E
