@@ -23411,6 +23411,19 @@ packages:
             issue: GH-6929
             apk:
               sha256: 2f7a7daa7b3c5211f84143929e5cca7d7f77ae30bf7516a9b711e62f98f73f1d
+  - package: org.staacks.alpharemote
+    signature:
+      - fingerprint: C9:C9:29:4A:9B:FB:BA:54:56:01:3D:D0:90:DF:00:57:DA:EC:2C:F6:A0:7D:65:F9:60:AA:61:1E:F9:03:B5:4F
+        sources:
+          - name: Direct APK Link
+            issue: GH-5366
+            apk:
+              sha256: db063571c7982f41a3964ad1294bd3a440551d783929638c62cba406999033bb
+              link: https://github.com/Staacks/alpharemote/releases/download/1.3/alpharemote_1.3.apk
+          - name: F-Droid
+            issue: GH-5366
+            apk:
+              sha256: a07e320be25f87d058efd214dcc32c4efe794f0eb41aa70f2bb2de268d5d3e44
   - package: org.stypox.dicio
     signature:
       - fingerprint: F1:8A:3A:A2:8B:65:A3:B6:7F:1F:C9:F0:61:AA:34:54:71:AA:AB:F0:06:E3:FA:51:38:73:97:75:4B:86:D7:1F
