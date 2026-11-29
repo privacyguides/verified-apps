@@ -4284,6 +4284,19 @@ packages:
             issue: GH-2800
             apk:
               sha256: 8568f9bd3221e7a5ed9b3813e66b17172777f4fcb28e10558903973d01b17619
+  - package: com.cominatyou.batterytile.standalone
+    signature:
+      - fingerprint: 48:C1:E0:8D:91:03:D1:AA:0E:A5:A8:A2:1C:FE:2E:AC:27:4A:58:9E:AF:B0:AA:35:B9:90:19:48:6F:B9:13:EA
+        sources:
+          - name: Direct APK Link
+            issue: GH-5004
+            apk:
+              sha256: 9e6fec2358002debb52a4c6df9218d982ca46162f118cc630841a8cae72daf77
+              link: https://github.com/Solarphlare/BatteryTile/releases/download/v2.0.1/BatteryTile-2.0.1.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5004
+            apk:
+              sha256: 9e6fec2358002debb52a4c6df9218d982ca46162f118cc630841a8cae72daf77
   - package: com.commbank.netbank
     signature:
       - fingerprint: 4B:9C:7C:44:84:2F:83:6D:C8:B6:56:2F:CF:EE:F6:74:D1:8E:31:27:01:75:AA:18:FE:EF:15:3A:05:58:81:FF
