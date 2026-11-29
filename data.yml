@@ -8898,6 +8898,19 @@ packages:
             issue: GH-8153
             apk:
               sha256: 11eb237d60f8afaaeed5818fbfaf524aa964196eb87a220a64f50c4974dcba8d
+  - package: com.maksimowiczm.findmyip
+    signature:
+      - fingerprint: 8F:B2:6F:9F:F3:A2:F9:55:D6:13:37:89:A7:EB:AC:28:A3:48:E9:43:8D:F1:35:84:D1:D7:E6:6A:AF:DD:7E:A6
+        sources:
+          - name: Direct APK Link
+            issue: GH-4765
+            apk:
+              sha256: 387b945ebfb6a4adc3c497ab3416c0577fec0f6c0e0935641d44bc6352aacb28
+              link: https://github.com/maksimowiczm/find-my-ip/releases/download/v4.1.2/find-my-ip-4.1.2.apk
+          - name: F-Droid
+            issue: GH-4765
+            apk:
+              sha256: 387b945ebfb6a4adc3c497ab3416c0577fec0f6c0e0935641d44bc6352aacb28
   - package: com.maksimowiczm.foodyou
     signature:
       - fingerprint: CD:74:B0:AE:DD:8E:AD:81:84:06:3A:65:90:9D:63:9A:8C:88:5C:F6:46:58:29:69:0A:9B:E8:3A:89:04:BD:EA
