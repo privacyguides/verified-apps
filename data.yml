@@ -13158,6 +13158,19 @@ packages:
             issue: GH-4882
             apk:
               sha256: 4ff2ed019a1dbdf76596752fad32b9469a2f8af9a234ae51545ba85438e8b1d0
+  - package: com.solar.aquarellnotes
+    signature:
+      - fingerprint: C0:65:9F:1F:DB:0A:D5:30:BE:4F:8E:57:AD:67:27:56:89:93:98:97:C4:2F:F9:DA:F1:53:AE:AC:E4:8B:9D:9F
+        sources:
+          - name: Direct APK Link
+            issue: GH-5392
+            apk:
+              sha256: 3e3df6479673dbad5161ab0f758f8ae0ae5c1ae2157900eea3871a8e31825196
+              link: https://codeberg.org/ordilogikus/AquarellNotes/releases/download/v0.1.4-beta/AquarellNotes-0.1.4-beta.apk
+          - name: F-Droid
+            issue: GH-5392
+            apk:
+              sha256: 3e3df6479673dbad5161ab0f758f8ae0ae5c1ae2157900eea3871a8e31825196
   - package: com.sonos.acr2
     signature:
       - fingerprint: 7C:34:EB:3C:FB:DA:05:FA:F5:6E:88:90:A2:AB:BA:C1:4B:30:36:E6:E4:35:88:49:B9:8E:88:19:B6:B7:B3:29
