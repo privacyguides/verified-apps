@@ -23602,6 +23602,19 @@ packages:
             issue: GH-1522
             apk:
               sha256: 2a250ca66e9b712015da8563a3b91cbc8eaf8940d081bd352d8a60ba9089ea83
+  - package: io.github.artcraftandroid.pdfcraft
+    signature:
+      - fingerprint: 73:56:D5:8A:E3:44:6B:3E:6C:C4:57:D0:B9:90:17:00:37:6C:78:73:10:C9:DB:A1:4E:9C:11:86:65:88:EE:B5
+        sources:
+          - name: Direct APK Link
+            issue: GH-7786
+            apk:
+              sha256: c1c04f1aa7507e409394a8b91ef6860c7831c8bd951bb5c589c9ccaae0c1970b
+              link: https://github.com/artcraft-android/pdfcraft-android/releases/download/v0.0.6-beta/pdfcraft-android-0.0.6-beta-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7786
+            apk:
+              sha256: ba9c3486b5359829e1265f099806e78eb5b8597944a817caee2f0ec9e5570b6b
   - package: io.github.bananguh.ErmChat
     signature:
       - fingerprint: E1:3E:88:F0:C0:B6:6E:E0:F5:29:98:12:14:5C:F5:8E:3A:06:E0:36:26:B5:AE:B0:36:69:65:76:96:35:DB:28
