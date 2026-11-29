@@ -12292,6 +12292,19 @@ packages:
             issue: GH-5791
             apk:
               sha256: 06190656900e5ac9a8f0c8f05d0108baba3ce344b435476b0778457628318494
+  - package: com.rve.rvkernelmanager
+    signature:
+      - fingerprint: E1:33:2C:F9:5E:5E:27:A5:88:00:36:3A:CB:9D:C7:C3:8B:A4:AE:B9:35:6F:96:27:7C:8D:1B:AB:31:58:AB:D0
+        sources:
+          - name: Direct APK Link
+            issue: GH-5347
+            apk:
+              sha256: 16c4c5b7abe7d5ded9a005353775edb6c514678fc9dccdc3bea1a9afab90ee40
+              link: https://github.com/Rve27/RvKernel-Manager/releases/download/v1.3.1/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5347
+            apk:
+              sha256: 16c4c5b7abe7d5ded9a005353775edb6c514678fc9dccdc3bea1a9afab90ee40
   - package: com.rve.systemmonitor
     signature:
       - fingerprint: 01:21:7B:9A:05:E1:7F:CA:03:4B:88:B8:5B:B5:21:77:B6:2D:6E:B2:8F:73:42:C2:EC:25:9C:F8:35:D5:5A:67
