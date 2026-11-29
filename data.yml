@@ -1231,6 +1231,19 @@ packages:
             issue: GH-6721
             apk:
               sha256: 3729020966638bfff13ec7f1f76046195c53c096d3bfce93b17e4e6558fde201
+  - package: br.com.jotdown
+    signature:
+      - fingerprint: C3:71:DF:0D:80:15:DB:8D:1F:D5:C8:10:77:DF:4A:CF:0C:DE:8F:37:72:C0:6C:38:1E:A8:3A:69:F5:CC:7E:9D
+        sources:
+          - name: Direct APK Link
+            issue: GH-5809
+            apk:
+              sha256: 9f39b96a1bbd80bfaecd946d0a1c853c1a7845dc29c59dffed5158e5c252094b
+              link: https://github.com/walterfr/jotdown-android/releases/download/v3.1.18/app-foss-release.apk
+          - name: F-Droid
+            issue: GH-5809
+            apk:
+              sha256: 0fd69d1702c597bf35072f7ff735f492953dea2d5a3af728bf3ccfe75b73e7dc
   - package: br.gov.meugovbr
     signature:
       - fingerprint: E1:33:06:7F:C5:0B:DA:43:9C:1F:C6:1A:A8:0C:D5:F2:38:DC:65:B3:4D:8D:30:3B:FF:4A:33:AE:2F:47:05:AB
