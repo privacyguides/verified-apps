@@ -1188,6 +1188,19 @@ packages:
             issue: GH-2186
             apk:
               sha256: ba357e956478242473c8e925c5cbad6d656de0926117172bd58a8bfdd913b974
+  - package: cat.naval.atalaya
+    signature:
+      - fingerprint: 22:2A:9B:48:CD:6F:71:F7:CB:39:AA:05:55:BF:A0:C2:D8:B2:48:3D:A3:C0:12:AF:05:89:1F:D4:11:DE:35:2C
+        sources:
+          - name: Direct APK Link
+            issue: GH-4766
+            apk:
+              sha256: f99b827f9bd973d32a7bdee043bf7843810908249811681b373ff4eff51d4ae8
+              link: https://github.com/aeri/Atalaya/releases/download/v1.0.0/Atalaya-v1.0.0.apk
+          - name: F-Droid
+            issue: GH-4766
+            apk:
+              sha256: 00c19a6642969835f8a9f50ee799a3007e25c488d3ab8bf47541143da23d005a
   - package: cc.dict.dictcc
     signature:
       - fingerprint: 85:32:C2:A9:14:09:8F:33:A1:F6:FF:10:0D:E7:8E:06:2A:84:59:44:B5:5F:16:96:B8:9E:21:4F:95:15:EF:90
