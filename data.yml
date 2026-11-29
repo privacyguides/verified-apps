@@ -4467,6 +4467,19 @@ packages:
             issue: CB-2
             apk:
               sha256: 68705ee7655987728124e045a54d8bcd68e7c66f5b19d491a25ae22af77e47aa
+  - package: com.craigd.lmsmaterial.app
+    signature:
+      - fingerprint: 92:E1:B6:10:64:B1:86:C4:D8:A2:2D:F3:1D:57:1B:8D:AC:A9:5F:45:6D:08:EF:4D:47:B4:17:5B:0C:0F:2F:AD
+        sources:
+          - name: Direct APK Link
+            issue: GH-5286
+            apk:
+              sha256: 091986ab583bb931854a5f4b25df8447b8c04e4802d44d17baa922266b858289
+              link: https://github.com/CDrummond/lms-material-app/releases/download/0.10.1/lms-material-release-0.10.1.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5286
+            apk:
+              sha256: 091986ab583bb931854a5f4b25df8447b8c04e4802d44d17baa922266b858289
   - package: com.craxiom.networksurvey
     signature:
       - fingerprint: AB:F5:AD:29:11:FE:31:91:6F:4E:25:5C:17:33:A3:F6:BC:2C:AB:2F:28:16:C9:58:7D:E1:1A:41:58:71:AF:07
