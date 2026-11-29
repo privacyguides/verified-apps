@@ -20401,6 +20401,19 @@ packages:
             issue: GH-4189
             apk:
               sha256: 2460d0026375cc7e9f553f8ac813bda780f8ad86e1effd5c7bc176adcf80d99e
+  - package: io.github.customroutes.app
+    signature:
+      - fingerprint: B8:AD:FE:E4:9C:EE:6C:0D:D9:25:D5:DC:CB:02:50:A3:80:54:83:06:85:71:5D:00:4B:BD:F1:99:8D:63:BF:1C
+        sources:
+          - name: Direct APK Link
+            issue: GH-6141
+            apk:
+              sha256: 7f3d2c95e3ad7d567bacffd715bab75802a46b8de80ccd356d30cc59402ce6a8
+              link: https://github.com/customroutes/custom-routes-android/releases/download/v0.3.0/custom-routes-0.3.0.apk
+          - name: F-Droid
+            issue: GH-6141
+            apk:
+              sha256: 7f3d2c95e3ad7d567bacffd715bab75802a46b8de80ccd356d30cc59402ce6a8
   - package: io.github.devhyper.openvideoeditor
     signature:
       - fingerprint: 84:DF:64:4C:C5:DB:D4:EA:50:60:2B:9F:23:E4:FB:F3:B2:2E:E5:CD:21:82:43:7B:EF:72:C7:C7:99:F1:2D:B6
