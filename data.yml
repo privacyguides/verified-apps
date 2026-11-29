@@ -905,6 +905,19 @@ packages:
             issue: GH-4739
             apk:
               sha256: 43ed539af99b8280ae6f8f352b9ac5f976844c69d0e9aa9deaf566e77ff5e75b
+  - package: app.zornslemma.mypricelog
+    signature:
+      - fingerprint: 2E:1A:2A:E1:2C:E5:B3:45:F1:8E:A5:DE:56:95:19:E0:A2:0E:F4:3C:E0:4D:A4:0E:AC:1E:8A:B5:67:68:D0:A4
+        sources:
+          - name: Direct APK Link
+            issue: GH-6660
+            apk:
+              sha256: 4b1a1d6e8d762b9e8344a1e9ac5598ba775df1b63dc43bfae861d99245119c1a
+              link: https://github.com/ZornsLemma/my-price-log/releases/download/v0.3.4/app.zornslemma.mypricelog_8.apk
+          - name: F-Droid
+            issue: GH-6660
+            apk:
+              sha256: 4b1a1d6e8d762b9e8344a1e9ac5598ba775df1b63dc43bfae861d99245119c1a
   - package: app.zxtune.fdroid
     signature:
       - fingerprint: 29:56:DF:95:7F:04:7F:E8:16:49:EC:0B:6B:45:CA:61:EB:B5:E0:DA:29:50:61:D0:66:92:AB:0E:4A:AC:E6:18
