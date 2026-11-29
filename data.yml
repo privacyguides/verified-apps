@@ -29427,6 +29427,12 @@ packages:
               sha256: 5bc38f5fbbac2ae6ce05db650e44248fc046a954b3c2c3f2abb9b13c8bdf3593
   - package: org.joinmastodon.android.moshinda
     signature:
+      - fingerprint: 1C:B7:C6:2F:65:30:13:83:71:1F:C1:56:04:4A:2C:1D:BE:67:E0:B4:30:C8:F8:C6:9A:D4:32:DE:AF:2D:91:DA
+        sources:
+          - name: Google Play
+            issue: GH-6825
+            apk:
+              sha256: c03575913c64ebf834a45652440d25f5c6f8c056c572d1991025550ad5e0f84d
       - fingerprint: 1D:D4:D6:DB:71:38:33:58:34:E3:92:7C:C7:45:AD:48:23:6A:BC:52:25:2B:BB:83:69:E9:6B:8B:BA:77:77:20
         sources:
           - name: Direct APK Link
