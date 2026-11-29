@@ -19022,6 +19022,14 @@ packages:
             issue: GH-6104
             apk:
               sha256: 618cd74e3d9f0166775e8bc13a1db915a97b3102211514883717c92e70f132f3
+  - package: com.weather.Weather
+    signature:
+      - fingerprint: 8F:BA:0E:8F:45:FC:7A:9E:89:CC:42:10:D0:50:52:FB:06:6A:23:91:73:E9:33:E2:A1:73:9F:45:80:0C:EF:27
+        sources:
+          - name: Google Play
+            issue: GH-8460
+            apk:
+              sha256: 366d03904c8691e22ffe3d9f308b8efddb7049874cbf719f07a3f65c7d0cd624
   - package: com.weawow
     signature:
       - fingerprint: 70:3B:0F:C8:DC:E8:8D:21:56:64:B0:97:CA:A1:2A:66:B7:E1:31:FE:43:19:AC:57:6B:3A:36:FA:3B:03:67:4D
