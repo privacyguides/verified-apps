@@ -13242,6 +13242,19 @@ packages:
             issue: GH-3766
             apk:
               sha256: 3e879776ea92632a88b89a064e48c4a45cdd03599d3ffe189076c255a0c31e3f
+  - package: com.siddharthagolu.fastlog
+    signature:
+      - fingerprint: 87:43:8F:24:D4:42:B1:8B:CB:F6:12:F0:12:6A:3C:BD:7A:BE:28:F7:EF:5A:CF:A8:53:FC:18:96:0C:68:F1:E2
+        sources:
+          - name: Direct APK Link
+            issue: GH-5655
+            apk:
+              sha256: 5a73f5c7c70d2579d8cdfbb906534efdd0cea906532cd910322bcb4e449ee7db
+              link: https://codeberg.org/siddharthagolu/fastlog/releases/download/v1.6.0/FastLog-v1.6.0.apk
+          - name: F-Droid
+            issue: GH-5655
+            apk:
+              sha256: 176910ac2c4b08d23584401b7a3e39cc119f40a5b05cfadfcfd82b9d4fab4d25
   - package: com.sidhant.path
     signature:
       - fingerprint: 5E:4C:34:03:E1:6C:C6:02:17:D2:9E:89:77:3E:31:65:6A:A7:7F:40:7F:1F:32:10:BD:80:C3:70:E5:41:33:79
