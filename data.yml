@@ -29332,6 +29332,19 @@ packages:
             issue: GH-7258
             apk:
               sha256: 19052a15accc50b4692cc689c6d784358a5a44178bda86fa3ed277f43f4ab9f8
+  - package: pw.dotto.netmanager.foss
+    signature:
+      - fingerprint: 7A:EF:71:6F:2B:D8:F1:E1:B9:93:5C:E6:4D:59:66:B5:D3:06:0F:45:62:A8:89:CE:7A:DF:D8:AA:B1:23:50:F6
+        sources:
+          - name: Direct APK Link
+            issue: GH-7544
+            apk:
+              sha256: 2ad23ec914f9580410e9d301ee9ae62a1abaadfb88c432517ff9e29e7388db76
+              link: https://github.com/DottoXD/NetManager/releases/download/0.2.3/NetManager-FOSS-v7a.apk
+          - name: F-Droid
+            issue: GH-7544
+            apk:
+              sha256: e450224aa90a4879c83456ee4754a79ac38064429ecea2622b5539c539c2d62d
   - package: razertexz.aninspector
     signature:
       - fingerprint: 10:34:29:EE:64:75:82:EB:3A:44:F9:68:50:12:E7:85:97:80:BC:F5:D4:15:1E:2F:86:4A:39:01:5F:F7:75:10
