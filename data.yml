@@ -28811,6 +28811,12 @@ packages:
               sha256: 05d738f0f81d784f7cf24760a55d56218086e3e4020980c26193265a67bb326f
   - package: org.fcitx.fcitx5.android
     signature:
+      - fingerprint: 06:53:6F:F6:E8:76:C0:14:E1:4B:44:6F:61:FA:2B:80:9E:06:67:39:A1:D1:17:0D:0A:7A:89:88:4C:48:00:33
+        sources:
+          - name: Google Play
+            issue: GH-3842
+            apk:
+              sha256: d81c1b3572803fcebc906d151e8e331a14c95f6d0671d236b8c79948047ee46e
       - fingerprint: E4:DB:1E:9E:DF:F1:36:29:D0:7D:E4:BB:F8:16:5F:E9:BD:85:57:AB:55:09:26:72:DA:8E:40:DB:E4:84:EC:D7
         sources:
           - name: Direct APK Link
