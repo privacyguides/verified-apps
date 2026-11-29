@@ -17652,6 +17652,19 @@ packages:
             issue: GH-5201
             apk:
               sha256: feae72493e3133341de4637c4c9bfcc3cbef813628740c0f4c91ff42dbd72035
+  - package: dev.glyfen.app
+    signature:
+      - fingerprint: F4:A5:B2:77:F1:F1:32:65:C8:D7:A6:7B:8E:B3:44:52:2F:9E:81:8A:CD:16:62:BF:27:6A:E7:18:60:89:1B:66
+        sources:
+          - name: Direct APK Link
+            issue: GH-5499
+            apk:
+              sha256: cf368ed5a1a4ba7cc726a653a266672639400a919ba577fa040412698533e46d
+              link: https://codeberg.org/talixodev/glyfen/releases/download/1.0/glyfen-1.0.apk
+          - name: F-Droid
+            issue: GH-5499
+            apk:
+              sha256: cf368ed5a1a4ba7cc726a653a266672639400a919ba577fa040412698533e46d
   - package: dev.goodwy.contacts
     signature:
       - fingerprint: F0:57:35:AE:2C:02:CD:43:70:E4:BB:E6:0F:28:65:2E:D5:F0:3A:82:BB:2F:17:D2:B1:FE:A2:52:6B:EB:BD:E8
