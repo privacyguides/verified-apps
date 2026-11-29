@@ -4464,6 +4464,19 @@ packages:
               sha256: 577023f504d591ad9fa6692d4e2bed13452f72c5065fb19ee5d9f808bbbb0423
           - name: HTTPS Verified Domain
             issue: CB-460
+  - package: com.defang.launcher
+    signature:
+      - fingerprint: 7F:3C:FF:B2:D5:84:FF:DB:19:D6:66:7B:33:51:29:C4:46:6D:8D:08:84:AA:96:6C:AC:F0:16:BB:2B:51:23:B0
+        sources:
+          - name: Direct APK Link
+            issue: GH-4646
+            apk:
+              sha256: 2bfc24b44c916d71106bc6becb02e7ee3b568d58a4d23efb48cd7cde2b8e27d1
+              link: https://github.com/Scandiking/Defang/releases/download/v0.1.16/defang-v0.1.16.apk
+          - name: F-Droid
+            issue: GH-4646
+            apk:
+              sha256: 45a8483580cf5fac9ed2d47f0605d3a26de7c770273808c12f15f089e13fa5f9
   - package: com.defend3dapp
     signature:
       - fingerprint: 28:AF:3A:50:E0:83:74:18:95:92:49:1A:8E:EF:63:59:B4:B5:8E:E7:BC:A5:BF:08:C7:3E:7B:F2:4B:48:18:DA
