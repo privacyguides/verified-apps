@@ -25231,6 +25231,19 @@ packages:
             issue: GH-6469
             apk:
               sha256: c739fc08551e924db2baa7ce2c07874a004c976507b3894a5ed4448aa1ca3c60
+  - package: io.github.tima22814.retromusic
+    signature:
+      - fingerprint: D2:D2:C0:4B:7A:62:D5:B7:84:73:3C:3D:DD:35:9F:4C:D0:D1:AA:D2:94:5D:20:8E:AA:A5:BC:58:B4:C5:69:AE
+        sources:
+          - name: Direct APK Link
+            issue: GH-8021
+            apk:
+              sha256: 1e18f4f6081235b9f2d20bf180c259ba3d85249e12e307e55dca05d580b92fbd
+              link: https://github.com/tima22814/RetroMusic/releases/download/v1.13/RetroMusic-1.13.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-8021
+            apk:
+              sha256: 1e18f4f6081235b9f2d20bf180c259ba3d85249e12e307e55dca05d580b92fbd
   - package: io.github.tommygeenexus.usbdonglecontrol
     signature:
       - fingerprint: E9:3B:0B:2E:AF:EE:95:0D:EF:8B:E0:48:98:D3:45:25:22:13:41:57:B0:35:ED:EC:7E:84:F4:2E:F5:F9:38:E6
