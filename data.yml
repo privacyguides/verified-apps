@@ -10458,6 +10458,19 @@ packages:
             issue: GH-725
             apk:
               sha256: 7a26b3f70bc4777d3aebec0f64d4f4e913260f0d0b7fd3fab54fc5244a3ceab2
+  - package: com.masterisk_f.accesssupporter
+    signature:
+      - fingerprint: 18:21:13:70:37:65:B7:F9:13:5D:FC:8D:2C:28:1C:7B:1B:85:23:E1:6F:7F:D3:43:02:01:A3:0D:E3:E8:8C:A1
+        sources:
+          - name: Direct APK Link
+            issue: GH-6377
+            apk:
+              sha256: 1cce84c70d67c648377b5ed738c7c2019c55e3c2aa390fa98756e8ed096ba680
+              link: https://github.com/Masterisk-F/StationAccessSupporter/releases/download/v0.1.9-v20260831/app-arm64-v8a-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6377
+            apk:
+              sha256: ae589b881977b98991689e86199a6eaf9ce56b9669fd358bf7b27464ef4b9841
   - package: com.match.android.matchmobile
     signature:
       - fingerprint: AF:9B:6B:D4:20:C2:03:3B:2E:EC:8F:69:44:25:AC:DE:D3:C3:06:29:A9:FA:81:89:07:04:EC:D7:57:00:C4:22
