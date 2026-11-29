@@ -32191,6 +32191,19 @@ packages:
             issue: GH-8234
             apk:
               sha256: 8d799448b97fc4f8d333d65f536bc7aa3e6f48619941e03c8b969c557513aec6
+  - package: us.materialio.app
+    signature:
+      - fingerprint: 88:1C:34:69:CB:54:9C:F6:EF:4A:57:5E:D7:08:77:2F:D5:92:4E:96:2F:39:0A:F2:BB:8C:BB:5D:59:F7:7B:09
+        sources:
+          - name: Direct APK Link
+            issue: CB-453
+            apk:
+              sha256: b820d51773d6a0b9d4981e483304c1e634c083315d3287be733ff8b7ae705f7d
+              link: https://github.com/Materialious/Materialious/releases/download/1.18.36/app-arm64-v8a-release-signed.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: CB-453
+            apk:
+              sha256: bc3914e2ce79e5528c4290c0c0c70c3b4b51ed5842b2646916b2003465df50ac
   - package: us.mitene
     signature:
       - fingerprint: DF:45:DE:BD:39:1C:EC:65:84:6E:30:57:9E:1A:3D:73:83:5D:1F:8C:ED:C7:FE:96:1E:F5:5B:8E:6D:4C:5B:72
