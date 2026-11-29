@@ -14591,6 +14591,23 @@ packages:
             issue: GH-844
             apk:
               sha256: e04fe1b50256759740fcdfb1b3d7c3909e90303feabe897154120bec2fece3fa
+  - package: com.wchung.qrshare
+    signature:
+      - fingerprint: E4:2F:C5:90:CE:BB:FF:B1:43:42:70:CD:22:6D:6D:70:33:7D:04:41:95:85:C5:36:52:D8:0C:EB:94:2B:38:29
+        sources:
+          - name: Direct APK Link
+            issue: GH-5121
+            apk:
+              sha256: dfdb09b7eee1c129aad54e88802f1bed32ded1a263f6ed651e75ae2e5e9f08bd
+              link: https://github.com/mrwm/QRshare/releases/download/1.0.22/app-release.apk
+          - name: F-Droid
+            issue: GH-5121
+            apk:
+              sha256: dfdb09b7eee1c129aad54e88802f1bed32ded1a263f6ed651e75ae2e5e9f08bd
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5121
+            apk:
+              sha256: dfdb09b7eee1c129aad54e88802f1bed32ded1a263f6ed651e75ae2e5e9f08bd
   - package: com.wealthsimple.trade
     signature:
       - fingerprint: 55:FD:F6:2A:68:F5:24:3D:A3:93:E2:8C:33:32:B4:DF:0D:3C:FD:57:3A:18:66:D9:2A:8D:A0:68:16:BC:20:F0
