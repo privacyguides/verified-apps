@@ -20583,6 +20583,19 @@ packages:
             issue: GH-5204
             apk:
               sha256: d5a1e434bd54270dadee55217758568c05c3f89f93693d9a9c2e8a065b9690ee
+  - package: io.github.cheesymoon.drausible
+    signature:
+      - fingerprint: 33:19:22:EE:CC:7C:66:67:9C:2D:8B:C2:37:82:2B:2B:2A:53:1D:4B:D2:9E:3F:DF:F7:08:3D:34:F4:CF:32:65
+        sources:
+          - name: Direct APK Link
+            issue: GH-6242
+            apk:
+              sha256: 3dd9ae8ae1bce7f431746516ac8355377bbd217abc92d4001243635cd763eb5a
+              link: https://github.com/cheesymoon/drausible/releases/download/v1.4.1/drausible-1.4.1-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-6242
+            apk:
+              sha256: 23dc5b01f45151bb0e1b5e7f01a9b30f3ce4ac5fb64c9b1a1c7468df820bce7f
   - package: io.github.choganhq.chogan
     signature:
       - fingerprint: C3:F7:0A:1A:F8:A4:55:58:67:8D:1D:9B:41:34:15:D1:B0:A4:C3:20:88:35:CE:78:C1:F3:7C:4A:3A:00:88:39
