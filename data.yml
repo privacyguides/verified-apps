@@ -17619,6 +17619,23 @@ packages:
             issue: GH-6919
             apk:
               sha256: b239a2a82324194bc726a1fdd68f9137628e0eb8717729601f95692790140e4a
+  - package: de.georgsieber.customerdb
+    signature:
+      - fingerprint: 4D:8A:9F:12:FA:76:92:15:4A:39:53:E5:B5:B4:02:B6:0A:D2:52:E6:3A:13:6C:BF:F2:39:05:41:C4:8D:84:3F
+        sources:
+          - name: Direct APK Link
+            issue: GH-6378
+            apk:
+              sha256: 22b498257679494f2eab2a53364b5ef7e65c17094d8c0965cf182ffe64744c7c
+              link: https://github.com/schorschii/CustomerDB-Android/releases/download/v3.12.2/customerdb.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6378
+            apk:
+              sha256: 22b498257679494f2eab2a53364b5ef7e65c17094d8c0965cf182ffe64744c7c
+          - name: Google Play
+            issue: GH-6378
+            apk:
+              sha256: 1bad8d831e7ee154f690c85f9e25e5782d75b1763b9d175993d01492176a7ca2
   - package: de.goork.mapflip
     signature:
       - fingerprint: 41:FF:BC:0C:AF:78:F9:8B:FA:9E:60:72:A2:D3:AF:83:AB:F0:6B:AD:02:33:10:9C:2B:FF:63:82:B3:51:F1:9B
