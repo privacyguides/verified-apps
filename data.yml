@@ -15965,6 +15965,19 @@ packages:
             issue: GH-6755
             apk:
               sha256: ac2f569045bc818bc9af6c906d94d58dc2b5063587dbc66f59bc296d5e0807a1
+  - package: com.vitexsoftware.zabb
+    signature:
+      - fingerprint: 9B:DB:49:A7:DB:AC:FB:EB:E2:61:24:80:04:CF:83:72:92:37:9E:B8:45:DD:42:39:8F:1E:83:B7:D3:FC:8B:A6
+        sources:
+          - name: Direct APK Link
+            issue: GH-6278
+            apk:
+              sha256: aa348c4c222af21c376125099fbd31d308f9a9805b3a647b734ba2d7a53b2e79
+              link: https://github.com/VitexSoftware/Zabb/releases/download/v0.6.11/zabb-111.apk
+          - name: F-Droid
+            issue: GH-6278
+            apk:
+              sha256: 201e5238b1a8663ae40f7023f1dcbc364d906b6dd5cda33d494b7ae5eda07900
   - package: com.vitorpamplona.amethyst
     signature:
       - fingerprint: 30:EA:E3:8B:EF:DB:55:3A:EB:B9:8C:0E:49:2D:04:8E:E1:F9:B5:25:4C:32:85:DD:24:F7:78:8B:A5:39:6A:EA
