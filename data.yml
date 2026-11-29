@@ -17322,6 +17322,19 @@ packages:
             issue: GH-2322
             apk:
               sha256: 129799fb390abb5db24db3759be1d1a9c476617d85026f2e61cf63f8ef21566a
+  - package: fr.croustillapp
+    signature:
+      - fingerprint: D3:FF:69:1A:B3:30:01:AC:54:EF:EF:71:8D:EB:F4:86:70:E6:DF:5E:0D:D6:0F:25:63:B9:36:E7:0C:2B:4F:05
+        sources:
+          - name: Direct APK Link
+            issue: GH-4931
+            apk:
+              sha256: a175ccab71e51131d96b84c542d0e5dc77f0983c2538d42cf50665c1a698f8ae
+              link: https://github.com/Toum404/Croustillapp/releases/download/v2.0.1/app-release.apk
+          - name: F-Droid
+            issue: GH-4931
+            apk:
+              sha256: 320616573fba9f2557bb0e8e6e6b1bbf71e1541fa57cc9da4165fbac121604b2
   - package: fr.doctolib.www
     signature:
       - fingerprint: 19:9A:C4:B1:F6:81:74:65:06:FE:90:78:26:FB:42:94:C7:1F:7D:AE:F5:37:2D:D0:3B:A6:7C:E0:1C:4C:D0:83
