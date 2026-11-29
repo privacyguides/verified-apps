@@ -10024,6 +10024,14 @@ packages:
             issue: GH-7633
             apk:
               sha256: 3336b43a04cf7e4776449b2ae4eaa4420237f4ad1a479c31718a3dc68ad87a44
+  - package: com.hintsolutions.raintv
+    signature:
+      - fingerprint: DA:8E:D3:9A:9A:90:BE:A6:10:C2:82:13:66:D5:67:6D:0B:38:65:B4:96:82:5E:CA:22:6A:F2:4E:35:81:16:31
+        sources:
+          - name: Google Play
+            issue: GH-8529
+            apk:
+              sha256: bd1f8151cf8fbe8ac7c36db2f4e82df9c46e6da9ed0712675e3f69e4e62e2ae3
   - package: com.hisense.juconnect.connectlife
     signature:
       - fingerprint: 4D:71:A3:CF:ED:90:22:4A:A1:FA:FE:3C:E1:0C:60:67:7B:FD:28:DE:E5:9D:D5:38:75:DB:84:D0:7A:03:DF:C3
