@@ -24261,6 +24261,19 @@ packages:
             issue: GH-5202
             apk:
               sha256: fbe7fb20861bda11cd815957db0dc2bade1bf1b83ebb3ce6cd4a14b49fe1b596
+  - package: io.github.mgdx.sceau
+    signature:
+      - fingerprint: DE:E8:10:5B:0B:0F:27:B4:44:B3:30:3E:0B:34:02:28:35:18:8D:49:D9:52:FF:25:42:FB:BC:05:79:27:43:4B
+        sources:
+          - name: Direct APK Link
+            issue: GH-7784
+            apk:
+              sha256: 23295691b0f9b01da28c2c5898ba4644c463251d9cdfccfe044ebecf4898b74a
+              link: https://github.com/mgdx/Sceau/releases/download/v1.0.0/sceau-1.0.0-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7784
+            apk:
+              sha256: 275fa88794a98d9676b8486d75c964c3b543962b49ad2523029f19b16480b216
   - package: io.github.mickaelmagniez.windbubble
     signature:
       - fingerprint: F5:3E:8C:96:6C:2A:DE:DD:A9:61:5E:D7:F0:B3:7F:45:9B:74:67:56:C8:B8:96:E4:4A:A0:A1:56:C8:8E:21:BB
