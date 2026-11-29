@@ -6109,6 +6109,19 @@ packages:
             issue: GH-249
             apk:
               sha256: 69482f3ba04e3a801832813e05cb8b0f70b2deb9d5c785962835b230d2445abc
+  - package: com.denser.june
+    signature:
+      - fingerprint: E8:21:01:FC:C2:20:98:61:AF:DF:81:1C:03:12:F6:2A:A5:BA:8B:E3:10:E1:D2:74:C6:91:CE:6E:B5:D1:B7:BB
+        sources:
+          - name: Direct APK Link
+            issue: GH-7930
+            apk:
+              sha256: a67baaf36e0d41a0e80d7c5238f8b691daf16a59605ee1fa1a0570e85506ee2a
+              link: https://github.com/DenserMeerkat/June/releases/download/v2.0.0/app-foss-release.apk
+          - name: F-Droid
+            issue: GH-7930
+            apk:
+              sha256: 8c39a894caeffc9a0678384caa64de8c6518d5e5462d398a7a9783c9eb32703c
   - package: com.derdilla.bloodPressureApp
     signature:
       - fingerprint: 7D:68:3A:EC:0C:43:59:99:5B:F5:05:AC:81:F7:FF:58:7F:78:EB:4B:0E:F0:A5:8D:DD:28:86:3C:6E:E9:C9:FF
