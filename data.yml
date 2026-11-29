@@ -17004,6 +17004,19 @@ packages:
             issue: GH-2201
             apk:
               sha256: af1cdc0c19fd66ff7de12a156798e4c05b46bf9bac19cd7fd0bf90c833b0bff8
+  - package: com.vocahq.vocaphone
+    signature:
+      - fingerprint: E6:13:14:46:F8:AF:EF:F1:35:16:F7:80:36:DB:9E:A2:6A:AA:16:E0:1B:39:F3:71:82:BF:26:2C:CD:1D:45:B0
+        sources:
+          - name: Direct APK Link
+            issue: GH-6992
+            apk:
+              sha256: b8f0c173395d4db1ce0ee8a08bee76c62d936ddbca4365c83e6ccdb0baa318e1
+              link: https://github.com/VocaHQ/vocaphone/releases/download/android%2Fv0.2.4/vocaphone-fdroid.apk
+          - name: F-Droid
+            issue: GH-6992
+            apk:
+              sha256: d536eff360ed78da23238033419979d0d93dbb90eb981a4ab1ead2be4032596b
   - package: com.vonglasow.michael.satstat
     signature:
       - fingerprint: D6:E4:F7:05:F5:45:1A:E7:2B:85:DC:E8:C6:14:E8:D9:1C:3B:D8:4C:0E:5E:3A:E9:55:4B:54:38:E5:94:55:83
