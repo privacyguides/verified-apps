@@ -8262,6 +8262,19 @@ packages:
             issue: GH-3445
             apk:
               sha256: b85e972a59ce642b2ac0d593a1470fd670ec393167a2f0f72d989a6a3feb3a70
+  - package: com.jamal2367.urlradio
+    signature:
+      - fingerprint: 7B:BA:F8:AB:4E:E3:A7:2F:0B:CD:C9:8D:D1:02:BC:32:46:19:47:58:45:13:7E:EC:4A:EE:8C:8C:99:79:59:DB
+        sources:
+          - name: Direct APK Link
+            issue: GH-5249
+            apk:
+              sha256: 1e69481f86f581dfa41e9b2746b4a0d1b991d8400a08610f91fd453ad7975c03
+              link: https://github.com/jamal2362/URL-Radio/releases/download/13.1/URL_Radio_13.1.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5249
+            apk:
+              sha256: 22562683af0019380b277c148b068d17e3dba7aa500c03c40ca1e2a4eca8c90a
   - package: com.jamworks.aodnotificationledlight
     signature:
       - fingerprint: 8B:B4:3D:24:DC:62:A3:3C:B8:83:1D:04:38:E5:C7:9C:8C:6C:9E:3B:13:39:B6:56:71:7D:9E:8A:D4:BF:04:50
