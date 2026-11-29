@@ -29152,6 +29152,19 @@ packages:
             issue: GH-5547
             apk:
               sha256: 76c375362ab443fae7e66e463b453a67d1b53ca3059008d7f0645a7316ed2ea4
+  - package: xyz.abdeltwab.loc
+    signature:
+      - fingerprint: 9E:43:7A:E6:32:A5:EA:07:68:8D:E1:2E:0A:0E:A5:6E:B6:E5:B4:18:45:85:C8:6A:27:F5:A4:20:1A:E4:CC:42
+        sources:
+          - name: Direct APK Link
+            issue: GH-7059
+            apk:
+              sha256: ce5b401d6d22550597e5aac404329f7d6a7ef5c408af3f4bf6106bd511f2c137
+              link: https://github.com/AbdeltwabMF/loc/releases/download/v2.5.1/Loc-v2.5.1-armeabi-v7a.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7059
+            apk:
+              sha256: bd56fdd9ab8441b6a317e01c7b192f748a2d27140505efe68358f02d202deac0
   - package: xyz.blueskyweb.app
     signature:
       - fingerprint: 40:05:8E:C6:8A:35:55:21:D0:8D:F2:49:98:CF:99:A7:14:91:33:5C:65:D7:58:85:03:9E:80:C0:25:AA:DD:FF
