@@ -3129,6 +3129,19 @@ packages:
             issue: GH-1129
             apk:
               sha256: 020f9e2cb13c1321bf99663fe6b5418049fcc1a9819f7c8f8424e72761598655
+  - package: com.aryanyadav.mylexicon
+    signature:
+      - fingerprint: 97:0C:76:C6:5C:30:83:A4:58:DA:6E:05:75:65:BB:D8:35:E4:7E:95:10:23:28:37:8C:6F:2F:3C:13:40:AF:0B
+        sources:
+          - name: Direct APK Link
+            issue: GH-6364
+            apk:
+              sha256: e18b28ff73e1c791c243e58c6fc8b13081808749a72417d26fbc5055e985ed77
+              link: https://github.com/aryany9/MyLexicon/releases/download/v1.3.1/MyLexicon-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-6364
+            apk:
+              sha256: 0f3b0e0a1a63d6ef93f86e3bc0867907ced620a5fdb005bafb400747fab171b3
   - package: com.ashkanrafiee.balance
     signature:
       - fingerprint: 52:9D:BD:C1:A4:E0:EC:23:51:BF:98:91:07:A7:C3:F9:FB:04:97:C3:B5:53:80:58:2D:9F:F0:DA:52:05:71:54
