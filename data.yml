@@ -493,6 +493,19 @@ packages:
             issue: GH-5792
             apk:
               sha256: 6e665db655a69f1dfa8ad4788771bc862a9eea7ffcbcd36a753dd47af9e6bdcf
+  - package: app.kryfo
+    signature:
+      - fingerprint: 10:92:8A:61:64:2C:5C:C4:71:A9:98:69:E2:EA:4E:2D:4D:70:02:6E:79:7D:FB:A4:8C:0F:30:6B:5B:34:73:DB
+        sources:
+          - name: Direct APK Link
+            issue: GH-7137
+            apk:
+              sha256: 1b91cbee5efc2f61fb0495477a7c51330573b5ae5b57ea225f3950d70fb5fa26
+              link: https://github.com/GnosiWorks/Kryfo/releases/download/v0.5.0/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-7137
+            apk:
+              sha256: db5ba36f74bd8d3b104219c8506681e3381a3f9016ebef41f2c9ab1c0fb9242a
   - package: app.lawnchair
     signature:
       - fingerprint: 74:7C:36:45:B3:57:25:8B:2E:23:E8:51:E5:3C:96:74:7F:E0:AD:D0:07:E5:BA:2C:D9:7E:8C:85:57:2E:4D:C5
