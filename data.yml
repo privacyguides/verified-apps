@@ -7032,6 +7032,19 @@ packages:
             issue: GH-4831
             apk:
               sha256: 20eb6df6613c9631b22b3b58a2cf1992a40d6fc9c5e7edc6388ee3b4484e61b9
+  - package: com.galaxyrio.gracelauncher
+    signature:
+      - fingerprint: FE:5A:57:DB:86:27:91:D5:C9:53:AC:51:C1:D7:76:A2:35:EA:F0:0F:35:FA:FA:3B:95:DD:F0:D9:4A:D1:5E:4F
+        sources:
+          - name: Direct APK Link
+            issue: GH-6756
+            apk:
+              sha256: 0721ec737b78f6564ab66aa496ea921ec5a182366d6ff86330396169f2645217
+              link: https://github.com/Galaxy-rio/GraceLauncher/releases/download/v1.0.0/GraceLauncher_1.0.0.apk
+          - name: F-Droid
+            issue: GH-6756
+            apk:
+              sha256: b273e9ce3a05a307421a9d51cfcd2f471fe06f3adb65349f23837499ec7a3907
   - package: com.galaxyrio.sudokusolver
     signature:
       - fingerprint: 2A:FE:EF:94:6B:75:9E:C1:ED:62:0C:9B:98:16:6A:0D:C0:D2:58:9A:6D:DC:39:8C:EF:0D:74:5E:04:BB:DD:AF
