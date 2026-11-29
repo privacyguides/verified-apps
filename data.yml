@@ -13281,6 +13281,19 @@ packages:
             issue: GH-7751
             apk:
               sha256: 3001154bd5d87716a79c4531de2251dee7737bf7d9d00f495330e59391edf1ab
+  - package: com.odiousapps.z2mdash
+    signature:
+      - fingerprint: 6E:19:4E:3A:58:BA:96:86:13:AF:C2:35:13:6F:63:FB:84:5E:8A:A0:D7:18:E7:09:25:CA:C0:4A:91:C7:C0:41
+        sources:
+          - name: Direct APK Link
+            issue: GH-7795
+            apk:
+              sha256: 24e88c5dbbc6a3b2539d7caa6d07e00160a8e7d7000d8bcfdc5aa9fa4837d8e2
+              link: https://github.com/evilbunny2008/Z2mDash/releases/download/v0.0.133/z2mdash-0.0.133.apk
+          - name: F-Droid
+            issue: GH-7795
+            apk:
+              sha256: 6e3c1804daf0f7dd3489613ec5995927d09bde38ed8a3c745c7a5fd551e9d954
   - package: com.offlinecurrencyconverter.app
     signature:
       - fingerprint: 8E:B5:01:85:85:CD:59:6A:94:74:21:72:9A:D6:08:F6:61:E6:E6:B0:76:18:D2:FF:14:34:98:0A:FC:4F:69:F9
