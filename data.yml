@@ -27923,6 +27923,19 @@ packages:
             apk:
               sha256: 503278425091602030cc02455ef13d660810b04a8577a39d4b090b8a330485bc
               link: https://github.com/PurpleI2P/i2pd-android/releases/download/2.60.0/i2pd-2.60.0-arm64-v8a-release.apk
+  - package: org.qownnotes.mobile
+    signature:
+      - fingerprint: C1:E3:58:CA:67:9E:61:98:D4:11:6E:CA:81:45:6C:F9:52:7F:44:94:22:44:C0:33:96:7B:5E:63:7D:B1:87:AA
+        sources:
+          - name: Direct APK Link
+            issue: GH-7422
+            apk:
+              sha256: ed9cdc41c7eefa9ef68aae24030b103239f5e549e244d5c32d21213f4e720ab6
+              link: https://github.com/qownnotes/qownnotes-android/releases/download/v1.6.1/QOwnNotes-Mobile-1.6.1.apk
+          - name: F-Droid
+            issue: GH-7422
+            apk:
+              sha256: e7f1ac4b891620a3385dab3aecb087f9ac87f52fe85a7f47b0faba21bf2291eb
   - package: org.quantumbadger.redreader
     signature:
       - fingerprint: 19:9F:DB:F8:30:08:EC:CE:44:ED:FD:EE:F4:E1:A2:DD:1A:EF:D9:CA:0F:5C:39:5A:36:B4:7C:07:22:07:AC:2F
