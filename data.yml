@@ -17150,6 +17150,19 @@ packages:
             issue: GH-8038
             apk:
               sha256: 768194a066f2fd22235b077ac44f4dc91bb5686267049227dccdb34223e94ca3
+  - package: de.obsp.hostlookup
+    signature:
+      - fingerprint: 9E:38:98:A2:AA:74:24:DF:7C:08:93:8F:0A:42:50:E3:B4:07:51:F2:2A:12:DE:CF:DB:39:45:90:B8:FB:CC:56
+        sources:
+          - name: Direct APK Link
+            issue: GH-5713
+            apk:
+              sha256: 1650163916329cf61bd5350d6bbc20a43935d937c7fde345e997b8a4bee946f8
+              link: https://github.com/devkamiki/hostlookup/releases/download/v0.2.1/HostLookup-0.2.1.apk
+          - name: F-Droid
+            issue: GH-5713
+            apk:
+              sha256: 1650163916329cf61bd5350d6bbc20a43935d937c7fde345e997b8a4bee946f8
   - package: de.oeffisounds.app
     signature:
       - fingerprint: B7:72:65:AB:88:7A:80:E9:8E:8C:42:58:20:06:D5:DA:7E:AD:77:41:03:9A:EB:30:D0:39:17:8A:7D:2D:FB:66
