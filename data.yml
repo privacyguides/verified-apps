@@ -23399,6 +23399,23 @@ packages:
             issue: GH-2059
             apk:
               sha256: cf77b706a59a56113c0ed0f92b35f9a720e5d074d39b25f4c6c559c3145c67ae
+  - package: org.application.shikiapp
+    signature:
+      - fingerprint: B1:A7:81:CB:8D:BF:7E:B0:DA:E9:FF:41:97:2C:B9:36:E2:CC:F1:8B:46:2D:EF:EF:BD:0A:21:D3:AC:5F:11:3D
+        sources:
+          - name: Direct APK Link
+            issue: GH-6158
+            apk:
+              sha256: 3c8c52fd4d19ea7209866e94a62b132f479d3c9298853d75cb67089e5221c988
+              link: https://github.com/pewaru-333/ShikiApp/releases/download/alpha-0.8.1/ShikiApp.apk
+          - name: F-Droid
+            issue: GH-6158
+            apk:
+              sha256: a5332034f892788fba2999ac96a99656b81f1a58f626be385c0276ecc9976194
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6158
+            apk:
+              sha256: a5332034f892788fba2999ac96a99656b81f1a58f626be385c0276ecc9976194
   - package: org.asafonov.accelerace
     signature:
       - fingerprint: 35:D2:9B:4E:43:93:E3:DD:C7:DE:17:16:8D:A6:42:17:70:97:52:94:69:39:6F:9E:F9:D2:6E:A7:E6:20:BF:BD
