@@ -28874,6 +28874,19 @@ packages:
             issue: GH-7333
             apk:
               sha256: 79d1ec370289eb742f1fd44145fe37498e74c3c009afdc65d337cee23f9174d8
+  - package: org.webgpt.app
+    signature:
+      - fingerprint: E0:1E:E7:80:58:69:86:3B:8A:16:AF:CC:9F:FE:3E:6A:F4:23:82:8A:7A:9F:CD:BB:5B:D1:87:FD:FF:E3:CB:63
+        sources:
+          - name: Direct APK Link
+            issue: GH-7548
+            apk:
+              sha256: 13240434e8fb28db264bbe8dd7118951e4dcba383c110736a65d387be7afb623
+              link: https://github.com/MrHuaweiFan/WebGPT/releases/download/v6.29/app-release.apk
+          - name: F-Droid
+            issue: GH-7548
+            apk:
+              sha256: 741a7bac5181afc9fbdfed87bee2b2b5726bf9ac47697acbe5cf0ecf6dcee97c
   - package: org.wikipedia
     signature:
       - fingerprint: 1C:3D:DB:0E:8F:32:58:B0:FF:3B:7B:6A:60:8D:19:E7:CD:EE:D3:8A:58:97:BB:DA:23:BA:C1:55:92:3B:12:67
