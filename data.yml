@@ -15194,6 +15194,12 @@ packages:
             issue: GH-8159
             apk:
               sha256: b70a99d5d7d0afcf67fee470479b590e1cadd0000e7123c043a3ed1c9439a839
+      - fingerprint: F2:B1:EA:BC:DE:44:D6:2B:96:92:C5:28:01:07:7C:93:1D:CB:86:29:3C:2B:39:67:BD:C6:44:A1:C8:D8:37:EB
+        sources:
+          - name: F-Droid
+            issue: GH-3638
+            apk:
+              sha256: 7120fd7a7f15b7a260366a8122c77070a80bc14bf28d34bc609439b2b52fdb64
   - package: com.retroarch.aarch64
     signature:
       - fingerprint: D7:A5:EA:B3:09:02:C9:B2:77:5A:F6:FB:4E:AC:2D:29:4A:64:63:4F:B4:7D:D1:38:2B:C3:AC:5B:F6:69:98:2E
