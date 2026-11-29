@@ -6054,6 +6054,19 @@ packages:
             issue: GH-1434
             apk:
               sha256: 043d7cbcc85c6828e6c8ce26d58c838c9c5b7364bb6f3b40e2ac053ca6548707
+  - package: com.fpf.smartscan
+    signature:
+      - fingerprint: 56:D6:CB:A6:15:6A:A0:1E:26:85:2C:E4:E3:C6:C6:FC:43:9D:AE:35:C5:8C:C2:0B:40:F2:1A:37:9E:10:E9:28
+        sources:
+          - name: Direct APK Link
+            issue: GH-5141
+            apk:
+              sha256: 278e30abe686fac5d216883637a0aca3e710dd061aa750922a98be892317dc98
+              link: https://github.com/smartscanapp/smartscan-android/releases/download/v2.0.1/app-release.apk
+          - name: F-Droid
+            issue: GH-5141
+            apk:
+              sha256: 278e30abe686fac5d216883637a0aca3e710dd061aa750922a98be892317dc98
   - package: com.fr3ts0n.ecu.gui.androbd
     signature:
       - fingerprint: 60:D7:57:5F:56:E8:FE:0E:26:83:65:D0:F9:0A:84:30:72:1A:02:88:F3:0F:19:14:35:B1:23:98:EC:1A:39:90
