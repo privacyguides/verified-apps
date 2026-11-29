@@ -8103,6 +8103,23 @@ packages:
               sha256: d0dc850619e4ce1b99a6b8ddd9ad5460dec9e5258c15de8080273f47d2948a5e
           - name: HTTPS Verified Domain
             issue: CB-180
+  - package: com.kaii.photos
+    signature:
+      - fingerprint: B2:6E:8A:CD:20:D2:BD:B5:1D:EE:0D:F9:65:AA:40:BD:86:43:D3:F8:95:E8:25:A0:CD:DF:51:FE:27:5B:3E:C1
+        sources:
+          - name: Direct APK Link
+            issue: GH-4717
+            apk:
+              sha256: dcc3056779a12b27694327355bb1a7204b7b4371c70a5f2fe927684eeb0ced03
+              link: https://github.com/kaii-lb/LavenderPhotos/releases/download/v2.1.2/photos_signed_release_armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-4717
+            apk:
+              sha256: 1b7fe96b4bb0b3df37699dad2c923a50263ef788aa5042beb6c5396c94a91d8d
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4717
+            apk:
+              sha256: 1b7fe96b4bb0b3df37699dad2c923a50263ef788aa5042beb6c5396c94a91d8d
   - package: com.kakaku.tabelog.tourists
     signature:
       - fingerprint: 41:DF:CB:EF:4C:AE:B2:47:27:FB:3D:31:10:89:68:A4:24:12:9E:88:FF:AD:0A:E0:D7:58:A0:70:F8:EB:CA:BC
