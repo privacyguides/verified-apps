@@ -13152,6 +13152,19 @@ packages:
             issue: GH-3255
             apk:
               sha256: 148c08f8cc062503814096de18b187a62c14f2aa9324f6bba42b787794dc328a
+  - package: com.shapeshed.kiosk
+    signature:
+      - fingerprint: B8:4E:94:D2:20:E3:9D:5D:75:4B:B7:43:9D:E2:71:2F:DE:20:05:E5:BE:2D:AB:1D:DB:55:48:0D:30:44:3D:AB
+        sources:
+          - name: Direct APK Link
+            issue: GH-5668
+            apk:
+              sha256: 7f480c8ff5b73074df68dc60f5831ad2bf5d30f7121c1bc1a9312d47bb93cf41
+              link: https://github.com/shapeshed/kiosk/releases/download/v0.1.1/kiosk-v0.1.1.apk
+          - name: F-Droid
+            issue: GH-5668
+            apk:
+              sha256: 7f480c8ff5b73074df68dc60f5831ad2bf5d30f7121c1bc1a9312d47bb93cf41
   - package: com.shatteredpixel.shatteredpixeldungeon
     signature:
       - fingerprint: D4:5F:76:0B:89:60:8B:4B:25:3A:3B:16:0D:C2:70:7F:1F:F4:E8:DD:8C:A4:D2:E8:E1:B8:1C:2C:72:D8:17:53
