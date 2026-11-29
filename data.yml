@@ -19315,6 +19315,19 @@ packages:
             issue: GH-4663
             apk:
               sha256: acf8bfde177e9892ef285d5629d9e72d7ba3569a5afc5337d31cd353bf14b9e9
+  - package: io.github.saeeddev94.pixelnr
+    signature:
+      - fingerprint: A5:B2:F5:D5:5D:3D:0A:28:E3:89:54:1D:FE:F9:5B:97:71:02:AC:B4:E2:43:C4:CD:82:D7:50:C8:34:8F:64:D8
+        sources:
+          - name: Direct APK Link
+            issue: GH-5325
+            apk:
+              sha256: bb0ccc444204eb36cda67dbf045ee255622d45663eda522785b26ddb9e03453d
+              link: https://github.com/SaeedDev94/pixel-5g/releases/download/v2.1.0/Pixel5G-v2.1.0.apk
+          - name: F-Droid
+            issue: GH-5325
+            apk:
+              sha256: 88dc6a02b1035b75d2610b50e0e577fa16017c85bf16cfdb3643247ca6ea01a2
   - package: io.github.saeeddev94.xray
     signature:
       - fingerprint: 16:58:41:1A:B9:77:58:C6:CE:00:01:BE:FC:DE:B2:9C:22:19:EE:19:D8:05:01:F8:06:1B:B0:08:D7:9D:03:60
