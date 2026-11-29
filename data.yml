@@ -9206,6 +9206,21 @@ packages:
             issue: GH-7351
             apk:
               sha256: a0460abec09411b124281e2f4e19d2a826840254f44514e51e3f9259989775b4
+  - package: com.jksalcedo.passvault
+    signature:
+      - fingerprint: |-
+          2C:4C:96:A2:88:11:40:5F:6F:0A:3D:D2:6B:A0:FF:A3:4C:4B:96:2C:35:87:7C:2E:FC:B8:22:A7:3A:93:9F:3A
+          55:DC:4A:86:94:8A:D1:A4:7A:FC:7C:E2:9A:E6:23:85:AC:D5:5C:26:34:12:7F:E1:C5:14:15:9E:0D:EC:A8:EB
+        sources:
+          - name: Direct APK Link
+            issue: GH-6370
+            apk:
+              sha256: dd30e5ef885a075617b560cf9eff7162c8b3c67ac85917b96c2929418df654d8
+              link: https://github.com/jksalcedo/PassVault/releases/download/v2.2.2/PassVault-v2.2.2-b44-armeabi-v7a-release-signed.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6370
+            apk:
+              sha256: 9fa20a0f5918fae480b9c1899cf1cdc912f04b57df95c7bc5aa96fc9ba087119
   - package: com.jmstudios.redmoon
     signature:
       - fingerprint: 66:85:06:F3:98:AF:7C:EF:CC:AB:8C:21:C2:F1:40:9A:9D:00:51:CD:2D:9D:4A:B3:22:19:6B:67:EE:5B:34:47
