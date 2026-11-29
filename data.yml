@@ -3459,6 +3459,19 @@ packages:
             issue: CB-364
             apk:
               sha256: 6578c6c43289350ba6d1fe7e80880c503cfedfed1f1cab7a08184a5e590443de
+  - package: com.axiel7.moelist
+    signature:
+      - fingerprint: 10:0C:58:25:BC:7B:B2:71:D8:ED:4B:28:CF:3B:81:EE:3C:8E:D3:76:73:65:8C:72:0C:88:DF:BF:6E:F0:60:A7
+        sources:
+          - name: Direct APK Link
+            issue: GH-6418
+            apk:
+              sha256: eea025788c2143068c8a1c1bfd8f5efdd06a51c3bf2c4ae05e6c04680f561f39
+              link: https://github.com/axiel7/MoeListKMP/releases/download/4.1.0/moelist-4.1.0-arm64-v8a-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6418
+            apk:
+              sha256: 73351f9a7e0811e636dd7f839c6f4418e9b5723e2e5909420ae918bc71bd6516
   - package: com.axlebolt.standoff2
     signature:
       - fingerprint: CD:29:02:A2:CF:38:54:91:75:95:13:A1:01:74:CC:71:98:F8:E0:8B:6D:B7:75:6E:1F:8A:E2:E3:A1:B2:06:3D
