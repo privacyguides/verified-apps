@@ -593,6 +593,19 @@ packages:
             issue: GH-4826
             apk:
               sha256: c1e0b69bbb176752b7a63f87121a422bc70fbfdbd31cce83c8ec30766fb753de
+  - package: app.michaelwuensch.bitbanana
+    signature:
+      - fingerprint: 59:03:4F:46:AE:31:A6:98:97:93:D9:1C:AD:C3:34:42:53:42:C2:72:41:53:12:6E:D5:F7:E2:12:CA:D6:BA:1F
+        sources:
+          - name: Direct APK Link
+            issue: GH-6873
+            apk:
+              sha256: 4722993cacb26ea48cc7156b1595f8c236634ab789086e92036fdddb4d724264
+              link: https://github.com/michaelWuensch/BitBanana/releases/download/v1.1.0/bitbanana-1.1.0-release.apk
+          - name: F-Droid
+            issue: GH-6873
+            apk:
+              sha256: 5d4d4952a120a2c28e4399ed12f83de07d4d876284e55679811e959ad971845a
   - package: app.mihon
     signature:
       - fingerprint: 9A:DD:65:5A:78:E9:6C:4E:C7:A5:3E:F8:9D:CC:B5:57:CB:5D:76:74:89:FA:C5:E7:85:D6:71:A5:A7:5D:4D:A2
