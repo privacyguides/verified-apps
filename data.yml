@@ -13446,6 +13446,19 @@ packages:
             issue: GH-1956
             apk:
               sha256: b79aa674a0aa76017743c9777a76f2d72532f0530572f890d8d99c5fcaba2ef3
+  - package: com.pixelpen.whereitwent.stable
+    signature:
+      - fingerprint: 8D:E3:3A:3E:28:5B:25:03:CB:98:11:67:CB:26:9C:CF:70:77:96:2F:BB:8E:4A:13:9D:41:F4:AF:15:ED:61:C1
+        sources:
+          - name: Direct APK Link
+            issue: GH-7370
+            apk:
+              sha256: eab95531bad940d611611fbaadb47a6eed5a67ce4eeb5aba8c5cd6ebb9b3f6c0
+              link: https://github.com/PIXEL-PEN/Where-It-Went/releases/download/v3.3/WhereItWent-stable-release-v3.3.apk
+          - name: F-Droid
+            issue: GH-7370
+            apk:
+              sha256: 63fab41f4ec295d0cc568e789ea3fe5c07a54974233eacf3b0016208f0e91f26
   - package: com.pl.premierleague
     signature:
       - fingerprint: 1E:01:6F:37:61:4A:01:72:9F:E4:C1:6A:83:BF:3E:65:DC:10:B1:B3:4E:F0:97:3C:B8:54:33:D0:28:1C:A3:FA
