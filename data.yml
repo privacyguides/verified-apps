@@ -15893,6 +15893,23 @@ packages:
             issue: GH-2751
             apk:
               sha256: 0f391d512e441e9e9e6e28495d2b2e9be6ffb77ddfcc2853c9ac67cacfa941db
+  - package: dev.bg.skylib
+    signature:
+      - fingerprint: 39:56:53:3C:54:22:18:34:9B:5F:3F:7F:3D:3A:69:26:06:0C:1A:0C:DF:32:D6:E5:8E:A1:DE:3A:36:C2:12:13
+        sources:
+          - name: Direct APK Link
+            issue: GH-4702
+            apk:
+              sha256: 4c9788f192dd62cd575e33deb851aa1b38f4117681d2ac6567a1c189bcc3a57e
+              link: https://codeberg.org/bg443/Skylib/releases/download/v1.1.0/Skylib-release.apk
+          - name: F-Droid
+            issue: GH-4702
+            apk:
+              sha256: 86ff663330c784d3a6d7cee786ae70bff14c3f4f27381ad862add493b83a8ca2
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4702
+            apk:
+              sha256: 8eda660af021d2f032de9a5893d349d9e06baa18b5b172e083d5cc30598edf38
   - package: dev.bikram.filepipe.gh
     signature:
       - fingerprint: 64:37:E8:BE:94:51:BD:7D:02:21:55:11:D3:E5:04:A8:8C:50:BE:72:B6:DD:05:AC:4B:5B:87:F5:A2:05:B6:87
