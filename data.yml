@@ -18555,6 +18555,19 @@ packages:
             issue: GH-7635
             apk:
               sha256: 182593076b8bc3390dd5ffdf1021bccba88bdc63e7adac5b190eef04287f3852
+  - package: me.trion.whispertype
+    signature:
+      - fingerprint: FF:CE:34:4A:E2:AD:9B:43:F3:3D:22:88:96:28:52:0C:B2:0E:9A:6C:EF:6B:72:E6:65:B3:A9:BA:F7:79:D4:CC
+        sources:
+          - name: Direct APK Link
+            issue: GH-4578
+            apk:
+              sha256: cc2a5be40410de8e49e45273371da2292d016430ebac177ca794f821fa7baa57
+              link: https://github.com/Trion129/WhisperTypeKeyboard/releases/download/v1.5.1/WhisperTypeKeyboard-1.5.1-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-4578
+            apk:
+              sha256: 62bb4e70b0693168c5a694d3164cca10d0f33d9d7886a2f71cbab07cd6b9e9ab
   - package: me.weishu.kernelsu
     signature:
       - fingerprint: C3:71:06:1B:19:D8:C7:D7:D6:13:3C:6A:9B:AF:E1:98:FA:94:4E:50:C1:B3:1C:9D:8D:AA:8D:7F:1F:C2:D2:D6
