@@ -1337,6 +1337,19 @@ packages:
             issue: GH-5568
             apk:
               sha256: 59d6efea5d03c065ad3fff1eb42bbe774cce9c0296f1af9661eb261820f04ff7
+  - package: be.cuypers_ghys.gaai
+    signature:
+      - fingerprint: 0F:FE:DB:F7:FB:C6:41:7E:BD:87:BA:FF:85:9B:D4:71:72:78:C0:45:7C:5E:B3:2B:37:56:3E:F8:8A:67:23:D4
+        sources:
+          - name: Direct APK Link
+            issue: GH-7279
+            apk:
+              sha256: a456fb139855c9aa721ba7e6440695442b0f01b1a385e36e75bf577820e6771e
+              link: https://github.com/FrankHJCuypers/gaai/releases/download/v1.4.0/Gaai-v104000-1.4.0-26-gd7e925c-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7279
+            apk:
+              sha256: a456fb139855c9aa721ba7e6440695442b0f01b1a385e36e75bf577820e6771e
   - package: be.martinelli.miniflutt
     signature:
       - fingerprint: 39:66:DA:51:B5:B3:E8:59:F0:88:FC:5C:9E:FD:C6:E9:F8:0A:47:57:54:F8:89:D0:CA:E9:81:38:AE:68:8E:5D
