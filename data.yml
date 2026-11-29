@@ -29833,6 +29833,19 @@ packages:
             issue: GH-6470
             apk:
               sha256: 5e785e28a79e2193ca8a4d96a6638f1e27cee172c4d640dd340d07b14ce99232
+  - package: xyz.waozi.pass
+    signature:
+      - fingerprint: 1A:C8:2D:B5:BC:8F:74:2B:81:61:FD:D7:08:3C:EF:C1:6B:39:52:4D:CE:7D:10:3A:7E:B7:F1:EE:19:58:9C:2D
+        sources:
+          - name: Direct APK Link
+            issue: GH-7256
+            apk:
+              sha256: 3b03ca390b5df7a8f9a5434fdfa24c8844b4990c0d4b0989f8f563a10a894a1c
+              link: https://github.com/waozixyz/werk/releases/download/v0.3.1/werk-0.3.1-arm64-v8a.apk
+          - name: F-Droid
+            issue: GH-7256
+            apk:
+              sha256: f86f22f6d8d011d8f5342d546265ccae301a004d2af78a9603af46ac2757a1cc
   - package: xyz.zedler.patrick.doodle
     signature:
       - fingerprint: 64:50:87:9B:2C:3E:90:FF:37:99:03:A7:2A:ED:74:F2:E4:63:F7:96:43:3C:CC:B0:30:F6:BE:D7:78:43:78:B1
