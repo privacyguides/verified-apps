@@ -20440,6 +20440,19 @@ packages:
             issue: GH-6727
             apk:
               sha256: 594c29c37519a690aab6675b2c8913109430a07f6a5c1c45b2e6409c67bc1001
+  - package: dev.darshit.daak
+    signature:
+      - fingerprint: 0D:82:5C:DC:00:69:C9:17:6B:C9:23:2F:4B:E5:A5:26:6D:51:88:8F:54:C8:FC:2F:F1:23:C5:B4:1F:8F:9D:F5
+        sources:
+          - name: Direct APK Link
+            issue: GH-7439
+            apk:
+              sha256: 9f16bc30da3b76a9dba88793bb82ff04e4265035f34f762217c406dbf6c6014e
+              link: https://github.com/darshitpp/daak/releases/download/v0.1.4/daak-0.1.4-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7439
+            apk:
+              sha256: b621aeed0e2f83dd926e9682490fa5beebb4dc4e3aa9f0abd205441692da2545
   - package: dev.davidv.motionsickness
     signature:
       - fingerprint: 2B:38:06:E7:45:D8:09:01:8A:51:BE:58:D0:63:5F:FC:74:CC:97:33:43:94:07:AB:1E:D0:42:4A:4D:B3:E1:FB
