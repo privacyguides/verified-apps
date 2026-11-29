@@ -18516,6 +18516,14 @@ packages:
             issue: GH-649
             apk:
               sha256: 67b613f1e30691badcb0e44867d2b6fbd50117c282c4ebdac5d8297b7610bdb9
+  - package: com.urbandroid.lux
+    signature:
+      - fingerprint: 2F:84:FB:3C:3A:39:CA:F2:01:A1:11:54:03:7B:50:D3:2C:05:A4:C1:18:B8:F1:39:F9:C7:9C:15:FB:D5:54:82
+        sources:
+          - name: Google Play
+            issue: GH-8634
+            apk:
+              sha256: ab8960afc70ae43727b950726235d8b90cd558a70fb72abfd8d44182ca17d8cb
   - package: com.urik.keyboard
     signature:
       - fingerprint: 1C:11:6F:87:9C:3B:87:25:31:B4:65:30:78:C9:A7:BD:67:8C:F0:4D:32:96:AE:CA:5D:2A:C5:F3:81:07:0E:80
