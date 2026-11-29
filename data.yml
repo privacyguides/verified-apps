@@ -10855,6 +10855,23 @@ packages:
             issue: GH-1645
             apk:
               sha256: 5aa20e85d679476eb8b806309b3a0721d4d9f4793a3ab7f858536989fc048994
+  - package: com.monuk7735.nope.remote
+    signature:
+      - fingerprint: 10:99:81:81:77:F5:4A:49:01:B9:C4:48:84:EC:C0:DC:D1:35:E6:31:A7:CD:EA:00:94:E8:05:9F:1B:0D:01:6E
+        sources:
+          - name: Direct APK Link
+            issue: GH-6127
+            apk:
+              sha256: 86e4db783569279a52819f24ba47917e4fdee53ea37fdb480bd7e9ea3eb5b5e2
+              link: https://github.com/monuk7735/nope-remote/releases/download/v2.4/NopeRemote-v2.4.apk
+          - name: F-Droid
+            issue: GH-6127
+            apk:
+              sha256: 286bc2264f17164ff0be5243e603b4483e1502ad966f28d421d31a1ec0f2a855
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6127
+            apk:
+              sha256: 286bc2264f17164ff0be5243e603b4483e1502ad966f28d421d31a1ec0f2a855
   - package: com.moodle.moodlemobile
     signature:
       - fingerprint: 58:A3:72:58:54:2E:B4:05:13:48:3A:DF:F2:4E:62:70:8A:53:C0:34:EA:5C:F1:CE:B4:2A:29:4B:47:F6:37:8A
