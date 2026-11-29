@@ -3876,6 +3876,12 @@ packages:
             issue: GH-4512
             apk:
               sha256: 1991f84091366a41722a366c5599ac28dc0c44c242d8a81b608d2d070dc80c4e
+      - fingerprint: F1:13:50:1A:D5:1F:3B:45:C8:96:15:DE:15:07:53:0B:79:9C:27:67:1F:AB:EB:CD:2C:51:B0:7E:9F:A8:17:12
+        sources:
+          - name: F-Droid
+            issue: GH-5733
+            apk:
+              sha256: d59bc59bf0c713f185a6a838c1dfb5f8d83bdfcd710d35015e9e4b056fd59cda
   - package: com.briankhuu.nfcmessageboard
     signature:
       - fingerprint: 22:9E:A9:F9:AF:E1:20:6D:F0:74:00:5C:E7:E1:91:01:BE:F5:2E:04:E6:A1:31:DC:E3:67:9F:EF:53:68:20:70
