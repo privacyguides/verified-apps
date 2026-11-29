@@ -15840,6 +15840,19 @@ packages:
             issue: GH-4930
             apk:
               sha256: ddc455c7d0fc427a0fb98a774b715d1f25fd2b8978ea6c946891e7716e19ea6c
+  - package: com.tokyoxpa3.socksclient
+    signature:
+      - fingerprint: 3F:B0:1E:DF:2A:80:F5:BD:1D:A6:7B:FE:7B:30:23:46:1B:A9:0E:7F:26:16:21:9E:EE:59:70:71:4F:80:5B:DD
+        sources:
+          - name: Direct APK Link
+            issue: GH-6888
+            apk:
+              sha256: d4d7027e685fe02ffe10fb7c22f332721e9c887d44cbea7d45018bd59fce7c59
+              link: https://github.com/tokyoxpa3/5G-Proxy-Client/releases/download/v1.6.6/5G-Proxy-Client-v1.6.6.apk
+          - name: F-Droid
+            issue: GH-6888
+            apk:
+              sha256: caf0a91d021c1159486e12b1d3b9863534d9e6b87b90343b4f311aee1cee231e
   - package: com.tombursch.kitchenowl
     signature:
       - fingerprint: 71:03:9D:6A:92:CC:AD:12:F0:17:68:5E:11:2D:74:EE:E4:0C:CC:2F:87:31:D9:D1:03:52:31:0D:19:4D:6D:22
