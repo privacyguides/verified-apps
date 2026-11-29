@@ -17668,6 +17668,23 @@ packages:
             issue: GH-8152
             apk:
               sha256: f7fca2dae64536b8900cf1c04463cdc103c6cbb86e7d4a64252ec9451e91d93a
+  - package: de.tu_chemnitz.etit.sse.openstop
+    signature:
+      - fingerprint: 04:42:74:6B:76:B1:E5:FC:F1:EF:6E:AA:BC:03:DD:F9:9A:D7:56:B6:22:17:9B:75:B7:2E:7C:D7:8F:C5:7D:E9
+        sources:
+          - name: Direct APK Link
+            issue: GH-5846
+            apk:
+              sha256: 1faaf692b7bc908acfeb05745ea23386a00eb02817e9e401e6283f650a7871f1
+              link: https://github.com/OPENER-next/OpenStop/releases/download/v0.8.5/OpenStop_v0.8.5.apk
+          - name: F-Droid
+            issue: GH-5846
+            apk:
+              sha256: 0e848b2e95b0f6cb286164027d0199e8f5d831fd35f075dfbc586b8c3887c486
+          - name: Google Play
+            issue: GH-5846
+            apk:
+              sha256: d9969a66146e894b04a6c0ccc383cc170a70a7b950679fdc0277c7cc21211a52
   - package: de.tu_darmstadt.seemoo.nfcgate
     signature:
       - fingerprint: A4:7C:A9:74:D0:E5:40:26:5F:FB:84:38:B5:77:93:6C:CF:0C:BF:1C:BF:C9:89:16:D1:DD:F0:04:E7:7B:2C:3D
