@@ -17934,6 +17934,23 @@ packages:
             issue: GH-2478
             apk:
               sha256: 87ea4bda74115afe7117079e3f6bd38cf303a69050d38bab6ec6246bbfd392dd
+  - package: io.nekohasekai.sfa
+    signature:
+      - fingerprint: 32:25:0A:4B:5F:3A:67:33:DF:57:A3:B9:EC:16:C3:8D:2C:7F:C5:F2:F6:93:A9:63:6F:8F:7B:3B:E3:54:96:41
+        sources:
+          - name: Direct APK Link
+            issue: GH-4664
+            apk:
+              sha256: 6e07580500a0e74881d7d8fc3b4ef9d88dce8e65c8d44a4a41be839fbaeaeaf5
+              link: https://github.com/SagerNet/sing-box/releases/download/v1.13.19/SFA-1.13.19-arm64-v8a.apk
+          - name: F-Droid
+            issue: GH-4664
+            apk:
+              sha256: 382cd451a135b4da7dbdfb031dcc34046b2feb0cb32d3eb69655b20bd376d3f9
+          - name: Google Play
+            issue: GH-4664
+            apk:
+              sha256: aa7781492c2f237633ab93b014e877d4a90d4252e7028878ab9ac5c599977c86
   - package: io.netool.Pro2
     signature:
       - fingerprint: 51:42:F6:94:1E:27:13:AC:B8:75:A3:CA:BE:98:6A:62:8F:63:2E:CF:51:60:02:84:F5:A5:72:73:57:F5:BD:45
