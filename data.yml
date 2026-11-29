@@ -9458,6 +9458,19 @@ packages:
             issue: GH-596
             apk:
               sha256: 1aeae599ceb630a3a7ad6846787a192f64e47bd935e755038fdcfee48e4d93f3
+  - package: com.heronikostudios.metajammer
+    signature:
+      - fingerprint: 36:D6:9B:D7:8C:8A:44:90:C2:BC:3F:53:29:6A:BD:68:88:7E:2A:50:AD:9B:9D:A1:C3:6C:CC:D6:4E:96:AF:01
+        sources:
+          - name: Direct APK Link
+            issue: GH-7598
+            apk:
+              sha256: aa18ffd4907627793bea52173ff1e2301fefb20e636946bcc2ce16f4bdf5cf87
+              link: https://github.com/GabryDX/MetaJammer/releases/download/v0.5.6/MetaJammer-v0.5.6.apk
+          - name: F-Droid
+            issue: GH-7598
+            apk:
+              sha256: 42a01367222e2b0d2f9c3d473e0d2087607df267243a13f85894118a2faa1911
   - package: com.heytap.browser
     signature:
       - fingerprint: |-
