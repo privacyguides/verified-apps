@@ -21889,6 +21889,19 @@ packages:
             issue: GH-1641
             apk:
               sha256: 148a1af96ec47099c0ddbfbf76e9fd7288373bf3cb396d6cce06c520af22b2f1
+  - package: dev.safi.largetext
+    signature:
+      - fingerprint: 42:38:53:A0:BD:43:C7:8F:BA:7E:1E:36:E2:3F:AD:09:EB:1A:25:4C:43:1D:57:19:E1:A8:80:59:9D:E1:F0:75
+        sources:
+          - name: Direct APK Link
+            issue: GH-7922
+            apk:
+              sha256: b08578ab43cb47b684a4e2b620d2c1f5e1369477aaa258c2ae47be80614b7d68
+              link: https://github.com/jan-mate/large-text/releases/download/v1.1.2/large-text-1.1.2.apk
+          - name: F-Droid
+            issue: GH-7922
+            apk:
+              sha256: b08578ab43cb47b684a4e2b620d2c1f5e1369477aaa258c2ae47be80614b7d68
   - package: dev.samuelq.gpx
     signature:
       - fingerprint: FE:69:A4:BA:E0:E3:ED:1B:92:72:84:58:63:C6:C5:BA:B9:A4:62:1A:60:17:FE:2E:61:59:16:0E:8E:71:CF:19
