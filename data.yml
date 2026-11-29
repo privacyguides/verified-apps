@@ -18052,6 +18052,19 @@ packages:
             issue: GH-3454
             apk:
               sha256: 13661479f984ab5ac48f06932e7d77b7fb0799afa3d60889dd37bc130e760fcf
+  - package: dev.mlm.wifi_exporter
+    signature:
+      - fingerprint: 4A:ED:2F:69:1D:F6:4A:7B:0F:EA:25:A6:B8:C8:01:83:C6:DC:52:0E:04:9D:AC:01:78:DE:FA:1D:64:72:22:8F
+        sources:
+          - name: Direct APK Link
+            issue: GH-5653
+            apk:
+              sha256: fbfcfdee80d20fb07646c9db042b648146185aaf2e1c124a5c6c9b34a11c7c9a
+              link: https://github.com/mlm-games/wifi-exporter/releases/download/v0.4.4/wifi-exporter-0.4.4-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-5653
+            apk:
+              sha256: 42e200670ff82c3cf79c54dd5675f9e02df98ee4a37272904d2125bbf3a1dfbe
   - package: dev.msbs.cyclauncher
     signature:
       - fingerprint: 06:33:15:F2:F9:35:4A:EB:1D:0C:51:20:72:03:78:27:72:D1:1D:F7:3A:6C:29:B2:15:13:CC:C5:E2:95:B7:A4
