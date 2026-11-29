@@ -17170,6 +17170,19 @@ packages:
             issue: GH-7315
             apk:
               sha256: 37a5ae3bbf0a974d3f2616a6d034cf860d30848a80d9d3809c4648c45735338a
+  - package: dev.mage.age
+    signature:
+      - fingerprint: B7:2B:A7:C9:B6:FE:10:C0:AA:CC:14:1C:DE:5E:B1:FF:E3:E4:7D:74:73:CA:68:B9:CC:33:9D:D0:D4:FD:CF:A3
+        sources:
+          - name: Direct APK Link
+            issue: GH-5236
+            apk:
+              sha256: d9ac308e2fb205302041b2774926bee541ea037f722cbbcbec7f6d7769389e89
+              link: https://github.com/ElCruncharino/mage/releases/download/v0.1.5/Mage-0.1.5.apk
+          - name: F-Droid
+            issue: GH-5236
+            apk:
+              sha256: 8ca29c0cf11ebcadccb3790592140a057c1443206ed525e9af52e8c01e4ce071
   - package: dev.mi6e4ka.openstore
     signature:
       - fingerprint: 57:F7:EA:8B:41:B7:2E:6E:CF:C5:08:46:AF:ED:12:01:47:1A:8D:37:8E:18:D7:6A:AD:AC:BD:9F:B2:19:DF:98
