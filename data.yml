@@ -23938,6 +23938,19 @@ packages:
             issue: GH-7146
             apk:
               sha256: 2b064d20b1082addf41ccbdfb2104631e0ef2e27b15f7962c09d481e7af103b9
+  - package: io.github.sloppytopp.n0rma
+    signature:
+      - fingerprint: BA:20:8C:C1:31:01:A7:C8:D4:E8:FA:4D:80:16:E5:B3:33:BD:52:2D:64:C7:1D:2A:72:31:79:41:0F:04:9C:22
+        sources:
+          - name: Direct APK Link
+            issue: GH-7555
+            apk:
+              sha256: d35387cdbc965a9617233a671589f32d33fce07980872ce52db3428d3956b307
+              link: https://github.com/sloppytopp/n0rma-android/releases/download/v0.7.0/n0rma-0.7.0.apk
+          - name: F-Droid
+            issue: GH-7555
+            apk:
+              sha256: d35387cdbc965a9617233a671589f32d33fce07980872ce52db3428d3956b307
   - package: io.github.smailzhu.ibeacontasker
     signature:
       - fingerprint: DF:E6:AF:B9:81:26:02:42:78:5C:1D:B4:52:CE:5E:9B:AB:5D:14:08:DE:89:87:FA:9C:39:CC:78:EF:5D:9F:AF
