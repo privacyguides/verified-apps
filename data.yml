@@ -20259,6 +20259,19 @@ packages:
             issue: GH-6538
             apk:
               sha256: 0ac9ef74b5d8a152bf4511be71bb97c47959bf63d02e050523aa0b661e3e6cfa
+  - package: dk.cocode.lifemeter
+    signature:
+      - fingerprint: D3:0C:83:F5:B4:60:05:A5:60:E1:85:15:97:AD:31:B4:D0:73:A9:81:98:65:0F:25:89:BB:8F:2C:68:8B:FF:7E
+        sources:
+          - name: Direct APK Link
+            issue: GH-6745
+            apk:
+              sha256: d600d084836b369159c857e01cf324cf6fd30786d1cc34db2fba1518e3f558b0
+              link: https://github.com/cocodedk/lifemeter/releases/download/v0.1.3/LifeMeter.apk
+          - name: F-Droid
+            issue: GH-6745
+            apk:
+              sha256: d600d084836b369159c857e01cf324cf6fd30786d1cc34db2fba1518e3f558b0
   - package: dk.tacit.android.foldersync.lite
     signature:
       - fingerprint: 2D:20:10:1D:3A:40:63:16:AB:43:31:F7:5E:12:92:E6:1B:79:81:DC:36:E8:08:4B:2D:25:97:EC:40:7C:3E:05
