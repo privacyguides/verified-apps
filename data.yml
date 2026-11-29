@@ -745,6 +745,19 @@ packages:
             issue: GH-657
             apk:
               sha256: eb110a855e0040cb08fec545017c2623eb8536211a14f372d7528ff28edf4fce
+  - package: app.omnitext
+    signature:
+      - fingerprint: 76:4E:7E:C3:7F:86:86:52:88:D4:82:60:95:D4:C6:49:01:0D:91:16:53:FD:00:BA:01:6E:03:7E:5A:66:32:61
+        sources:
+          - name: Direct APK Link
+            issue: GH-8359
+            apk:
+              sha256: 93fee1623445649cd2f7b98e1a67d1dde418b3f0b0593853168327bc0a51e76e
+              link: https://github.com/hikashop-nicolas/omnitext/releases/download/fdroid-2.5/omnitext-fdroid-2.5.apk
+          - name: F-Droid
+            issue: GH-8359
+            apk:
+              sha256: 056539f41e88bed120902c5c9f685d582556437240324748fa48ffc5427a40f0
   - package: app.onloc.android
     signature:
       - fingerprint: AB:E6:80:8D:71:32:0A:B4:96:59:4F:34:BC:3E:53:A8:BD:49:45:9B:06:E7:BC:14:54:6E:8C:31:06:F5:C6:60
