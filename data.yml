@@ -722,6 +722,19 @@ packages:
             issue: GH-6105
             apk:
               sha256: a268b5e68ebb80651a6eef4e93ee05dd486f56300a1b91d292c30702874b4f07
+  - package: app.smallthingz.reverb
+    signature:
+      - fingerprint: 38:66:BC:43:D3:DD:58:BC:0C:FA:9C:71:6A:93:AA:A6:F3:4A:BD:FA:A7:31:5A:3B:92:40:79:39:7D:1D:EC:FE
+        sources:
+          - name: Direct APK Link
+            issue: GH-5257
+            apk:
+              sha256: 0319fa843cf331ea5b98963c29f1103ee878d314be8f0ead1c429a1906cdf0a2
+              link: https://github.com/SmallThingz/reverb/releases/download/v0.1.0/reverb-0.1.0.apk
+          - name: F-Droid
+            issue: GH-5257
+            apk:
+              sha256: a220edc078efcc63f7d14b9f2d2a7b7079acd2e0f48c6ede9f9b9bcbdd5222d2
   - package: app.sterna
     signature:
       - fingerprint: CF:2D:00:7F:7B:FA:44:E0:8E:20:94:3D:E4:FE:17:FB:08:73:70:7F:D7:59:D6:DB:9C:AD:B1:F4:B2:AA:ED:C4
