@@ -14117,6 +14117,19 @@ packages:
             issue: GH-2830
             apk:
               sha256: db159043b49b0c87a6ccd69323e8016d9ec0fbcdb5f3460ab52d98f536c60583
+  - package: com.qralarm.app
+    signature:
+      - fingerprint: EA:33:C2:C5:03:E3:43:0E:12:64:AB:C0:7A:94:B1:2D:C9:5B:64:EB:4A:37:D0:C6:96:0C:56:F3:BC:35:02:97
+        sources:
+          - name: Direct APK Link
+            issue: GH-7570
+            apk:
+              sha256: 94ac370d2fde209ceaf12ef0ddb74e7a9f4060ad88be43b5f57cb5e745babc2c
+              link: https://github.com/elementbrome/NoChoiceAlarm/releases/download/v1.5.5/NoChoiceAlarm-1.5.5.apk
+          - name: F-Droid
+            issue: GH-7570
+            apk:
+              sha256: 94ac370d2fde209ceaf12ef0ddb74e7a9f4060ad88be43b5f57cb5e745babc2c
   - package: com.quad9.aegis
     signature:
       - fingerprint: 55:78:20:BD:0F:0E:C5:AC:38:7E:A4:DA:0C:9B:72:19:92:CF:29:32:D5:53:93:26:FF:B6:4B:33:47:15:5F:DB
