@@ -7958,6 +7958,19 @@ packages:
             issue: GH-6681
             apk:
               sha256: 0bff6b31036b982b936051007859a804bb0c7d5913f05ae88a365188b3fbb46f
+  - package: com.gymmane.app
+    signature:
+      - fingerprint: 3B:C3:A9:B2:F6:50:CA:20:8C:6C:84:D5:2C:1A:9C:BD:6E:67:82:E6:90:FA:2E:8F:30:64:80:A4:C9:CA:A0:95
+        sources:
+          - name: Direct APK Link
+            issue: GH-5557
+            apk:
+              sha256: afee5f6581249e52d1717105d23752a31aea2973c89b6bd82054067c2a9fbd56
+              link: https://github.com/InlitX/GymMane/releases/download/v1.1.0/GymMane-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-5557
+            apk:
+              sha256: 0598008444921fb444fbed34ba0142ee8e0d467144e7be7a7878cfed6d4a8740
   - package: com.hackerapps.jargon
     signature:
       - fingerprint: FD:7D:80:37:10:A1:D4:3E:48:C3:C5:DF:4C:6A:49:0E:62:73:BF:7D:33:3C:98:DC:26:CB:BD:02:D1:48:49:2E
