@@ -892,6 +892,19 @@ packages:
             issue: GH-4739
             apk:
               sha256: 43ed539af99b8280ae6f8f352b9ac5f976844c69d0e9aa9deaf566e77ff5e75b
+  - package: app.zxtune.fdroid
+    signature:
+      - fingerprint: 29:56:DF:95:7F:04:7F:E8:16:49:EC:0B:6B:45:CA:61:EB:B5:E0:DA:29:50:61:D0:66:92:AB:0E:4A:AC:E6:18
+        sources:
+          - name: Direct APK Link
+            issue: GH-6375
+            apk:
+              sha256: 7ee0e90dc849c40d0d481ed691c0e4d14fd1994223a387a46a2e2b6d6d37dd0b
+              link: https://github.com/vitamin-caig/zxtune/releases/download/r5110/zxtune_r5110-fdroid_armeabi-v7a.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6375
+            apk:
+              sha256: 5e7bfbe5a21986621b085a8484901b746f40eb894c271e9b8da8d8998a4f3003
   - package: appinventor.ai_ondraaudy.ADSBFT
     signature:
       - fingerprint: AA:66:5C:0F:41:D2:86:F8:08:23:17:4C:DB:3C:EE:F4:12:D7:20:B5:B2:31:8C:A7:46:FB:BF:08:EF:65:93:28
