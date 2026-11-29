@@ -4457,6 +4457,14 @@ packages:
               sha256: 0ac105f1838d05931c2d08047ccd088ddc066866487f9011fb29da0567bb6595
           - name: HTTPS Verified Domain
             issue: GH-2195
+  - package: com.block.juggle
+    signature:
+      - fingerprint: 91:58:F5:EC:26:6A:BA:9A:BD:A4:86:ED:1D:FE:A9:00:B0:A2:11:92:7D:35:86:E0:23:C4:1C:80:C3:93:A5:D1
+        sources:
+          - name: Google Play
+            issue: GH-8477
+            apk:
+              sha256: e2f3bb995ca92f17c44cb48f367c20006d066b784f43a22eac2858e0b5b2fde9
   - package: com.block.puzzle.jewel.games.blast.free
     signature:
       - fingerprint: E6:76:1C:85:FE:63:1F:F8:B9:04:41:9D:D5:C3:F1:A0:2D:8D:8D:2F:8A:D2:D9:7E:F7:6C:54:26:9A:DC:07:36
