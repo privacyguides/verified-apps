@@ -47,6 +47,19 @@ packages:
             issue: GH-4801
             apk:
               sha256: 9061eed86234e794a84f3560457056c93886c0092e87639f6791edd29e6efd99
+  - package: ac.mdiq.podcini.X
+    signature:
+      - fingerprint: CD:13:28:FB:5C:2C:CF:50:CB:99:E3:FF:07:6E:B5:FE:88:29:8F:E2:83:66:98:9D:CF:9D:98:99:D5:EB:69:40
+        sources:
+          - name: Direct APK Link
+            issue: GH-4802
+            apk:
+              sha256: 839658c2552baf7382f9dde8eed6421dc3f8090f45e754b4d3819e6bafc09dae
+              link: https://github.com/XilinJia/Podcini.X/releases/download/v11.2.2.8-1/Podcini.X-free-arm64-v8a-11.2.2.8-1.apk
+          - name: F-Droid
+            issue: GH-4802
+            apk:
+              sha256: 6efe3f59fa27aaf4018234ad20da5f6b59fb7fff3648820301851169595bed2e
   - package: ac.stresa.uturn
     signature:
       - fingerprint: CD:13:28:FB:5C:2C:CF:50:CB:99:E3:FF:07:6E:B5:FE:88:29:8F:E2:83:66:98:9D:CF:9D:98:99:D5:EB:69:40
