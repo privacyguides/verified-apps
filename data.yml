@@ -16074,6 +16074,14 @@ packages:
             issue: GH-5595
             apk:
               sha256: e14d140bac072a62923c407eef4c200954908d6edc0fa195e61bafab584f74a4
+  - package: com.sidhant.wallet
+    signature:
+      - fingerprint: 89:DA:6C:B3:D0:C1:1C:36:59:D5:C0:F6:37:C4:9C:70:90:C2:71:0F:DB:25:3F:D9:0F:A1:D9:7E:B0:38:C7:D5
+        sources:
+          - name: F-Droid
+            issue: GH-7955
+            apk:
+              sha256: 62e31f61c10947f54b6a2599ea03c9c18e81574d28669d905d89522ddf4c98e0
   - package: com.sidhant.watersort
     signature:
       - fingerprint: AE:CB:14:87:2F:43:11:E3:27:E4:EA:FD:49:E5:8E:F6:3C:D3:F1:EB:81:14:C6:4A:20:CC:4F:8E:4B:C8:0C:6F
