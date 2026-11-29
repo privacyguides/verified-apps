@@ -17028,6 +17028,19 @@ packages:
             issue: GH-5666
             apk:
               sha256: 457beeec5f0c8f406128a03341f4245d8009fb33787363d485de110bd6d543dd
+  - package: com.thothterm.debian
+    signature:
+      - fingerprint: CA:32:6F:06:76:47:4F:7D:E4:81:3C:D2:7E:C8:C6:18:76:79:26:79:0B:E5:E6:93:6C:4C:11:2E:2B:AB:5C:A6
+        sources:
+          - name: Direct APK Link
+            issue: GH-7791
+            apk:
+              sha256: 0be42eace58f976f72d7bebd3b41eea1e60aa936969134952666d657f386b01e
+              link: https://github.com/Lord1Egypt/AndroidThothTerm/releases/download/trixie-v0.4.2/ThothTerm-ThothDock-v0.4.2.apk
+          - name: F-Droid
+            issue: GH-7791
+            apk:
+              sha256: 6e0910993c02e97b486a698dbd72adf790a7147576834c71ae4dd16e3ff9ce1c
   - package: com.threesixtyentertainment.nesn
     signature:
       - fingerprint: B8:AC:76:C8:AB:8C:BD:34:A2:9C:71:E0:42:EF:6E:05:8A:7A:77:37:77:F3:FF:CB:3D:6C:59:BE:F6:A0:7C:42
