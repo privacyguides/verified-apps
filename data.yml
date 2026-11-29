@@ -16927,6 +16927,19 @@ packages:
             issue: GH-4502
             apk:
               sha256: 0e46d2aecb424f60e3e768226e9feffc09379b0e1533aa14161c4ee510be4315
+  - package: com.swim.abrechnung
+    signature:
+      - fingerprint: 56:BF:71:34:10:D2:90:0F:20:03:7A:B6:D4:1D:03:91:71:AC:02:36:3C:75:F2:D8:95:CF:B7:26:A4:1F:25:B5
+        sources:
+          - name: Direct APK Link
+            issue: GH-8149
+            apk:
+              sha256: d1bcc669b45870d52f6d7d1e9c521b9b08cee29d3261c170307fd76acd2c9dc4
+              link: https://github.com/sumsaburu/SwimAbrechnung/releases/download/v1.2.3/app-release.apk
+          - name: F-Droid
+            issue: GH-8149
+            apk:
+              sha256: 35aa390039ecef8d0366e37445aea36ddee0ff1618ebf5a9cdc013afd6d62b57
   - package: com.swordfish.lemuroid
     signature:
       - fingerprint: 36:E9:85:3F:48:84:E5:5C:35:80:3D:BF:67:1E:14:93:E8:B0:B4:D3:3E:63:5E:D8:4D:BA:A8:3B:CA:D8:30:3C
