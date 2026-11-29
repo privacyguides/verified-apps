@@ -24265,6 +24265,19 @@ packages:
             issue: GH-2478
             apk:
               sha256: 87ea4bda74115afe7117079e3f6bd38cf303a69050d38bab6ec6246bbfd392dd
+  - package: io.loopstring.readme
+    signature:
+      - fingerprint: F7:30:C4:68:C3:3F:4D:E8:EC:5B:69:17:92:03:99:16:9C:CD:EF:26:64:DE:F8:6F:FC:4F:0D:BE:01:53:5B:F5
+        sources:
+          - name: Direct APK Link
+            issue: GH-7552
+            apk:
+              sha256: d08e6606928197cd81f3964839c2d17dcc448789e7b86fecbac2425789ba4e14
+              link: https://github.com/JoshShearer/Read-Me/releases/download/v1.1.0/read-me-1.1.0-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7552
+            apk:
+              sha256: f6b4f1030b78b1dca7ebee820b0840479a640d477eb214896fcc1a53afd9cc09
   - package: io.nekohasekai.sfa
     signature:
       - fingerprint: 32:25:0A:4B:5F:3A:67:33:DF:57:A3:B9:EC:16:C3:8D:2C:7F:C5:F2:F6:93:A9:63:6F:8F:7B:3B:E3:54:96:41
