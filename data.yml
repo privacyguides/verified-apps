@@ -3740,6 +3740,19 @@ packages:
             issue: GH-7055
             apk:
               sha256: 0f3b258c94c671448bc81f69b8e1dc5adc1c10ba3fb3764133bd184cbd5bbb35
+  - package: com.braniik.slate
+    signature:
+      - fingerprint: 08:A6:48:74:B9:FE:07:7F:83:0B:50:58:90:0E:E3:E1:F6:2B:C1:82:A7:18:78:92:35:F9:4D:1B:B6:22:06:DD
+        sources:
+          - name: Direct APK Link
+            issue: GH-5387
+            apk:
+              sha256: 97c3458dee52b2619323e338ecb5ca1f16c66072b19b5576c258f2390ad21aab
+              link: https://github.com/braniik/slate/releases/download/v1.0/slate-1.0.apk
+          - name: F-Droid
+            issue: GH-5387
+            apk:
+              sha256: 0d5d39af7249bdcbf18c294cd79066a35dd59064da42951a7b8561e6cdb1a084
   - package: com.brave.browser
     signature:
       - fingerprint: 9C:2D:B7:05:13:51:5F:DB:FB:BC:58:5B:3E:DF:3D:71:23:D4:DC:67:C9:4F:FD:30:63:61:C1:D7:9B:BF:18:AC
