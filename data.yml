@@ -18525,6 +18525,14 @@ packages:
               sha256: f8f9713c8fb7214ce0a976453ec4a8df519098d2e03c4be38b4032816b9a03f0
           - name: HTTPS Verified Domain
             issue: GH-8351
+  - package: com.venngo.mobileperks
+    signature:
+      - fingerprint: 70:4B:9C:17:26:A6:B1:40:A1:B1:5E:46:B4:B7:71:03:1F:B5:79:18:83:FC:EE:23:6D:4F:9F:24:81:B1:22:30
+        sources:
+          - name: Google Play
+            issue: GH-8434
+            apk:
+              sha256: bf1861ab3e6dc93e4176cce4fef68e95ba8949d472be07576dca02d4f28be35c
   - package: com.ventogames.findthecat
     signature:
       - fingerprint: F7:31:27:D1:25:C5:81:27:18:48:36:33:D5:F6:CA:9B:ED:81:0B:D0:39:58:C0:79:4E:AF:43:54:FF:7C:7F:8C
