@@ -19727,6 +19727,23 @@ packages:
             issue: GH-1895
             apk:
               sha256: eabf6e05df9992a35fb50e6f61bbf3ee91d4e507806c023da0d9d89d36a861ac
+  - package: io.github.ronynn.karui
+    signature:
+      - fingerprint: 13:1B:38:99:E1:16:09:41:01:8C:6A:D7:17:FA:CA:2A:60:87:29:01:3E:85:AF:4A:E8:70:27:3B:DA:C1:91:9A
+        sources:
+          - name: Direct APK Link
+            issue: GH-5502
+            apk:
+              sha256: cb62a879fd2553f755c61178230e00e74300e31faf0124229c1db068a6f59763
+              link: https://github.com/ronynn/karui/releases/download/1.8/karui-release.apk
+          - name: F-Droid
+            issue: GH-5502
+            apk:
+              sha256: 9bfedda75d5c11a4ed0fad78a051537d2741a22381876fa8a1576cc3ed9d52ca
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5502
+            apk:
+              sha256: 9bfedda75d5c11a4ed0fad78a051537d2741a22381876fa8a1576cc3ed9d52ca
   - package: io.github.rotundtapir.fivehundred
     signature:
       - fingerprint: 86:C4:86:10:5E:D5:06:2B:90:81:5F:EC:97:31:10:29:AB:55:69:73:59:26:C3:23:C7:89:6C:8D:64:B7:8D:65
