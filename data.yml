@@ -19219,6 +19219,19 @@ packages:
             issue: GH-4751
             apk:
               sha256: da5d1c458dd2ae9652101a34ebe07d82f84c2caa45a31fa8b422c5d5fd6fcb4d
+  - package: me.sankethbk.dairyapp
+    signature:
+      - fingerprint: 54:20:DC:09:66:39:61:B3:64:F8:21:53:2C:A1:14:54:4F:F6:F9:59:D6:BA:80:E6:05:CC:6D:E7:F3:AB:7B:B0
+        sources:
+          - name: Direct APK Link
+            issue: GH-4852
+            apk:
+              sha256: 192773dc07626f9c8f1865c1304cbc4ace65339de8d57c848c58888fd08e0307
+              link: https://github.com/SankethBK/diaryvault/releases/download/2.3.7/diaryvault-arm64-v8a-2.3.7.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4852
+            apk:
+              sha256: aa467dfe17fdadb659182225e1007daae5ec82f387431a95073856f775d19f32
   - package: me.timschneeberger.rootlessjamesdsp
     signature:
       - fingerprint: 95:0B:C2:0F:05:7A:CB:B2:C4:CA:D7:5F:08:C7:25:C9:72:DB:B6:73:B7:B0:78:5D:9F:DA:88:C2:F5:1D:F3:73
