@@ -1022,6 +1022,19 @@ packages:
             issue: GH-4739
             apk:
               sha256: 43ed539af99b8280ae6f8f352b9ac5f976844c69d0e9aa9deaf566e77ff5e75b
+  - package: app.zornslemma.dayfile
+    signature:
+      - fingerprint: 93:04:F9:46:6C:2C:1C:DC:4D:19:46:A5:CB:CF:E2:CB:6B:5C:E9:86:5C:5E:BB:BD:A1:2D:EE:16:EB:9E:F3:F6
+        sources:
+          - name: Direct APK Link
+            issue: GH-7469
+            apk:
+              sha256: ee4198c2ec632357ef83320447926bc57a1a9934fe56c93c9ca4016d542392f1
+              link: https://github.com/ZornsLemma/dayfile/releases/download/v0.1/app.zornslemma.dayfile_1.apk
+          - name: F-Droid
+            issue: GH-7469
+            apk:
+              sha256: 824cf58e4dddffab728ba3d0ababcca14b3641a14d2ab2670c36b96eea29d8f2
   - package: app.zornslemma.mypricelog
     signature:
       - fingerprint: 2E:1A:2A:E1:2C:E5:B3:45:F1:8E:A5:DE:56:95:19:E0:A2:0E:F4:3C:E0:4D:A4:0E:AC:1E:8A:B5:67:68:D0:A4
