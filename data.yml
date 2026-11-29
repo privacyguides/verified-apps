@@ -30183,6 +30183,12 @@ packages:
               sha256: 568e62defe4a026784284678e7667e5afdc17cc4b9ac14cca58bd4c3b2e482a1
   - package: org.purplei2p.i2pd
     signature:
+      - fingerprint: 12:F9:A5:80:1B:C2:3C:D1:E1:01:1F:E3:EF:13:0F:9D:11:97:F1:8B:FD:60:73:0A:D2:27:CF:C2:0E:73:D0:A8
+        sources:
+          - name: F-Droid
+            issue: GH-7650
+            apk:
+              sha256: 7091c7b161f00b62d175554024520fdab9004eb8dcbf6ceabea7872a571a747f
       - fingerprint: FC:C3:C7:34:9E:22:6A:77:B3:70:46:BB:00:FD:04:BB:A5:30:32:21:01:F8:62:F3:6D:8C:3D:B0:EB:B6:35:20
         sources:
           - name: Direct APK Link
