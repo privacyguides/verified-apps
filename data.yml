@@ -6501,6 +6501,19 @@ packages:
             issue: GH-1027
             apk:
               sha256: 42e65665cbe26e134a0a0b9ff81756d269f97e566287e03e4f9a46b7281bdf5a
+  - package: com.elasticrock.keepscreenon
+    signature:
+      - fingerprint: BB:95:03:BE:14:86:02:81:33:B3:3E:AB:CE:97:32:10:0E:9A:33:10:65:E3:2F:A2:A0:33:A9:34:98:BA:E6:D6
+        sources:
+          - name: Direct APK Link
+            issue: GH-7590
+            apk:
+              sha256: 8182f3056b183837f800c91306ed45a5319415feb948695ea76c8a30d7080f86
+              link: https://github.com/elastic-rock/KeepScreenOn/releases/download/v1.29.1/com.elasticrock.keepscreenon_v1.29.1.apk
+          - name: F-Droid
+            issue: GH-7590
+            apk:
+              sha256: 8182f3056b183837f800c91306ed45a5319415feb948695ea76c8a30d7080f86
   - package: com.electra.app
     signature:
       - fingerprint: 0B:34:23:7D:CA:49:7A:3B:FC:F5:6E:A2:8E:08:DE:7F:21:62:D9:04:BB:A6:AC:45:69:60:51:BD:37:23:F4:49
