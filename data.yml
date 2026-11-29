@@ -16270,6 +16270,19 @@ packages:
             issue: GH-3075
             apk:
               sha256: c496c9da6bca5766d42c83c7deef5948927e05a8abc35996a4df8c21dbfb1fcb
+  - package: com.zaifears.locreminder
+    signature:
+      - fingerprint: E5:94:D9:5D:A8:57:CB:75:C7:AB:F9:91:91:57:22:08:66:71:81:5B:7E:E1:05:CF:9E:22:4B:EC:48:85:81:15
+        sources:
+          - name: Direct APK Link
+            issue: GH-6036
+            apk:
+              sha256: b17c03b15dfcc9745e70a4931890ed53a8ef55d0e4c398e738f466ed259eb6b1
+              link: https://github.com/zaifears/locreminder/releases/download/v1.9.7/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-6036
+            apk:
+              sha256: 682b90ff11133be5788ebe8444832c9a532a91ad23b998c13ee45bbad3980be3
   - package: com.zaneschepke.wireguardautotunnel
     signature:
       - fingerprint: 52:04:D8:2E:76:6E:8A:A1:4D:CB:B0:6D:C7:0A:EB:AE:2B:DD:81:2D:4D:62:03:CD:52:1A:8A:68:5D:7D:3D:80
