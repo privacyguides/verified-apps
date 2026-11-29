@@ -7205,6 +7205,19 @@ packages:
             issue: GH-6857
             apk:
               sha256: 391b608e645fdf50d66b33d503378bd3bb0ede361982b9075bcfb3aacd34e3ed
+  - package: com.filestech.sms
+    signature:
+      - fingerprint: B0:9A:95:11:14:90:88:85:AE:FE:61:44:AC:98:09:75:DD:8B:D8:89:BE:B9:E6:16:76:A5:C2:C8:96:6C:68:7D
+        sources:
+          - name: Direct APK Link
+            issue: GH-7797
+            apk:
+              sha256: eff144eb2e019462ef338423fc148940438d154121601c2044edaa66500fe353
+              link: https://github.com/gitubpatrice/SMS-TECH/releases/download/v1.29.1/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-7797
+            apk:
+              sha256: 23abba2724e60efa6aa35ae2dbff216bbc5a08d5c3dc69318fb6960375e05013
   - package: com.finalwire.aida64
     signature:
       - fingerprint: 06:E0:B6:A9:D2:0A:A3:48:E2:91:57:95:17:8D:63:54:4F:05:67:11:D3:FC:18:2C:B6:08:14:A1:E6:43:E2:76
