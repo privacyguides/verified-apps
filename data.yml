@@ -8050,6 +8050,19 @@ packages:
             issue: GH-3623
             apk:
               sha256: c2248f59141157c467fb7b1f5ca42b8672503ed7704fec97c3076029da6005db
+  - package: com.jayc180.rhythmengine
+    signature:
+      - fingerprint: E8:F8:57:B7:A1:77:40:E5:26:D1:87:9A:0C:9D:28:8F:45:C8:19:3E:7E:92:80:C1:FD:4F:05:8B:A0:D9:68:06
+        sources:
+          - name: Direct APK Link
+            issue: GH-4849
+            apk:
+              sha256: 95a532dd6e1c0c67308ce827e134785d7e26484d08d83af71fd7b39a523ec01f
+              link: https://github.com/JayC180/prog-metronome/releases/download/v1.05/ProgMetronome-Android.apk
+          - name: F-Droid
+            issue: GH-4849
+            apk:
+              sha256: 1894de493ea5dc10becbf26d05f9a8eb74e61414d099920736ca6a0921713d6b
   - package: com.je.dejpeg
     signature:
       - fingerprint: 8F:30:C8:AC:0C:AB:1B:DA:35:6E:7F:E6:E0:75:71:14:D2:E7:09:BF:0E:94:D3:06:6C:F0:A2:48:EA:18:69:4F
