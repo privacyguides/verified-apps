@@ -6919,6 +6919,14 @@ packages:
             issue: CB-331
             apk:
               sha256: 7dab88c14fa043aac3f49a6b50cbbf9a8dc60cb18dd27aaead4ea93717a18dd2
+  - package: com.ecw.healow
+    signature:
+      - fingerprint: D6:A7:BC:92:2F:B2:E7:13:99:15:E9:34:EB:BA:DF:36:83:C5:25:CB:C4:4F:9D:EF:11:5A:70:FA:A5:77:02:87
+        sources:
+          - name: Google Play
+            issue: GH-8610
+            apk:
+              sha256: 555b44202f68ff39d8468ff43bd655b446512e3b4659a779bb5f832736ee3eaa
   - package: com.eddyizm.degoogled.tempus
     signature:
       - fingerprint: B7:85:01:B9:34:D0:4E:0A:CA:8D:94:AF:D6:72:6A:4D:1D:CE:65:79:7F:1D:41:71:0F:64:3C:29:00:EB:1D:1D
