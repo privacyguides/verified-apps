@@ -18974,6 +18974,19 @@ packages:
             issue: CB-271
             apk:
               sha256: 02913cd498945a8e044f8fa76001abea3024190ad4a1517401f645efbd43161e
+  - package: de.spoolmaker.android
+    signature:
+      - fingerprint: 61:28:4F:96:A2:85:D7:AF:75:5F:9A:55:93:B7:86:FD:9B:74:68:6F:A4:61:61:98:EF:CE:E9:03:C5:05:D3:EB
+        sources:
+          - name: Direct APK Link
+            issue: GH-6749
+            apk:
+              sha256: 5c521be8ca9ede98e902ce25ae36cb806b7487212b36d11c51b4e19688f416c4
+              link: https://github.com/joker-mik/SpoolMakerAndroid/releases/download/v1.2.4/SpoolMaker-1.2.4.apk
+          - name: F-Droid
+            issue: GH-6749
+            apk:
+              sha256: 5c521be8ca9ede98e902ce25ae36cb806b7487212b36d11c51b4e19688f416c4
   - package: de.starfinanz.fico2.xamarin
     signature:
       - fingerprint: 48:53:EB:52:4C:DF:4A:22:EB:41:94:7B:0D:3F:49:F0:2F:9C:F3:00:42:88:0E:F6:29:85:47:92:2E:3A:E9:DD
