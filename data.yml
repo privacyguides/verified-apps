@@ -26484,6 +26484,19 @@ packages:
             issue: GH-1945
             apk:
               sha256: 1de11645ee2bd177adf31a933494b8ce32b6cdaf1843c7852894f449d193e927
+  - package: org.androidlabs.filewall
+    signature:
+      - fingerprint: 84:5F:E5:1C:22:2D:CF:D6:9F:D9:FB:0A:8F:1A:D2:E3:13:C0:8A:B9:5F:6B:26:1C:2F:8C:32:65:E2:B6:71:5E
+        sources:
+          - name: Direct APK Link
+            issue: GH-7547
+            apk:
+              sha256: 41b10637ffceb49d55e96ed19510074072ca09ee4b255bdce36ac3ca9b980061
+              link: https://github.com/AndroidLabs-org/Filewall/releases/download/v1.0.0/Filewall-v1.0.0.apk
+          - name: F-Droid
+            issue: GH-7547
+            apk:
+              sha256: 41b10637ffceb49d55e96ed19510074072ca09ee4b255bdce36ac3ca9b980061
   - package: org.andstatus.todoagenda
     signature:
       - fingerprint: 95:77:DF:E6:DE:7A:E7:CE:7B:6B:E2:63:54:8C:F5:F3:5F:6A:BE:AD:64:0C:A3:89:5A:D4:E1:C0:B9:51:C7:88
