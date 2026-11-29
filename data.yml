@@ -27953,6 +27953,19 @@ packages:
             issue: CB-76
             apk:
               sha256: d0e31c8dbb338e61220373be61ee524c8476f39aa2d59517984fe45c5e7576c3
+  - package: org.matrix.chromext
+    signature:
+      - fingerprint: B1:0B:03:39:3E:1F:7D:F4:9A:6D:CD:97:CD:B6:47:8F:B1:9C:B5:EF:D2:02:48:41:BE:11:29:FD:80:76:97:ED
+        sources:
+          - name: Direct APK Link
+            issue: GH-7518
+            apk:
+              sha256: 81838fe385cca6337d0bfaa9669c3755ccacdd0449ac17fe59b2f8c7026c87ca
+              link: https://github.com/JingMatrix/ChromeXt/releases/download/v3.9.1/ChromeXt-signed.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7518
+            apk:
+              sha256: 81838fe385cca6337d0bfaa9669c3755ccacdd0449ac17fe59b2f8c7026c87ca
   - package: org.meetingguide
     signature:
       - fingerprint: 79:D5:76:8B:78:1B:9D:C5:A6:C6:3E:77:D4:57:A0:50:5C:C1:1D:D5:41:3F:13:89:3D:4B:78:09:A1:E9:5D:C7
