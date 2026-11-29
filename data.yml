@@ -29653,6 +29653,19 @@ packages:
               sha256: 313ac62f40378932cd39bb1d41311b38e157424354ef4255ccabca0efc0cea08
           - name: HTTPS Verified Domain
             issue: GH-6061
+  - package: works.merc.keryx
+    signature:
+      - fingerprint: 53:6F:71:55:02:1D:73:41:91:35:CB:67:DD:3C:7C:3E:31:6C:FD:C6:07:73:52:08:DF:D4:5D:97:1E:42:6D:20
+        sources:
+          - name: Direct APK Link
+            issue: GH-7257
+            apk:
+              sha256: 00735652ef569404c3f70370fb6d4db869722d370f11a2bdec3828951826f519
+              link: https://github.com/shimataro/keryx/releases/download/v0.25.0/Keryx-0.25.0-android-fdroid.apk
+          - name: F-Droid
+            issue: GH-7257
+            apk:
+              sha256: 06f7752bf587c6e5c43039b39cb95b9bd508d2f4c3bb8812ab13860de0242b4c
   - package: ws.xsoh.etar
     signature:
       - fingerprint: 3F:31:76:C3:CE:18:9C:98:05:4F:F9:E1:D3:2D:AE:CF:00:A4:15:72:F4:C7:BD:2B:2F:80:60:72:52:DD:B0:6E
