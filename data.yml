@@ -6463,6 +6463,19 @@ packages:
             issue: GH-1810
             apk:
               sha256: 71d3cecd69b644da81682d95fd0030caad4ce90227859236486250d885f2d67e
+  - package: com.freetime.ssmpc
+    signature:
+      - fingerprint: FB:4A:98:17:25:8A:42:86:62:BE:72:A7:73:6B:26:65:F4:87:8C:91:31:02:05:5C:F9:E7:6E:E9:F4:5F:62:A7
+        sources:
+          - name: Direct APK Link
+            issue: GH-6169
+            apk:
+              sha256: 6069f7afd2204beaec7e217b9fea21df1c37ba0b846fe12bf753a930ee84e02f
+              link: https://github.com/FreetimeMaker/SuperSMP-Companion-App/releases/download/v2.0.1/SSMPC-v2.0.1.apk
+          - name: F-Droid
+            issue: GH-6169
+            apk:
+              sha256: 6069f7afd2204beaec7e217b9fea21df1c37ba0b846fe12bf753a930ee84e02f
   - package: com.frerisdev.opnsenseapp
     signature:
       - fingerprint: 26:B9:73:1D:D7:FB:EB:2D:24:D2:E1:48:60:CD:CC:14:75:5E:F8:34:2D:5F:4C:B9:5C:66:CE:BC:C7:0D:B1:CB
