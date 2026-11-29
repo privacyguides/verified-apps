@@ -25906,6 +25906,14 @@ packages:
             issue: GH-1794
             apk:
               sha256: ece8e98b420feadc4265abb9558c14c944a1580794490e462d6e6cf205a4eeb4
+  - package: name.monwf.customiuizer
+    signature:
+      - fingerprint: 0B:EC:10:8C:CF:AB:D3:80:75:3D:2E:D6:80:90:39:8D:DF:E4:36:D4:7D:67:BD:B0:BB:50:C9:69:B8:0F:C6:A1
+        sources:
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7737
+            apk:
+              sha256: 729c8a137cb2bec8575ae6b5b8dd4484bda8154c46d68404744c439bf8142417
   - package: ncit.gov.efaasblue
     signature:
       - fingerprint: 92:76:E3:A8:17:4E:EB:81:5C:79:F6:9A:7C:CD:34:37:42:6A:DA:A3:79:E7:ED:83:3A:D9:60:5E:69:40:33:D5
