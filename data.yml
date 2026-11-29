@@ -19333,6 +19333,19 @@ packages:
             issue: GH-5242
             apk:
               sha256: 5a3676cfbb6ccbb1ad2e6ae119c9da05ee89c6c295e4bf4fc0a28017229b9daf
+  - package: io.github.stardomains3.oxproxion
+    signature:
+      - fingerprint: 3F:3A:F0:C2:B7:24:C4:91:84:58:C2:23:50:8A:61:17:8E:27:D1:92:CA:F9:42:AA:2D:58:25:30:1B:B1:07:8E
+        sources:
+          - name: Direct APK Link
+            issue: GH-5301
+            apk:
+              sha256: ef2a7dba444ec22fe17f965e7d5495bd0ddbe2f29e698ab7f462319f0e0796ae
+              link: https://github.com/stardomains3/oxproxion/releases/download/v2.2.1/app-release.apk
+          - name: F-Droid
+            issue: GH-5301
+            apk:
+              sha256: 152ae50d2e0c33ad8ba92dbe9d8a09913fb6871235d92292ff97be2b6f680bb0
   - package: io.github.thezupzup.linthra
     signature:
       - fingerprint: 83:51:89:AE:30:DF:4D:23:58:85:80:E0:A8:6E:5E:9B:67:EA:2A:27:45:FD:A5:10:75:9F:22:A3:D0:A7:8B:6C
