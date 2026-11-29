@@ -14852,6 +14852,14 @@ packages:
             issue: GH-3975
             apk:
               sha256: 9878f589db7378b5bfb6fdf5f0d8acfdc70f2d5900879c3202f494cf55ed7a0d
+  - package: com.prof18.feedflow
+    signature:
+      - fingerprint: 90:EF:EB:4F:04:23:6A:1D:D4:8B:83:0E:5B:53:0E:47:40:64:53:93:5A:16:B2:BD:C4:F1:11:A4:83:A8:14:7D
+        sources:
+          - name: F-Droid
+            issue: GH-8490
+            apk:
+              sha256: 63b1efea83e8e6d9e95a36a3789a3992b43090ab1e7f39124eeeaef0a8e178e2
   - package: com.professor.zerion
     signature:
       - fingerprint: D7:FD:B1:11:25:89:0D:13:3A:E8:9D:8B:A4:F4:33:1D:90:45:E2:1E:F0:1D:98:99:A7:CD:EE:68:88:F7:04:C8
