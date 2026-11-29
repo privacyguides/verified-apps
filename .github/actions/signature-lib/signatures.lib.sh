@@ -570,7 +570,7 @@ signatures_sync_codeberg_issue_labels() {
 #
 # Echoes the pushed commit SHA on success (return 0). Returns 3 when the delta yields no change
 # against the current tip (nothing to commit, e.g. another run already added it). Returns 1 on
-# delta failure or exhausted retries.
+# delta failure or exhausted retries. Workflows call it through submission_commit_to_main.
 #
 # Usage: submission_cas_commit_push <apply_fn> <ref> <message_file> <author> <files> [max_attempts]
 submission_cas_commit_push() {
@@ -620,6 +620,32 @@ submission_cas_commit_push() {
 
   echo "CAS: exhausted ${max} attempts pushing to ${ref}" >&2
   return 1
+}
+
+# Commit the caller's delta to main as the Privacy Guides bot, signed with $SSH_KEY, and report
+# the outcome as the step output commitSha (empty when main already has the change). The
+# workflow steps that write to main call this with their own apply function, so the signing
+# set-up and the meaning of each return code live in one place.
+# Usage: submission_commit_to_main <apply_fn> <message_file> <author>
+submission_commit_to_main() {
+  local apply_fn="$1" msg_file="$2" author="$3" key_file sha rc=0
+
+  key_file=$(submission_configure_git_signing "$SSH_KEY")
+  sha=$(submission_cas_commit_push "$apply_fn" main "$msg_file" "$author" \
+    $'data.yml\ndata-verified-domains.yml') || rc=$?
+  rm -f "$key_file"
+
+  case "$rc" in
+    0) echo "commitSha=$sha" >> "$GITHUB_OUTPUT" ;;
+    3)
+      echo "commitSha=" >> "$GITHUB_OUTPUT"
+      echo "main already has this change; nothing to commit."
+      ;;
+    *)
+      echo "CAS commit to main failed (rc=$rc)" >&2
+      return 1
+      ;;
+  esac
 }
 
 # Configure git identity + SSH commit signing as the Privacy Guides bot (the same identity

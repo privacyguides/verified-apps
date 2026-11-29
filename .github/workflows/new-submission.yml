@@ -858,7 +858,6 @@ jobs:
 
     outputs:
       commitSha: ${{ steps.push.outputs.commitSha }}
-      alreadyPresent: ${{ steps.push.outputs.alreadyPresent }}
 
     steps:
       - name: Checkout repository
@@ -914,25 +913,7 @@ jobs:
             fi
           }
 
-          key_file=$(submission_configure_git_signing "$SSH_KEY")
-          trap 'rm -f "$key_file"' EXIT
-
-          set +e
-          sha=$(submission_cas_commit_push apply_delta main submission-commit-msg "$AUTHOR" \
-            "$(printf 'data.yml\ndata-verified-domains.yml')")
-          rc=$?
-          set -e
-
-          if [[ "$rc" -eq 0 ]]; then
-            echo "commitSha=$sha" >> "$GITHUB_OUTPUT"
-          elif [[ "$rc" -eq 3 ]]; then
-            echo "commitSha=" >> "$GITHUB_OUTPUT"
-            echo "alreadyPresent=true" >> "$GITHUB_OUTPUT"
-            echo "Entry already present on main; nothing to commit."
-          else
-            echo "CAS commit to main failed (rc=$rc)" >&2
-            exit 1
-          fi
+          submission_commit_to_main apply_delta submission-commit-msg "$AUTHOR"
 
       - name: Upload committed data.yml for attestation
         if: steps.push.outputs.commitSha != ''

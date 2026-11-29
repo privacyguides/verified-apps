@@ -405,28 +405,10 @@ jobs:
             done
           }
 
-          key_file=$(submission_configure_git_signing "$SSH_KEY")
-          trap 'rm -f "$key_file"' EXIT
-
           # Batch verification of many issues has no single submitter; the GitHub Actions bot
           # is the author. Domain-issue submitters remain Co-authored-by trailers in the message.
-          author="github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
-
-          set +e
-          sha=$(submission_cas_commit_push apply_delta main domain-commit-msg "$author" \
-            "$(printf 'data.yml\ndata-verified-domains.yml')")
-          rc=$?
-          set -e
-
-          if [[ "$rc" -eq 0 ]]; then
-            echo "commitSha=$sha" >> "$GITHUB_OUTPUT"
-          elif [[ "$rc" -eq 3 ]]; then
-            echo "commitSha=" >> "$GITHUB_OUTPUT"
-            echo "No net change against main; nothing to commit."
-          else
-            echo "CAS commit to main failed (rc=$rc)" >&2
-            exit 1
-          fi
+          submission_commit_to_main apply_delta domain-commit-msg \
+            "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
 
       - name: Upload committed data.yml for attestation
         if: steps.push.outputs.commitSha != ''
