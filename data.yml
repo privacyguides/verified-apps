@@ -10061,6 +10061,19 @@ packages:
             issue: GH-3623
             apk:
               sha256: c2248f59141157c467fb7b1f5ca42b8672503ed7704fec97c3076029da6005db
+  - package: com.javimetallab.morselightcrypt
+    signature:
+      - fingerprint: FE:77:DB:47:86:16:26:55:45:B2:77:89:20:80:E2:7E:04:78:C0:96:C1:8F:3C:D2:9E:55:31:64:78:55:D6:7A
+        sources:
+          - name: Direct APK Link
+            issue: GH-7597
+            apk:
+              sha256: bf638435abe6fd1918d8dacd6f795b0e6b4d29c30a95f33efa989ccf71ef09e5
+              link: https://github.com/javimentallab/MorseLightCrypt/releases/download/v1.0.1/MorseLightCrypt-1.0.1.apk
+          - name: F-Droid
+            issue: GH-7597
+            apk:
+              sha256: dcecb6f1752d20a170df71ee3bea2bbf372748e0a93205118e427a11527e1a3c
   - package: com.jayc180.rhythmengine
     signature:
       - fingerprint: E8:F8:57:B7:A1:77:40:E5:26:D1:87:9A:0C:9D:28:8F:45:C8:19:3E:7E:92:80:C1:FD:4F:05:8B:A0:D9:68:06
