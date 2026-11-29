@@ -24344,6 +24344,19 @@ packages:
             issue: GH-4666
             apk:
               sha256: 5b4bba10b638276c36d653743e0cfcbda2855703fe9e43824154eef11a8b0b93
+  - package: net.quietflare.cycluna
+    signature:
+      - fingerprint: C9:DA:AB:7B:5D:F1:D3:EB:C9:54:29:12:86:2C:BF:F6:32:43:40:F2:74:7F:41:4F:39:2A:F4:4C:78:0E:10:E0
+        sources:
+          - name: Direct APK Link
+            issue: GH-6738
+            apk:
+              sha256: d8e32618f78b59d38d75b00e6efb5a7fc5d20d41cb2f0b628c1e6ab4bb3aea36
+              link: https://github.com/QuietFlare/Cycluna/releases/download/android-v1.0/cycluna-1.0-release.apk
+          - name: F-Droid
+            issue: GH-6738
+            apk:
+              sha256: 6885f957ea8571990691b96ae3665a02d9c60aedc45609239c874d5d9b0a23b8
   - package: net.retiolus.natinfo
     signature:
       - fingerprint: 85:94:5C:40:3D:F0:7D:AD:13:5A:C1:2A:CC:5D:1C:31:BD:D8:8E:C2:80:9C:81:F7:2B:9E:63:C4:88:E0:DE:54
