@@ -29442,6 +29442,19 @@ packages:
             issue: GH-3574
             apk:
               sha256: b51e5d1271900d65dc4b2d05174ff1b8753d531f58d43748020bcb5bd78ce3ca
+  - package: space.subread.dictionary
+    signature:
+      - fingerprint: E4:6F:72:EF:28:C7:94:89:CA:D0:F1:EE:E6:0C:BF:7F:D3:F2:9B:5B:FF:1B:B1:D8:2B:AB:1E:30:42:7F:F4:4F
+        sources:
+          - name: Direct APK Link
+            issue: GH-7417
+            apk:
+              sha256: f6a721277a31fd8b19d478f7ccbb4dd57ca09cceab5013c55976f1ed441dc1e8
+              link: https://github.com/equwal/subread-dictionary/releases/download/v0.2.0/SubRead-Dictionary-0.2.0.apk
+          - name: F-Droid
+            issue: GH-7417
+            apk:
+              sha256: f6a721277a31fd8b19d478f7ccbb4dd57ca09cceab5013c55976f1ed441dc1e8
   - package: space.subread.overlay
     signature:
       - fingerprint: E4:6F:72:EF:28:C7:94:89:CA:D0:F1:EE:E6:0C:BF:7F:D3:F2:9B:5B:FF:1B:B1:D8:2B:AB:1E:30:42:7F:F4:4F
