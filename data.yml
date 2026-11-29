@@ -2142,6 +2142,19 @@ packages:
             issue: GH-4324
             apk:
               sha256: d27b05c6a214b2cc02a4d27255cab2fad06e803b02940572a3baf163102b14cc
+  - package: cn.super12138.todo
+    signature:
+      - fingerprint: 26:F6:E9:0A:11:81:FC:5A:4F:F0:0A:4C:BF:78:AB:58:DA:37:A0:C2:3D:77:09:2A:7E:00:1B:E3:04:F4:F1:2C
+        sources:
+          - name: Direct APK Link
+            issue: GH-8215
+            apk:
+              sha256: d6ad6fb611aa354bfcad993180ee08bdda32347decf3a8c9a6649815c898d1cb
+              link: https://github.com/Super12138/VerveDo/releases/download/3.6.1/vervedo-3.6.1-release.apk
+          - name: F-Droid
+            issue: GH-8215
+            apk:
+              sha256: d6ad6fb611aa354bfcad993180ee08bdda32347decf3a8c9a6649815c898d1cb
   - package: cn.wps.moffice_eng
     signature:
       - fingerprint: 64:39:90:87:8D:3C:A8:39:52:A5:BE:5F:3E:58:D9:F8:BB:6C:DC:57:BF:0F:22:87:00:21:20:71:C6:8D:B3:D7
