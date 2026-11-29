@@ -29767,6 +29767,19 @@ packages:
             issue: GH-1109
             apk:
               sha256: 7e12a655bd7868e89e9d96774d5d74e7bd93a665e3a75c385aef99698b5581ca
+  - package: xyz.commanderred.opendtuapp
+    signature:
+      - fingerprint: 9E:BB:BF:BC:B0:85:38:A0:8C:B7:D2:D9:EA:BC:99:BA:1F:C2:25:D9:13:3C:30:E0:98:BD:A1:A3:98:D1:A4:48
+        sources:
+          - name: Direct APK Link
+            issue: GH-7280
+            apk:
+              sha256: 354197d8bea516b58425cc7fc9713238782163fe29d8e4e6d9467bddc7511df4
+              link: https://github.com/OpenDTU-App/opendtu-react-native/releases/download/v0.14.0/OpenDTUApp-armeabi-v7a-release-signed.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7280
+            apk:
+              sha256: e8c03aed5471ad1d9b549ec74755800677f7c95f1450b98107c47caf2bda7641
   - package: xyz.goodcloud.glinet
     signature:
       - fingerprint: 4E:AD:CB:A5:06:42:A4:C3:58:3C:F4:59:24:D0:6D:1C:C5:30:6F:02:48:24:FA:A4:E3:41:D8:FD:09:26:B2:95
