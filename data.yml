@@ -2950,6 +2950,19 @@ packages:
             issue: GH-1129
             apk:
               sha256: 020f9e2cb13c1321bf99663fe6b5418049fcc1a9819f7c8f8424e72761598655
+  - package: com.ashkanrafiee.balance
+    signature:
+      - fingerprint: 52:9D:BD:C1:A4:E0:EC:23:51:BF:98:91:07:A7:C3:F9:FB:04:97:C3:B5:53:80:58:2D:9F:F0:DA:52:05:71:54
+        sources:
+          - name: Direct APK Link
+            issue: GH-5386
+            apk:
+              sha256: fc4e73acc46165faafc42265c9f913960676da87abc5d3c10fbbffa49c2ec88c
+              link: https://github.com/AshkanRafiee/balance/releases/download/v1.3.1/Balance-v1.3.1.apk
+          - name: F-Droid
+            issue: GH-5386
+            apk:
+              sha256: 9ecfa466dd4702591e1d12368faaf445dbbb6800b0c7be276748908765cd539f
   - package: com.ashkanrafiee.librecontactsbackup
     signature:
       - fingerprint: E9:0D:87:8E:33:AB:6F:41:DD:84:1B:42:09:31:1E:C3:FA:81:6A:EE:A7:CA:75:68:73:54:E2:84:01:41:5E:55
