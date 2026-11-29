@@ -14627,6 +14627,23 @@ packages:
             issue: CB-8
             apk:
               sha256: a2dd80e8e08c996392382c9d0acdd1092ebc6c960c518c3da793fd773d3e67a4
+  - package: com.sosauce.cutemusic
+    signature:
+      - fingerprint: 7A:D6:5A:BB:70:C3:B3:3D:0D:30:1A:FF:CE:F8:F1:C5:C2:2B:CA:DA:53:F7:70:FF:BE:66:DF:8D:33:05:83:35
+        sources:
+          - name: Direct APK Link
+            issue: GH-6591
+            apk:
+              sha256: f4c2ad6e4283a428490b70b62b03cc042d4b5981a6ddb00206f8e241efa92145
+              link: https://github.com/sosauce/Chocola/releases/download/v4.4.3/Chocola_4.4.3.apk
+          - name: F-Droid
+            issue: GH-6591
+            apk:
+              sha256: 835fd7917ee543168a49a76b51c1101ba2e09c2435737e6cb401f3844fbb89a9
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6591
+            apk:
+              sha256: 835fd7917ee543168a49a76b51c1101ba2e09c2435737e6cb401f3844fbb89a9
   - package: com.soul_99.suIMD
     signature:
       - fingerprint: 37:D3:DA:6F:42:1A:B3:C2:47:21:83:60:9C:7A:34:AC:6B:47:E0:54:62:46:4C:E4:A7:26:9E:E7:B9:56:D4:6E
