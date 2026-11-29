@@ -15515,6 +15515,19 @@ packages:
             issue: GH-2524
             apk:
               sha256: d26f0b8d78370f3ba6257ac46fe2d31e15805ac5a3a5fea7ecba113676dcebf9
+  - package: com.xnotes
+    signature:
+      - fingerprint: 21:64:E5:52:E1:0D:91:7D:7D:B6:1D:D6:D6:62:59:E0:A4:99:78:4F:FC:69:CD:13:85:91:18:F5:B8:C6:EA:94
+        sources:
+          - name: Direct APK Link
+            issue: GH-5412
+            apk:
+              sha256: b44efd82cbaca016ba4c2d88cc42238ccf5ac66b74876907f671649dd4396e08
+              link: https://github.com/shardulvs/xnotes-android/releases/download/v0.8.15/xnotes-0.8.15.apk
+          - name: F-Droid
+            issue: GH-5412
+            apk:
+              sha256: 9d604c024a18f452cc6a8e5d90fcdbb5296e9437158cf836375768d8fc6f5f05
   - package: com.xodo.pdf.reader
     signature:
       - fingerprint: 4B:64:FF:7B:9E:AB:D6:88:75:43:09:E1:91:67:B3:DB:49:CD:32:75:77:F3:70:81:C9:BC:BF:19:DE:AB:10:A3
