@@ -20859,6 +20859,19 @@ packages:
             issue: GH-3362
             apk:
               sha256: 456c11810f4134fbacb00514836701b5dced8dc32e19dc87220884ef592b06f0
+  - package: io.github.jeffin_v.apiflow
+    signature:
+      - fingerprint: 0E:85:E2:EC:2E:3D:A5:73:C5:4F:E1:0E:49:BE:DF:76:29:80:DF:B0:74:F0:5A:03:D0:8F:50:A3:28:81:5C:6A
+        sources:
+          - name: Direct APK Link
+            issue: GH-6240
+            apk:
+              sha256: 97a6b43f4442aa3caf9aed0324a482c3ef7daa4bf33aafee4c5620b188dff208
+              link: https://github.com/jeffin-v/api_flow/releases/download/v1.0.4/API-Flow-v1.0.4.apk
+          - name: F-Droid
+            issue: GH-6240
+            apk:
+              sha256: 97a6b43f4442aa3caf9aed0324a482c3ef7daa4bf33aafee4c5620b188dff208
   - package: io.github.jqssun.airplay
     signature:
       - fingerprint: 64:CA:1F:A3:9D:DF:9E:0E:89:C5:7D:73:FB:68:1D:2A:5B:35:AE:20:F0:71:77:1E:2E:B4:01:B5:03:2E:F1:A9
