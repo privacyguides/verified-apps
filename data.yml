@@ -8853,6 +8853,19 @@ packages:
             issue: GH-769
             apk:
               sha256: 63f859b825856e49b69c7b387758699a4d16a187722aa4837d31889f95be1e70
+  - package: com.matedroid
+    signature:
+      - fingerprint: 92:B3:4B:1E:45:65:04:FB:AC:AF:CC:35:05:D1:32:C6:30:EA:C7:5F:0B:D9:68:78:D4:B7:69:B2:0C:B7:1A:5B
+        sources:
+          - name: Direct APK Link
+            issue: GH-4461
+            apk:
+              sha256: c829b27836e541c2df4253f645088d31cf9e461c4b92370e1aecb4031295f405
+              link: https://github.com/vide/matedroid/releases/download/v1.10.1/matedroid-1.10.1.apk
+          - name: F-Droid
+            issue: GH-4461
+            apk:
+              sha256: 68a6403e36184f21e7cee7c556240a7ebe3bf60b235613bde1efd1c06668f1e5
   - package: com.mateusrodcosta.apps.share2storage
     signature:
       - fingerprint: 2A:0B:90:54:1C:F2:E4:83:B7:2F:E1:F4:01:AC:DF:20:2F:EE:FA:D9:0B:33:5A:31:D6:DB:AC:3B:A0:E0:60:87
