@@ -17502,6 +17502,14 @@ packages:
             issue: GH-5666
             apk:
               sha256: 457beeec5f0c8f406128a03341f4245d8009fb33787363d485de110bd6d543dd
+  - package: com.thomsonreuters.reuters
+    signature:
+      - fingerprint: EA:8A:C7:F9:F2:38:AD:63:DC:9E:3D:BB:29:16:67:CA:97:40:5A:9B:1B:A9:08:AE:0B:AD:7D:70:3D:FE:76:01
+        sources:
+          - name: Google Play
+            issue: GH-8418
+            apk:
+              sha256: 7862d11b205effe75ed6ba38329bfd0687f51766fd97d8a5ed0948aaef5e40df
   - package: com.thothterm.debian
     signature:
       - fingerprint: CA:32:6F:06:76:47:4F:7D:E4:81:3C:D2:7E:C8:C6:18:76:79:26:79:0B:E5:E6:93:6C:4C:11:2E:2B:AB:5C:A6
