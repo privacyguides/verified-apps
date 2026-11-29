@@ -27404,6 +27404,23 @@ packages:
             issue: GH-309
             apk:
               sha256: be067845ec87458b658653e4d5c33f3ae789bc3e2e5994035748e1f9a148cd8d
+  - package: se.nullable.flickboard
+    signature:
+      - fingerprint: 51:61:2A:90:8A:AF:90:AF:F6:6D:12:60:A0:19:92:B3:DD:E7:3A:3E:E3:A9:40:69:41:2B:E2:01:22:72:02:0F
+        sources:
+          - name: Direct APK Link
+            issue: GH-6553
+            apk:
+              sha256: 6617b6d92f70d27f704ada6e3bc00fed734ec2d7765901909bb7dd5b7d6e61c8
+              link: https://codeberg.org/natkr/flickboard/releases/download/v0.3.5/flickboard-v0.3.5-plain-release.apk
+          - name: F-Droid
+            issue: GH-6553
+            apk:
+              sha256: b44c879ae9fa329cced8f37033c8fc503ab71759bc2a6f4860087fdfe360ca94
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6553
+            apk:
+              sha256: b44c879ae9fa329cced8f37033c8fc503ab71759bc2a6f4860087fdfe360ca94
   - package: se.onlinepizza
     signature:
       - fingerprint: |-
