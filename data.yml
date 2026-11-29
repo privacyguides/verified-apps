@@ -24123,6 +24123,19 @@ packages:
             issue: GH-1871
             apk:
               sha256: 25a7c475de640bf5ceb5c1ef3d0a2c65cbfc049a4fb06125840d9046be62b301
+  - package: io.github.double77x.radioscout
+    signature:
+      - fingerprint: 31:A9:B5:F8:EA:74:7D:0D:D9:AD:9E:84:28:E2:7D:8A:6E:42:19:EC:DF:5A:88:D2:F2:8F:3F:4A:56:41:77:61
+        sources:
+          - name: Direct APK Link
+            issue: GH-7917
+            apk:
+              sha256: 61fe47a58ed0c659dd00da1f52d3d74cf5ff803d594eb9622f9b0252f546b836
+              link: https://github.com/Double77x/radioscout/releases/download/v0.4.6/radioscout-v0.4.6.apk
+          - name: F-Droid
+            issue: GH-7917
+            apk:
+              sha256: feaa238dfe0b635e5e2c5b0aa658393b5080682b14d0b1eeabbc5c07fad4f460
   - package: io.github.exclude0122.xivpn
     signature:
       - fingerprint: D9:79:10:0B:C8:CB:B6:58:43:F8:E5:20:05:C4:29:85:6F:D5:FA:AF:3D:94:ED:64:04:3B:F7:96:AB:FE:9B:18
