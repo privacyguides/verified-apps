@@ -11982,6 +11982,19 @@ packages:
             issue: GH-2610
             apk:
               sha256: da85bb1519fe573e9000f77a6b49ce7222be0d913cf5fe9fa9c49972e27296b6
+  - package: com.otraku.app
+    signature:
+      - fingerprint: C4:57:42:5B:35:09:FF:88:B9:C8:BF:6D:5B:0C:9E:48:BB:DE:9B:96:C3:F2:AF:75:70:32:1A:21:1A:80:3E:12
+        sources:
+          - name: Direct APK Link
+            issue: GH-6303
+            apk:
+              sha256: c68254c86370a8c0351dd4276f11a2dd4035990f6462e6187a14b7ebbf0f37f6
+              link: https://github.com/lotusprey/otraku/releases/download/v.1.13.1/Otraku-v.1.13.1-armeabi-v7a.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6303
+            apk:
+              sha256: 31a6c368b83bca6fd0b065009e43864e50f7da4aee74d217e0eea756e6afa015
   - package: com.ouraring.oura
     signature:
       - fingerprint: 88:22:27:AD:1D:06:58:1D:88:20:C3:4E:6C:21:52:DD:11:59:8C:D2:A5:40:9B:A3:7F:F7:6B:04:A3:A6:40:42
