@@ -23990,6 +23990,19 @@ packages:
             issue: GH-614
             apk:
               sha256: 02e669797b4d42a1ea4afede01ee1fcb1df1dd86a89d07a6e7bb756bd0de5817
+  - package: org.ranobe.ranobe
+    signature:
+      - fingerprint: 3A:E8:1F:26:47:AE:21:53:1B:61:AB:39:6F:CD:E2:80:72:84:E0:B3:49:53:9F:72:6E:0A:19:CE:55:39:5D:9F
+        sources:
+          - name: Direct APK Link
+            issue: GH-5587
+            apk:
+              sha256: 1acfd5e6372a3c3d64f6a0a2103afe6ecbfb43e46dddf5dc13682ba7b304b5e3
+              link: https://github.com/ranobe-org/ranobe/releases/download/v0.0.15/ranobe.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5587
+            apk:
+              sha256: 840861620afeea100416f32d6f6565d784c3e58e51c68ada545be4dfd173b6f1
   - package: org.readera
     signature:
       - fingerprint: A3:B2:96:68:BA:53:2A:0C:EB:0C:61:39:2A:02:6A:B9:53:42:78:BA:22:48:FD:B6:13:0A:63:26:C2:1B:B8:52
