@@ -16370,6 +16370,19 @@ packages:
             issue: CB-44
             apk:
               sha256: 8e1d88a9f5e0c25aa10cf9a72b30a8055bc9ddaf5ed7234086fd848e62ce1c37
+  - package: dev.animeshvarma.sigil
+    signature:
+      - fingerprint: 46:BC:64:A5:2B:F6:5A:BA:A1:B7:EA:25:52:6B:E2:5E:DD:8C:52:4C:9D:08:AD:71:CC:64:2A:63:66:18:90:DC
+        sources:
+          - name: Direct APK Link
+            issue: GH-4988
+            apk:
+              sha256: 327afc1dfac360778448ff41bb53b1e0b9feea0fedf50d6fe084ca456487a62c
+              link: https://github.com/Animesh-Varma/Sigil/releases/download/v0.4.5/Sigil-v0.4.5-signed.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4988
+            apk:
+              sha256: 327afc1dfac360778448ff41bb53b1e0b9feea0fedf50d6fe084ca456487a62c
   - package: dev.arthurcose.languagedex
     signature:
       - fingerprint: 17:24:D4:E4:FB:0B:E3:17:6B:84:E0:05:C8:40:5F:98:FD:BD:D6:21:93:FB:5F:35:9F:6D:1B:2C:12:52:D6:0C
