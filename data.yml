@@ -7680,6 +7680,19 @@ packages:
             issue: GH-4303
             apk:
               sha256: c6a0026e224b7dd7aac2672a3f14c724e3bc1c4f8e3a1dbd81ccf6b139486974
+  - package: com.harsh.shah.saavnmp3
+    signature:
+      - fingerprint: E6:56:3F:19:48:39:59:6B:67:5D:30:4E:C8:34:1C:95:C3:77:3C:02:D7:BD:97:38:1C:C7:CD:EA:DA:6B:16:A3
+        sources:
+          - name: Direct APK Link
+            issue: GH-5196
+            apk:
+              sha256: 1c1826a0995691e7c0a77e797e47ede639822e3f3333e6e58805db1664b018a6
+              link: https://github.com/Harshshah6/SaavnMp3-Android/releases/download/v1.0.19/Melotune-1.0.19-nofirebaseRelease.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5196
+            apk:
+              sha256: 66d6a2103f925dcb3f5e0af6f43b57c11c50e8be79606d55a435fdf3c969defa
   - package: com.hassaneltantawy.hisnelmoslem
     signature:
       - fingerprint: C4:65:5F:DE:AC:77:E5:10:E7:1E:73:8D:23:B8:E2:32:21:CF:6B:BA:C8:D8:95:88:C8:55:65:A6:F0:B1:59:38
