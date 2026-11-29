@@ -6595,6 +6595,19 @@ packages:
             issue: GH-6764
             apk:
               sha256: 6c4289089dba1153b505453e3a4940505f6e56f901be6882e563d0b94495e05f
+  - package: com.flyboybyte.dragtree
+    signature:
+      - fingerprint: FF:73:9C:F5:65:D8:FE:3A:F4:FF:97:E6:41:F6:33:6F:A6:9E:BC:F3:EE:C2:22:A7:A7:C5:AB:9F:8E:3D:83:7A
+        sources:
+          - name: Direct APK Link
+            issue: GH-6620
+            apk:
+              sha256: ff9c498952a9f8d614f3a5266fc21eeebdbe7e002ff844b8dbd66c24f2915214
+              link: https://github.com/flyboy-byte/drag-tree/releases/download/v1.7.3/drag-tree-v1.7.3-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-6620
+            apk:
+              sha256: af8b59586d97dce92888ba65bb364dc68882b07904d66d3e04cbb14bbe9cc668
   - package: com.flyerschool.app
     signature:
       - fingerprint: 2E:F8:61:3C:85:7B:2E:CB:16:78:4C:04:DE:E0:2E:4C:AB:78:ED:AB:2F:17:4F:31:0D:42:65:87:98:10:18:D6
