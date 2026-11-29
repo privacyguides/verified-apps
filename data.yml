@@ -3778,6 +3778,19 @@ packages:
             issue: GH-5865
             apk:
               sha256: 8d9f777854929956bd6e2eb5baaec730738dbc2eb8061dd57a7fdec1809f0fbd
+  - package: com.beatbridge
+    signature:
+      - fingerprint: 01:1E:E1:A6:E4:E5:EC:D6:75:F6:7F:BF:3D:78:AD:82:61:4A:7A:7A:3F:24:ED:71:CC:9C:41:71:54:A0:F0:FD
+        sources:
+          - name: Direct APK Link
+            issue: GH-6958
+            apk:
+              sha256: 361a917f6b7fbdcc67ff5dfdc2fa26650ac69519fbbb61c75b010fa544f4a391
+              link: https://github.com/brandonp2412/BeatBridge/releases/download/v1.0.80/BeatBridge-v1.0.80-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-6958
+            apk:
+              sha256: 30512285bb777ff29dda931c96c32d0ffc7345a9d0fabd22ef10bbb53a894ea4
   - package: com.beemdevelopment.aegis
     signature:
       - fingerprint: 09:CF:DE:62:E2:A8:1C:80:50:D3:BE:4C:20:E3:F8:D8:DD:D0:15:31:BE:1B:47:CB:3B:0E:EC:21:3F:64:1F:89
