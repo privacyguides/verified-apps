@@ -21072,6 +21072,19 @@ packages:
             issue: GH-2926
             apk:
               sha256: d52ded1efca59ca764e6437af5c3fc4a41e4ad181fdff128c8b891a11b138ea9
+  - package: org.github.nynosy.adiresy_mobile
+    signature:
+      - fingerprint: BC:FD:FF:1B:4C:99:9E:CD:6D:CC:6D:80:04:E1:A1:90:03:F3:32:07:87:E3:EA:14:18:DD:25:4D:B7:FC:46:35
+        sources:
+          - name: Direct APK Link
+            issue: GH-4839
+            apk:
+              sha256: e81111cedfc25cba0bd01fceba31cb710b283f9a5deb9e38963e95f22d7d548a
+              link: https://github.com/nynosy/adiresy-mobile/releases/download/v1.0.23/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-4839
+            apk:
+              sha256: e7d0faac06ba1785d9888dcb89449c249fc503f193289d1c33cfabd0377dd630
   - package: org.gnu.emacs
     signature:
       - fingerprint: B9:8A:C0:F5:FF:9F:F2:89:3C:BF:DF:7B:18:B5:81:E2:FF:57:DF:E7:53:4A:71:8A:C8:19:D6:FE:81:8F:FA:8B
