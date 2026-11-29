@@ -18630,6 +18630,19 @@ packages:
             issue: GH-698
             apk:
               sha256: 49f863a01cd412ec1faf46e278847d7bee42dd477b07dbf08048c145a97c5e54
+  - package: dev.kaleve.nonius
+    signature:
+      - fingerprint: 79:02:76:A3:14:37:CB:97:9F:14:24:63:29:7F:69:E6:DB:EB:CE:26:65:02:51:A6:05:4D:9D:DF:4D:E9:00:7B
+        sources:
+          - name: Direct APK Link
+            issue: GH-6143
+            apk:
+              sha256: 0ecf25a03444a44a65a3ecd0db0077e3987e92eed54d75001cadf8678e0b3453
+              link: https://github.com/john-athan/nonius/releases/download/v1.0/nonius-1.0.apk
+          - name: F-Droid
+            issue: GH-6143
+            apk:
+              sha256: 8aa4bc241abf8fe6bd8f354a1838be7849da2d0b30f9b2293a3962f368933a2b
   - package: dev.lbeernaert.youhavemail
     signature:
       - fingerprint: 1B:B4:B3:43:AA:70:5F:49:B7:3B:3E:F4:89:C9:87:DD:2E:2F:68:4C:C1:B6:EB:49:F6:25:BC:BF:6C:8F:01:EE
