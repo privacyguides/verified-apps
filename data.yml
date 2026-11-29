@@ -11523,6 +11523,19 @@ packages:
             issue: GH-1242
             apk:
               sha256: 9c7a0657d50953813677ae487d6b46a8e5e5ac63b32223aff96cacdb964eab64
+  - package: com.r57zone.easynotes
+    signature:
+      - fingerprint: F0:E7:1F:C2:59:54:D7:47:36:36:CC:ED:C5:93:78:70:6D:01:D9:CC:5B:7A:E7:EE:3F:06:9D:5B:C3:2A:9A:B2
+        sources:
+          - name: Direct APK Link
+            issue: GH-5134
+            apk:
+              sha256: 0f9a9b4ab3dc600abaa6c6769e6dfe0f270222b53526c413826c2ce40b6d48f0
+              link: https://github.com/r57zone/EasyNotes/releases/download/1.4/EasyNotes.1.4.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5134
+            apk:
+              sha256: 0f9a9b4ab3dc600abaa6c6769e6dfe0f270222b53526c413826c2ce40b6d48f0
   - package: com.radioline.android.radioline
     signature:
       - fingerprint: C4:B1:79:41:04:1A:F8:7A:58:06:4A:E3:3A:AE:91:AA:9A:BB:30:CE:FB:2E:95:0C:3A:01:99:DB:03:0F:96:D2
