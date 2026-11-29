@@ -2059,6 +2059,19 @@ packages:
             issue: CB-179
             apk:
               sha256: a8581c61ee4d10198960b6f4b79bee7a8eceafc6490b227da48e516e14ace5f6
+  - package: com.aicodix.rattlegram
+    signature:
+      - fingerprint: B6:8F:F5:24:82:73:A1:D8:61:6C:64:F6:B9:6C:18:9A:06:2A:1F:6E:2E:29:66:AA:C7:1E:9D:19:18:A2:ED:74
+        sources:
+          - name: Direct APK Link
+            issue: GH-5328
+            apk:
+              sha256: 0beed1750e506dc2f066ec8a842b5932d75de8589b5250d0e03a12c90494a662
+              link: https://github.com/aicodix/rattlegram/releases/download/v1.18/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5328
+            apk:
+              sha256: 3098114e035aec1df480f6fc2220a415cfee50f604f17c4374cb4b46d2fe9928
   - package: com.aidungeon
     signature:
       - fingerprint: 66:A5:A0:96:CB:94:79:90:BA:9C:67:49:35:F7:37:CD:57:AC:CB:E2:F3:C4:D1:AD:12:AE:74:79:AE:2B:C0:9B
