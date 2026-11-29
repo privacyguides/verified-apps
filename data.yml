@@ -18521,6 +18521,19 @@ packages:
             issue: GH-5201
             apk:
               sha256: feae72493e3133341de4637c4c9bfcc3cbef813628740c0f4c91ff42dbd72035
+  - package: dev.forgesworn.cambium
+    signature:
+      - fingerprint: 9E:A1:88:EF:A9:01:5F:7E:7F:90:E1:88:8F:58:6F:52:7B:2A:0E:8A:6D:CD:B3:99:1E:41:FB:4F:14:EE:EF:C6
+        sources:
+          - name: Direct APK Link
+            issue: GH-6144
+            apk:
+              sha256: 857453f021569c9dffc59afc96e295e4b96afe21cd49224b1aecaaa06d65e983
+              link: https://github.com/forgesworn/cambium/releases/download/v0.4.3/cambium-0.4.3.apk
+          - name: F-Droid
+            issue: GH-6144
+            apk:
+              sha256: b9f11de0969098a8a640dc425ea29760d8c9147082c8c7b9f4d21d004b8b3693
   - package: dev.glyfen.app
     signature:
       - fingerprint: F4:A5:B2:77:F1:F1:32:65:C8:D7:A6:7B:8E:B3:44:52:2F:9E:81:8A:CD:16:62:BF:27:6A:E7:18:60:89:1B:66
