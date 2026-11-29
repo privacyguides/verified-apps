@@ -20992,6 +20992,19 @@ packages:
             issue: GH-1174
             apk:
               sha256: 0fb01abf46c66d496e29de283494a8221b46329edf480c48c30ae40aeaccbc1f
+  - package: net.dege.salmon
+    signature:
+      - fingerprint: 98:FC:BB:B2:C8:99:23:1C:AA:55:1E:B9:DD:48:6F:AB:3B:E9:40:71:88:76:A4:25:4F:52:13:5E:9B:78:67:8A
+        sources:
+          - name: Direct APK Link
+            issue: GH-5398
+            apk:
+              sha256: e7d06a5eb4264e8e06371fa08095a21c3444959bbef8f1c0b097da711b4e109c
+              link: https://github.com/degD/salmon/releases/download/v1.4/app-release.apk
+          - name: F-Droid
+            issue: GH-5398
+            apk:
+              sha256: e7d06a5eb4264e8e06371fa08095a21c3444959bbef8f1c0b097da711b4e109c
   - package: net.frameo.app
     signature:
       - fingerprint: D7:9C:B4:51:97:E9:E2:52:5F:E0:98:02:AE:F7:56:41:1F:B3:2B:5C:32:76:EC:16:B8:0E:E8:F9:0B:AA:23:31
