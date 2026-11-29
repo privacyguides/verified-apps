@@ -15874,6 +15874,19 @@ packages:
             issue: GH-7765
             apk:
               sha256: 8f8cd46ac5c907f4d019688e50d1b63193efb6a98149be6229fdadfaeaef0b3b
+  - package: com.seca.messages
+    signature:
+      - fingerprint: 2F:DE:A7:B4:6B:EF:FE:16:45:9B:B4:DC:DD:34:DB:5E:0C:B9:12:27:4A:5E:B6:28:E4:B0:D8:A5:96:21:17:90
+        sources:
+          - name: Direct APK Link
+            issue: GH-8147
+            apk:
+              sha256: 22cd33add05402d6f93c8af112586bb278080eb66e00a745e773f9e4b358baf9
+              link: https://github.com/arditore/Seca/releases/download/v0.1.0-beta10/seca-messages-0.1.0-beta10.apk
+          - name: F-Droid
+            issue: GH-8147
+            apk:
+              sha256: 215b7d37d8206219428497a985bccde1337579f3969a5c4e15fa671ef24deabe
   - package: com.seca.phone
     signature:
       - fingerprint: 2F:DE:A7:B4:6B:EF:FE:16:45:9B:B4:DC:DD:34:DB:5E:0C:B9:12:27:4A:5E:B6:28:E4:B0:D8:A5:96:21:17:90
