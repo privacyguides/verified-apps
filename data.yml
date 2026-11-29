@@ -2539,6 +2539,23 @@ packages:
             issue: GH-2443
             apk:
               sha256: 6f9291c9ead42646e69f6096413ffa11b5b121ff1c6ca0df1fee9441e5a502d0
+  - package: com.androidvip.sysctlgui
+    signature:
+      - fingerprint: C3:8F:5D:4A:1F:10:A2:D9:DD:1A:C4:A2:A9:F8:E9:0B:92:C3:78:11:AF:F3:75:48:E2:45:4A:9B:67:0F:9F:DF
+        sources:
+          - name: Direct APK Link
+            issue: GH-5253
+            apk:
+              sha256: 63287c4d20d1338908ac7ce0e02f2010ab3bd577dae8b7bd4f9fcda7bcfde7b4
+              link: https://github.com/Lennoard/SysctlGUI/releases/download/v3.2.0/sysctlgui-v3.2.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5253
+            apk:
+              sha256: f8a12d39a089640c11ceb8d718a83ad410158e39db9743ba2b86c3d5d4d9d600
+          - name: Google Play
+            issue: GH-5253
+            apk:
+              sha256: 961433818c75b59637b327fbf9bc95bac8b7f69bf7943f5b79f7f76cd48be5c4
   - package: com.anindra.messages
     signature:
       - fingerprint: CF:86:0E:C3:45:A6:81:02:30:62:9E:24:A6:6A:DA:A5:8C:31:1E:F2:DA:E2:D7:7D:A0:2B:85:D4:02:2B:F6:08
