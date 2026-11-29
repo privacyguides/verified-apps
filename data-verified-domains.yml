@@ -1033,6 +1033,16 @@ domains:
       - package: de.markusfisch.android.binaryeye
         fingerprints:
           - DD:A9:21:96:50:57:4B:2D:70:2F:DF:2D:F9:0F:61:9B:D4:E2:D0:F3:A6:6E:26:BB:03:2F:2F:01:88:40:CF:8E
+  - domain: meduza.io
+    method: https
+    issue:
+      - GH-8530
+    checked: "2026-11-29T08:56:23Z"
+    packages:
+      - package: io.meduza.meduza
+        fingerprints:
+          - 93:22:7F:41:B9:F6:1E:79:15:9E:6E:12:BE:DB:99:86:EA:76:12:0C:0E:66:6C:6B:D5:99:0B:C6:EA:43:C3:F5
+          - CC:85:57:01:81:AF:DB:21:0A:78:B4:94:EC:F1:ED:1B:3F:9F:A0:27:BD:AF:7A:B9:14:FA:AA:83:B6:F3:7A:46
   - domain: meetingguide.org
     method: https
     issue:
