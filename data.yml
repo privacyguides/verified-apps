@@ -81,6 +81,19 @@ packages:
             issue: GH-5330
             apk:
               sha256: 50a908ae75de950439de0cdf6d9f9fc30d541b4515259e8ff8f0619687bdd793
+  - package: adb.captain
+    signature:
+      - fingerprint: 67:49:C6:53:9F:8C:85:01:9A:BF:66:58:96:01:A5:12:FE:7B:B7:61:DB:C6:6F:80:FB:88:F5:4E:06:1C:07:BE
+        sources:
+          - name: Direct APK Link
+            issue: GH-6256
+            apk:
+              sha256: 36ffd14fddd96b963cc97a41cb97291cb13772746e3d979ccd76b2f19866c63b
+              link: https://github.com/eatenlamp/adbcaptain/releases/download/v1.2/adb-captain-v1.2.apk
+          - name: F-Droid
+            issue: GH-6256
+            apk:
+              sha256: 70b305cc3cc37d81136d01484f47e276be85c3e57f1718eb753382d27fa03d37
   - package: ai.ai1min.application
     signature:
       - fingerprint: 9D:F8:CA:9E:3C:77:1A:B6:81:F8:2B:6F:BF:F7:FC:29:D3:2C:0E:6B:DB:38:8A:CA:AF:77:FA:74:7F:44:7E:44
