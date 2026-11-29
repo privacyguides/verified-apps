@@ -17959,6 +17959,19 @@ packages:
             issue: GH-6145
             apk:
               sha256: 0ab23302912b0b3ccd81c6124c5d2647cd65cf3d0b9860ee3c03561842119420
+  - package: de.hohnepeople.keepadb
+    signature:
+      - fingerprint: C5:2B:CD:17:1B:5C:CE:E8:87:F3:C1:6C:C3:A4:74:B3:8B:D9:CC:D7:71:CA:8C:D9:92:F8:2E:4D:17:75:3C:04
+        sources:
+          - name: Direct APK Link
+            issue: GH-6540
+            apk:
+              sha256: d4b8cbd0e9906f9631ccb989dce222fc9c856db17a4044f9f3a5b6f0390655d5
+              link: https://github.com/m00sfett/KeepADB/releases/download/v1.8.38/KeepADB-v1.8.38.apk
+          - name: F-Droid
+            issue: GH-6540
+            apk:
+              sha256: 26062939ae59cd4ed518f957e319c10c1883ff315002b3992f7e6eb5542f6708
   - package: de.indie42.guessiron
     signature:
       - fingerprint: 4F:00:A2:EF:3A:49:69:96:98:64:F8:9F:59:AF:BB:B8:6E:12:F6:0A:7D:15:01:42:00:1A:10:01:AB:8A:29:FD
