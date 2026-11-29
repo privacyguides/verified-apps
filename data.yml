@@ -18267,6 +18267,19 @@ packages:
             issue: GH-2049
             apk:
               sha256: 8eddfbcb64c57616b09269f2369381ebf60324afb37af5429a62b23cd633573d
+  - package: it.rfmariano.denaro
+    signature:
+      - fingerprint: 20:2E:98:23:F3:14:48:D4:93:6E:FF:7F:E6:F6:DD:74:AE:C9:23:4A:FB:27:E1:E7:A5:3A:3D:BE:CB:30:D3:5B
+        sources:
+          - name: Direct APK Link
+            issue: GH-4707
+            apk:
+              sha256: c13ce049ca1a8fed27010bd632038d817b7f935da86f55cb34d94429a3745c0e
+              link: https://github.com/Biri0/denaro/releases/download/v2.4.1/denaro-2.4.1.apk
+          - name: F-Droid
+            issue: GH-4707
+            apk:
+              sha256: 342ace75601817c07b615c3d13f8bf49dacda58511960c5f1da97cbcfb076c47
   - package: it.rignanese.leo.slimfacebook
     signature:
       - fingerprint: 3C:6C:E8:92:24:64:58:00:52:F7:F0:98:DC:B5:42:CE:51:7C:24:EE:42:0F:45:81:4F:55:BC:BA:AE:8E:25:1A
