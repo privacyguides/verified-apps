@@ -21014,6 +21014,19 @@ packages:
             issue: GH-3224
             apk:
               sha256: 24e0ca76335317978edb9b4459dbb7be82c7a9502d13001b6c20c06dad89e7e8
+  - package: net.opendsp.x4x4
+    signature:
+      - fingerprint: 12:B4:46:3C:8A:6A:35:6C:64:A7:43:ED:91:2A:04:7B:05:A2:10:F1:13:82:9D:E1:5C:71:B7:48:E6:3F:E2:A1
+        sources:
+          - name: Direct APK Link
+            issue: GH-5343
+            apk:
+              sha256: 7a6b5f09519db1551fa6257001dcca5b87afc54d06347e0d01ad4b66987084f7
+              link: https://github.com/GlassOnTin/opendsp-4x4/releases/download/v0.2.2/opendsp-4x4-0.2.2.apk
+          - name: F-Droid
+            issue: GH-5343
+            apk:
+              sha256: 7a6b5f09519db1551fa6257001dcca5b87afc54d06347e0d01ad4b66987084f7
   - package: net.osmand.plus
     signature:
       - fingerprint: 38:29:4E:AA:C9:5C:3B:B5:A9:94:69:2C:D7:75:8F:8B:CD:BF:FB:40:81:9A:F6:E8:06:EB:7F:E4:82:32:4D:CD
