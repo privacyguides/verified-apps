@@ -13864,6 +13864,23 @@ packages:
             issue: GH-920
             apk:
               sha256: 6497891c7dcf7b0bf59cf168a4474e836d5f406f0fa93278b3877a836ebab809
+  - package: com.w2sv.wifiwidget
+    signature:
+      - fingerprint: E2:2B:ED:79:09:BC:E2:1F:A5:BC:90:0A:8C:05:6E:AA:07:73:76:1F:70:77:4D:1D:80:8B:BB:AF:B3:AA:19:58
+        sources:
+          - name: Direct APK Link
+            issue: GH-4761
+            apk:
+              sha256: f98bfc82b381a051d171c564304a2a3c5623f686714cf0dcd292099bb7498ce8
+              link: https://github.com/w2sv/WiFi-Widget/releases/download/1.8.1/1.8.1.apk
+          - name: F-Droid
+            issue: GH-4761
+            apk:
+              sha256: f3e26494ee0429b587456f7cbd080a44fa0ac838cf2f8d956fa589e6edaf35f8
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4761
+            apk:
+              sha256: 6551375f4e14c200097a27266b792252ddbad1a20a5b9c40b6a707bfacc7975c
   - package: com.wa2c.android.cifsdocumentsprovider
     signature:
       - fingerprint: 32:64:44:88:EA:8F:82:47:D8:E1:07:B1:41:FB:B5:F1:67:48:64:AD:09:15:6B:A8:C3:57:A1:FC:A9:B5:7A:EB
