@@ -688,6 +688,19 @@ packages:
             issue: GH-1612
             apk:
               sha256: b6bee92c54db7beb8b91ef7555e1c2e7573136afea3835e0606ae6b46d8be3ec
+  - package: app.rapidsplit
+    signature:
+      - fingerprint: B2:84:A1:A8:BC:FB:B0:ED:2E:B5:87:8F:72:A3:93:DD:3B:E9:85:FC:00:9A:35:0B:5A:86:8E:11:BA:9A:09:33
+        sources:
+          - name: Direct APK Link
+            issue: GH-4827
+            apk:
+              sha256: bdb4bb0cb196dc823eef7f3555b62d6ba8dcbb36d817fba612557c6f7f0ce526
+              link: https://github.com/hantig-code/RapidSplit/releases/download/v4.2.2/RapidSplit-4.2.2.apk
+          - name: F-Droid
+            issue: GH-4827
+            apk:
+              sha256: c77532db266f4db75edc0272ade131c3d7c3b85ecf3b4b5bfc87e16735a69604
   - package: app.revanced.manager.flutter
     signature:
       - fingerprint: B6:36:2C:6E:A7:88:8E:FD:15:C0:80:0F:48:07:86:AD:0F:5B:13:3B:4F:84:E1:2D:46:AF:BA:5F:9E:AC:12:23
