@@ -25065,6 +25065,19 @@ packages:
             issue: GH-6929
             apk:
               sha256: 2f7a7daa7b3c5211f84143929e5cca7d7f77ae30bf7516a9b711e62f98f73f1d
+  - package: org.sherpr.app
+    signature:
+      - fingerprint: 64:47:61:39:02:C9:77:3F:0B:55:04:50:97:E1:05:F4:C1:82:39:76:45:E3:FB:50:17:84:2D:4D:FC:7B:D9:82
+        sources:
+          - name: Direct APK Link
+            issue: GH-6120
+            apk:
+              sha256: 11558e4c14810716750488afaa5342c46c84d837759dbc38600c6eae17247af1
+              link: https://codeberg.org/alevui/sherpr/releases/download/v0.2.19/sherpr-231.apk
+          - name: F-Droid
+            issue: GH-6120
+            apk:
+              sha256: d936b9c4c39055fc178dedc5b57446913ac1fa1195b9dca39e84af491373c441
   - package: org.staacks.alpharemote
     signature:
       - fingerprint: C9:C9:29:4A:9B:FB:BA:54:56:01:3D:D0:90:DF:00:57:DA:EC:2C:F6:A0:7D:65:F9:60:AA:61:1E:F9:03:B5:4F
