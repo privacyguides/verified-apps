@@ -19253,6 +19253,19 @@ packages:
             issue: GH-3304
             apk:
               sha256: b13088ef0c3a9f12953f82b2a75e5c9d2fdb497dd69c6952240217f7315a779a
+  - package: net.pufstudio.fieldsurvey
+    signature:
+      - fingerprint: 99:91:0F:5D:77:3B:B0:13:D7:0C:90:A0:6E:1F:18:49:87:A2:B1:7C:B3:D6:E4:67:C9:FF:8E:8B:E8:43:2D:08
+        sources:
+          - name: Direct APK Link
+            issue: GH-4666
+            apk:
+              sha256: 665e9e58ff2d49bcd2fbfc0d2f10ee334f8da17c78855d6851033ee3d0159c97
+              link: https://codeberg.org/even311379/FieldSurvey/releases/download/alpha-4/FieldSurvey-alpha-4-162.apk
+          - name: F-Droid
+            issue: GH-4666
+            apk:
+              sha256: 5b4bba10b638276c36d653743e0cfcbda2855703fe9e43824154eef11a8b0b93
   - package: net.serverdata.ascend
     signature:
       - fingerprint: FF:02:EF:D2:E9:12:E6:1E:1A:17:AE:91:FD:8E:E0:C8:9C:BF:6C:EB:07:15:9E:EE:2F:3B:75:48:2F:01:69:CA
