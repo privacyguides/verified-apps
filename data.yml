@@ -14666,6 +14666,19 @@ packages:
             issue: GH-5886
             apk:
               sha256: 373be940d0c3ad87a06f643ef32cd90802a2e610955517409dd81b67db948503
+  - package: com.sakayori.music
+    signature:
+      - fingerprint: BE:B4:67:9F:BD:39:D1:A9:56:64:29:D3:CC:2B:2A:FD:58:76:AE:4D:0F:DA:BF:20:C9:A4:0F:B1:D5:3B:95:B0
+        sources:
+          - name: Direct APK Link
+            issue: GH-7446
+            apk:
+              sha256: e7f9b62ca6f8ed20ee72064f74580a9a7a9c365d653250f887f2694d353c988e
+              link: https://github.com/Sakayorii/sakayori-music/releases/download/v2.1.7/SakayoriMusic-Izzy.apk
+          - name: F-Droid
+            issue: GH-7446
+            apk:
+              sha256: e7f9b62ca6f8ed20ee72064f74580a9a7a9c365d653250f887f2694d353c988e
   - package: com.sakethh.linkora
     signature:
       - fingerprint: F3:EF:D4:DA:30:E2:90:11:35:3B:0D:A5:0A:E9:E3:A3:A7:4E:FB:95:6A:DF:A8:CF:2B:F6:B7:E8:DF:6F:3D:30
