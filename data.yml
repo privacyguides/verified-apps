@@ -19368,6 +19368,19 @@ packages:
             issue: GH-5301
             apk:
               sha256: 152ae50d2e0c33ad8ba92dbe9d8a09913fb6871235d92292ff97be2b6f680bb0
+  - package: io.github.takusan23.onstop2finishandremovetask
+    signature:
+      - fingerprint: A3:87:01:BA:2C:42:E1:05:DC:56:3D:38:65:7F:04:85:B6:65:AB:1E:98:F6:4B:33:DB:7D:66:69:06:A7:E9:AA
+        sources:
+          - name: Direct APK Link
+            issue: GH-5316
+            apk:
+              sha256: abbe5e21c13314a153512f20aefa8f7a6f2581c1f76b411b2def64741d10388a
+              link: https://github.com/takusan23/OnStop2FinishAndRemoveTask/releases/download/2.0.5/app-release.apk
+          - name: F-Droid
+            issue: GH-5316
+            apk:
+              sha256: 12ae13eeafcc56701b781c2eefba5043f66cece823ac9d5a28233bde8d5e90ac
   - package: io.github.thezupzup.linthra
     signature:
       - fingerprint: 83:51:89:AE:30:DF:4D:23:58:85:80:E0:A8:6E:5E:9B:67:EA:2A:27:45:FD:A5:10:75:9F:22:A3:D0:A7:8B:6C
