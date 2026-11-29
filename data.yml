@@ -9722,6 +9722,19 @@ packages:
             issue: GH-5089
             apk:
               sha256: 6ec58eb85ac5d72fc14dbb39e570ee45b9f2a7c0ec369543cb39ef9d3192fe97
+  - package: com.jellodog.chat
+    signature:
+      - fingerprint: 16:46:1A:56:C7:E0:79:6D:D8:C0:33:40:EF:FB:39:9E:9B:55:45:AA:ED:2B:C0:C0:D1:9B:38:66:C2:3B:B3:5E
+        sources:
+          - name: Direct APK Link
+            issue: GH-7171
+            apk:
+              sha256: 6c738434cf70b922fb5d22890de57fd547c067913e57d7e18cae0c719143dea9
+              link: https://github.com/JelloDog-Applications/JelloChat-electron/releases/download/v1.2.5/JelloDogChat-fdroid-signed.apk
+          - name: F-Droid
+            issue: GH-7171
+            apk:
+              sha256: 6c738434cf70b922fb5d22890de57fd547c067913e57d7e18cae0c719143dea9
   - package: com.jemcik.jemrec
     signature:
       - fingerprint: 50:AE:AB:36:30:F0:19:8E:A3:84:5D:B5:14:13:B1:AD:29:58:2F:78:24:0F:A2:DF:6F:E5:5B:A8:53:7A:FD:F8
