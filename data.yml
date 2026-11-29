@@ -12225,6 +12225,19 @@ packages:
             issue: GH-6833
             apk:
               sha256: 28c68b713982be55e4e9ea718a11e293963f6404c388a07e7d22b157b88f7213
+  - package: com.ndev.moodyroutine
+    signature:
+      - fingerprint: E1:22:92:3E:45:9F:D6:ED:0A:DD:A5:1A:53:0B:BE:61:DF:8D:66:F8:E8:28:AA:B8:7A:82:07:AD:B6:61:E9:CB
+        sources:
+          - name: Direct APK Link
+            issue: GH-7450
+            apk:
+              sha256: d03ef7f805c19e90edf76d2e263b7c4cb1193b3452b278b3efe7877038a9b23f
+              link: https://github.com/naman-chopra/moody-routine/releases/download/v1.0.1/MoodyRoutine-v1.0.1-foss.apk
+          - name: F-Droid
+            issue: GH-7450
+            apk:
+              sha256: d03ef7f805c19e90edf76d2e263b7c4cb1193b3452b278b3efe7877038a9b23f
   - package: com.neatcode.tabgreater
     signature:
       - fingerprint: 71:BE:FE:E9:92:EE:60:7E:AB:CD:BC:69:54:2C:7F:7B:E4:61:3C:91:17:1E:59:9A:47:D4:EA:55:94:B3:A6:35
