@@ -10538,6 +10538,19 @@ packages:
               sha256: 81d1759235dcd1ecda78bf0f905641babf6142741356c4e176ca866ec3a1bf00
           - name: HTTPS Verified Domain
             issue: GH-2069
+  - package: com.pcapdroid.mitm
+    signature:
+      - fingerprint: AC:70:11:25:E6:53:18:9B:2B:BA:A7:8F:BA:60:C1:13:6B:88:B8:78:00:78:DB:0D:C4:25:7F:01:9C:81:C9:FE
+        sources:
+          - name: Direct APK Link
+            issue: GH-4628
+            apk:
+              sha256: b5d879e25eb786c2f1a1e07508c84290d1e41ffbe6ecac805ff1c6c418f94575
+              link: https://github.com/emanuele-f/PCAPdroid-mitm/releases/download/v2.3/PCAPdroid-mitm_v2.3_arm64-v8a.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4628
+            apk:
+              sha256: 6af79dad56faa84e1ae80278c801adb4e4cbd9cffee73b93c986e78a4ac6af22
   - package: com.pcfinancial.mobile
     signature:
       - fingerprint: 88:8F:1D:74:58:CC:4F:E6:4A:C2:1B:FE:1C:FF:D8:C7:FA:85:5B:DD:9C:1C:C1:6F:FE:65:F8:EB:65:05:97:F5
