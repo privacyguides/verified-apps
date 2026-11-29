@@ -12934,6 +12934,19 @@ packages:
             issue: GH-1246
             apk:
               sha256: 439e1ffdd9c814e5510b684c54b3aefc73cb6b13f128cde2d78508900e4e541a
+  - package: com.odiousapps.mx3buttonmapper
+    signature:
+      - fingerprint: 6E:19:4E:3A:58:BA:96:86:13:AF:C2:35:13:6F:63:FB:84:5E:8A:A0:D7:18:E7:09:25:CA:C0:4A:91:C7:C0:41
+        sources:
+          - name: Direct APK Link
+            issue: GH-7573
+            apk:
+              sha256: 49cf95214a5470b7079f79a82a5431d5f3b00c67631007039529ebba1823ebc0
+              link: https://github.com/evilbunny2008/MX3ButtonMapper/releases/download/v0.0.55/MX3ButtonMapper-0.0.55.apk
+          - name: F-Droid
+            issue: GH-7573
+            apk:
+              sha256: 8254059c4efd18de6e2afc45b3556119cebb5657457bbdabb358c102c0711ed4
   - package: com.odiousapps.mx3launcher
     signature:
       - fingerprint: 6E:19:4E:3A:58:BA:96:86:13:AF:C2:35:13:6F:63:FB:84:5E:8A:A0:D7:18:E7:09:25:CA:C0:4A:91:C7:C0:41
