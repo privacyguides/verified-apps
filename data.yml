@@ -29442,6 +29442,19 @@ packages:
             issue: GH-3574
             apk:
               sha256: b51e5d1271900d65dc4b2d05174ff1b8753d531f58d43748020bcb5bd78ce3ca
+  - package: space.subread.anki
+    signature:
+      - fingerprint: E4:6F:72:EF:28:C7:94:89:CA:D0:F1:EE:E6:0C:BF:7F:D3:F2:9B:5B:FF:1B:B1:D8:2B:AB:1E:30:42:7F:F4:4F
+        sources:
+          - name: Direct APK Link
+            issue: GH-7418
+            apk:
+              sha256: b1c5a7ab1ec10e2292c3c8e37568718a1877267507c9352801a7750c7772d4b3
+              link: https://github.com/equwal/subread-anki/releases/download/v0.1.0/SubRead-Anki-0.1.0.apk
+          - name: F-Droid
+            issue: GH-7418
+            apk:
+              sha256: b1c5a7ab1ec10e2292c3c8e37568718a1877267507c9352801a7750c7772d4b3
   - package: space.subread.dictionary
     signature:
       - fingerprint: E4:6F:72:EF:28:C7:94:89:CA:D0:F1:EE:E6:0C:BF:7F:D3:F2:9B:5B:FF:1B:B1:D8:2B:AB:1E:30:42:7F:F4:4F
