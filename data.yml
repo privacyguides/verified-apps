@@ -1257,6 +1257,19 @@ packages:
             issue: GH-2186
             apk:
               sha256: ba357e956478242473c8e925c5cbad6d656de0926117172bd58a8bfdd913b974
+  - package: cat.mvmike.minimalcalendarwidget
+    signature:
+      - fingerprint: 9D:BD:19:1D:E5:F6:9A:66:B2:AF:5B:2C:80:F1:EF:A3:73:93:08:28:39:4D:61:A0:4C:AF:15:9E:1F:2F:5F:EA
+        sources:
+          - name: Direct APK Link
+            issue: GH-4853
+            apk:
+              sha256: 51efc1c88bc0630d6bf8877c8f9792d2f7c1bf74a20f9eda934690d57cfa5520
+              link: https://github.com/mvmike/min-cal-widget/releases/download/v2.20.0/min-cal-widget-v2.20.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4853
+            apk:
+              sha256: e80bd747a96f8b5ae1535bb9d1e5c1458d67ea9771d7160c029faf8d251ff8f2
   - package: cat.naval.atalaya
     signature:
       - fingerprint: 22:2A:9B:48:CD:6F:71:F7:CB:39:AA:05:55:BF:A0:C2:D8:B2:48:3D:A3:C0:12:AF:05:89:1F:D4:11:DE:35:2C
