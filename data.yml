@@ -16835,6 +16835,19 @@ packages:
             issue: CB-78
             apk:
               sha256: abdbdf7e01fb94db37745e12b56098aea8237e634ee77954194ce11b947f61e0
+  - package: github.daisukikaffuchino.rebootnya
+    signature:
+      - fingerprint: F2:8A:4E:14:D2:A2:C5:01:4B:E5:46:CB:1A:FF:7A:AF:0B:DC:F8:EA:85:34:A2:9F:9C:35:C2:0A:4A:A8:CF:E7
+        sources:
+          - name: Direct APK Link
+            issue: GH-4626
+            apk:
+              sha256: f7042f8a203360e01d586b422cbd2388bad77982721a88dab4343234060ce79b
+              link: https://github.com/daisukiKaffuChino/RebootNya/releases/download/1.9.0/RebootNya_1.9.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4626
+            apk:
+              sha256: f7042f8a203360e01d586b422cbd2388bad77982721a88dab4343234060ce79b
   - package: github.umer0586.sensorserver
     signature:
       - fingerprint: 9A:D8:2A:3D:8B:EF:6B:64:D2:2D:15:1B:79:9A:62:FD:5A:07:F7:C5:AC:84:63:2B:1C:62:B0:9E:D7:21:D3:FF
