@@ -4424,6 +4424,14 @@ packages:
             issue: GH-1634
             apk:
               sha256: 3976e39a5967186cee549c2cee8acae6a22abd34d8c222661ad930fb3113ab1c
+  - package: com.bitstrips.imoji
+    signature:
+      - fingerprint: 64:4C:74:C9:11:0D:B4:4D:F7:35:D5:18:37:58:7C:C1:80:68:F1:F4:F9:B2:C7:2E:3E:58:07:53:4F:FA:36:50
+        sources:
+          - name: Google Play
+            issue: GH-8664
+            apk:
+              sha256: 99eb3cb94f5d36b6456f89af3f95c18d59c69b4e6e74d5c107f8e445d38acc7a
   - package: com.bitwarden.authenticator
     signature:
       - fingerprint: 45:BD:68:9E:B1:49:3E:AE:F1:9C:34:6D:C1:38:51:97:DD:BB:53:DD:C5:D0:94:76:DB:48:95:DF:75:B9:B5:3B
