@@ -11612,6 +11612,19 @@ packages:
             issue: GH-4332
             apk:
               sha256: ddb79bf520136d00be5f5cef9ba5858fa58899c39f04d4e2774fb608dad23645
+  - package: com.rouf.saht
+    signature:
+      - fingerprint: 12:03:52:93:DA:AB:C9:5B:BA:14:2E:0D:EE:BA:B9:EC:36:DF:CB:85:E3:0A:0F:1F:83:BD:70:05:CD:EA:41:F6
+        sources:
+          - name: Direct APK Link
+            issue: GH-4833
+            apk:
+              sha256: 208941796571b590f83eede5ff939796b14b3a2365bb2e2c3c65294cb2bafb6d
+              link: https://github.com/roufsyed/Sehat/releases/download/v1.1/Sehat_1.1_2_release.apk
+          - name: F-Droid
+            issue: GH-4833
+            apk:
+              sha256: d2e9ce63a57f6dd96209dd8b0947c786f2d545850b051fed6733f7449c0d0c33
   - package: com.roundsalmon4.appverifier
     signature:
       - fingerprint: 1E:76:F1:A1:5C:BE:20:1F:0F:E2:6A:F2:7A:12:D9:1D:0D:34:81:FE:7D:CC:7D:89:E9:D2:05:69:30:F6:D5:A9
