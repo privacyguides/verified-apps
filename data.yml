@@ -13124,6 +13124,19 @@ packages:
             issue: GH-7572
             apk:
               sha256: 1536e021d40e92a63f466bea4967e5c00837b57a36c21c27dc367a6c7a10d316
+  - package: com.odiousapps.weewxweather
+    signature:
+      - fingerprint: 43:59:B9:57:AA:3A:D7:4B:5C:4B:19:A8:77:76:99:C1:DE:CC:D3:CF:BD:50:C2:E3:1B:36:5E:88:C0:45:32:01
+        sources:
+          - name: Direct APK Link
+            issue: GH-7751
+            apk:
+              sha256: 666dd194a03f40e411b0521cdbf9f8f03b4dd664feb76665f21f373714feec36
+              link: https://github.com/evilbunny2008/WeeWXWeatherApp/releases/download/v2.2.16/WeeWXApp-v2.2.16.apk
+          - name: F-Droid
+            issue: GH-7751
+            apk:
+              sha256: 3001154bd5d87716a79c4531de2251dee7737bf7d9d00f495330e59391edf1ab
   - package: com.offlinecurrencyconverter.app
     signature:
       - fingerprint: 8E:B5:01:85:85:CD:59:6A:94:74:21:72:9A:D6:08:F6:61:E6:E6:B0:76:18:D2:FF:14:34:98:0A:FC:4F:69:F9
