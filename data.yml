@@ -528,6 +528,19 @@ packages:
             issue: GH-7659
             apk:
               sha256: 1d8194c36dabfdd30259ca5d99158aa4e3c1e21a0022e7d28d6c582276b305d3
+  - package: app.marmalade.tts
+    signature:
+      - fingerprint: 55:6E:BC:B6:7B:5B:A4:98:70:7C:34:5A:72:FF:E5:9E:A1:56:DC:A5:44:80:0B:F9:66:D4:09:89:27:21:18:D0
+        sources:
+          - name: Direct APK Link
+            issue: GH-5382
+            apk:
+              sha256: 3e183bf60d8e7972b74cfcc8407ea4b2eaa5b3cea943637079b7d147f00f5246
+              link: https://github.com/maxwhipw/marmalade-tts-android/releases/download/v1.0.0/marmalade-tts-1.0.0-fdroid.apk
+          - name: F-Droid
+            issue: GH-5382
+            apk:
+              sha256: 42d909a93117b83bf482b723558746203b83288d2417f4307e583a75dbe105f3
   - package: app.mcevoy.syncrecordapp
     signature:
       - fingerprint: C2:60:10:4D:6E:4B:B2:F1:4E:2E:76:B7:E1:4D:14:E5:F8:4D:CD:66:E3:B1:16:27:34:DF:DF:10:53:B7:6C:87
