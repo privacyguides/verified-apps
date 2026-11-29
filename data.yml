@@ -18174,6 +18174,19 @@ packages:
             issue: GH-5521
             apk:
               sha256: 93ddf230d23c0f32b02a0c529729e1f4d0b16b802f63293229fea0605d390c91
+  - package: dev.victorialauncher
+    signature:
+      - fingerprint: 66:AF:81:F4:70:AA:D6:FD:3F:4A:5C:F8:BB:70:09:17:C5:D2:F9:BB:BD:1B:1A:47:6C:A5:C6:2B:4A:3B:24:68
+        sources:
+          - name: Direct APK Link
+            issue: GH-5634
+            apk:
+              sha256: 722990433b401be01b1c9ef31bf6fdd2e9d04f7b77c8992615e2259ef40d2b59
+              link: https://github.com/adelmonte/victoria-launcher/releases/download/v0.48.2/victoria-launcher-v0.48.2.apk
+          - name: F-Droid
+            issue: GH-5634
+            apk:
+              sha256: 4a235a9bd11a0c1e83ded1e79f0de1738019b2a29c218b8ba6cc4116362a8d5f
   - package: dev.xitee.sleeptimer
     signature:
       - fingerprint: 87:E5:FE:65:C5:8D:5B:84:06:D2:39:D6:8E:7A:9D:6D:7F:40:24:5E:E6:C3:A1:F4:58:E6:70:94:B0:A6:7F:B0
