@@ -20966,6 +20966,19 @@ packages:
             issue: GH-4350
             apk:
               sha256: 5606e03804b6316c18b4412b9e87616da75a5c66e24b44e92412665b4ee6e29f
+  - package: jdm.apps.cryptotracker
+    signature:
+      - fingerprint: 2A:05:70:40:9F:41:A0:5D:F1:7E:D6:1F:FC:86:99:7D:CC:92:0C:81:2B:FF:DF:0D:CE:12:3C:ED:AE:BD:4B:0B
+        sources:
+          - name: Direct APK Link
+            issue: GH-5732
+            apk:
+              sha256: 3689ffb1ca9fecdd9fe4e49a866468250abf5bd850dc03636eba67d05c5b4868
+              link: https://codeberg.org/judemont/CryptoTracker/releases/download/v2.2.0/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5732
+            apk:
+              sha256: 3689ffb1ca9fecdd9fe4e49a866468250abf5bd850dc03636eba67d05c5b4868
   - package: jp.co.ana.android.tabidachi
     signature:
       - fingerprint: D8:BE:42:57:71:A1:1F:7A:2B:12:1C:DB:21:A1:47:10:42:0F:1C:AA:16:65:EB:55:4E:9F:F5:AD:33:7C:91:FD
