@@ -12224,6 +12224,19 @@ packages:
             issue: GH-608
             apk:
               sha256: 3fe4e3dad8a8fcbdeebe92a6bd7bf6ca3419f6e779b4711f5158734b8a07eb03
+  - package: com.sentaroh.android.SMBSync2
+    signature:
+      - fingerprint: EF:D0:88:BE:9B:41:CA:D9:F7:36:02:9C:F2:CB:3A:6A:A7:89:C5:85:2F:5A:C2:CF:98:53:85:2B:5F:83:30:FB
+        sources:
+          - name: Direct APK Link
+            issue: GH-4978
+            apk:
+              sha256: 716519f2e4111d693492031f2ec938e506f2d819cd9ad13d2703b100becb7253
+              link: https://github.com/Sentaroh/SMBSync2/releases/download/Ver2.54/SMBSync2_2.54_286_release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4978
+            apk:
+              sha256: 716519f2e4111d693492031f2ec938e506f2d819cd9ad13d2703b100becb7253
   - package: com.sentryapplications.alarmclock
     signature:
       - fingerprint: 78:FF:98:6E:59:5C:9C:F3:54:B1:36:C7:CE:6B:38:35:E1:AD:A4:72:64:80:A1:0A:64:A3:D3:73:E3:14:6B:48
