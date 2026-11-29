@@ -21333,6 +21333,19 @@ packages:
             issue: GH-6056
             apk:
               sha256: 8f99f7f6fdb96b3bf9c9e7cf4c9d4cce4784731a099cb06ab6921275c090831c
+  - package: io.github.ouj4k2q5.minlauncher
+    signature:
+      - fingerprint: 22:12:40:62:8B:9E:D4:01:16:C5:C1:CE:9F:EA:BF:C7:3C:FF:9E:9E:13:FB:97:C2:44:8A:8C:CA:F5:0F:42:1F
+        sources:
+          - name: Direct APK Link
+            issue: GH-6356
+            apk:
+              sha256: 8eae8db04163e8c65d299a10ff4678edcc0fb35a8956adb3d79c2aa7bf6acb73
+              link: https://github.com/ouj4k2q5/MinLauncher/releases/download/v0.0.4/MinLauncher-0.0.4.apk
+          - name: F-Droid
+            issue: GH-6356
+            apk:
+              sha256: 8eae8db04163e8c65d299a10ff4678edcc0fb35a8956adb3d79c2aa7bf6acb73
   - package: io.github.rajnishkmehta.dhwanicontrol
     signature:
       - fingerprint: 05:0A:42:11:30:20:95:89:AC:72:BD:F2:56:49:FF:74:FA:14:87:20:A1:4E:8D:82:B9:5B:25:1A:D5:77:ED:03
