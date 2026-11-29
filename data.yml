@@ -15274,6 +15274,19 @@ packages:
             issue: GH-8141
             apk:
               sha256: ece8e139282a35a9a87eb006e6058ad80f7a48dbfe9570cd023b562938ca56ba
+  - package: com.trevornk.ramblr
+    signature:
+      - fingerprint: 37:5C:6F:11:8F:18:F9:00:97:1E:80:EE:1B:9F:71:1B:7A:BD:08:45:E6:DE:31:7F:BD:FF:0A:BB:FB:1E:DA:5A
+        sources:
+          - name: Direct APK Link
+            issue: GH-6351
+            apk:
+              sha256: 028a9e952ac9a1b2386794df8d233ce135d0962694e6e8a1473757408d127df7
+              link: https://github.com/trevornk/ramblr/releases/download/v1.0.32/Ramblr-1.0.32-github-release.apk
+          - name: F-Droid
+            issue: GH-6351
+            apk:
+              sha256: 74a85c01c6f3330a5bf7dda2c6fb6981edc0c27639b7a5a429ee9eb0080ce5d5
   - package: com.trianguloy.urlchecker
     signature:
       - fingerprint: 93:D7:9B:1E:72:D5:A6:B0:BC:68:11:B9:BC:0A:83:18:1C:35:10:D5:8C:11:57:11:40:FF:3F:8A:63:F2:21:74
