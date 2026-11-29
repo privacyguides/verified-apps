@@ -19074,6 +19074,23 @@ packages:
             issue: GH-2585
             apk:
               sha256: 0936f8836307dc1ae33f1851b3ec67b5c2b6df49104f3f59953e168ac14acc8a
+  - package: io.github.scovillo.playondlna
+    signature:
+      - fingerprint: 71:25:2A:30:BD:DB:0E:B5:32:F3:5A:FB:07:86:60:83:DE:D0:C1:A1:88:01:22:33:1D:DD:A4:2A:88:67:CE:B9
+        sources:
+          - name: Direct APK Link
+            issue: GH-5219
+            apk:
+              sha256: 320eab5db578359a47afc43f2558a2fa3d8d4524fca146d0edf085cbb604c9a3
+              link: https://github.com/scovillo/playondlna/releases/download/1.14/play-on-dlna-1.14.apk
+          - name: F-Droid
+            issue: GH-5219
+            apk:
+              sha256: 126fc1aec4388009f788b790469802251ffa63e6181dc0231b00c9e96d38dc8e
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5219
+            apk:
+              sha256: 126fc1aec4388009f788b790469802251ffa63e6181dc0231b00c9e96d38dc8e
   - package: io.github.sds100.keymapper
     signature:
       - fingerprint: F4:D7:53:30:27:10:C9:A7:A4:08:85:C8:91:AE:BD:B1:A0:F2:75:12:2F:DC:DB:7C:2F:45:A2:02:B2:13:F3:73
