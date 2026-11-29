@@ -19500,6 +19500,19 @@ packages:
             issue: GH-5217
             apk:
               sha256: 01fcc21d961e164eef67ab3a03a0e7a923801051784b45b23ac2bcd577b96b36
+  - package: eu.hydrologis.smash
+    signature:
+      - fingerprint: 81:C6:24:01:81:62:20:96:18:39:DB:48:66:31:05:81:02:E7:BD:33:62:D7:57:44:3A:B2:47:7D:52:78:1D:8A
+        sources:
+          - name: Direct APK Link
+            issue: GH-6195
+            apk:
+              sha256: 8aa484b5823d62479372309bdf0da73cba9d0431a9742ea7bc39d7e6a20ea839
+              link: https://github.com/geopaparazzi/smash/releases/download/version_1.12.0%2B84_fdroid/smash_1.12.0+84_fdroid.apk
+          - name: F-Droid
+            issue: GH-6195
+            apk:
+              sha256: 8aa484b5823d62479372309bdf0da73cba9d0431a9742ea7bc39d7e6a20ea839
   - package: eu.novapost
     signature:
       - fingerprint: 70:A4:2F:BF:DE:F5:58:DF:E1:F2:F1:A6:4C:63:0E:FE:43:4F:5F:66:1F:F5:FB:5C:E7:28:DE:CA:87:3A:8F:47
