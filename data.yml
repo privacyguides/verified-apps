@@ -7543,6 +7543,19 @@ packages:
             issue: GH-5764
             apk:
               sha256: 314510f723973b4ca5444a9e909d4e3b500cc5a95989402bfc8c25fce95b2c65
+  - package: com.github.warren_bank.exoplayer_airplay_receiver
+    signature:
+      - fingerprint: 7C:2A:9C:3E:54:CF:F3:CB:E6:F9:F7:29:3A:EE:C4:65:40:3B:23:50:E0:3F:F8:5C:D0:DD:32:A2:3D:00:1C:EE
+        sources:
+          - name: Direct APK Link
+            issue: GH-6599
+            apk:
+              sha256: 4e7feff508a98376add09e481d68a2ab1f88fb2fbc68b83bf25c82fe4f10d09e
+              link: https://github.com/warren-bank/Android-ExoPlayer-AirPlay-Receiver/releases/download/v3.15.1/ExoPlayer-AirPlay-Receiver-003.15.01-23API-withAllLanguageTranslations-noDecoderExtensions-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6599
+            apk:
+              sha256: 2564f8f33c39ca1d479309ebd67475c110457ec8dbb96a3cd5c2576f5e7868b3
   - package: com.github.warren_bank.mock_location
     signature:
       - fingerprint: 7C:2A:9C:3E:54:CF:F3:CB:E6:F9:F7:29:3A:EE:C4:65:40:3B:23:50:E0:3F:F8:5C:D0:DD:32:A2:3D:00:1C:EE
