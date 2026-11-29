@@ -28191,6 +28191,14 @@ packages:
             issue: GH-8391
             apk:
               sha256: 24d234ee0ef126b1318691e16914b85b9a713b193ce85d4a1cc1b646dcb45ae6
+  - package: nl.knmi.weer
+    signature:
+      - fingerprint: 2B:FE:40:CE:5D:82:2D:6E:A6:A2:86:FE:63:C1:B9:FA:20:32:F6:22:27:5E:E0:84:71:37:6F:D5:E1:83:8D:AF
+        sources:
+          - name: Google Play
+            issue: GH-8500
+            apk:
+              sha256: 64aa7bec57432daea3f1146ebddb1df2d8cb2539707971687916ad6789404b2f
   - package: nl.kpn.mijn
     signature:
       - fingerprint: 99:C2:5E:73:B0:20:1F:49:B7:43:4A:B2:9F:59:AD:71:7A:A4:53:55:AC:E6:62:69:E6:95:A9:ED:31:1F:CA:9B
