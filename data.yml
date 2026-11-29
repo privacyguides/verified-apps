@@ -9045,6 +9045,19 @@ packages:
             issue: GH-5803
             apk:
               sha256: 230e15a3640cad2115651d3a8179c66cac857d0358a617513161be4b1bb431a3
+  - package: com.hazelhope.dubster.nightblast
+    signature:
+      - fingerprint: E2:04:02:A2:A1:33:23:4E:29:1F:BF:7D:96:2E:3A:9A:09:2C:68:A6:7B:DB:AF:DC:E6:51:0C:AA:01:4F:C2:FA
+        sources:
+          - name: Direct APK Link
+            issue: GH-7174
+            apk:
+              sha256: 88112e25473bbb9e99981c75ab91f30a4d1d82cad6f4463266eb48e67bc32586
+              link: https://github.com/DubsterDev/Nightblast/releases/download/v1.0.6/Nightblast_v1.0.6.apk
+          - name: F-Droid
+            issue: GH-7174
+            apk:
+              sha256: e63a71ed0e1e00fcab167231e4e88b8842d004a37333409b1f8b0d3102109186
   - package: com.hcom.android
     signature:
       - fingerprint: 67:89:E6:13:40:28:F3:A8:01:D2:9C:A5:C2:C4:7B:B9:CA:EE:A7:9C:84:8F:C9:0C:89:29:90:A5:98:63:94:2E
