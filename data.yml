@@ -24024,6 +24024,19 @@ packages:
             issue: GH-7038
             apk:
               sha256: c1ea21ca153c664107d82abb4ccff07edf4ec6b62054a7ddaabcade348319047
+  - package: io.github.the_brotherhood_of_scu.bugaoshan
+    signature:
+      - fingerprint: 1B:0A:09:E3:E7:E3:B3:B9:FA:DF:F0:6A:77:95:BF:74:48:A2:2E:58:03:F2:A1:8F:62:26:7D:C2:27:3B:E3:91
+        sources:
+          - name: Direct APK Link
+            issue: GH-7554
+            apk:
+              sha256: a050b929483aabba799ecda97676fe238f617547a6200971bb3a1588d3087f53
+              link: https://github.com/The-Brotherhood-of-SCU/Bugaoshan/releases/download/v2.5.3/bugaoshan_2.5.3_armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7554
+            apk:
+              sha256: 823d6ba023786722693bb7e195cf687d97da6b7bdb87266fa0bac91bd8355d37
   - package: io.github.thezupzup.linthra
     signature:
       - fingerprint: 83:51:89:AE:30:DF:4D:23:58:85:80:E0:A8:6E:5E:9B:67:EA:2A:27:45:FD:A5:10:75:9F:22:A3:D0:A7:8B:6C
