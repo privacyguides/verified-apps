@@ -9262,6 +9262,14 @@ packages:
             issue: GH-221
             apk:
               sha256: 959c9839cf1767adb4d2929fcd77c9830816a2713ee498644904ec29268bb394
+  - package: com.google.android.apps.pixel.aurelius
+    signature:
+      - fingerprint: 3A:4B:5F:38:3B:BB:E6:DF:AD:A0:62:95:DC:35:75:EB:10:95:DE:E0:17:CF:FC:E0:31:02:E2:3D:96:9B:91:05
+        sources:
+          - name: Google Play
+            issue: GH-8682
+            apk:
+              sha256: 494bbcf1d446ee2046eb37798c1d139fe207215dfb17f91ad6b4a7c9d1e3e06d
   - package: com.google.android.apps.pixel.creativeassistant
     signature:
       - fingerprint: F5:3A:B3:53:FB:00:42:BA:99:05:BA:B5:0E:83:8A:54:9B:A4:A8:F2:5D:F9:D5:6C:8A:75:92:77:A1:58:FD:7D
