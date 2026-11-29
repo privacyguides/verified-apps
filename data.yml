@@ -1423,6 +1423,19 @@ packages:
             issue: GH-1937
             apk:
               sha256: e9bb6243834c981daa1f0385376abf67058e1b6a7561c4cc066500dd6f7a9668
+  - package: ca.cyberengma.openodo
+    signature:
+      - fingerprint: B4:5F:D3:C0:02:34:FC:51:11:88:C8:A7:B5:E6:7A:44:64:F3:06:82:D5:29:5E:62:84:9F:C2:C8:6A:B2:71:22
+        sources:
+          - name: Direct APK Link
+            issue: GH-6719
+            apk:
+              sha256: 459cf226bc4360f5807fc10fd19a04c81eaf72d1f51b6f4c59b73ee6036ca791
+              link: https://github.com/cyberengma/openodo/releases/download/v0.1.0/ca.cyberengma.openodo_0.1.0.apk
+          - name: F-Droid
+            issue: GH-6719
+            apk:
+              sha256: c1d62bb13bc46e0ff345d4e75f282d5e883e0dec2403f73e2db13650ced45383
   - package: ca.ilianokokoro.umihi.music
     signature:
       - fingerprint: F1:F8:3F:A5:EB:F5:A4:3E:E0:F4:AB:C8:D0:AD:D8:9D:94:34:38:0E:A4:E7:F2:96:FF:E8:4E:1A:66:10:C5:BB
