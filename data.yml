@@ -15590,6 +15590,19 @@ packages:
             issue: GH-2148
             apk:
               sha256: 37e4b57a99d31a19fd067dc693ff430a6f647084d1f6dd7e49830f015484d44e
+  - package: com.skj.money.swield.expense.tracker.foss
+    signature:
+      - fingerprint: EB:CD:F6:EA:02:31:59:3E:05:46:41:68:16:E7:2A:5D:24:96:CF:7E:01:5E:9E:C0:D4:E3:B6:41:0A:8F:A9:E0
+        sources:
+          - name: Direct APK Link
+            issue: GH-7567
+            apk:
+              sha256: 15f6833d27f73895cd79aaea089ab546ee462be5e3f3c7c42c130ab8ef5ba9de
+              link: https://github.com/skj-skj/Money-Swield/releases/download/v1.0.2/money-swield-1.0.2-foss-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7567
+            apk:
+              sha256: 872b96fb50a2330cc0d6f753979d218969488a702f927593c8f75c77a1c4e568
   - package: com.skohscripts.kairos
     signature:
       - fingerprint: 38:85:39:9C:11:16:BE:A6:FE:D5:0C:E1:44:A1:CB:10:D5:16:BC:74:D9:C9:E0:77:3D:AD:23:A4:E8:FA:21:11
