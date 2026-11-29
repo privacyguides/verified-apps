@@ -5922,6 +5922,17 @@ packages:
             issue: CB-95
             apk:
               sha256: 83568a7536acbdb1ac452158b0831ffec79ca2b467550be42ef0cc94fd97edd2
+      - fingerprint: A2:FD:F4:72:78:74:0E:26:BA:AD:8A:1D:CE:96:CD:75:B9:4F:A2:5F:9B:A1:70:14:16:7D:6C:2D:9E:A5:12:A8
+        sources:
+          - name: Direct APK Link
+            issue: GH-5262
+            apk:
+              sha256: 68de9f51a9e82eac23b544ca86e0b86560f6f163ebd9c32c62df61affe7e3bca
+              link: https://codeberg.org/epinez/Energize/releases/download/v0.14.0/app-armeabi-v7a-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5262
+            apk:
+              sha256: 8fcd10ad8f8a5af63cb2d8b542c78dd9d46f1b59d777f8ac6c7b937c58d02dd5
   - package: com.flauschcode.broccoli
     signature:
       - fingerprint: 73:8E:4F:5A:7C:A8:28:E8:00:C0:22:AB:44:AB:51:72:8E:66:00:1E:61:D3:50:E2:7C:E7:D9:DF:CF:0F:6B:99
