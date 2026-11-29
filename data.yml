@@ -12864,6 +12864,19 @@ packages:
             issue: GH-7851
             apk:
               sha256: 08af3188f6fed5a8c0fea718296e03ac76848bde1005b2200d04bff862a788f3
+  - package: com.passpony.android
+    signature:
+      - fingerprint: F0:49:55:BB:3C:F6:D8:A7:A9:E5:D1:09:C7:41:A5:2E:E6:DF:95:4A:6B:AB:29:DB:5B:F3:D3:CE:B6:10:F5:F0
+        sources:
+          - name: Direct APK Link
+            issue: GH-6994
+            apk:
+              sha256: fbac6c0eeb01c4f5303834a1dda523c580429f6d04a4ee424260bdc7b7d172dd
+              link: https://github.com/norsehorse-dev/PassPonyAndroid/releases/download/v1.1.3/PassPonyAndroid-1.1.3-foss.apk
+          - name: F-Droid
+            issue: GH-6994
+            apk:
+              sha256: c98c2990c23056136219df66124634488d2ef2b8e7c38d5747d7cbbb1caf9b75
   - package: com.password.monitor
     signature:
       - fingerprint: 22:A6:B9:EC:F3:FC:79:8B:A6:CC:2D:F1:88:3A:7F:D4:BE:91:C6:79:66:E9:04:83:01:90:62:B5:7C:ED:9B:93
