@@ -9020,6 +9020,23 @@ packages:
               sha256: 2732b960f86df985b2a99d6cc1a03fdb71cf58e153f5774af48937c96f665cf8
           - name: HTTPS Verified Domain
             issue: GH-8216
+  - package: com.ki_bun.pioneer
+    signature:
+      - fingerprint: 72:92:C7:3B:8F:A8:67:A6:87:B2:C4:74:C0:F7:B7:BE:77:17:2A:AC:CE:FA:2E:6F:EE:92:56:41:EB:94:0E:36
+        sources:
+          - name: Direct APK Link
+            issue: GH-5577
+            apk:
+              sha256: 68945387cc27c4c1a89c53bdbc50ca4702510ac6cb642a4b1985bb1184e692c1
+              link: https://github.com/ki-bun/Pioneer/releases/download/v2.8.0/Pioneer-2.8.0.apk
+          - name: F-Droid
+            issue: GH-5577
+            apk:
+              sha256: 68945387cc27c4c1a89c53bdbc50ca4702510ac6cb642a4b1985bb1184e692c1
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5577
+            apk:
+              sha256: 68945387cc27c4c1a89c53bdbc50ca4702510ac6cb642a4b1985bb1184e692c1
   - package: com.kiber_bomzh.songbook
     signature:
       - fingerprint: DA:05:F7:83:C2:C2:1B:5D:8D:86:59:D3:09:2E:85:F5:F7:BA:41:CC:35:F5:AE:14:31:80:BC:0B:04:B8:BD:DD
