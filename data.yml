@@ -22286,6 +22286,19 @@ packages:
             issue: GH-2721
             apk:
               sha256: e022e273a4c52fa0e5da842d351f8468d3ddaecfb653b45d7f783fdadf4fa7d6
+  - package: org.eu.mumulhl.ciyue
+    signature:
+      - fingerprint: CD:22:B5:C4:7A:C2:F1:B6:74:22:FA:BE:ED:25:AC:89:F1:53:ED:3D:37:BF:63:1B:01:AE:E4:7A:8B:B6:AA:6A
+        sources:
+          - name: Direct APK Link
+            issue: GH-5423
+            apk:
+              sha256: 9135942bb2bee60daa9b871e81b7fc71213fc8e3d5e0e12b8cee4fd6e9619642
+              link: https://github.com/mumu-lhl/Ciyue/releases/download/v1.23.1/ciyue-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-5423
+            apk:
+              sha256: 9d81162ca429ee584069d93d1544c265fc2598f9e2ece6c05dec2362b72a9e78
   - package: org.eurail.railplanner
     signature:
       - fingerprint: 4E:93:E9:A0:C7:A5:AD:70:91:98:C3:0C:20:13:9A:43:FB:F9:3C:77:DE:79:EE:73:D1:B8:F1:1B:2C:40:FE:FC
