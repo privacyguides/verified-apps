@@ -11672,6 +11672,23 @@ packages:
             issue: GH-8261
             apk:
               sha256: 7978c01d1c75a9bf424f39f8c372eb0d3134c4800b78bf6a2516903dcae35ff1
+  - package: com.shalenmathew.movieflix
+    signature:
+      - fingerprint: EC:20:B7:0F:D6:28:FE:F4:2B:53:BA:82:65:0B:7B:15:B9:E8:3C:0B:62:ED:08:86:36:5B:1E:6A:2E:C7:22:31
+        sources:
+          - name: Direct APK Link
+            issue: GH-4471
+            apk:
+              sha256: 3bc1f5783d83328ff8855a4b6ef3376557be6c54c34f50fa4e7e78ce17ef82df
+              link: https://github.com/shalenMathew/MovieFlix_App/releases/download/v2.1/MovieFlix-v2.1.apk
+          - name: F-Droid
+            issue: GH-4471
+            apk:
+              sha256: e48f59c9177be3802d40f76dfc728bf33e9b4e7d0e951d220a0e32b0d6a73ea8
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4471
+            apk:
+              sha256: e48f59c9177be3802d40f76dfc728bf33e9b4e7d0e951d220a0e32b0d6a73ea8
   - package: com.shanga.walli
     signature:
       - fingerprint: A5:51:C3:3A:7B:CE:40:C2:E0:4D:AA:72:C4:72:67:D3:80:D0:06:F9:97:3C:DE:E3:E5:5F:12:11:11:05:AC:8D
