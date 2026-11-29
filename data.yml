@@ -20624,6 +20624,19 @@ packages:
             issue: GH-5202
             apk:
               sha256: fbe7fb20861bda11cd815957db0dc2bade1bf1b83ebb3ce6cd4a14b49fe1b596
+  - package: io.github.mickaelmagniez.windbubble
+    signature:
+      - fingerprint: F5:3E:8C:96:6C:2A:DE:DD:A9:61:5E:D7:F0:B3:7F:45:9B:74:67:56:C8:B8:96:E4:4A:A0:A1:56:C8:8E:21:BB
+        sources:
+          - name: Direct APK Link
+            issue: GH-6057
+            apk:
+              sha256: c130d432aebce50002a3d23dc8633395484d22d6fff8a3f1856dc84a8ccefaf6
+              link: https://github.com/mickaelmagniez/WindBubble/releases/download/v1.0.1/WindBubble-1.0.1.apk
+          - name: F-Droid
+            issue: GH-6057
+            apk:
+              sha256: 9aad36e53b36b62b352030be57d553be50907c862942ae40f94e7a54f678a67e
   - package: io.github.mlm_games.musicore
     signature:
       - fingerprint: 4A:ED:2F:69:1D:F6:4A:7B:0F:EA:25:A6:B8:C8:01:83:C6:DC:52:0E:04:9D:AC:01:78:DE:FA:1D:64:72:22:8F
