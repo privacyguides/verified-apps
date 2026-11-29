@@ -17210,6 +17210,19 @@ packages:
             issue: CB-61
             apk:
               sha256: e3aa2c6a7e9336ed12fa0b005cf5fb13873b58ec383a8042943afb82334efe52
+  - package: dev.pgaxis.musicaxs
+    signature:
+      - fingerprint: FF:2F:2C:3A:37:04:6A:9F:52:BF:73:D0:F6:D5:38:92:7D:C2:BE:0B:30:A4:90:1B:48:EA:10:77:4A:1F:A2:0D
+        sources:
+          - name: Direct APK Link
+            issue: GH-5229
+            apk:
+              sha256: f208d6ce956452c0c4af5955384296f637b8fd4344e7665543510f8b71e05f41
+              link: https://github.com/PGAxis/MusicPlayer/releases/download/v1.13.0/Musicaxs-1.13.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5229
+            apk:
+              sha256: aa706b22023e929cbb4c33d4d477b099e48d4b8d6fb6bfc71a9ad31d3969f82e
   - package: dev.pranav.applock
     signature:
       - fingerprint: AF:7F:36:02:3C:6A:77:50:84:72:52:E5:D4:D1:4A:99:2B:62:13:64:60:07:05:E1:D8:B0:FE:44:D1:AC:8C:81
