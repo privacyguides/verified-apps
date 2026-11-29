@@ -16511,6 +16511,19 @@ packages:
             issue: GH-835
             apk:
               sha256: b63b611ba3e05da1234e317761a3151e5941056e780ab85b6248faa177787423
+  - package: com.sosauce.cinnamon
+    signature:
+      - fingerprint: B8:C8:8B:D4:1B:C8:AC:24:05:1D:15:E7:0D:18:D8:B1:91:9A:26:1E:B8:7F:D8:6D:B6:88:2D:21:92:88:7A:55
+        sources:
+          - name: Direct APK Link
+            issue: GH-8369
+            apk:
+              sha256: 24b3af1a7228fc920ce167ff957a7af89ff774514f8401a331fd56c664add406
+              link: https://github.com/sosauce/Cinnamon/releases/download/v1.4.1/Cinnamon_1.4.1.apk
+          - name: F-Droid
+            issue: GH-8369
+            apk:
+              sha256: ea6be665a1dba20b9c790c6c2ee5ffc41ba87bfbfe14cc260d765dcf0d7a54e0
   - package: com.sosauce.cutecalc
     signature:
       - fingerprint: FD:2D:95:CD:B3:48:B2:F1:AE:BE:DB:AB:87:9C:ED:73:73:85:EE:13:C3:05:A1:39:D6:58:0D:4C:F2:C0:D6:5A
