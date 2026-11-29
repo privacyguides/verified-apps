@@ -9052,6 +9052,19 @@ packages:
             issue: GH-1444
             apk:
               sha256: e2da6978c346e7a7805d52186eefecc25d93d9fb8dec3054bdf509e2e596d6e5
+  - package: com.iwadjp.pixeltagdrawer
+    signature:
+      - fingerprint: 3C:AE:2B:8C:34:11:74:C9:2A:91:93:4B:46:89:52:7F:2A:C6:80:15:06:44:D2:D7:9B:C3:12:C7:1E:18:94:DF
+        sources:
+          - name: Direct APK Link
+            issue: GH-6466
+            apk:
+              sha256: 6dd518828776672019e9b0581c40f64237f0b9a411f0fd64734b4309aed14b0d
+              link: https://github.com/iwadjp/pixel-tag-drawer/releases/download/v0.1.3/pixel-tag-drawer-v0.1.3-android.apk
+          - name: F-Droid
+            issue: GH-6466
+            apk:
+              sha256: ccac27cc952ead2866063e482abbda7ef18dbb830bf029577e5744994a222fb9
   - package: com.iyox.wormhole
     signature:
       - fingerprint: B7:0F:08:59:F9:BB:DE:82:0C:B3:DF:38:1F:C1:3B:65:BF:03:D8:A2:17:17:51:A7:5E:C1:59:48:19:42:42:4C
