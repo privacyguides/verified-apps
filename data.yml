@@ -14443,6 +14443,19 @@ packages:
             issue: GH-6246
             apk:
               sha256: 2a31d76cb4a46ea10ac5462ecb845d53b4757203c6f3598ab8d144485e276253
+  - package: com.saverio.pdfviewer
+    signature:
+      - fingerprint: 0C:97:13:A6:15:E0:7B:C9:F4:01:86:21:58:D3:F5:BD:CE:05:6C:A5:10:01:00:35:E0:FA:84:C8:12:AE:B2:03
+        sources:
+          - name: Direct APK Link
+            issue: GH-7007
+            apk:
+              sha256: f4cb6704ef75f15d021bd5d3b085cfb263599ce5f2f4da2c7250d9c9d81c960e
+              link: https://github.com/Sav22999/sav-pdf-viewer-pro/releases/download/2.5/app-armeabi-v7a-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7007
+            apk:
+              sha256: 9672bf04a2bedd694fca50eeeaaf21e7f9cc389be1652bb2a13b5be15eab03ef
   - package: com.savvasdalkitsis.uhuruphotos
     signature:
       - fingerprint: FC:A4:79:E1:7B:75:FB:AD:87:81:64:6C:55:E1:40:0D:F3:01:24:9F:7A:09:72:F8:A3:E8:4C:0B:DB:3C:24:A0
