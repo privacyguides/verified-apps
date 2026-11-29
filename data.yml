@@ -18768,6 +18768,19 @@ packages:
             issue: GH-1565
             apk:
               sha256: f301ad536e6b1b70a26bd8212480b26ba1ab9f8b72f26a3589fe978824bf1795
+  - package: de.schliweb.moveapiece
+    signature:
+      - fingerprint: AE:32:2D:3F:B7:1A:FE:21:DF:47:27:E3:7A:5C:68:03:51:1D:5A:2F:E1:FC:31:35:43:0C:EE:06:99:FA:1B:34
+        sources:
+          - name: Direct APK Link
+            issue: GH-6715
+            apk:
+              sha256: 17173a26837d8a021ca8546a8de1b2063a738423a76423c7c16362edfe888525
+              link: https://github.com/egdels/moveapiece/releases/download/v1.5.2/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-6715
+            apk:
+              sha256: 0a385977fa12ec9d57b802e76b1611db2ef537ef9448792693d0b1dd1d8a08e1
   - package: de.schliweb.sambalite
     signature:
       - fingerprint: AE:32:2D:3F:B7:1A:FE:21:DF:47:27:E3:7A:5C:68:03:51:1D:5A:2F:E1:FC:31:35:43:0C:EE:06:99:FA:1B:34
