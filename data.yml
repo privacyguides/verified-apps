@@ -28478,6 +28478,19 @@ packages:
             issue: GH-3995
             apk:
               sha256: 3807ccbba68b3c6e2a2c280d3d93a6ded1a8653101d61e6e7a5862b729b429ac
+  - package: su.mya.mocklock
+    signature:
+      - fingerprint: DA:23:1F:5A:42:A8:AB:3C:9E:BF:AB:D5:73:5A:F3:53:DF:5E:15:EB:71:B0:17:8F:6A:9C:77:D1:56:99:DB:E2
+        sources:
+          - name: Direct APK Link
+            issue: GH-6975
+            apk:
+              sha256: 2b187e0455b68d63c76f74414f3a742d7ea944023863a05de8c15363498eb23a
+              link: https://github.com/ma5ter/MockLock/releases/download/v0.2.3/app-release.apk
+          - name: F-Droid
+            issue: GH-6975
+            apk:
+              sha256: 2b187e0455b68d63c76f74414f3a742d7ea944023863a05de8c15363498eb23a
   - package: sushi.hardcore.droidfs
     signature:
       - fingerprint: 1B:89:34:D4:93:31:0A:34:2B:29:BB:E0:3B:C2:05:E0:D3:D5:86:59:D1:AB:AF:17:95:77:D9:47:45:24:99:D6
