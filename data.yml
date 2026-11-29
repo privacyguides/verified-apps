@@ -7735,6 +7735,19 @@ packages:
             issue: GH-1554
             apk:
               sha256: 2e3755921af4b327e281f6fecd2690c4b98f2ac78d9348277ae6bab33e78c7ce
+  - package: com.iyps
+    signature:
+      - fingerprint: 07:0C:5F:1B:5E:60:44:EF:A6:1C:AA:AE:1C:C8:FE:FF:38:14:D3:F5:46:10:20:05:A2:AA:BB:2B:43:2F:2A:C5
+        sources:
+          - name: Direct APK Link
+            issue: GH-4558
+            apk:
+              sha256: 9ba3c7f398eb6186cd9e2963dcaf8433b2d335abff98fa527561bf0086b9b139
+              link: https://github.com/StellarSand/IYPS/releases/download/v1.6.1/IYPS_v1.6.1.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4558
+            apk:
+              sha256: 9ba3c7f398eb6186cd9e2963dcaf8433b2d335abff98fa527561bf0086b9b139
   - package: com.jabra.moments
     signature:
       - fingerprint: BC:EA:AD:9D:1C:34:9C:4C:9F:F5:B5:59:C5:B7:D1:A7:AF:35:00:CE:D8:E3:D0:89:9A:44:B9:27:02:82:1A:82
