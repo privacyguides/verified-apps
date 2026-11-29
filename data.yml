@@ -13057,6 +13057,19 @@ packages:
             issue: GH-4341
             apk:
               sha256: 276da52735f17dff2fe3e24b17d8f0de2d752cad8470d1d9d93285f6288bd008
+  - package: com.nsheremet.filmlab
+    signature:
+      - fingerprint: C8:2F:44:78:E4:4B:E1:91:6F:7A:E1:91:00:71:AD:07:DC:05:2A:F4:83:3A:2E:53:D7:21:A5:CC:02:87:5E:C2
+        sources:
+          - name: Direct APK Link
+            issue: GH-7766
+            apk:
+              sha256: 884d0b5bc1f10939e9757a899c793bde8df5f2ab6e7f86ff1c3fa88c4332658f
+              link: https://github.com/gdwrd/FilmLab/releases/download/v1.0.3/FilmLab-v1.0.3.apk
+          - name: F-Droid
+            issue: GH-7766
+            apk:
+              sha256: 884d0b5bc1f10939e9757a899c793bde8df5f2ab6e7f86ff1c3fa88c4332658f
   - package: com.nutomic.syncthingandroid
     signature:
       - fingerprint: 03:E7:17:F5:B7:50:C9:AD:44:BC:06:5E:7E:52:50:81:77:6E:73:8B:4F:91:74:F7:D0:55:35:5A:BC:5A:56:4B
