@@ -9038,6 +9038,16 @@ packages:
             issue: GH-1344
             apk:
               sha256: 9f548f1f6a11d89f48fcbc3042b653c20b2b6849f8abf3f0125602689366260a
+  - package: com.google.android.apps.books
+    signature:
+      - fingerprint: |-
+          7C:E8:3C:1B:71:F3:D5:72:FE:D0:4C:8D:40:C5:CB:10:FF:75:E6:D8:7D:9D:F6:FB:D5:3F:04:68:C2:90:50:53
+          F0:FD:6C:5B:41:0F:25:CB:25:C3:B5:33:46:C8:97:2F:AE:30:F8:EE:74:11:DF:91:04:80:AD:6B:2D:60:DB:83
+        sources:
+          - name: Google Play
+            issue: GH-8667
+            apk:
+              sha256: 98e56c5d7456806c60b88f6bbb0d3ef5830dddc5d9e06875792c9e327cbf5b23
   - package: com.google.android.apps.chromecast.app
     signature:
       - fingerprint: |-
