@@ -29476,6 +29476,19 @@ packages:
             issue: GH-3995
             apk:
               sha256: 3807ccbba68b3c6e2a2c280d3d93a6ded1a8653101d61e6e7a5862b729b429ac
+  - package: studio.coldstream.artificial_koi
+    signature:
+      - fingerprint: 71:45:77:97:20:26:47:61:02:47:CC:DE:F7:4F:89:AD:F6:F8:E6:3A:71:36:41:EA:5C:CC:D6:3D:22:73:B4:74
+        sources:
+          - name: Direct APK Link
+            issue: GH-7416
+            apk:
+              sha256: 941dd00c7456dabd62806895b1da3b899324c5a54de71d903c728ab01ce447c9
+              link: https://codeberg.org/mathewmolt/ArtificialKoi/releases/download/v1.2.0/ArtificialKoi-1.2.0-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7416
+            apk:
+              sha256: d172cdd5353a1f48629572d98bc8b2b2c94a30d21ceaa3efa9f65981820bd44d
   - package: studio.coldstream.mars_lwp
     signature:
       - fingerprint: 33:30:AD:19:1D:6E:9D:A9:D2:E8:48:47:7A:D0:50:54:D1:4F:D6:0D:B2:73:B4:FD:36:FE:74:78:E6:48:54:E1
