@@ -22781,6 +22781,19 @@ packages:
             issue: GH-6056
             apk:
               sha256: 8f99f7f6fdb96b3bf9c9e7cf4c9d4cce4784731a099cb06ab6921275c090831c
+  - package: io.github.openchordbook
+    signature:
+      - fingerprint: 5A:0B:2B:E7:13:42:08:9E:1E:DD:EF:9D:47:89:14:DB:E3:11:5D:3A:83:90:79:1A:11:DA:EC:89:F7:30:AA:EA
+        sources:
+          - name: Direct APK Link
+            issue: GH-7147
+            apk:
+              sha256: 0990a2c3fd4e7d2f9e433423dbb5daeee5db77c0c95b8549682d0a5a90153fa8
+              link: https://github.com/AlexandreCampo/OpenChordBook/releases/download/v1.18/openchordbook-1.18.apk
+          - name: F-Droid
+            issue: GH-7147
+            apk:
+              sha256: 0990a2c3fd4e7d2f9e433423dbb5daeee5db77c0c95b8549682d0a5a90153fa8
   - package: io.github.ouj4k2q5.minlauncher
     signature:
       - fingerprint: 22:12:40:62:8B:9E:D4:01:16:C5:C1:CE:9F:EA:BF:C7:3C:FF:9E:9E:13:FB:97:C2:44:8A:8C:CA:F5:0F:42:1F
