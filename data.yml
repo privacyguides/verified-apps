@@ -8443,6 +8443,19 @@ packages:
             issue: GH-4636
             apk:
               sha256: 48f49288f17557170341f0897f0143a732aed1f6e8707a30dd1903705f2a36f3
+  - package: com.illiouchine.jm
+    signature:
+      - fingerprint: 75:DF:18:56:85:89:C9:64:C9:5F:A2:13:1B:B4:E4:9F:21:8D:4B:DD:0E:3F:D9:D7:35:C0:28:CA:B0:D5:52:3F
+        sources:
+          - name: Direct APK Link
+            issue: GH-6012
+            apk:
+              sha256: 4bfaf171acc4820aae778b4cabb0ba407e607c7ce626ef859a298f82f9ad5f98
+              link: https://github.com/MieuxVoter/majority-judgment-offline-urn-android/releases/download/v1.6.2/app-release.apk
+          - name: F-Droid
+            issue: GH-6012
+            apk:
+              sha256: a3bc74528426434e23a9c8fa003e45f8956fa477898a6faf94e6f71333dc4fa8
   - package: com.imangi.templerun2
     signature:
       - fingerprint: F5:F6:53:1C:BD:88:53:16:5E:64:81:4F:8F:D8:C9:28:72:CE:DB:85:AB:AF:29:85:EE:54:93:68:17:21:9E:A6
