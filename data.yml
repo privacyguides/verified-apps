@@ -9613,6 +9613,19 @@ packages:
             issue: GH-6833
             apk:
               sha256: 28c68b713982be55e4e9ea718a11e293963f6404c388a07e7d22b157b88f7213
+  - package: com.nemesis.mocktraffic
+    signature:
+      - fingerprint: 95:17:B2:B8:E6:0F:CF:33:99:37:95:16:69:FF:18:A4:7D:24:DF:B9:FF:6C:FC:91:5D:2A:EE:80:16:67:94:8A
+        sources:
+          - name: Direct APK Link
+            issue: GH-4492
+            apk:
+              sha256: 2737151b595ef31624f723ba1e06e7f8d228b7e51177b885e251fa26c4de7f7d
+              link: https://github.com/umutcamliyurt/MockTraffic/releases/download/v1.1/MockTraffic.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4492
+            apk:
+              sha256: 2737151b595ef31624f723ba1e06e7f8d228b7e51177b885e251fa26c4de7f7d
   - package: com.nequi.MobileApp
     signature:
       - fingerprint: 55:E0:DD:DE:F5:F5:C9:0D:94:9C:F8:8F:79:D3:90:23:A9:7F:19:AB:88:41:42:92:9C:E1:69:AF:70:F9:3D:B4
