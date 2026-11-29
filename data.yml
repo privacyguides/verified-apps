@@ -18538,6 +18538,18 @@ packages:
             issue: GH-3258
             apk:
               sha256: a61a075c103f1c8a699655a9554479cbb434d807d981f225bf2344b99c945e45
+  - package: dev.tulis.readbear
+    signature:
+      - fingerprint: BA:29:5F:BF:D8:57:41:ED:AC:5C:37:72:43:0B:BA:B1:91:81:91:E8:99:90:D8:6C:87:17:B4:39:95:93:37:12
+        sources:
+          - name: F-Droid
+            issue: GH-5848
+            apk:
+              sha256: 15ce948ad8f99760745c0795f093f2fbd4b98a24400b234351eab6b7ab4f9b28
+          - name: Google Play
+            issue: GH-5848
+            apk:
+              sha256: 35e1cc6beb88a85ce4a4358613620f4edede1f1b3dd3d1012298e022f8acd5aa
   - package: dev.uint.qrserv
     signature:
       - fingerprint: DF:B4:DA:EE:79:FF:F9:95:B8:F8:75:29:5E:01:CF:E3:B3:9C:11:1E:D9:03:DE:E0:13:A5:A9:CA:AD:2B:BA:65
