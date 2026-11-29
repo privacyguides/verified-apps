@@ -2256,6 +2256,19 @@ packages:
             issue: GH-2052
             apk:
               sha256: 99664f6478bf94ba8b1e96e0bfd8831a25f1b4d1aa2d570144e1a37bc2570c3e
+  - package: com.abhinavxt.debforge
+    signature:
+      - fingerprint: 75:F1:30:82:04:DB:82:3D:98:4C:EA:82:B3:5D:7A:EC:EB:7C:EE:22:E8:47:05:AE:45:D5:E8:35:9F:04:2B:5E
+        sources:
+          - name: Direct APK Link
+            issue: GH-7468
+            apk:
+              sha256: 29e43adebe3fb20a6b86e5b82fbd674525b19c74b269a3c1d1a4aca3773a6139
+              link: https://github.com/AbhinavXT/debforge/releases/download/v1.9.0/DebForge-v1.9.0.apk
+          - name: F-Droid
+            issue: GH-7468
+            apk:
+              sha256: 8b5a2d563e5d1278d6edb90e120400f8d1e54807161593953a2c3d06140dc88d
   - package: com.abnamro.nl.mobile.payments
     signature:
       - fingerprint: 6F:F4:B4:29:AD:FE:30:E0:0C:92:C1:FF:07:17:41:06:07:0B:79:53:68:EF:B0:A3:B4:4D:F0:91:2F:79:EF:97
