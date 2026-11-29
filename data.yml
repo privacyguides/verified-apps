@@ -27658,6 +27658,21 @@ packages:
             issue: GH-1639
             apk:
               sha256: 46da4b9e2a4b9c791b9d20f33c45f45a76049703b71ef4579254a124e4da226c
+  - package: nz.eloque.quits
+    signature:
+      - fingerprint: 23:F2:05:A9:19:B0:8F:F7:29:BA:E4:21:51:22:47:D9:FF:0E:FC:16:8B:21:A0:1F:A4:C7:47:C1:8A:A9:8B:47
+        sources:
+          - name: Direct APK Link
+            issue: GH-7966
+            apk:
+              sha256: 0b9f42728ffe2d3e6e26ea09dca5d7244b186dc331adb5cd22eddea8fc5d370c
+              link: https://github.com/SeineEloquenz/quits/releases/download/v0.14.0/androidApp-release.apk
+          - name: F-Droid
+            issue: GH-7966
+            apk:
+              sha256: 35d4178a8e2cc3bdaada8a903648423bc2cbcfa6d4c7c627a1b8fc1b876a775f
+          - name: HTTPS Verified Domain
+            issue: GH-7966
   - package: one.jwr.interstellar
     signature:
       - fingerprint: D4:1C:E8:B1:25:12:D8:A0:9D:A4:DE:E5:F5:0A:58:AA:A0:9C:74:0E:74:90:6F:BB:ED:83:0B:32:1E:D1:F9:FB

@@ -1251,6 +1251,16 @@ domains:
       - package: com.psono.psono
         fingerprints:
           - A7:6C:13:F3:B7:C1:82:22:52:68:64:26:5F:39:54:1D:3A:C2:80:1F:81:F2:51:99:F9:81:C0:49:9E:68:52:5F
+  - domain: quits.eloque.nz
+    method: https
+    issue:
+      - GH-7966
+    checked: "2026-11-29T07:38:25Z"
+    packages:
+      - package: nz.eloque.quits
+        fingerprints:
+          - 23:F2:05:A9:19:B0:8F:F7:29:BA:E4:21:51:22:47:D9:FF:0E:FC:16:8B:21:A0:1F:A4:C7:47:C1:8A:A9:8B:47
+          - C0:BF:E8:EA:94:B1:CC:35:63:C4:1A:7F:C5:79:C9:87:AD:4D:A5:16:C0:D0:BD:94:35:D8:8C:EF:E4:CB:68:B5
   - domain: revolut.com
     method: https
     issue:
