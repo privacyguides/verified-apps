@@ -27808,6 +27808,19 @@ packages:
             issue: GH-3931
             apk:
               sha256: 1106679ba342fa8818460218c32e70c591560cf74252eafc23e8b279bf0ef91d
+  - package: si.jakobkreft.aftergleam
+    signature:
+      - fingerprint: D1:31:E4:CE:C0:BA:CD:42:DC:3F:66:77:2B:32:39:5F:0D:EE:70:33:45:C8:F6:84:B0:84:5E:10:9D:CF:21:75
+        sources:
+          - name: Direct APK Link
+            issue: GH-6710
+            apk:
+              sha256: 7e2a4a1f4abaf021ce9c82cd1c51575a6b40163a7b17633a6414897ec68ed02d
+              link: https://github.com/jakobkreft/Aftergleam/releases/download/v1.1.0/aftergleam-1.1.0.apk
+          - name: F-Droid
+            issue: GH-6710
+            apk:
+              sha256: 5ffc8351e32a98177fa2727a95dd73cc9a34065194cea04fe3b531e59034127f
   - package: si.jakobkreft.exifremove
     signature:
       - fingerprint: D1:31:E4:CE:C0:BA:CD:42:DC:3F:66:77:2B:32:39:5F:0D:EE:70:33:45:C8:F6:84:B0:84:5E:10:9D:CF:21:75
