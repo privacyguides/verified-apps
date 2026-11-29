@@ -1168,6 +1168,19 @@ packages:
             issue: GH-5568
             apk:
               sha256: 59d6efea5d03c065ad3fff1eb42bbe774cce9c0296f1af9661eb261820f04ff7
+  - package: be.martinelli.miniflutt
+    signature:
+      - fingerprint: 39:66:DA:51:B5:B3:E8:59:F0:88:FC:5C:9E:FD:C6:E9:F8:0A:47:57:54:F8:89:D0:CA:E9:81:38:AE:68:8E:5D
+        sources:
+          - name: Direct APK Link
+            issue: GH-6189
+            apk:
+              sha256: 68a552c6c3d045023de3483b117014dd0d0d1fea19160440e16e8426a7a00126
+              link: https://github.com/DocMarty84/miniflutt/releases/download/v1.17.2/miniflutt-v1.17.2+3000002-arm64-v8a.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6189
+            apk:
+              sha256: bde06326732b87d25e09e9b94fd06597c2d0908854ee46bff850c816264fef55
   - package: be.robinj.distrohopper
     signature:
       - fingerprint: 6D:80:55:B5:08:C9:42:6B:5F:9D:0F:F4:83:BE:C3:C1:60:C0:A2:A8:75:3D:FE:E7:20:CE:BE:A3:64:BB:D9:97
