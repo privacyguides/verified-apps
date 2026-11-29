@@ -17186,6 +17186,14 @@ packages:
             issue: GH-5324
             apk:
               sha256: e14ec8edb40c9274856e288dc95c4c7a23fa0e5eb3e5acdd1037ba144f5dfcf0
+  - package: com.tacobell.canada
+    signature:
+      - fingerprint: A3:2B:7E:AE:14:A6:9F:24:01:7E:2C:7F:B3:1E:5B:FD:30:4F:8A:78:86:4E:C7:B4:DA:F1:52:5D:AE:2A:AB:F3
+        sources:
+          - name: Google Play
+            issue: GH-8436
+            apk:
+              sha256: 2bda3061970c91b4843b8600622c9af342824e5d2963d8cc84d1558b1eb29c1e
   - package: com.tacticmaster
     signature:
       - fingerprint: 7D:FE:73:96:00:29:74:A2:D4:D7:EC:50:FB:A9:73:66:E3:87:2D:52:E4:B2:A7:C9:87:2A:97:9D:77:3B:62:57
