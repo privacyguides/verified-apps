@@ -10661,6 +10661,19 @@ packages:
             issue: CB-348
             apk:
               sha256: 8ecb137ce95bf74b1b5c0ab83191c8653af90bdcce6f7af16df8c377b3353080
+  - package: com.nevar.nzik.foss
+    signature:
+      - fingerprint: B4:73:99:1E:C0:8A:17:99:6A:9E:F2:40:59:34:CE:35:D3:33:EA:38:13:5E:BF:C1:B6:F4:D2:AB:95:31:32:AA
+        sources:
+          - name: Direct APK Link
+            issue: GH-5455
+            apk:
+              sha256: 4de738a1458364f54e67aaced32c47933743de88361cdd64a7b1d98bda23c12b
+              link: https://github.com/N-Zik-Group/N-Zik/releases/download/v7.5.1/N-Zik-foss.apk
+          - name: F-Droid
+            issue: GH-5455
+            apk:
+              sha256: f9c170612b596f0bdd5019fcaee3f612222753d14f3d014adf904c7f58aca7cc
   - package: com.newgen.alwayson
     signature:
       - fingerprint: 1E:E2:AE:B5:89:22:EB:1B:83:C4:7E:94:8C:C5:16:08:62:78:5B:1A:CD:13:A8:D2:C6:DB:EF:BF:25:FB:A9:2F
