@@ -16225,6 +16225,19 @@ packages:
             issue: GH-6919
             apk:
               sha256: b239a2a82324194bc726a1fdd68f9137628e0eb8717729601f95692790140e4a
+  - package: de.goraran.astroclock
+    signature:
+      - fingerprint: A4:66:89:74:6C:AC:63:2B:3A:11:FA:AC:C0:77:B3:9D:94:0F:8C:83:64:2D:3A:31:C0:4B:8A:F9:20:18:85:29
+        sources:
+          - name: Direct APK Link
+            issue: GH-5393
+            apk:
+              sha256: daf332a21048f259528806f9e5b6a3767b0db3c3ddbe89a3596c822ac9885383
+              link: https://github.com/GorArania/AstroClockApp/releases/download/1.0/AstroClock-1.0.apk
+          - name: F-Droid
+            issue: GH-5393
+            apk:
+              sha256: daf332a21048f259528806f9e5b6a3767b0db3c3ddbe89a3596c822ac9885383
   - package: de.grobox.liberario
     signature:
       - fingerprint: 39:BD:8E:0F:54:C8:AB:87:AC:21:C0:7A:15:B3:0F:C9:5C:DF:F1:D2:5D:75:DF:02:9D:52:3B:18:DF:86:4B:79
