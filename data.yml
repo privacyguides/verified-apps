@@ -29213,6 +29213,19 @@ packages:
             issue: GH-3574
             apk:
               sha256: b51e5d1271900d65dc4b2d05174ff1b8753d531f58d43748020bcb5bd78ce3ca
+  - package: space.subread.overlay
+    signature:
+      - fingerprint: E4:6F:72:EF:28:C7:94:89:CA:D0:F1:EE:E6:0C:BF:7F:D3:F2:9B:5B:FF:1B:B1:D8:2B:AB:1E:30:42:7F:F4:4F
+        sources:
+          - name: Direct APK Link
+            issue: GH-7284
+            apk:
+              sha256: be09b61a30709cb82b949fa7531b2072a51231f6dbdb27d8407a46f5cfa87a82
+              link: https://github.com/equwal/subread-overlay/releases/download/v0.5.0/SubRead-Overlay-0.5.0.apk
+          - name: F-Droid
+            issue: GH-7284
+            apk:
+              sha256: be09b61a30709cb82b949fa7531b2072a51231f6dbdb27d8407a46f5cfa87a82
   - package: spam.blocker
     signature:
       - fingerprint: 7B:1C:E7:27:85:6F:34:27:EA:B1:FA:DF:AD:6C:97:30:CD:4E:6B:A2:01:66:15:47:F0:09:20:63:77:DF:FB:58
