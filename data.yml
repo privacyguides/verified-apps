@@ -22537,6 +22537,19 @@ packages:
             issue: GH-6195
             apk:
               sha256: 8aa484b5823d62479372309bdf0da73cba9d0431a9742ea7bc39d7e6a20ea839
+  - package: eu.mirkodi.bfpcalculator
+    signature:
+      - fingerprint: 2E:63:F1:11:A0:C8:39:C9:4B:14:70:28:4C:53:B0:B9:72:95:49:78:B4:60:D0:A5:F4:85:EF:A5:68:69:DB:FE
+        sources:
+          - name: Direct APK Link
+            issue: GH-7809
+            apk:
+              sha256: 6991d37c3e6ae78448dfd9cc6caf48c7f68816ff4ef54b08deed294a9dc8cf41
+              link: https://codeberg.org/mirk0dex/BFP-Calculator/releases/download/v1.2.2-b/BFP-Calculator-v1.2.2-b.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7809
+            apk:
+              sha256: 3c68c365975eb27edbdb431558f60ee3916661079f8209ad07ce60db0c604bf9
   - package: eu.novapost
     signature:
       - fingerprint: 70:A4:2F:BF:DE:F5:58:DF:E1:F2:F1:A6:4C:63:0E:FE:43:4F:5F:66:1F:F5:FB:5C:E7:28:DE:CA:87:3A:8F:47
