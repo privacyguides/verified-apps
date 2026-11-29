@@ -29919,6 +29919,19 @@ packages:
             issue: GH-1843
             apk:
               sha256: 087094a327ded703969996d92115904e951002724e39dd7dd44c8227388570a8
+  - package: webtor.app
+    signature:
+      - fingerprint: B2:6E:9A:22:C1:A4:0C:5F:8B:D2:BB:5B:A9:E8:63:9F:78:35:C1:CA:98:6E:96:07:E2:40:BE:ED:DB:D9:F7:1F
+        sources:
+          - name: Direct APK Link
+            issue: GH-7415
+            apk:
+              sha256: 36b314c122709b59a58912a8aa84368462cc629ebb99cbc1538326bcaf47cb68
+              link: https://github.com/karmugilen/torrent-player/releases/download/v2.0.0/torrent-player-2.0.0.apk
+          - name: F-Droid
+            issue: GH-7415
+            apk:
+              sha256: 28531f8a550d7ad6b376b41872e70db75d5659d3976a3b4cb329c50418c9e08a
   - package: works.bru
     signature:
       - fingerprint: 09:CC:90:C8:D6:56:1D:EE:F6:14:CF:37:E4:D3:95:8F:47:62:A8:AF:76:70:63:C1:6C:17:71:06:BA:61:63:10
