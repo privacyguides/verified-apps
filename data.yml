@@ -5961,6 +5961,19 @@ packages:
               sha256: 40e8deb471d5e088797dbb4a0ffe9e082d0291150b9a80b71644262e7e05abe7
           - name: HTTPS Verified Domain
             issue: GH-2277
+  - package: com.earendel.tapbar
+    signature:
+      - fingerprint: A2:A6:87:A1:44:F8:4C:7E:34:9D:6B:AD:A9:80:1B:AA:E1:E9:90:32:D8:B3:66:0F:E8:ED:F9:4E:39:74:19:B5
+        sources:
+          - name: Direct APK Link
+            issue: GH-6959
+            apk:
+              sha256: aead2b996cf4131ef643f676c92b6cc72e893f07c32f914da9a15ab26b025302
+              link: https://github.com/Earendel-lab/Tapbar/releases/download/v1.6/Tapbar.apk
+          - name: F-Droid
+            issue: GH-6959
+            apk:
+              sha256: b1677916be25a0c143ff8c8cde44760c1f61a94104281558f046e6d09191aad7
   - package: com.ebase.banking
     signature:
       - fingerprint: 1A:51:D8:15:E3:A4:84:E2:33:AE:97:A8:BA:EC:E9:E8:AC:FB:18:57:79:9A:5F:44:C4:12:C9:EE:E8:4C:6E:D7
