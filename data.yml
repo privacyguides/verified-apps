@@ -3738,6 +3738,19 @@ packages:
             issue: GH-7247
             apk:
               sha256: 76e5a4d70e3150d5bb9821d773be92a5876164724c5088c09200e3b6443cc6e0
+  - package: com.blackbox.app
+    signature:
+      - fingerprint: C9:22:94:BE:CD:63:10:23:FE:84:A4:1C:98:6D:BB:DD:EF:5A:40:BE:FE:A6:FE:ED:AA:0F:FF:2E:A8:5A:06:48
+        sources:
+          - name: Direct APK Link
+            issue: GH-6362
+            apk:
+              sha256: 650cf57b4ee78de38870501a01a34132a8f5513a0c9434dd9018e8df542318da
+              link: https://github.com/alpha-1-design/BLACKBOX/releases/download/v2.0.3/BLACKBOX-v2.0.3-release.apk
+          - name: F-Droid
+            issue: GH-6362
+            apk:
+              sha256: b837dbd76e03ee285d2454d39afb39c653f0033b85c7177627bea1612e51550e
   - package: com.blankdev.sidestep
     signature:
       - fingerprint: D5:69:98:17:CC:CE:5F:F6:0B:8C:4B:1A:FA:A7:E8:A8:61:E3:A6:EA:C0:BF:40:C6:FC:EA:21:0E:FC:57:40:56
