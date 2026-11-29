@@ -13006,6 +13006,19 @@ packages:
             issue: GH-3975
             apk:
               sha256: 9878f589db7378b5bfb6fdf5f0d8acfdc70f2d5900879c3202f494cf55ed7a0d
+  - package: com.professor.zerion
+    signature:
+      - fingerprint: D7:FD:B1:11:25:89:0D:13:3A:E8:9D:8B:A4:F4:33:1D:90:45:E2:1E:F0:1D:98:99:A7:CD:EE:68:88:F7:04:C8
+        sources:
+          - name: Direct APK Link
+            issue: GH-6579
+            apk:
+              sha256: 4c6a0e2f063a0e1a203ad54c1378da07900e8765889f1cb869188dd34fdfe108
+              link: https://github.com/zerionproject/Zerion/releases/download/v3.0.14/zerion-3.0.14.apk
+          - name: F-Droid
+            issue: GH-6579
+            apk:
+              sha256: e93957a514eb33276e27239fa7e586a7e1056aea32b5c386e2aaf2d8877b93e7
   - package: com.prosegur.smart20
     signature:
       - fingerprint: 39:49:AB:3B:71:A8:69:53:D4:47:7D:D5:51:5D:7B:4B:92:27:9B:69:7B:C5:77:4D:27:B4:24:8D:B6:E1:F8:8D
