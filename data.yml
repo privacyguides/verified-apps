@@ -25334,6 +25334,19 @@ packages:
             issue: GH-1014
             apk:
               sha256: cb5b7e3bca2a25ca0328ca9bb313060a359ace437044a4278c08d203b80e68d9
+  - package: org.hyperstarit.keepitapp
+    signature:
+      - fingerprint: 2A:51:9C:47:27:95:B0:6B:CC:8E:CA:D1:40:CC:DD:16:CD:36:B5:1B:1A:9C:BA:A8:F6:FE:D3:63:5E:69:3C:3A
+        sources:
+          - name: Direct APK Link
+            issue: GH-6536
+            apk:
+              sha256: 72a2aed21e051279cb085f4bf937d3682baefc11b112ffbcd0b355864811e6b9
+              link: https://github.com/Richy1989/keepIT/releases/download/v0.8.0/keepit-v0.8.0-universal.apk
+          - name: F-Droid
+            issue: GH-6536
+            apk:
+              sha256: 2f936077029eb943bceb9eedd20ddf144b41d1aef42bbe86950ddcd13092a6c2
   - package: org.hzontal.tellaFOSS
     signature:
       - fingerprint: 0F:98:D1:62:B4:43:E7:1D:E1:41:A9:3A:EC:27:C6:D5:AC:AA:72:5D:BA:4C:3F:CA:97:45:72:58:C1:93:A7:29
