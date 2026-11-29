@@ -27126,6 +27126,14 @@ packages:
             issue: GH-7709
             apk:
               sha256: a82a8f58e88c8858c7fe5ca457c10c4b1a1dfd00de55d1a31d9c9e11eddf4ecf
+  - package: money.fold.marble
+    signature:
+      - fingerprint: 8F:14:6F:A6:4D:89:AE:A8:CF:E0:98:E8:D1:EA:AD:83:8D:83:8D:8C:6A:29:13:C4:DB:43:3C:3E:A5:CF:5A:B1
+        sources:
+          - name: Google Play
+            issue: GH-8453
+            apk:
+              sha256: 78988a023d8bd3488bc9876713bc73a092533dfdd57540757fc9908cc83aea9e
   - package: montafra.beam
     signature:
       - fingerprint: 9C:11:95:A2:89:6F:B8:36:9B:E0:CD:22:6F:A8:85:07:48:F6:CE:2E:2D:23:54:3C:C7:37:C6:8C:D5:05:3D:BE
