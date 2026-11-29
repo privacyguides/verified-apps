@@ -8558,6 +8558,19 @@ packages:
               sha256: 2732b960f86df985b2a99d6cc1a03fdb71cf58e153f5774af48937c96f665cf8
           - name: HTTPS Verified Domain
             issue: GH-8216
+  - package: com.kiber_bomzh.songbook
+    signature:
+      - fingerprint: DA:05:F7:83:C2:C2:1B:5D:8D:86:59:D3:09:2E:85:F5:F7:BA:41:CC:35:F5:AE:14:31:80:BC:0B:04:B8:BD:DD
+        sources:
+          - name: Direct APK Link
+            issue: GH-5135
+            apk:
+              sha256: 3e04ac5f7075471359aed5c6cb7177def80fea18c485694419eda464355914d5
+              link: https://github.com/KiberBomzh/songbook-gui/releases/download/2.2.0/app-armeabi-v7a-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5135
+            apk:
+              sha256: 7ba5d62238e7235903b1d884ffdf5e5c62bb6555aed0df98ec698500111c6937
   - package: com.kick.mobile
     signature:
       - fingerprint: B1:23:20:22:72:68:C9:C3:7E:19:0B:49:31:20:A7:F6:CE:83:C0:E9:A7:61:F9:21:3D:F6:77:B5:8D:09:5B:73
