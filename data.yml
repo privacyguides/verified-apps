@@ -17507,6 +17507,19 @@ packages:
             issue: GH-6274
             apk:
               sha256: 22abe8813ce02950b7ad23227851b6f3c7f16c46a0ffead17736cef5f8793f0f
+  - package: com.zacharee1.systemuituner
+    signature:
+      - fingerprint: C6:93:E9:13:8F:0C:2F:51:FA:8B:80:5B:8A:D5:F4:3F:A5:1B:AD:DA:04:36:24:B3:26:C3:98:DE:E7:69:8A:2F
+        sources:
+          - name: Direct APK Link
+            issue: CB-394
+            apk:
+              sha256: ac29d665e5da358d1536ba73b866a9b3b66662b80fdac8e67408f4a257af477e
+              link: https://github.com/zacharee/Tweaker/releases/download/362/SystemUITuner_362-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: CB-394
+            apk:
+              sha256: ac29d665e5da358d1536ba73b866a9b3b66662b80fdac8e67408f4a257af477e
   - package: com.zaelio.app
     signature:
       - fingerprint: CF:4F:45:E5:54:0E:0A:77:38:18:B3:07:FE:81:43:09:E7:97:70:CB:A6:86:33:B5:00:9E:E0:AD:24:D8:60:E3
