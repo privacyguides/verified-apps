@@ -18152,6 +18152,12 @@ packages:
             apk:
               sha256: 2e764b893f4faaeb85fcc519da7caabcf28bcd51579583884bd90cd259a6ed61
               link: https://github.com/UnicornsOnLSD/finamp/releases/download/0.6.27/app-release.apk
+      - fingerprint: 73:12:7D:CB:AD:76:92:7A:E0:E1:1A:BB:3B:FA:D0:89:A8:95:F3:01:C0:33:C7:5F:D7:98:B9:95:5F:33:77:59
+        sources:
+          - name: F-Droid
+            issue: GH-6917
+            apk:
+              sha256: f06d09ad9fe10f6a91ad4e3a43da2fd1989af734cd861e41673821b679e8396b
       - fingerprint: A7:21:7F:D4:31:D2:2E:CB:BE:CF:8F:E0:73:36:57:60:47:DC:D8:D9:BD:29:04:04:91:F9:D5:7D:94:A5:43:C7
         sources:
           - name: Google Play
