@@ -12682,6 +12682,19 @@ packages:
             issue: GH-4400
             apk:
               sha256: e600a8993201481eb50f3977ee4053d21c6035462149ce16c8cc9427aab8207f
+  - package: com.pavlenko.Habo
+    signature:
+      - fingerprint: 12:C0:7B:E0:33:2A:FD:01:F4:22:F5:43:CC:96:F5:8E:C1:9F:32:12:ED:6C:E2:74:9C:11:5D:51:83:AC:A5:FA
+        sources:
+          - name: Direct APK Link
+            issue: GH-6722
+            apk:
+              sha256: 4666b00c4dae94a6a03707f8d0b94e9e616c45b0a73d4b5c17e29db08751862e
+              link: https://github.com/xpavle00/Habo/releases/download/v4.0.0-foss/app-armeabi-v7a-release_signed.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6722
+            apk:
+              sha256: 53fa0bf143ecbedf893ba55ddc130b4ad49815db9a1a4c2099602e1bab6cc360
   - package: com.paypal.android.p2pmobile
     signature:
       - fingerprint: C7:C6:2E:A0:F6:E2:F6:EB:A8:7F:95:40:69:87:50:55:30:EF:2F:51:6E:7C:DE:59:91:D7:14:03:31:44:80:72
