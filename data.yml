@@ -1630,6 +1630,19 @@ packages:
             issue: GH-3597
             apk:
               sha256: f9ed99684ae8cdef41d471a2b6ef3b315dbc9860a0d463b6bc8a8bc3b9223dcb
+  - package: ca.cgagnier.wlednativeandroid
+    signature:
+      - fingerprint: 76:CE:BB:ED:53:6D:DC:EF:06:84:14:30:3D:E3:9D:2E:AB:EE:D9:19:66:0E:71:97:C3:DE:6D:2B:03:3F:D7:FF
+        sources:
+          - name: Direct APK Link
+            issue: GH-8019
+            apk:
+              sha256: ca5367236492422286185e17839d4a1feb4b70b6e174159eafe3a67935df04e3
+              link: https://github.com/Moustachauve/WLED-App/releases/download/v8.0.0/WLED-Native-v8.0.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-8019
+            apk:
+              sha256: c93bc7fab3cb4fbfc305931167ce21de57d9ecd19b6c878d44d048b924af9ced
   - package: ca.cmetcalfe.locationshare
     signature:
       - fingerprint: AF:BE:44:48:05:EF:95:59:8D:56:8B:A9:D2:4F:93:89:10:9F:8B:29:32:27:A7:A3:8A:9F:BE:60:F0:C3:DB:A1
