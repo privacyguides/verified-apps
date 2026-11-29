@@ -18413,6 +18413,19 @@ packages:
             issue: GH-4704
             apk:
               sha256: cbcfa4b3fa5d0e98fc89e20735a8a306c343d69c37ad2cbc5eda3f3183573300
+  - package: es.manifold.sidedeck
+    signature:
+      - fingerprint: 48:13:6A:57:0A:B9:0C:63:09:74:F1:23:07:0C:32:99:4E:39:CB:64:90:5D:2F:67:6F:CB:ED:A0:C7:D2:C2:CE
+        sources:
+          - name: Direct APK Link
+            issue: GH-5652
+            apk:
+              sha256: a232dcec323810cd5e24070c88572339475d8b528bd9bb8eb307982c68b97a8d
+              link: https://github.com/manueljpy/SideDeck/releases/download/v1.1.0/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-5652
+            apk:
+              sha256: f0db6a107e30fc9f494c01846dc67d22688e81fa8f8d0adb174ce648c2a1d6b5
   - package: eu.artectrex.bunny
     signature:
       - fingerprint: 96:72:39:27:86:CD:D8:69:13:95:56:E8:B1:45:BF:98:FA:8E:D4:DD:A1:9C:39:06:3F:D0:1A:34:AA:EE:D6:00
