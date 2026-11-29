@@ -19444,6 +19444,14 @@ packages:
               sha256: d8c58d4340196e50437bd204c04265f2751460b2851c21a1481b9798e92b745c
           - name: HTTPS Verified Domain
             issue: GH-2812
+  - package: com.whoop.android
+    signature:
+      - fingerprint: 4F:F1:DA:C8:48:2C:CE:1E:12:1E:B1:97:96:9F:86:34:BA:34:08:EE:16:A1:71:97:D4:BB:FC:DB:6D:B9:C8:E2
+        sources:
+          - name: Google Play
+            issue: GH-8677
+            apk:
+              sha256: 3204190d04e223d91205a5e43cf4efabbb7119c7131bf41cd40e801508ff94a4
   - package: com.widex.pa
     signature:
       - fingerprint: 5D:05:07:70:98:09:A6:94:06:42:31:01:C2:72:13:65:8A:93:6F:A2:C5:EE:33:C4:8F:9D:34:B0:09:37:63:23
