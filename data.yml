@@ -16978,6 +16978,19 @@ packages:
             issue: GH-2495
             apk:
               sha256: 9744a4ba2af78a692f92cc1404772de5b7b107e1712f302e4808922458524fb3
+  - package: dev.fiedri.vibe
+    signature:
+      - fingerprint: C9:9B:CB:4E:DE:3F:6B:D2:44:AF:57:78:52:93:E0:08:92:8D:12:66:F6:22:67:5F:E8:B1:71:5A:DA:87:CF:72
+        sources:
+          - name: Direct APK Link
+            issue: GH-5201
+            apk:
+              sha256: cdd0309d0eb810af0b1f2191b28173acd3c6a6090062c68fd903d628cfb4032f
+              link: https://github.com/fiedri/vibe-player/releases/download/v0.6.1/app-release.apk
+          - name: F-Droid
+            issue: GH-5201
+            apk:
+              sha256: feae72493e3133341de4637c4c9bfcc3cbef813628740c0f4c91ff42dbd72035
   - package: dev.goodwy.contacts
     signature:
       - fingerprint: F0:57:35:AE:2C:02:CD:43:70:E4:BB:E6:0F:28:65:2E:D5:F0:3A:82:BB:2F:17:D2:B1:FE:A2:52:6B:EB:BD:E8
