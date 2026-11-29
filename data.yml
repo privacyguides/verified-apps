@@ -3650,6 +3650,19 @@ packages:
             issue: GH-1454
             apk:
               sha256: d846f31f74c5816ba32a69d7f9cb8b0f77f0755a0cac39c7a7c5d6faea28b904
+  - package: com.astroloop.game
+    signature:
+      - fingerprint: 39:4C:55:37:71:2D:64:29:44:94:95:4F:89:C6:3A:28:63:43:47:F9:94:75:49:22:B1:78:06:C2:37:4C:2E:F9
+        sources:
+          - name: Direct APK Link
+            issue: GH-7687
+            apk:
+              sha256: 79aa83482f64f7ae0bc245aa3550bc0e231fecdc046cb783b818917e418f6cf7
+              link: https://github.com/PubDeer/astro-loop/releases/download/1.5/astro-loop-1.5.apk
+          - name: F-Droid
+            issue: GH-7687
+            apk:
+              sha256: 79aa83482f64f7ae0bc245aa3550bc0e231fecdc046cb783b818917e418f6cf7
   - package: com.asus.aihome
     signature:
       - fingerprint: 19:EC:3E:1A:87:0A:37:74:8F:8F:96:4D:2E:2C:06:32:44:E7:A5:0F:CE:87:87:BC:6C:4E:B4:F8:AF:D7:7E:F1
