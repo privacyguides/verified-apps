@@ -18197,6 +18197,19 @@ packages:
             issue: CB-274
             apk:
               sha256: afe3192223e676720bb69a0d0df3076f23438a9b59cda03e8c56481dcac2d19a
+  - package: com.worxbend.scenedeck
+    signature:
+      - fingerprint: 48:E6:13:D2:5D:60:36:70:A4:23:DA:9E:E6:9F:98:0E:F8:F6:87:CD:45:18:75:67:24:E3:72:F4:42:7F:88:00
+        sources:
+          - name: Direct APK Link
+            issue: GH-7564
+            apk:
+              sha256: 87c80ccc08ef09d792f99a450272580a7c53295c31da964252c108d26f7ea0c6
+              link: https://github.com/worxbend/scenedeck-android/releases/download/v0.1.4/scenedeck-android-release.apk
+          - name: F-Droid
+            issue: GH-7564
+            apk:
+              sha256: 08ae9deed9cbbcec509656fe6638c47acd7e2012d325e334be1ec5a1af288282
   - package: com.x8bit.bitwarden
     signature:
       - fingerprint: 24:E0:6C:04:C2:08:04:8F:19:F1:C9:93:B4:DD:A4:43:0E:A8:B0:6D:B8:37:5E:A0:E3:7B:83:46:96:B9:AC:3A
