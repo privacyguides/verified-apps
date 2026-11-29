@@ -12763,6 +12763,19 @@ packages:
             issue: GH-5479
             apk:
               sha256: c8bb14a699d4820fb27d4e82f72e2eed112d2de078d06d465ed069475e339147
+  - package: com.resurrect.flac_r
+    signature:
+      - fingerprint: 51:B7:F7:E1:1C:54:B7:46:B3:9D:8C:78:6B:E6:73:0B:B9:73:2D:D8:83:9D:2D:1A:06:72:2C:28:02:1A:C8:1B
+        sources:
+          - name: Direct APK Link
+            issue: GH-6159
+            apk:
+              sha256: e8c7694235b5e9d0e2540834f1ee33d2c41a278f048a8ef4a600e8c7b4decc00
+              link: https://github.com/resurrectdev1/Flac-R/releases/download/v0.5.6/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-6159
+            apk:
+              sha256: 9371a18bd9ddfbbba00bd810b522e265dcc4f2253e17fd184c2c50e0d70b8f71
   - package: com.resurrect.grove
     signature:
       - fingerprint: 95:A2:45:C1:FE:96:A0:28:A3:7D:0C:F5:EF:3A:FE:BB:76:57:95:71:2D:C2:2E:9D:6C:30:BF:FE:E5:FA:80:BD
