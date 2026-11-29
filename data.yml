@@ -15457,6 +15457,19 @@ packages:
             issue: GH-1565
             apk:
               sha256: f301ad536e6b1b70a26bd8212480b26ba1ab9f8b72f26a3589fe978824bf1795
+  - package: de.schliweb.sambalite
+    signature:
+      - fingerprint: AE:32:2D:3F:B7:1A:FE:21:DF:47:27:E3:7A:5C:68:03:51:1D:5A:2F:E1:FC:31:35:43:0C:EE:06:99:FA:1B:34
+        sources:
+          - name: Direct APK Link
+            issue: GH-4734
+            apk:
+              sha256: 945652690718a414a17380b309aea244745cb4bfeaa227652198277bc7b089cc
+              link: https://github.com/egdels/SambaLite/releases/download/v2.5.4/SambaLite-v2.5.4-release.apk
+          - name: F-Droid
+            issue: GH-4734
+            apk:
+              sha256: 0b624134ce3ac72cfd0b296348a4469c34acaf6de07528a0cec98fd68bcdb156
   - package: de.sdirekt.carriertech.kundenportal
     signature:
       - fingerprint: C9:00:19:B4:4B:76:95:07:A6:DA:7B:B3:E7:09:12:EA:EE:D3:4F:6A:2E:47:82:1B:A0:F3:71:6D:81:36:EC:38
