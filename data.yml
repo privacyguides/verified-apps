@@ -12921,6 +12921,19 @@ packages:
             issue: GH-1246
             apk:
               sha256: 439e1ffdd9c814e5510b684c54b3aefc73cb6b13f128cde2d78508900e4e541a
+  - package: com.odiousapps.mx3launcher
+    signature:
+      - fingerprint: 6E:19:4E:3A:58:BA:96:86:13:AF:C2:35:13:6F:63:FB:84:5E:8A:A0:D7:18:E7:09:25:CA:C0:4A:91:C7:C0:41
+        sources:
+          - name: Direct APK Link
+            issue: GH-7572
+            apk:
+              sha256: a0a1deeec79513ccfbb39ad3ea1a9e08b0bc00ddf90cf530f63b24ba0cf47854
+              link: https://github.com/evilbunny2008/MX3Launcher/releases/download/v0.0.54/MX3Launcher-0.0.54.apk
+          - name: F-Droid
+            issue: GH-7572
+            apk:
+              sha256: 1536e021d40e92a63f466bea4967e5c00837b57a36c21c27dc367a6c7a10d316
   - package: com.offlinecurrencyconverter.app
     signature:
       - fingerprint: 8E:B5:01:85:85:CD:59:6A:94:74:21:72:9A:D6:08:F6:61:E6:E6:B0:76:18:D2:FF:14:34:98:0A:FC:4F:69:F9
