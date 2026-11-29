@@ -9487,6 +9487,19 @@ packages:
             issue: GH-3045
             apk:
               sha256: 8db337cce5212c22a09d9376f02ed8339893096c5dd44af549e49a934ab8d7a5
+  - package: com.minimo.launcher
+    signature:
+      - fingerprint: CE:44:20:02:24:71:A1:F1:68:01:F0:52:91:D0:2C:3A:E0:19:96:3F:11:93:D0:43:02:F0:05:B4:D9:7D:A4:A4
+        sources:
+          - name: Direct APK Link
+            issue: GH-4799
+            apk:
+              sha256: 808de41c1a4b6da8e696ed466aa53fe4e5a0ed934d5c1acb2257d03b6f54790d
+              link: https://github.com/VaibhavLakhera/minimo-launcher/releases/download/v1.34.0/app-foss-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4799
+            apk:
+              sha256: 7fb711c88da575a836de8f4d200b0a4abbea6dc09f255e54ba228beb46660292
   - package: com.minrax.sofiabus
     signature:
       - fingerprint: 07:F3:22:4D:AB:06:C9:7E:91:DD:B5:72:26:A2:E1:55:9D:A0:EF:72:C3:17:C8:ED:3C:61:1A:3A:09:ED:D6:C7
