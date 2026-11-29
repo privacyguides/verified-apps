@@ -11373,6 +11373,19 @@ packages:
             issue: GH-1264
             apk:
               sha256: 275af7bb8723cbd01917169851a7c212e4b53686029e957eaee3e01176f9484a
+  - package: com.sagiadinos.garlic.player
+    signature:
+      - fingerprint: FC:D5:B2:1B:F2:20:69:6A:49:15:52:AF:D9:34:1C:8D:4A:2D:05:2C:35:59:DF:62:DE:47:48:06:2E:26:BF:59
+        sources:
+          - name: Direct APK Link
+            issue: GH-4559
+            apk:
+              sha256: fdac041751f158847c4e6a354e94debf19b5996d65332fe8c356e000db9c0c90
+              link: https://github.com/garlic-signage/garlic-player/releases/download/v1.0.0/garlic-player-armv7.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4559
+            apk:
+              sha256: 765cfc861a1aee90545091d4b99f1f031be2bb264020304a3763e73fbc2e4833
   - package: com.saily.android
     signature:
       - fingerprint: 0C:75:9D:2C:84:F0:F0:21:31:F7:9E:4A:23:FF:97:8F:BB:0D:8A:43:F8:05:EF:4E:BF:4F:66:EB:D5:E6:84:1A
