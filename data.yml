@@ -29428,6 +29428,19 @@ packages:
             issue: GH-5786
             apk:
               sha256: 47834a24aae3b3173b5d2b9af49152e604e978cd8e8f3c52dad42ad479325c5d
+  - package: org.underfoot
+    signature:
+      - fingerprint: E1:68:29:8F:D1:2D:62:4B:6D:26:06:82:E7:72:72:0C:A5:E6:73:E9:91:67:71:C8:B6:30:49:1E:68:BE:29:17
+        sources:
+          - name: Direct APK Link
+            issue: GH-7759
+            apk:
+              sha256: 04478aa28283c0e56bdb1305a29533ad27dbff1eb4f03101e50b78d287ffcd8e
+              link: https://github.com/TechHQUSA/underfoot/releases/download/v0.1.7/app-release.apk
+          - name: F-Droid
+            issue: GH-7759
+            apk:
+              sha256: f3b21f37f599a8f508de980fbde6e8b27fec8bc8d5e87afb91889e7dabf3026f
   - package: org.unifiedpush.distributor.nextpush
     signature:
       - fingerprint: 4D:77:EB:02:F1:66:55:9E:43:B2:A3:B3:4E:86:1D:62:8C:CC:EE:CB:F7:65:3E:E1:38:70:97:1B:25:E1:75:F0
