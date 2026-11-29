@@ -1,58 +1,22 @@
-name: Signature utilities
-description: Validate a parsed submission, or list other packages in data.yml that share its fingerprint
+name: Find related packages
+description: List other packages in data.yml that share a fingerprint with a submission
 inputs:
-  operation:
-    description: validate-submission or find-related-packages
-    required: true
   packageName:
     description: Android application ID
-    required: false
-    default: ""
+    required: true
   packageSignature:
     description: Fingerprint text (one or more lines)
-    required: false
-    default: ""
+    required: true
 outputs:
   relatedLines:
-    description: Markdown list of other packages sharing a fingerprint (find-related-packages)
+    description: Markdown list of other packages sharing a fingerprint
     value: ${{ steps.related.outputs.relatedLines }}
 
 runs:
   using: composite
   steps:
-    - name: Reject an unknown operation
-      if: inputs.operation != 'validate-submission' && inputs.operation != 'find-related-packages'
-      shell: bash
-      env:
-        OPERATION: ${{ inputs.operation }}
-      run: |
-        echo "Unknown operation: $OPERATION" >&2
-        exit 1
-
-    - name: Check the package ID and fingerprints are well formed
-      if: inputs.operation == 'validate-submission'
-      shell: bash
-      env:
-        PACKAGE_NAME: ${{ inputs.packageName }}
-        PACKAGE_SIGNATURE: ${{ inputs.packageSignature }}
-      run: |
-        set -euo pipefail
-        source "${GITHUB_ACTION_PATH}/signatures.lib.sh"
-        errors=0
-        if ! is_valid_package_name "$PACKAGE_NAME"; then
-          echo "Invalid packageName: $PACKAGE_NAME" >&2
-          errors=1
-        fi
-        # signatures_normalize keeps only well-formed fingerprints, so empty means none were valid.
-        if [[ -z "$(signatures_normalize "$PACKAGE_SIGNATURE")" ]]; then
-          echo "Invalid packageSignature: no fingerprints found" >&2
-          errors=1
-        fi
-        exit "$errors"
-
     - name: List other packages in data.yml that share a fingerprint
       id: related
-      if: inputs.operation == 'find-related-packages'
       shell: bash
       env:
         PACKAGE_NAME: ${{ inputs.packageName }}

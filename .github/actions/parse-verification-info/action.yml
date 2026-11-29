@@ -1,5 +1,5 @@
 name: Parse verification info
-description: Extract package name, fingerprint and optional download links from a submission issue body
+description: Extract and validate the package name, fingerprint and optional download links from a submission issue body
 inputs:
   issueBody:
     description: Full GitHub issue body (uses the Verification Info section)
@@ -45,6 +45,26 @@ runs:
         echo "packageName=$(printf '%s\n' "$parsed" | sed -n '1p')" >> "$GITHUB_OUTPUT"
         gha_write_multiline_output packageSignature \
           "$(signatures_format_block "$(printf '%s\n' "$parsed" | tail -n +2)")"
+
+    - name: Check the package ID and fingerprints are well formed
+      shell: bash
+      env:
+        PACKAGE_NAME: ${{ steps.parse.outputs.packageName }}
+        PACKAGE_SIGNATURE: ${{ steps.parse.outputs.packageSignature }}
+      run: |
+        set -euo pipefail
+        source "${GITHUB_ACTION_PATH}/../signature-lib/signatures.lib.sh"
+        errors=0
+        if ! is_valid_package_name "$PACKAGE_NAME"; then
+          echo "Invalid packageName: $PACKAGE_NAME" >&2
+          errors=1
+        fi
+        # signatures_normalize keeps only well-formed fingerprints, so empty means none were valid.
+        if [[ -z "$(signatures_normalize "$PACKAGE_SIGNATURE")" ]]; then
+          echo "Invalid packageSignature: no fingerprints found" >&2
+          errors=1
+        fi
+        exit "$errors"
 
     # Both links are free text typed by the submitter. A link that fails its check is ignored,
     # with the reason in the log, so the rest of the submission can still be checked.

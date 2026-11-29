@@ -68,13 +68,6 @@ jobs:
           echo "Direct APK Link: $APK_URL"
           echo "Custom F-Droid Repository: $FDROID_REPO_URL"
 
-      - name: Validate parsed submission
-        uses: ./.github/actions/signature-lib
-        with:
-          operation: validate-submission
-          packageName: ${{ steps.parsed.outputs.packageName }}
-          packageSignature: ${{ steps.parsed.outputs.packageSignature }}
-
       - name: Check for duplicate submission
         id: duplicateCheck
         uses: ./.github/actions/check-duplicate-submission
@@ -664,7 +657,6 @@ jobs:
         id: relatedPackages
         uses: ./.github/actions/signature-lib
         with:
-          operation: find-related-packages
           packageName: ${{ needs.parse.outputs.packageName }}
           packageSignature: ${{ needs.parse.outputs.packageSignature }}
 

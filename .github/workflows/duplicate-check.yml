@@ -40,13 +40,6 @@ jobs:
         with:
           issueBody: ${{ github.event.issue.body }}
 
-      - name: Validate parsed submission
-        uses: ./.github/actions/signature-lib
-        with:
-          operation: validate-submission
-          packageName: ${{ steps.parsed.outputs.packageName }}
-          packageSignature: ${{ steps.parsed.outputs.packageSignature }}
-
       - name: Check for duplicate submission
         id: duplicateCheck
         uses: ./.github/actions/check-duplicate-submission
