@@ -4687,6 +4687,19 @@ packages:
             issue: GH-5198
             apk:
               sha256: 25804491960a9ac3d56d75808df1ae892498cb2d7f1a5eb2f2806e5319af2d7f
+  - package: com.castlewrath.hexpress
+    signature:
+      - fingerprint: 2B:C5:F4:F1:01:7A:C6:CC:08:26:43:7D:3E:D0:A8:3C:C1:C0:15:34:9F:1C:92:E9:77:5D:F6:22:D9:11:7E:86
+        sources:
+          - name: Direct APK Link
+            issue: GH-7380
+            apk:
+              sha256: 0d941842f6024352cb91ff518011f9405ba0d7cf316f8d09305e8efcef22f8d3
+              link: https://github.com/jmiskovic/hexpress/releases/download/43/hexpress-armeabi-v7a-v43.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7380
+            apk:
+              sha256: 99f7c9a93147fd747e27875f14056f3539b569bbd144e20793975476ec811f15
   - package: com.catpuppyapp.hahanote
     signature:
       - fingerprint: 48:A2:3E:C0:89:CB:F1:A5:0A:42:78:9D:D0:CC:44:E1:13:99:B3:C1:3B:50:6C:09:55:1B:CE:BF:00:BE:DB:E9
