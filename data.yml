@@ -17675,6 +17675,14 @@ packages:
             issue: CB-270
             apk:
               sha256: 60c0b058e72100f076aca6fa74ef479e690ee6a6b581585046246148e8c56005
+  - package: com.thegrizzlylabs.geniusscan.free
+    signature:
+      - fingerprint: 15:A6:57:77:0A:66:D1:BE:51:3E:1C:E7:E8:B8:EE:9D:C9:5E:BA:11:AE:28:6C:D1:EC:92:F5:10:64:4D:1B:C1
+        sources:
+          - name: Google Play
+            issue: GH-8609
+            apk:
+              sha256: 97f2b3d5aafe706c7aea7f6d41eaf1c81302087f08a6e0753d01f4d2fd76abd6
   - package: com.theripper.slowmail
     signature:
       - fingerprint: CA:F5:AC:43:0E:EE:B7:85:0F:CF:3F:F5:A2:BA:33:98:FA:4C:26:B4:0C:F0:A6:9B:A1:A5:69:B1:55:AE:EB:65
