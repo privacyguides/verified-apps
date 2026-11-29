@@ -10798,6 +10798,19 @@ packages:
               sha256: 8b951166c901363ddb559b4420809346f08f1cad2d80024a0411d859a16cd5ee
           - name: HTTPS Verified Domain
             issue: GH-2297
+  - package: com.lennardhanss.qrjukebox
+    signature:
+      - fingerprint: FB:76:CB:A4:78:11:82:6F:8F:9B:CE:51:A2:68:3F:B3:2F:DA:2C:90:CA:2E:55:20:08:06:F7:51:E2:F3:7E:18
+        sources:
+          - name: Direct APK Link
+            issue: GH-7453
+            apk:
+              sha256: 62c10c2fd2fbff69ad5d8e89cc9d994013c8687b366a9222d109a36f28da0abd
+              link: https://github.com/LEXYGO/QRJukebox/releases/download/v1.0.15/QR_Jukebox_v1.0.15_armv7.apk
+          - name: F-Droid
+            issue: GH-7453
+            apk:
+              sha256: c8970033ce4b3a7035ef7cb1e257fcb4f0f365a26f0e6872cc52e6f30b858fe0
   - package: com.lenshrv.foss
     signature:
       - fingerprint: F6:B9:BA:76:D6:3F:B1:1D:58:41:47:E3:30:E7:F6:C6:A2:BF:4E:51:54:87:B4:7A:6E:A5:1A:CF:05:92:93:68
