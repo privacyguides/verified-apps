@@ -1,8 +1,8 @@
 name: Reconcile Codeberg Mirror
 
-# Periodically (and on demand) bring every GitHub submission issue mirrored from Codeberg
-# back into sync with its linked Codeberg issue:
-#   - labels  (also fixes issues created before label-sync existed)
+# Periodically (and on demand) bring the GitHub submission issues mirrored from Codeberg that
+# had recent activity back into sync with their linked Codeberg issues:
+#   - labels
 #   - open/closed state
 #   - the single rolling status comment (creates it when missing, edits it otherwise)
 #
@@ -25,6 +25,10 @@ on:
         description: Max issues to scan when reconciling all
         required: false
         default: "300"
+      days:
+        description: Only reconcile issues updated in the last N days (raise it after an outage)
+        required: false
+        default: "3"
 
 concurrency:
   group: reconcile-codeberg
@@ -53,19 +57,23 @@ jobs:
           GH_REPO: ${{ github.repository }}
           ISSUE: ${{ github.event.inputs.issue }}
           LIMIT: ${{ github.event.inputs.limit || '300' }}
+          DAYS: ${{ github.event.inputs.days || '3' }}
         run: |
           set -euo pipefail
           if [[ -n "$ISSUE" ]]; then
             gh issue view "$ISSUE" --repo "$GH_REPO" --json number,state,body,labels \
               | jq -s '.' > "${RUNNER_TEMP}/issues.json"
           else
+            # A missed mirror always follows a fresh bot comment, label or close, and each of those
+            # updates the issue. Issues with no recent activity have nothing to repair.
             gh issue list --repo "$GH_REPO" --label "Import Codeberg" --state all \
+              --search "updated:>=$(date -u -d "${DAYS} days ago" +%F)" \
               --limit "$LIMIT" --json number,state,body,labels > "${RUNNER_TEMP}/issues.json"
           fi
           echo "Reconciling $(jq 'length' "${RUNNER_TEMP}/issues.json") issue(s)."
 
-      # For each issue: labels (also repairs issues older than the label sync), open or closed
-      # state, then the rolling status comment (created if missing, edited otherwise).
+      # For each issue: labels, open or closed state, then the rolling status comment (created
+      # if missing, edited otherwise).
       - name: Bring each linked Codeberg issue back in sync
         env:
           CB_SYNC_TOKEN: ${{ secrets.CB_SYNC_TOKEN }}
