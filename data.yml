@@ -13383,6 +13383,19 @@ packages:
             issue: GH-5479
             apk:
               sha256: c8bb14a699d4820fb27d4e82f72e2eed112d2de078d06d465ed069475e339147
+  - package: com.resonance.music
+    signature:
+      - fingerprint: 42:F5:DE:30:AF:D8:31:84:D9:DE:C0:57:B2:BE:62:86:E4:63:62:10:5C:E4:C2:4A:39:48:7B:1F:2D:4A:5F:64
+        sources:
+          - name: Direct APK Link
+            issue: GH-6585
+            apk:
+              sha256: 875d4bfbf691b18cec21fe0e3aa2080a371e158524ceb31b54958a6e387441f5
+              link: https://github.com/AlanHuang99/resonance/releases/download/v0.7.0/resonance-v0.7.0.apk
+          - name: F-Droid
+            issue: GH-6585
+            apk:
+              sha256: 6a465632c4ba36c285ba70f935d4ba306309e35f65435f365be5f0fad672dc83
   - package: com.resurrect.flac_r
     signature:
       - fingerprint: 51:B7:F7:E1:1C:54:B7:46:B3:9D:8C:78:6B:E6:73:0B:B9:73:2D:D8:83:9D:2D:1A:06:72:2C:28:02:1A:C8:1B
