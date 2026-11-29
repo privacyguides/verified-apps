@@ -17584,6 +17584,19 @@ packages:
             issue: GH-5636
             apk:
               sha256: c56852a798861b1fda4d790d1061a1d71acaa3132725595b02102ad3acf3db77
+  - package: de.singular.writer
+    signature:
+      - fingerprint: 62:95:92:7B:49:47:AB:03:15:98:38:DB:3A:C8:95:25:94:11:F5:19:D8:C2:BD:46:5F:A1:9C:81:58:66:8E:7D
+        sources:
+          - name: Direct APK Link
+            issue: GH-6034
+            apk:
+              sha256: adc125ed6f5e14d47169e45b4cd6f97a8b8519edd048c8f7aa73fc2a0b946685
+              link: https://github.com/mkay/PocketProse/releases/download/v0.2.2/PocketProse-0.2.2.apk
+          - name: F-Droid
+            issue: GH-6034
+            apk:
+              sha256: adc125ed6f5e14d47169e45b4cd6f97a8b8519edd048c8f7aa73fc2a0b946685
   - package: de.sipgate.app.satellite
     signature:
       - fingerprint: 83:8D:FC:31:2F:F5:9D:28:2F:F7:44:E4:E1:DE:91:86:01:3A:06:14:D0:73:7F:80:58:38:E5:97:DF:A7:06:D5
