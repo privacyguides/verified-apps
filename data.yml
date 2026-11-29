@@ -4236,6 +4236,23 @@ packages:
             issue: GH-7483
             apk:
               sha256: 079d42d3360812b79e49bd431e554b0c3971c6b907b78248d6e766598f42694c
+  - package: com.byarchitect.operator
+    signature:
+      - fingerprint: 8C:74:AE:8F:D9:4D:71:22:D5:0D:6D:2D:B3:F5:0B:79:BE:06:E5:7B:82:AE:E1:D0:7E:6A:89:C4:5E:14:89:5E
+        sources:
+          - name: Direct APK Link
+            issue: GH-6420
+            apk:
+              sha256: 09d4bccca6aeb3efc4011c36b7433c721465185c60f764a127c9ea4648e8b0ac
+              link: https://github.com/by-architect/Operator/releases/download/v1.0.1/Operator-v1.0.1.apk
+          - name: F-Droid
+            issue: GH-6420
+            apk:
+              sha256: 8696e72cbb91d01d6f33d6d08c593d482ff0d06654e376f15d83543cbe6b98d8
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6420
+            apk:
+              sha256: 8696e72cbb91d01d6f33d6d08c593d482ff0d06654e376f15d83543cbe6b98d8
   - package: com.byterdevs.rsswidget
     signature:
       - fingerprint: 88:AF:73:48:F7:0B:91:60:B3:44:4E:D8:FA:27:09:48:BF:70:1C:E1:68:0E:CE:BD:A8:D9:A3:14:20:F3:71:B4
