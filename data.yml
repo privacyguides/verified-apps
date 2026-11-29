@@ -9840,6 +9840,23 @@ packages:
             issue: GH-5802
             apk:
               sha256: b1d422a47949a691a424f4cbc522127a91d2dcd7b25153568eebcc2ff6cbbc22
+  - package: com.joebywan.daybook
+    signature:
+      - fingerprint: 70:24:8A:01:BF:C4:3A:99:42:2C:E6:BE:6C:47:01:46:53:1E:AD:24:E9:6A:CD:28:8D:5D:F8:1A:C1:81:76:F4
+        sources:
+          - name: Direct APK Link
+            issue: GH-7170
+            apk:
+              sha256: d327f64a0de28aa107bc3b010d66a9c48b9767e9a15a3a61d47845f262feb96f
+              link: https://github.com/joebywan/daybook/releases/download/v0.1.137/daybook-0.1.137.apk
+          - name: F-Droid
+            issue: GH-7170
+            apk:
+              sha256: 490590c0031f723b79ca3d4a6c58c7a8ee00cea1c4483556173f6a07240e61ea
+          - name: Google Play
+            issue: GH-7170
+            apk:
+              sha256: 18ffc2a4398d68b8230d315dd8803e70c0df8ae0f196241ddef062ad81fe1456
   - package: com.jonathanpuckey.radiogarden
     signature:
       - fingerprint: 55:FE:1A:D1:6D:66:61:FA:C1:EF:42:BF:44:E7:5C:02:01:64:95:56:C0:DE:0B:70:66:A4:03:1B:A9:C1:77:86
