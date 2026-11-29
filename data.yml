@@ -5169,6 +5169,19 @@ packages:
             issue: GH-5679
             apk:
               sha256: b038677d7918f771d7fd43bf55a35068bab7fb7abea19d745a6e5650a1f38fd3
+  - package: com.cocode.babakplayer
+    signature:
+      - fingerprint: 2C:70:C1:17:EA:37:A1:6A:9B:E5:AC:AB:A9:BB:DD:75:13:01:1D:E0:7D:D5:EA:32:79:B2:A2:32:EF:34:BC:EE
+        sources:
+          - name: Direct APK Link
+            issue: GH-7600
+            apk:
+              sha256: 5ec747e981f9b6348aaef16962a88cd785e5a16fdfe7422b2fea80056c6930b5
+              link: https://github.com/cocodedk/BabakPlayer/releases/download/v15/BabakPlayer-foss.apk
+          - name: F-Droid
+            issue: GH-7600
+            apk:
+              sha256: 5ec747e981f9b6348aaef16962a88cd785e5a16fdfe7422b2fea80056c6930b5
   - package: com.cocode.battleship
     signature:
       - fingerprint: 61:20:B5:6D:56:9C:8C:CB:01:3F:5F:A0:8D:D0:87:90:19:4B:A2:C3:90:FA:97:E1:2E:0E:B3:6E:F1:59:9E:21
