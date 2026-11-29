@@ -13450,6 +13450,23 @@ packages:
             issue: GH-5958
             apk:
               sha256: a6b725914ea99d87b3a8cdf5b6db7e786dfb369b9f107a586018e1a7778919fe
+  - package: com.santiagorodriguez.countaway
+    signature:
+      - fingerprint: DF:BF:9E:4B:A5:B7:1B:C4:F7:E7:0E:E5:8F:51:44:10:F9:0F:B1:AE:E9:E9:EB:E5:22:AF:68:AD:93:CA:D4:2A
+        sources:
+          - name: Direct APK Link
+            issue: GH-6246
+            apk:
+              sha256: fb777e14db0c58d111d0556b7e6d1101083a304e83a14adfd1b86d40852c90fc
+              link: https://github.com/santirodriguez/CountAway/releases/download/v1.1.7/CountAway-v1.1.7.apk
+          - name: F-Droid
+            issue: GH-6246
+            apk:
+              sha256: 20f8760dce408c4ddecdf354164a583728c20dea11a74b65767c83d6c2e5566b
+          - name: Google Play
+            issue: GH-6246
+            apk:
+              sha256: 2a31d76cb4a46ea10ac5462ecb845d53b4757203c6f3598ab8d144485e276253
   - package: com.savvasdalkitsis.uhuruphotos
     signature:
       - fingerprint: FC:A4:79:E1:7B:75:FB:AD:87:81:64:6C:55:E1:40:0D:F3:01:24:9F:7A:09:72:F8:A3:E8:4C:0B:DB:3C:24:A0
