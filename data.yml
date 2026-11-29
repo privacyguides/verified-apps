@@ -28286,6 +28286,19 @@ packages:
             issue: GH-4711
             apk:
               sha256: 45f09be2d5e3ab63d3e1815fcc726efd51bb9bd5df8fc6d343edda6cf5544b4f
+  - package: org.justquran.app
+    signature:
+      - fingerprint: 44:4D:CE:87:D6:18:86:FA:CE:33:CC:73:3A:D7:3E:2E:89:93:BA:91:FB:B5:23:58:A8:CC:0B:D4:18:68:69:71
+        sources:
+          - name: Direct APK Link
+            issue: GH-7738
+            apk:
+              sha256: 40c19e0b24456c1e1aac64266dddd0912be271c7bd7bc967a997bec4c5ef64c0
+              link: https://github.com/awaism257/justquran/releases/download/android-v2.2.71/justquran.apk
+          - name: F-Droid
+            issue: GH-7738
+            apk:
+              sha256: 9f62fa7686e2a7f902352de66800094a044e595bd675ad5094f6de41d43dd03a
   - package: org.jw.jwlibrary.mobile
     signature:
       - fingerprint: 7E:A7:4C:8E:1E:69:F2:35:D6:0A:23:F2:91:7A:4E:C1:9A:0D:1C:BC:73:EB:E4:67:0C:2C:E1:BA:E1:01:4E:5D
