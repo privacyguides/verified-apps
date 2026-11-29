@@ -16074,6 +16074,19 @@ packages:
             issue: GH-6327
             apk:
               sha256: f0acb5817d3f4693340f3ec2524d6e84d12dd277721798fc2761805f6e2cd0f3
+  - package: com.tu.expense.manager
+    signature:
+      - fingerprint: 5D:45:5A:D9:7B:3A:6A:2E:42:83:37:07:71:C5:4C:43:AF:FD:AD:F7:EE:64:8B:68:FC:EF:8D:90:D6:C9:CB:80
+        sources:
+          - name: Direct APK Link
+            issue: GH-6751
+            apk:
+              sha256: 6845e1029bdfaece65af7d2f2a54098336a2f4f2c683cd0726becf0a377c5430
+              link: https://github.com/Jayachandran-jayy/TU-Expense-Manager/releases/download/v2.5.6/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-6751
+            apk:
+              sha256: 6de353e16783f405c77741f7665f3f0376e01dba4d7180c7cc9efc7e1bc7e70b
   - package: com.tubitv
     signature:
       - fingerprint: AA:C5:AB:52:F6:B7:89:DC:6F:23:89:10:B6:C5:30:BE:A1:BD:BC:36:D6:A7:ED:E6:18:A9:23:29:AA:3A:2F:D0
