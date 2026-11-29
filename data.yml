@@ -26371,6 +26371,14 @@ packages:
             issue: GH-2449
             apk:
               sha256: 79b39a52f463abb64ddc9c07ebb0690ee3cff5dcaccd64c88ae93cc10d078984
+  - package: jp.or.nhk.nhkworld.tv
+    signature:
+      - fingerprint: 84:88:CE:F8:71:B6:53:F1:90:48:1E:6D:32:80:1D:94:2E:B0:E3:A9:36:61:4E:EA:DB:2B:F5:AE:75:08:07:B7
+        sources:
+          - name: Google Play
+            issue: GH-8419
+            apk:
+              sha256: da29e4d46ea589a130b51a952f076e896fa39a51b95461e4555903669fd47e02
   - package: jp.pokemon.pokemontcgp
     signature:
       - fingerprint: 70:12:F8:FD:DF:F8:68:50:69:AF:10:83:48:5F:E1:25:69:F3:F5:44:2B:1B:4D:52:3B:07:26:77:B9:F6:C6:F2
