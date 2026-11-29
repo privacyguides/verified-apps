@@ -21470,6 +21470,19 @@ packages:
             issue: GH-5968
             apk:
               sha256: 7fbfaee87f3402f7c4b269ac42a36a2ff2c91b382655647efad23d631caff944
+  - package: org.bitsrc.schussel
+    signature:
+      - fingerprint: BA:AA:A1:BE:C7:B0:C2:D6:DD:6D:17:66:40:FD:6D:C1:08:DC:94:C5:43:DA:4A:40:3E:84:0F:C0:AE:A3:D6:67
+        sources:
+          - name: Direct APK Link
+            issue: GH-5311
+            apk:
+              sha256: 823a45ed0a69b54de4b5f43b4657d646664a35472ef75e320168ebab9568320e
+              link: https://github.com/fmayer/schussel/releases/download/1.0/schussel-release-signed-1.0.apk
+          - name: F-Droid
+            issue: GH-5311
+            apk:
+              sha256: 823a45ed0a69b54de4b5f43b4657d646664a35472ef75e320168ebab9568320e
   - package: org.blitzortung.android.app
     signature:
       - fingerprint: 0B:3E:F6:40:A4:A4:B3:22:EF:6C:48:10:7C:B2:F1:AE:FB:57:CB:F2:B5:BE:34:8D:1D:46:40:A5:54:F0:EB:B9
