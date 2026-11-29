@@ -827,6 +827,19 @@ packages:
             issue: CB-87
             apk:
               sha256: 03cd6c64c5cb33653c6d250ba98ce3c84c0fa7eea96c9df6f214c131d14c7523
+  - package: app.xcy7e.contextium
+    signature:
+      - fingerprint: 27:03:59:EC:A3:D0:B5:44:C6:DF:E7:45:EA:FE:DA:26:D0:0B:19:3D:D0:9A:95:DD:A6:40:DE:56:1D:6F:2A:3E
+        sources:
+          - name: Direct APK Link
+            issue: GH-5383
+            apk:
+              sha256: a1155408cbee10cae834f79b4caea8b049def93702be49daf1f5b6bd44900f0f
+              link: https://github.com/xcy7e/Contextium/releases/download/v1.3.6/contextium-v1.3.6.apk
+          - name: F-Droid
+            issue: GH-5383
+            apk:
+              sha256: dc182fcfbe3e33c63a4b6ca474334102354b7c6535111abeb1d4c9c8a09a9403
   - package: app.zimly.backup
     signature:
       - fingerprint: FA:1B:72:00:CE:4A:A3:4D:41:AC:35:E4:47:4F:36:99:A4:A2:FB:C7:C6:20:19:49:5D:4B:2B:34:29:C9:4B:E7
