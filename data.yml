@@ -9837,6 +9837,19 @@ packages:
             issue: GH-748
             apk:
               sha256: 04b79689e49d93a7cb990c0f5ec4a9139e733737758987584f05fb2521aaa4df
+  - package: com.nerdoftheherd.tasker.rsync
+    signature:
+      - fingerprint: 5A:90:EA:5D:6C:26:6B:01:2A:15:CE:23:2B:6A:6A:F6:75:0E:F6:12:09:1E:AA:41:B0:EC:70:AC:45:9C:67:A6
+        sources:
+          - name: Direct APK Link
+            issue: GH-4800
+            apk:
+              sha256: cda3804ba7d11cd6439b6bc550bd2d0b5e8beada49a4ae6442c4f9258b009913
+              link: https://github.com/ribbons/TaskerRsync/releases/download/0.20/com.nerdoftheherd.tasker.rsync_0.20.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4800
+            apk:
+              sha256: 99861a81db942628b8d5cf22fe02aa2e751d75225732c999fa52b43608ae8c9d
   - package: com.netflix.mediaclient
     signature:
       - fingerprint: |-
