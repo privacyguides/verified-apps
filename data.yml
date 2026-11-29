@@ -25164,6 +25164,19 @@ packages:
             issue: GH-7838
             apk:
               sha256: dfcf24e0d0a4ec58db5029cca633956cf92f9aae960e3358c070e1af8b3b0049
+  - package: io.gitlab.maik3531.magnolienotes
+    signature:
+      - fingerprint: AE:09:66:D5:D5:76:AC:98:B2:D2:B8:44:AC:A1:33:81:5C:FD:D0:32:4E:A2:0A:F9:ED:E5:3F:0D:B9:9F:00:8A
+        sources:
+          - name: Direct APK Link
+            issue: GH-7915
+            apk:
+              sha256: 4cede0e4b75390b76773bd8aea70a60ad69a830474c050e763d3ae3424029ae5
+              link: https://github.com/maik3531/Magnolie-Organizer/releases/download/v2.0.30/Magnolie-Notes-1.0.21.apk
+          - name: F-Droid
+            issue: GH-7915
+            apk:
+              sha256: 4cede0e4b75390b76773bd8aea70a60ad69a830474c050e763d3ae3424029ae5
   - package: io.heckel.ntfy
     signature:
       - fingerprint: 6E:14:5D:7A:E6:85:EF:F7:54:68:E5:06:7E:03:A6:C3:64:54:53:34:3E:4E:18:1D:AC:8B:6B:17:FF:67:48:9D
