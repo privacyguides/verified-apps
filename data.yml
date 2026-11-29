@@ -8374,6 +8374,19 @@ packages:
             issue: GH-8034
             apk:
               sha256: cfc19b7c77e78c94a864188112ab0f0a59c5fac491a6ebd384207a2bbcb9f6ff
+  - package: com.gpgapp
+    signature:
+      - fingerprint: BA:66:55:76:EE:18:30:AA:55:9D:D6:55:96:FD:A0:C0:A9:AA:3D:80:18:5F:83:EF:ED:CD:A2:33:B2:77:5D:A1
+        sources:
+          - name: Direct APK Link
+            issue: GH-6546
+            apk:
+              sha256: 0372b91cddb1555cc379c152f30174dc6f201fda42cb8410985e2ee496ab7fd6
+              link: https://github.com/44114/gpgapp/releases/download/v1.0.1/app-release.apk
+          - name: F-Droid
+            issue: GH-6546
+            apk:
+              sha256: 527b9361ef675ef007ca6e3f5163d24123940bf2aad5f578a0300b21f6e4a719
   - package: com.gpl.rpg.AndorsTrail
     signature:
       - fingerprint: 35:12:51:57:CF:79:29:B4:3B:9C:05:E5:48:37:C8:3B:45:D3:CA:37:42:C8:B5:F4:0C:30:2F:D5:F5:AB:FE:5F
