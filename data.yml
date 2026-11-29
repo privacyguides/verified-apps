@@ -14151,6 +14151,14 @@ packages:
             issue: GH-7449
             apk:
               sha256: 767840e511ecd81732e4836ac4b260f09f5f29933e5153b4ded54c144d6c1a26
+  - package: com.owncloud.android
+    signature:
+      - fingerprint: A1:B7:BF:C3:CD:5D:C7:85:BD:86:80:84:5D:50:14:C6:F0:89:44:AE:49:CA:03:1A:9E:7D:5E:0A:37:B1:82:D0
+        sources:
+          - name: Google Play
+            issue: GH-8489
+            apk:
+              sha256: 903359969ac62de1cbc63b0616016c3cc60b86d634fb6d2e88ba5204be351738
   - package: com.paget96.batteryguru
     signature:
       - fingerprint: 93:1A:E1:2B:B8:80:A1:3D:7D:89:0C:7C:57:9F:56:BE:97:62:E0:D7:C8:20:AF:18:FA:9D:74:EF:29:E8:86:4B
