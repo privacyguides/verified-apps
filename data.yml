@@ -17337,6 +17337,11 @@ packages:
           1A:21:E8:10:4B:CE:8E:90:A5:91:B5:52:7D:01:A5:32:0B:2A:0D:46:FC:8F:97:EA:3D:5A:F4:22:5C:9A:FD:07
           AC:EF:12:60:DC:67:02:72:AA:52:16:43:5E:85:FC:CA:F3:3D:47:1F:94:39:CD:38:F6:25:2B:42:AC:56:2C:7D
         sources:
+          - name: Direct APK Link
+            issue: GH-5310
+            apk:
+              sha256: 8dd49d9e5fcd3accde1a1e2b5c40d80ffeecc1424e8114457a441ea1bab1f25d
+              link: https://github.com/xLexip/Adaptive-Theme/releases/download/v2.5.0/Adaptive-Theme-v2.5.0-foss.apk
           - name: F-Droid
             issue: GH-7315
             apk:
