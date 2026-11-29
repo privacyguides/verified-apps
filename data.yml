@@ -17743,6 +17743,19 @@ packages:
             issue: GH-1895
             apk:
               sha256: eabf6e05df9992a35fb50e6f61bbf3ee91d4e507806c023da0d9d89d36a861ac
+  - package: io.github.rumcajs.offlinewebsearch
+    signature:
+      - fingerprint: 42:EC:CC:9B:71:7A:05:01:3F:3B:E1:22:2D:C5:76:F6:0F:25:5D:69:9D:EE:79:A8:BF:24:5F:86:4E:AE:A2:FC
+        sources:
+          - name: Direct APK Link
+            issue: GH-4663
+            apk:
+              sha256: 905e6b97d1beca7ddf855b5ef87557f02352aaf2c8176a641193c749f90c87b4
+              link: https://github.com/rumca-js/OfflineWebSearch/releases/download/1.0.16/OfflineWebSearch-v1.0.16.apk
+          - name: F-Droid
+            issue: GH-4663
+            apk:
+              sha256: acf8bfde177e9892ef285d5629d9e72d7ba3569a5afc5337d31cd353bf14b9e9
   - package: io.github.saeeddev94.xray
     signature:
       - fingerprint: 16:58:41:1A:B9:77:58:C6:CE:00:01:BE:FC:DE:B2:9C:22:19:EE:19:D8:05:01:F8:06:1B:B0:08:D7:9D:03:60
