@@ -20926,6 +20926,19 @@ packages:
             issue: GH-1915
             apk:
               sha256: bf2b2c7dd23d9ac1ad7a8c1daf3a9a17a64e6731ca90f3d3fe14617b57cf0c40
+  - package: de.taymaerz.cubit
+    signature:
+      - fingerprint: D5:75:14:D5:DA:29:8D:58:6C:E6:28:38:75:0E:C4:D4:8D:CE:13:D7:EA:2E:7E:2D:82:EA:1C:75:89:EA:A2:0D
+        sources:
+          - name: Direct APK Link
+            issue: GH-8046
+            apk:
+              sha256: 7995c700c0165d659d6a3fc183f14ff1b62fabf7ad40a4e250975047238aa518
+              link: https://github.com/taynotfound/cubit/releases/download/v1.6.1/Cubit-fdroid.apk
+          - name: F-Droid
+            issue: GH-8046
+            apk:
+              sha256: a34797a70236a308619a2c63c5d8572bdd93ac600b6dc5dd0bc4c59a3626633b
   - package: de.taz.android.app.free
     signature:
       - fingerprint: 9D:31:0B:56:F3:F0:EA:51:0B:19:2E:A5:90:46:DD:A7:73:32:55:4B:0C:AE:BE:D8:6F:4D:2B:9F:8B:60:F1:92
