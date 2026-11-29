@@ -218,6 +218,12 @@ packages:
             issue: GH-7981
   - package: app.alextran.immich
     signature:
+      - fingerprint: 5A:22:C1:83:47:54:05:F5:49:C4:EB:9F:B2:6C:2E:93:A3:EF:9C:57:66:15:0A:7A:F3:8C:8D:3F:E5:15:CC:D6
+        sources:
+          - name: Google Play
+            issue: GH-3754
+            apk:
+              sha256: cdd3c8e6c62d0e4428a21bde9e007039a107483c3a95b9593ac411434a99f9ec
       - fingerprint: 86:C5:C4:55:DF:AF:49:85:92:3A:8F:35:AD:B3:1D:0C:9E:0B:95:7D:7F:94:C2:D2:AF:6A:24:38:AA:96:00:20
         sources:
           - name: Direct APK Link
