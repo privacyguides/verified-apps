@@ -16166,6 +16166,19 @@ packages:
             issue: GH-1882
             apk:
               sha256: ddea7baf2e114277c5d4aea038fc31294877b0fe538178a399f186bc7cdc39c6
+  - package: cube.run
+    signature:
+      - fingerprint: 2F:E0:9F:50:18:0D:92:E3:B3:20:49:92:FF:C9:A8:C5:98:08:7B:9A:7B:AC:0B:12:D3:F2:3A:1E:36:87:FD:7F
+        sources:
+          - name: Direct APK Link
+            issue: GH-5664
+            apk:
+              sha256: faf40c38f465af3de3dc7d0b80959ef60cda4b4fb35f09d477ec6c266dde20b7
+              link: https://github.com/Eve-146T/cube-run/releases/download/v2.0/cube-run-v2.0.apk
+          - name: F-Droid
+            issue: GH-5664
+            apk:
+              sha256: 14037200eb820b3e72f72d833507fa2a6187246cba334c471ff9d4bdd5deae1a
   - package: cx.ring
     signature:
       - fingerprint: 41:56:82:37:5E:C0:BF:BD:31:73:1F:21:B8:B9:8E:35:DA:63:3F:11:59:FD:59:13:3B:AF:06:13:48:78:10:25
