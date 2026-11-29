@@ -3927,6 +3927,14 @@ packages:
             issue: GH-7852
             apk:
               sha256: a4b6fa30a02db7af7f21b064eb7a844ef8394facfd4515d11b552df2bf9a0828
+  - package: com.automattic.simplenote
+    signature:
+      - fingerprint: B0:26:08:7F:08:DA:58:EF:18:57:32:41:CC:81:10:7A:A2:AA:97:83:A3:80:51:F6:D6:F0:EB:01:54:4E:14:6E
+        sources:
+          - name: Google Play
+            issue: GH-8492
+            apk:
+              sha256: f61d7da347aec308361a92268ecc7e922de6f308a5bf128270361a1b4172dd97
   - package: com.autopi
     signature:
       - fingerprint: 4C:F7:6D:A7:C5:37:60:6E:D1:6B:F4:46:55:34:A4:9A:81:7C:CB:CF:5C:B2:FC:F2:A0:26:6C:22:0B:8A:F8:0A
