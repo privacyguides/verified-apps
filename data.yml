@@ -11841,6 +11841,19 @@ packages:
             issue: GH-2546
             apk:
               sha256: ca793d0f025bc65ff476b150c0cb5db3151b36bfbb4c24c8a3f349e03a293e03
+  - package: com.marotidev.Overmorrow
+    signature:
+      - fingerprint: 9A:3C:95:57:AA:F3:44:35:79:2F:FE:18:AB:50:2F:77:AE:F5:5C:1D:52:95:DF:60:F4:9F:96:38:04:DE:97:6A
+        sources:
+          - name: Direct APK Link
+            issue: GH-8145
+            apk:
+              sha256: a70220efc3bbe84f0343bf692162c54a67eec5ae3317c8ab025499d85f524af9
+              link: https://github.com/bmaroti9/Overmorrow/releases/download/v2.6.4/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-8145
+            apk:
+              sha256: a70220efc3bbe84f0343bf692162c54a67eec5ae3317c8ab025499d85f524af9
   - package: com.marotoweb.cajuscan_app
     signature:
       - fingerprint: B1:BD:4E:B1:30:22:A2:5B:6B:0A:C9:B0:79:EA:25:5F:EA:C1:09:D7:A6:13:C9:44:8C:28:7E:E8:22:AB:19:B2
