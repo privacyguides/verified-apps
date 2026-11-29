@@ -25926,6 +25926,12 @@ packages:
             apk:
               sha256: a1ef0017bb495e331738e984a65f1d3f5f8dc4785e1afa018972035dcb4135cd
               link: https://github.com/psanford/wormhole-william-mobile/releases/download/v2.1.0/wormhole-william.release.apk
+      - fingerprint: E2:17:25:56:80:8F:47:FE:47:27:39:C8:36:E8:C1:B2:AB:37:45:FA:67:24:05:1F:1E:D1:7A:4C:DD:83:E1:9B
+        sources:
+          - name: Google Play
+            issue: GH-7935
+            apk:
+              sha256: be1857d97fe58c1c659648b37a114aed13190dc48822c4464e51e54f1e7fc1a3
   - package: io.silentsuite.android
     signature:
       - fingerprint: 80:35:A4:FF:15:11:E2:04:5C:57:9C:90:5D:26:E9:3A:F6:00:9B:23:9E:74:1E:F7:85:42:AE:04:E7:A7:CA:79
