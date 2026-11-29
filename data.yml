@@ -15570,6 +15570,12 @@ packages:
             apk:
               sha256: 704cbe156d602cb01663242c0b25052910342ee00796de5893a9ee19c28569bd
               link: https://github.com/sadellie/unitto/releases/download/76/androidApp-release.apk
+      - fingerprint: CA:6B:D6:6C:A9:E3:55:FE:48:2F:26:8D:FC:E7:33:DF:22:F0:C5:86:F3:14:FB:09:5C:3F:CF:02:04:D6:5E:7A
+        sources:
+          - name: Google Play
+            issue: GH-3841
+            apk:
+              sha256: 5cad66e3af91c20f0c70295dc29cf4217b7c8f9d2eb2e0bc035d73c57c8cb6a4
   - package: com.saf.aranetCube.android
     signature:
       - fingerprint: 95:08:81:F5:11:82:15:D2:D2:74:5A:D3:6D:08:8A:7C:A1:48:E8:04:33:A0:A2:0C:14:B3:CE:FF:D5:B3:4E:55
