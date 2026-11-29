@@ -18875,6 +18875,19 @@ packages:
               sha256: 2b320ef952427b3593ad405a6bc9602682c57aaca7360ac907f80fa3d28fbfec
           - name: HTTPS Verified Domain
             issue: GH-3157
+  - package: me.river.nightbell
+    signature:
+      - fingerprint: 20:D8:AB:DA:A8:41:6A:9A:75:1E:3E:A1:44:EF:15:23:D7:DD:BA:AE:EE:9E:C6:BE:01:D6:3A:65:57:4A:70:DE
+        sources:
+          - name: Direct APK Link
+            issue: GH-4751
+            apk:
+              sha256: fe7c96643497bdad977b20d4752abd6a17c97e4e92c590e2df21eccd6a68aac8
+              link: https://github.com/riveerxd/nightbell/releases/download/v3.0.5/Nightbell-3.0.5-release.apk
+          - name: F-Droid
+            issue: GH-4751
+            apk:
+              sha256: da5d1c458dd2ae9652101a34ebe07d82f84c2caa45a31fa8b422c5d5fd6fcb4d
   - package: me.timschneeberger.rootlessjamesdsp
     signature:
       - fingerprint: 95:0B:C2:0F:05:7A:CB:B2:C4:CA:D7:5F:08:C7:25:C9:72:DB:B6:73:B7:B0:78:5D:9F:DA:88:C2:F5:1D:F3:73
