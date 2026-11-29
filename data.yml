@@ -23810,6 +23810,14 @@ packages:
             issue: GH-2842
             apk:
               sha256: 3cff97a1986ca511e75052d58258199e5d02746ecc0e13b1f353329dc5638bf7
+  - package: fr.geovelo
+    signature:
+      - fingerprint: 77:B7:74:FA:C6:DA:18:B8:AA:80:DD:34:3C:3E:18:6D:89:CC:51:69:ED:BE:52:72:AA:12:55:A2:7E:DA:9E:1C
+        sources:
+          - name: Google Play
+            issue: GH-8652
+            apk:
+              sha256: 90d93a8cd5c4f4ddde8b8079f0101f4282beb57593845c903b6d3d19889e9205
   - package: fr.gildasledrogoff.fwknop
     signature:
       - fingerprint: 70:66:AC:35:E4:67:52:FD:52:3B:94:57:24:C9:B9:E5:18:4D:47:93:FB:A4:07:93:3E:83:C1:F7:76:D0:BE:EC
