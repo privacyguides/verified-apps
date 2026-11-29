@@ -18538,6 +18538,19 @@ packages:
             issue: GH-5326
             apk:
               sha256: a44807d076fe025f0f38c978f0849e062b30fae714c99f9fcf9ac457232d75a0
+  - package: dev.henriquecouto.calsync
+    signature:
+      - fingerprint: 1B:55:B0:FA:FA:17:44:45:BC:91:A0:7A:12:9E:35:82:D9:36:5E:16:88:2B:A7:4A:70:23:4D:B7:B0:FC:A8:E5
+        sources:
+          - name: Direct APK Link
+            issue: GH-6125
+            apk:
+              sha256: 79a71cdc32201bb27045e21b9900d4b4d2325c0401e09b0ac1fb4f998d186491
+              link: https://github.com/henriquecouto/calendar-sync/releases/download/v1.9.9/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-6125
+            apk:
+              sha256: e69e34190c31b8a302527cfa416e2cf73f01edeee5b7d9198671e82f1ec931de
   - package: dev.imranr.obtainium
     signature:
       - fingerprint: B3:53:60:1F:6A:1D:5F:D6:60:3A:E2:F5:0B:E8:0C:F3:01:36:7B:86:B6:AB:8B:1F:66:24:3D:A9:6C:D5:73:62
