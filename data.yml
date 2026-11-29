@@ -5427,6 +5427,14 @@ packages:
             issue: GH-5679
             apk:
               sha256: b038677d7918f771d7fd43bf55a35068bab7fb7abea19d745a6e5650a1f38fd3
+  - package: com.cnn.brasil
+    signature:
+      - fingerprint: 4C:82:FE:68:A9:C7:C2:38:6A:BE:96:26:AB:B4:F5:18:BB:96:C0:46:57:BC:CA:F2:52:67:85:58:C6:C2:35:10
+        sources:
+          - name: Google Play
+            issue: GH-8421
+            apk:
+              sha256: c5302462e7e1d2e78293651b84d34e37191053fbe0df29241a53d9638cad5a76
   - package: com.cnn.mobile.android.phone
     signature:
       - fingerprint: C5:47:EA:CB:70:46:0F:12:37:4E:5A:56:B8:E7:65:98:19:91:05:16:1A:8D:75:6B:B5:A8:AC:B0:FD:13:E6:C0
