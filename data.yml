@@ -20542,6 +20542,19 @@ packages:
             issue: GH-5236
             apk:
               sha256: 8ca29c0cf11ebcadccb3790592140a057c1443206ed525e9af52e8c01e4ce071
+  - package: dev.margani.ghest
+    signature:
+      - fingerprint: 6C:52:A1:C4:C4:6F:E3:76:7C:D3:F0:9B:89:74:9D:91:60:25:27:D2:3F:19:C9:41:D9:36:67:7E:D6:CE:F5:F0
+        sources:
+          - name: Direct APK Link
+            issue: GH-7208
+            apk:
+              sha256: 3ba2506cf43525fa53a98253b7f94a2c13cd26233e2e5e26067d0f34b83678af
+              link: https://github.com/margani/ghest/releases/download/v1.0.9/ghest-1.0.9.apk
+          - name: F-Droid
+            issue: GH-7208
+            apk:
+              sha256: f388215cb3c015d06d7dfb020e4729190db0534f90e5c7aa8a4c4d55214136e7
   - package: dev.mi6e4ka.openstore
     signature:
       - fingerprint: 57:F7:EA:8B:41:B7:2E:6E:CF:C5:08:46:AF:ED:12:01:47:1A:8D:37:8E:18:D7:6A:AD:AC:BD:9F:B2:19:DF:98
