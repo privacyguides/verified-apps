@@ -3990,6 +3990,19 @@ packages:
             issue: GH-7483
             apk:
               sha256: 079d42d3360812b79e49bd431e554b0c3971c6b907b78248d6e766598f42694c
+  - package: com.byterdevs.rsswidget
+    signature:
+      - fingerprint: 88:AF:73:48:F7:0B:91:60:B3:44:4E:D8:FA:27:09:48:BF:70:1C:E1:68:0E:CE:BD:A8:D9:A3:14:20:F3:71:B4
+        sources:
+          - name: Direct APK Link
+            issue: GH-5697
+            apk:
+              sha256: 1663aa015e465b3b7267bba5a26fca8356d058aa4f667a0ebef03f2b4710c836
+              link: https://github.com/byter11/rss-widget/releases/download/1.8.0/com.byterdevs.rsswidget-release.apk
+          - name: F-Droid
+            issue: GH-5697
+            apk:
+              sha256: e2c0c5d2a1194d26c6cfd78de80317ce5144509e3af1db1f6c6769bf32978c28
   - package: com.cajavalores.inversor
     signature:
       - fingerprint: 3D:8B:01:C7:C0:F8:DC:73:46:5E:41:0D:C5:48:AA:2E:DF:9B:8D:AA:83:B9:C2:A4:DA:35:9A:AE:AB:DA:B9:E1
