@@ -538,6 +538,15 @@ domains:
       - package: cc.dict.dictcc
         fingerprints:
           - 85:32:C2:A9:14:09:8F:33:A1:F6:FF:10:0D:E7:8E:06:2A:84:59:44:B5:5F:16:96:B8:9E:21:4F:95:15:EF:90
+  - domain: digitalvalut.github.io
+    method: https
+    issue:
+      - GH-7918
+    checked: "2026-11-29T07:22:30Z"
+    packages:
+      - package: io.github.digitalvalut.logos
+        fingerprints:
+          - 42:3E:30:94:89:0B:D7:EE:31:E4:43:8B:68:7B:F0:CC:DC:41:DB:A4:4A:2F:51:2E:BA:27:D7:E5:33:FE:E1:90
   - domain: discord.com
     method: https
     issue:

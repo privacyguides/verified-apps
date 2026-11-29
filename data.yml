@@ -24032,6 +24032,21 @@ packages:
             issue: GH-1399
             apk:
               sha256: 252cba14ca56d04a536a037a2919de85827e2e6b4b3560396d5fccba00b9b8d9
+  - package: io.github.digitalvalut.logos
+    signature:
+      - fingerprint: 42:3E:30:94:89:0B:D7:EE:31:E4:43:8B:68:7B:F0:CC:DC:41:DB:A4:4A:2F:51:2E:BA:27:D7:E5:33:FE:E1:90
+        sources:
+          - name: Direct APK Link
+            issue: GH-7918
+            apk:
+              sha256: 4c7593b17cac97380a05785dca9416e0809396236382e679f70f2fb5f8a36aff
+              link: https://github.com/digitalvalut/logos-protocol/releases/download/android-72/DigitalValut-Logos-v72.apk
+          - name: F-Droid
+            issue: GH-7918
+            apk:
+              sha256: a8d9a5be908fae4850f5cb4be2abf8d6a26709fa8a02cd6d6c681af0c40889d8
+          - name: HTTPS Verified Domain
+            issue: GH-7918
   - package: io.github.digvijaylp.OpenTeleScopeVR
     signature:
       - fingerprint: BD:94:F2:4A:73:21:80:F3:88:4C:BF:85:8F:CD:9F:0A:65:77:80:AF:F9:57:CA:5F:22:36:DC:1F:E9:FA:B5:14
