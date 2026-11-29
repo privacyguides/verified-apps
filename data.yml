@@ -22445,6 +22445,19 @@ packages:
             issue: GH-5092
             apk:
               sha256: 2d1bdb54e87d714b8a5e1c6668a06b5cd4a79f5866240b1f2f2ea86d062f25bb
+  - package: io.github.valnesfjord.tgwsproxyrs
+    signature:
+      - fingerprint: 1D:B8:F7:A7:D2:0C:41:6F:A9:63:5C:65:4B:2E:82:BB:3C:FD:DD:6D:92:31:35:2D:8A:00:38:6D:11:8D:2C:18
+        sources:
+          - name: Direct APK Link
+            issue: GH-6713
+            apk:
+              sha256: 5060f6c6abceafa2b318990587681f7dc6435d9d0609d1ab9cd6751f67f692f0
+              link: https://github.com/valnesfjord/tg-ws-proxy-rs/releases/download/v2.5.1/tg-ws-proxy-rs-android-2.5.1-x86_64.apk
+          - name: F-Droid
+            issue: GH-6713
+            apk:
+              sha256: 5eb967ecd80b4c1102b90cb2ff1708c8920b9d81307387b3d6fadde03c6baf4a
   - package: io.github.wifi_password_manager
     signature:
       - fingerprint: 34:FF:A2:EE:65:8F:E0:36:B6:C5:D2:92:AE:B2:51:45:DE:69:57:ED:52:ED:D9:9F:4B:EB:8D:6B:36:31:C1:FF
