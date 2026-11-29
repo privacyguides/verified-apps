@@ -10349,6 +10349,19 @@ packages:
             issue: GH-2261
             apk:
               sha256: c7b8c698df6296d832365ca6f93becf007e3cba33acede6bd31867dc92336186
+  - package: com.librecrate.app
+    signature:
+      - fingerprint: 11:F8:60:EE:7A:C1:9B:8D:99:2A:52:BF:11:4A:49:1F:9B:8B:59:80:91:B7:A5:E9:4C:E7:75:B5:0E:6E:69:FA
+        sources:
+          - name: Direct APK Link
+            issue: GH-6754
+            apk:
+              sha256: 6227ac5c1f0823c38483095d0b01a9749329d1a851f3734356a092b42769d1c2
+              link: https://github.com/DavidNeurieder/LibreCrate/releases/download/v0.5.6/LibreCrate_v0.5.6.apk
+          - name: F-Droid
+            issue: GH-6754
+            apk:
+              sha256: 25fca686367f7022f75c6f17cf0c43a8a33360f5de614d6176a8b78dcc74c289
   - package: com.life360.android.safetymapd
     signature:
       - fingerprint: 86:A7:1B:09:EC:B5:C6:DE:70:5D:C4:75:C5:50:DB:C3:A1:AC:4F:4B:93:73:3F:90:19:7B:13:1B:92:33:3E:9A
