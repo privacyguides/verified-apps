@@ -23147,6 +23147,19 @@ packages:
             issue: GH-6713
             apk:
               sha256: 5eb967ecd80b4c1102b90cb2ff1708c8920b9d81307387b3d6fadde03c6baf4a
+  - package: io.github.vibhor1102.macrion
+    signature:
+      - fingerprint: EB:3B:BE:70:B0:18:83:4B:6B:28:77:3C:50:5A:A7:C6:73:FC:E4:47:6B:14:97:55:FC:ED:AB:EC:1A:0B:3F:84
+        sources:
+          - name: Direct APK Link
+            issue: GH-7144
+            apk:
+              sha256: 6c3b25dfc95ee6be1379b8078334da328ef2fe3ee7c3cdfeb72510d687be2db1
+              link: https://github.com/vibhor1102/macrion/releases/download/v0.6.2/macrion-0.6.2-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7144
+            apk:
+              sha256: a9773d2bda5690a73d5226ffe16b48be2f070fff9c8a007bc2c173d78c4fa627
   - package: io.github.wifi_password_manager
     signature:
       - fingerprint: 34:FF:A2:EE:65:8F:E0:36:B6:C5:D2:92:AE:B2:51:45:DE:69:57:ED:52:ED:D9:9F:4B:EB:8D:6B:36:31:C1:FF
