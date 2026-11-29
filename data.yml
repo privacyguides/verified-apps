@@ -9587,6 +9587,19 @@ packages:
               sha256: 8b951166c901363ddb559b4420809346f08f1cad2d80024a0411d859a16cd5ee
           - name: HTTPS Verified Domain
             issue: GH-2297
+  - package: com.lenshrv.foss
+    signature:
+      - fingerprint: F6:B9:BA:76:D6:3F:B1:1D:58:41:47:E3:30:E7:F6:C6:A2:BF:4E:51:54:87:B4:7A:6E:A5:1A:CF:05:92:93:68
+        sources:
+          - name: Direct APK Link
+            issue: GH-5913
+            apk:
+              sha256: 4407bf95b38f911ef696e6429259af836175dc837f03681d49bbc7ef98db47c5
+              link: https://github.com/LensHRV/lenshrv-app/releases/download/v1.0.1/LensHRV-v1.0.1-foss.apk
+          - name: F-Droid
+            issue: GH-5913
+            apk:
+              sha256: 486b1b3a2a15867e034cbd2b4482565616765bacc6284abe9e5787a87a76bf52
   - package: com.letterboxd.letterboxd
     signature:
       - fingerprint: 4E:A9:E6:0E:75:13:70:C1:CC:D6:D1:C1:91:96:4C:83:40:A8:91:CB:BF:CC:2D:A1:56:8B:84:31:3B:9A:4E:74
