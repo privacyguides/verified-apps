@@ -1174,6 +1174,19 @@ packages:
             issue: GH-4545
             apk:
               sha256: 4fcce31e0ac9103a61b46b0ec5e1f95e1e6342f18ffc789333323dfd84aeb1e8
+  - package: at.krixec.rosary
+    signature:
+      - fingerprint: 42:40:B3:61:79:8A:B0:66:52:43:4A:FF:00:68:50:39:B5:D4:54:A7:23:C4:A5:1B:DF:D5:2E:F3:0F:02:8A:BF
+        sources:
+          - name: Direct APK Link
+            issue: GH-7593
+            apk:
+              sha256: 5e44015be864ed458437bd235f36e4f0a2a326f6350c890268bfef8459836b24
+              link: https://codeberg.org/Krixec/Rosarium/releases/download/IISamuelis/Rosarium.apk
+          - name: F-Droid
+            issue: GH-7593
+            apk:
+              sha256: 5e44015be864ed458437bd235f36e4f0a2a326f6350c890268bfef8459836b24
   - package: at.saltyy.switchly
     signature:
       - fingerprint: 3C:51:F6:11:92:0B:15:F9:4E:E8:B3:19:1A:8D:26:2B:41:1A:06:42:42:0C:FA:E0:CA:EB:A9:75:2E:15:83:06
