@@ -31340,6 +31340,19 @@ packages:
             issue: GH-5305
             apk:
               sha256: 5c76b292b4e1d94f473910c34e719123f56179d37156e6806483dc3b1257ec0d
+  - package: site.warpnet.warpdroid
+    signature:
+      - fingerprint: EA:BD:D6:1E:5B:CB:D6:61:5A:3F:54:97:7C:06:64:6C:0F:54:22:D8:45:D3:7C:81:82:86:B7:D3:42:85:DF:EC
+        sources:
+          - name: Direct APK Link
+            issue: GH-8042
+            apk:
+              sha256: d5bb3f0ffe6dae6e3890f4d318923ec7283709e30a87cdb361ce9aaf1bdb1af3
+              link: https://github.com/Warp-net/warpnet/releases/download/v0.8.83/warpdroid.apk
+          - name: F-Droid
+            issue: GH-8042
+            apk:
+              sha256: 70fb53fab0a5ba96b9d6163ee88e2fff119aaf8228881f753663cced8c3effc2
   - package: sk.styk.martin.apkanalyzer
     signature:
       - fingerprint: 4F:BD:F1:4A:FD:9C:5F:C8:37:ED:BE:61:BC:C4:5F:63:47:99:4F:F3:8E:4E:F3:26:29:F0:8F:13:FA:54:FC:BC
