@@ -1740,6 +1740,25 @@ packages:
             issue: GH-4857
             apk:
               sha256: 36bc5f0c2aee2c3b552f4a374c8a1936b415e41fe7e8554d4b3eae26cfdbd174
+  - package: co.adityarajput.notifilter
+    signature:
+      - fingerprint: 56:0A:30:9B:4F:01:AC:3D:28:65:EA:C6:E3:C3:35:59:EC:C7:E9:AD:8E:A7:9E:CD:58:D2:56:B4:B6:45:8A:0E
+        sources:
+          - name: Direct APK Link
+            issue: GH-6052
+            apk:
+              sha256: 511a2a58aa75384c05cff849aef92cf4d9dfcb5a66fa2a4f03ddcb4bd966f063
+              link: https://github.com/BURG3R5/NotiFilter/releases/download/v4.15.0/NotiFilter_v4.15.0.apk
+          - name: F-Droid
+            issue: GH-6052
+            apk:
+              sha256: 42fa00304f50b3460edab92ed2fffd08e08370b4bf939c4a72c6e5aaca8006a4
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6052
+            apk:
+              sha256: 42fa00304f50b3460edab92ed2fffd08e08370b4bf939c4a72c6e5aaca8006a4
+          - name: HTTPS Verified Domain
+            issue: GH-6052
   - package: co.cape.matrix
     signature:
       - fingerprint: F9:30:72:E3:44:E6:91:F4:02:23:14:D3:E6:D0:D6:1B:80:0F:10:8A:3F:08:83:AE:13:0E:72:55:03:A7:91:42
