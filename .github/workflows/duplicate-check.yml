@@ -13,6 +13,9 @@ jobs:
   parse:
     name: Parse Submission
     runs-on: ubuntu-latest
+    # The issue form adds Run Checks, and new-submission.yml then runs this same check. Running
+    # it here as well closed each duplicate twice, with two comments.
+    if: ${{ !contains(github.event.issue.labels.*.name, 'Run Checks') }}
     outputs:
       packageName: ${{ steps.parsed.outputs.packageName }}
       packageSignature: ${{ steps.parsed.outputs.packageSignature }}
