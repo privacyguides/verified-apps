@@ -13725,6 +13725,19 @@ packages:
             issue: CB-249
             apk:
               sha256: e04e7d37272ee5c67170c30fff8ba5e279a60b64c974a535abbb9ce313b7ecef
+  - package: com.piotv.keytab
+    signature:
+      - fingerprint: DE:BE:11:46:50:32:CF:AD:FE:B4:D5:C1:50:34:7A:50:3B:77:E3:4D:5B:8B:4C:C0:83:20:37:02:8E:44:93:1E
+        sources:
+          - name: Direct APK Link
+            issue: GH-7571
+            apk:
+              sha256: 9579c18179285fbe1c62c4bbbec2d8e9860fa34e35ccd79f4cdca2825ba08181
+              link: https://github.com/piot5/keytab/releases/download/v0.18.1/KeyTab-0.18.1.apk
+          - name: F-Droid
+            issue: GH-7571
+            apk:
+              sha256: 1ec569798d96c94b266cd7cd180bc28f5e711d97db9ec859cb26af9f294aa319
   - package: com.pittvandewitt.wavelet
     signature:
       - fingerprint: 68:92:26:16:82:81:AB:24:22:C9:EB:50:6C:BD:2C:3A:6C:3A:9A:5F:51:AE:C1:23:C9:41:93:D1:C5:87:E0:49
