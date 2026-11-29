@@ -21322,6 +21322,19 @@ packages:
             issue: GH-6746
             apk:
               sha256: 429cbfdfbef394cee12068683df7535153cc7ec577749d15448d2e6abf4eb555
+  - package: dev.studybible
+    signature:
+      - fingerprint: 34:BE:45:E3:23:24:65:53:A4:F4:8E:F7:5F:D6:58:01:7F:39:13:D5:78:C8:6B:65:26:0E:20:F4:1E:36:04:94
+        sources:
+          - name: Direct APK Link
+            issue: GH-7560
+            apk:
+              sha256: a27efa168692e568313cfec11f4fd58fc059dc0b402f3d4610d066933fb1f2cf
+              link: https://github.com/20genesis14-sys/StudyBible/releases/download/v1.1.1/dev.studybible_7051.apk
+          - name: F-Droid
+            issue: GH-7560
+            apk:
+              sha256: c75f68a3bb9e91c49fa707e145c8abc88c729e1174409c1a57374c7dc61bedaf
   - package: dev.tagmacro
     signature:
       - fingerprint: CD:99:82:DC:5C:BB:52:39:0B:91:CD:01:9E:29:4A:CA:E8:88:4D:BB:6C:7E:3F:7B:78:2F:6F:D1:23:CE:6A:A2
