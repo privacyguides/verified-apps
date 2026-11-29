@@ -24535,6 +24535,23 @@ packages:
             issue: GH-1910
             apk:
               sha256: e7d13b4507e0697ece0e421f1220d44327c061d83ee03ad6519da4d9a5a94918
+  - package: org.juanro.autumandu
+    signature:
+      - fingerprint: 01:D8:3F:D1:85:5B:65:ED:94:B7:7C:EC:BF:35:D2:37:03:36:74:E0:C6:13:03:F2:BD:E0:2D:0E:FD:A3:F7:43
+        sources:
+          - name: Direct APK Link
+            issue: GH-6157
+            apk:
+              sha256: 734fd240b2f026007fc4f4434f2c75207456f5d2934d49930947eb4c0246418c
+              link: https://github.com/juanro49/autu-mandu/releases/download/6.1.0/Autu-Mandu_6.1.0.apk
+          - name: F-Droid
+            issue: GH-6157
+            apk:
+              sha256: 734fd240b2f026007fc4f4434f2c75207456f5d2934d49930947eb4c0246418c
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6157
+            apk:
+              sha256: 734fd240b2f026007fc4f4434f2c75207456f5d2934d49930947eb4c0246418c
   - package: org.juanro.feedtv
     signature:
       - fingerprint: 01:D8:3F:D1:85:5B:65:ED:94:B7:7C:EC:BF:35:D2:37:03:36:74:E0:C6:13:03:F2:BD:E0:2D:0E:FD:A3:F7:43
