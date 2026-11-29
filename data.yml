@@ -20642,6 +20642,19 @@ packages:
             issue: GH-8073
             apk:
               sha256: bd993c5b1d253d85f0167ebc2fdc77162c2ec7d3499a84ecc45909493b78532c
+  - package: mrrfv.backup.companion
+    signature:
+      - fingerprint: BF:78:B5:FD:16:39:01:4E:5F:B7:ED:7D:24:3C:B0:28:FF:ED:22:11:98:18:41:19:F8:7A:58:80:A8:AD:0C:29
+        sources:
+          - name: Direct APK Link
+            issue: GH-5346
+            apk:
+              sha256: a2f9eac1bf6f7df353c9fffabcb1ec0b64cd18736c2d1e068b93d7400e7de96a
+              link: https://github.com/mrrfv/open-android-backup/releases/download/v1.2.3/app-armeabi-v7a-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5346
+            apk:
+              sha256: a1afc10fc93294dc0560d67fb4f722e754c4cb3c61105ca07189dd48cde20e67
   - package: mv.com.bml.mib
     signature:
       - fingerprint: B5:61:EE:21:02:40:1A:16:26:35:43:C1:95:D5:AF:00:91:81:6B:87:9B:31:AA:FE:7C:6A:5F:B0:25:62:74:59
