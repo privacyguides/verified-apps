@@ -10556,6 +10556,19 @@ packages:
             issue: GH-330
             apk:
               sha256: 9f853added0b832160833dc7f6c7be90856b7349da829d1a1854f7275b5e168c
+  - package: com.musheer360.swiftslate
+    signature:
+      - fingerprint: 5E:07:46:F5:19:87:07:19:69:18:33:33:D0:77:EA:40:1F:A7:6B:A1:2F:7D:69:8D:37:BA:AC:50:C7:6C:22:1C
+        sources:
+          - name: Direct APK Link
+            issue: GH-5576
+            apk:
+              sha256: 80821e15c868b9d23390a0c01f2eaed97b9a0f41413853ef5aa8606108d07039
+              link: https://github.com/Musheer360/SwiftSlate/releases/download/v1.0.82/SwiftSlate-v1.0.82.apk
+          - name: F-Droid
+            issue: GH-5576
+            apk:
+              sha256: 5303b2ac80c3861b05092494f593a267085636dfd34f37e00c3c7a8d5dce2597
   - package: com.myfitnesspal.android
     signature:
       - fingerprint: E2:F3:91:85:31:50:95:61:1B:23:F9:60:2C:EF:63:32:A8:9D:B8:96:0E:E7:6A:45:FB:41:EE:EF:49:75:D9:5D
