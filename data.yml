@@ -2163,6 +2163,19 @@ packages:
             issue: GH-1124
             apk:
               sha256: d7cf647df1bbdf6e54ab08649901ba7bcbcd00c652a9bcf1a594f81ed9ce1fcb
+  - package: com.Ounzy.OpenBl
+    signature:
+      - fingerprint: E0:65:09:F0:1C:3D:D4:57:6C:66:EF:C7:0B:CC:5F:40:12:88:5F:BA:A4:C8:AD:F0:69:71:3C:6B:DC:30:5A:95
+        sources:
+          - name: Direct APK Link
+            issue: GH-7379
+            apk:
+              sha256: f2f28ff99e9ce935956e4ffb6173a45b3d07db309b4fcc4af611da3e47a3b83d
+              link: https://github.com/Ounzy/OpenBl/releases/download/v4.0/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7379
+            apk:
+              sha256: f2f28ff99e9ce935956e4ffb6173a45b3d07db309b4fcc4af611da3e47a3b83d
   - package: com.PigeonGames.Phigros
     signature:
       - fingerprint: 20:CD:CB:DA:89:07:DC:18:93:FE:A5:3B:3F:D2:84:4E:EF:F9:52:7D:DA:D7:96:7C:13:65:A0:79:75:D7:57:C1
