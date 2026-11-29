@@ -12718,6 +12718,19 @@ packages:
             issue: GH-5987
             apk:
               sha256: 778133b6ee5ba14dfe6aa3dd372dd4efdd914bf7e59d4478449fd17576f6ec10
+  - package: com.strawing.fuckdevicepolicy
+    signature:
+      - fingerprint: 0D:C4:8B:44:E4:2E:B4:98:AA:91:A2:FC:77:32:51:98:A0:9D:36:08:EE:2C:FB:CB:D6:9A:8E:52:FF:57:9E:DF
+        sources:
+          - name: Direct APK Link
+            issue: GH-4918
+            apk:
+              sha256: c399ab6d243ee61d759bc866183188ba49e22d8b0853c8045b70cdb08a6a301c
+              link: https://github.com/liyafe1997/FuckDevicePolicy/releases/download/1.0/FuckDevicePolicy_1.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4918
+            apk:
+              sha256: c399ab6d243ee61d759bc866183188ba49e22d8b0853c8045b70cdb08a6a301c
   - package: com.streetwriters.notesnook
     signature:
       - fingerprint: 23:AF:C1:F8:ED:5F:BB:D0:85:2A:37:22:2D:DC:E0:6F:92:92:71:02:F0:12:6F:99:6A:56:23:F5:27:74:C6:90
