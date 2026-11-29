@@ -14869,6 +14869,19 @@ packages:
             issue: GH-5863
             apk:
               sha256: c4f1a9e7a76e02ba547d51c6198af85dc08583cf612c0d29b748c90ef0f45d71
+  - package: com.scariflabs.horus
+    signature:
+      - fingerprint: 31:1E:3D:58:A6:F9:2B:27:04:AF:F6:FA:BB:5A:D2:F1:CE:DD:FE:8B:4B:DA:2E:D4:DA:FE:B7:28:19:B7:11:2C
+        sources:
+          - name: Direct APK Link
+            issue: GH-7402
+            apk:
+              sha256: bf67340c4dd8321636c158902d0bf7b5a4684a23eae982d0026d45e348cb3430
+              link: https://github.com/scarif-labs/horus/releases/download/v1.0.4/horus-1.0.4.apk
+          - name: F-Droid
+            issue: GH-7402
+            apk:
+              sha256: 09d5f47ee02f010c6ea3882f55bfdd62f76da92f7abbc28d2b4ac57fbcd8b88e
   - package: com.scee.psxandroid
     signature:
       - fingerprint: DB:4C:38:96:42:CD:DC:76:2F:6C:72:B8:67:B8:FC:D9:39:E5:B5:DA:E4:AC:37:63:DB:CD:F6:23:27:D3:82:F7
