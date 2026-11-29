@@ -3426,6 +3426,19 @@ packages:
             issue: GH-5527
             apk:
               sha256: 0b42a3904e17c7c1979cb6919eb143bd359e8795517f5d7938119f7d7703c67e
+  - package: com.babytouchlock
+    signature:
+      - fingerprint: AA:8D:13:33:4C:B6:CD:B0:A6:94:46:74:0D:85:A4:CA:CC:59:46:96:84:1D:07:DC:47:C8:5D:FA:C4:2A:AF:59
+        sources:
+          - name: Direct APK Link
+            issue: GH-6363
+            apk:
+              sha256: 1c7be65450570d383998d31bdbdc1642ceac213f3ac39252bb4817482b5a9eaf
+              link: https://github.com/dmici/baby-touch-lock/releases/download/v1.0.1/baby-touch-lock-v1.0.1.apk
+          - name: F-Droid
+            issue: GH-6363
+            apk:
+              sha256: 9954c653a8e05cb96ba3ac15817eb7a76b9c0519a4fa51454dc9247d4c0d5577
   - package: com.badgermeter.eyeonwater
     signature:
       - fingerprint: AB:67:24:26:F0:5D:4F:58:25:49:68:D6:F2:EB:9A:86:A4:EB:26:EA:95:9E:42:1B:21:A5:B3:B0:CF:E4:44:90
