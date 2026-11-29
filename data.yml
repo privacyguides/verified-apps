@@ -5120,6 +5120,19 @@ packages:
             issue: CB-56
             apk:
               sha256: e54dcd20d22b4ffcdfdafd7d4ef0a7a28646e8c8b0c34e9dc32ae7ee860949d3
+  - package: com.danilolutz.cubetimer
+    signature:
+      - fingerprint: 56:AC:85:57:A1:88:C7:30:06:7B:4D:38:EE:22:40:9B:9C:9B:8D:3B:7F:33:6F:EE:D0:EC:13:14:A6:85:75:37
+        sources:
+          - name: Direct APK Link
+            issue: GH-6621
+            apk:
+              sha256: d09ece2c3978ffb01574a394a1d9b0942eb40833109d2226c903587910b035d6
+              link: https://github.com/danilolutz/cubetimer/releases/download/v1.0.4/app-release.apk
+          - name: F-Droid
+            issue: GH-6621
+            apk:
+              sha256: ed8801301d92dbafcaf74752a97738b97218c0cf6604415187c286f0b1bd4bc4
   - package: com.darkempire78.opencalculator
     signature:
       - fingerprint: 21:05:0F:D6:D3:67:98:D9:75:8B:6C:A5:20:2A:EB:50:A5:BB:BD:C7:56:14:1D:94:E3:6F:6C:8C:16:8C:09:59
