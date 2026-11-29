@@ -20854,6 +20854,19 @@ packages:
             issue: GH-6775
             apk:
               sha256: 76f54f1064647e8673b2bb54e162b70942a017b44a165060f6c58de94ff3ab8e
+  - package: fr.odrevet.youtube_dl_kivy
+    signature:
+      - fingerprint: 23:67:17:59:0B:FC:CB:D4:D8:9F:95:E1:0A:26:E9:D2:1C:FD:1A:CA:77:43:8F:05:52:FF:02:16:8F:D5:0B:F6
+        sources:
+          - name: Direct APK Link
+            issue: GH-6650
+            apk:
+              sha256: 633f379bdd79ca996c31c1de668e3020e5685dcea0b963198f209912ec561733
+              link: https://github.com/odrevet/yt-dlp-kivy/releases/download/v0.8.21/youtube_dl_kivy.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6650
+            apk:
+              sha256: 633f379bdd79ca996c31c1de668e3020e5685dcea0b963198f209912ec561733
   - package: fr.schiller.remoteScreen
     signature:
       - fingerprint: FF:BA:EC:12:8E:25:5A:52:54:04:18:CC:8C:E1:21:E5:79:50:96:F0:AD:C5:70:A9:AC:A2:83:BC:C6:BD:C1:6E
