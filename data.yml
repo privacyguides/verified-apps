@@ -21450,6 +21450,19 @@ packages:
             issue: GH-6133
             apk:
               sha256: 0a6f92a325c36eeb85a476f70081a66fcf114834156dea51fcc4509281bfa6c2
+  - package: io.github.acidefluorhydrique.voicememos
+    signature:
+      - fingerprint: 10:8B:55:5D:A1:6F:5D:69:CD:57:16:31:19:D8:3F:10:ED:0B:7E:3B:CC:07:AB:94:80:78:E8:81:53:B1:D4:08
+        sources:
+          - name: Direct APK Link
+            issue: GH-6648
+            apk:
+              sha256: 455a144974df25fc402d510be77db5eed2df5d29fad066f9aebce651e9ccc4af
+              link: https://github.com/AcideFluorhydrique/voicememos/releases/download/v1.0.0/app-release.apk
+          - name: F-Droid
+            issue: GH-6648
+            apk:
+              sha256: 7fc867730b2744cd3fa4c99c268a622c028110034d36b829e46252c7890f25a6
   - package: io.github.akarimarisa.tumblrdownloader
     signature:
       - fingerprint: B8:51:97:50:DE:10:B9:C6:55:19:C0:BB:FA:77:3E:DA:01:70:0A:EB:7E:46:5F:66:09:B4:00:6D:87:D6:E6:F4
