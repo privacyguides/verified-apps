@@ -13472,6 +13472,19 @@ packages:
             issue: GH-1957
             apk:
               sha256: c6b28ae5fe1f20291827401f343d0f84e7c03096eb86727baeeb4e147dbb655e
+  - package: com.prismgallery.app
+    signature:
+      - fingerprint: A5:66:D9:9F:38:36:C3:6E:77:BE:C4:EA:44:62:AC:8F:E6:FF:30:9F:67:F1:64:97:F0:87:F8:D0:3D:9E:EF:9F
+        sources:
+          - name: Direct APK Link
+            issue: GH-7165
+            apk:
+              sha256: 1a215973fc91f1abcc11f8c24a61b802baf9cde81fc861e06e25a6b6fa0bde44
+              link: https://github.com/Soretake/PrismGallery/releases/download/v1.1/PrismGallery-1.1.apk
+          - name: F-Droid
+            issue: GH-7165
+            apk:
+              sha256: 1a215973fc91f1abcc11f8c24a61b802baf9cde81fc861e06e25a6b6fa0bde44
   - package: com.privacy.pay
     signature:
       - fingerprint: 47:0B:62:E4:E4:6C:81:FF:E3:3B:59:AB:14:6D:92:26:B3:BB:30:6F:D1:FE:40:B2:8A:E8:C5:61:0A:2B:96:5E
