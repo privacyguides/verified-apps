@@ -7387,6 +7387,23 @@ packages:
             issue: GH-3745
             apk:
               sha256: 48340298dbe2bb06eefe5988293928b5af4682a7029ea36687cf6035590a4870
+  - package: com.github.mkalmousli.floating_mute
+    signature:
+      - fingerprint: 22:48:C5:FA:90:02:22:74:1F:2B:94:F0:C9:ED:68:C1:59:0B:DB:27:AE:2F:F5:D7:2E:3C:5D:C1:06:01:D9:B9
+        sources:
+          - name: Direct APK Link
+            issue: GH-6583
+            apk:
+              sha256: 6d3a2d0e5f0fe7936f461f7e7366d9fe9576ed5f10f060b4d853e4fbb624d33e
+              link: https://github.com/mkalmousli/FloatingMute/releases/download/v4.0.1/FloatingMute.github.v4.0.1.apk
+          - name: F-Droid
+            issue: GH-6583
+            apk:
+              sha256: 6d3a2d0e5f0fe7936f461f7e7366d9fe9576ed5f10f060b4d853e4fbb624d33e
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6583
+            apk:
+              sha256: 6d3a2d0e5f0fe7936f461f7e7366d9fe9576ed5f10f060b4d853e4fbb624d33e
   - package: com.github.msx80.turnsofwar
     signature:
       - fingerprint: 3D:9A:62:97:4A:5C:5E:BD:18:2D:28:D0:D2:E3:EC:73:0A:BA:8D:21:7D:58:C1:94:81:AD:3D:72:48:0F:3C:65
