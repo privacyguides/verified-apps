@@ -13210,6 +13210,19 @@ packages:
             issue: GH-3766
             apk:
               sha256: 3e879776ea92632a88b89a064e48c4a45cdd03599d3ffe189076c255a0c31e3f
+  - package: com.sidhant.path
+    signature:
+      - fingerprint: 5E:4C:34:03:E1:6C:C6:02:17:D2:9E:89:77:3E:31:65:6A:A7:7F:40:7F:1F:32:10:BD:80:C3:70:E5:41:33:79
+        sources:
+          - name: Direct APK Link
+            issue: GH-5595
+            apk:
+              sha256: 947aee5aa79da0ed456428292f74e88fa719ef791a38640c92ca59e27ab41839
+              link: https://github.com/sidhant947/Path/releases/download/V1.0.10/app-armeabi-v7a-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5595
+            apk:
+              sha256: e14d140bac072a62923c407eef4c200954908d6edc0fa195e61bafab584f74a4
   - package: com.sidhant.watersort
     signature:
       - fingerprint: AE:CB:14:87:2F:43:11:E3:27:E4:EA:FD:49:E5:8E:F6:3C:D3:F1:EB:81:14:C6:4A:20:CC:4F:8E:4B:C8:0C:6F
