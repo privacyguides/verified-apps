@@ -17106,6 +17106,23 @@ packages:
             issue: GH-5571
             apk:
               sha256: 2c7e940e1ec8b25964e476617791de847cb7506e5baf0d91c1adab16fdacff0d
+  - package: de.readeckapp
+    signature:
+      - fingerprint: 53:4F:1F:1C:83:9A:17:92:58:A2:EB:41:3C:75:6A:A6:01:A6:9E:79:E1:35:47:83:B6:81:C5:10:76:E8:10:60
+        sources:
+          - name: Direct APK Link
+            issue: GH-5662
+            apk:
+              sha256: 9024fa2778281837fe257d32bbad817f0752fc8bc4e4ca33a73a20670a435726
+              link: https://github.com/jensomato/ReadeckApp/releases/download/v0.12.0/ReadeckApp-0.12.0.apk
+          - name: F-Droid
+            issue: GH-5662
+            apk:
+              sha256: 9024fa2778281837fe257d32bbad817f0752fc8bc4e4ca33a73a20670a435726
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5662
+            apk:
+              sha256: 9024fa2778281837fe257d32bbad817f0752fc8bc4e4ca33a73a20670a435726
   - package: de.rossmann.app.android
     signature:
       - fingerprint: 17:D2:C7:65:FD:56:2F:4B:25:4F:1E:BB:95:74:30:2A:39:04:B1:73:99:1D:56:E8:8E:91:78:62:F1:2D:C2:74
