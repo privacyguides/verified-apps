@@ -8136,6 +8136,14 @@ packages:
             issue: GH-1251
             apk:
               sha256: 4430fff589b3ee3dfb0244aeaac3c95390f9418230270dc54a009b4fcce5464a
+  - package: com.hazel.android
+    signature:
+      - fingerprint: 03:77:E9:C8:35:2C:01:7E:42:58:3C:EA:17:15:C4:0C:40:0A:51:C4:04:5C:26:88:25:FF:C9:BA:E1:30:5C:86
+        sources:
+          - name: F-Droid
+            issue: GH-5803
+            apk:
+              sha256: 230e15a3640cad2115651d3a8179c66cac857d0358a617513161be4b1bb431a3
   - package: com.hcom.android
     signature:
       - fingerprint: 67:89:E6:13:40:28:F3:A8:01:D2:9C:A5:C2:C4:7B:B9:CA:EE:A7:9C:84:8F:C9:0C:89:29:90:A5:98:63:94:2E
