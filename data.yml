@@ -1396,6 +1396,19 @@ packages:
             issue: GH-2476
             apk:
               sha256: 53319b1cfc7f0155e73d1b6a488d3c327ed6e9709824ae721c7f1e58cba11702
+  - package: ch.pec0ra.suspension_setup
+    signature:
+      - fingerprint: 8C:25:BA:90:B6:1D:57:1F:EA:99:CC:B8:B7:93:53:43:CD:9D:75:A2:F7:20:AC:BA:A6:0F:5E:FB:BD:B5:E1:BE
+        sources:
+          - name: Direct APK Link
+            issue: GH-5341
+            apk:
+              sha256: b07593fad16e234850df53ae16593c85f19351840917471ed0e16866fb87fa9c
+              link: https://github.com/pec0ra/suspension_setup/releases/download/v3.1.1/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-5341
+            apk:
+              sha256: 81e07d94e7d1146123356fa6c7de4e9078511dff91e15a95df6c2a4db6ae8bf2
   - package: ch.pocketpc.nearbyglasses
     signature:
       - fingerprint: 3E:F5:9D:2B:F9:3C:75:64:21:5B:7C:01:6A:D1:DC:28:96:4E:CB:D3:09:5D:FA:56:61:17:4F:B0:01:04:EB:A4
