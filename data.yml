@@ -30874,6 +30874,14 @@ packages:
             issue: GH-5786
             apk:
               sha256: 47834a24aae3b3173b5d2b9af49152e604e978cd8e8f3c52dad42ad479325c5d
+  - package: org.un.mobile.news
+    signature:
+      - fingerprint: 00:E9:31:8B:00:0E:D1:19:B3:7A:AE:F4:C1:A9:6F:C6:85:5F:70:AD:68:8B:66:A0:87:39:1E:4C:FE:90:3C:D2
+        sources:
+          - name: Google Play
+            issue: GH-8481
+            apk:
+              sha256: 3c78781b893d012ee2e31c61d3c507b348b9d3e9c18bbd4217539b419da39599
   - package: org.underfoot
     signature:
       - fingerprint: E1:68:29:8F:D1:2D:62:4B:6D:26:06:82:E7:72:72:0C:A5:E6:73:E9:91:67:71:C8:B6:30:49:1E:68:BE:29:17
