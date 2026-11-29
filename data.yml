@@ -713,6 +713,19 @@ packages:
             issue: GH-6383
             apk:
               sha256: b04a6aa105f4d13da67ec3a1bbd9c0863a9948b58dfa2aa09dd9025437168fb0
+  - package: app.ninesevennine.twofactorauthenticator
+    signature:
+      - fingerprint: E5:B2:8E:A1:E0:51:C2:32:DE:A9:4C:27:C0:59:2E:2C:00:2D:17:C5:CA:81:78:8B:51:30:6D:60:8A:FE:52:C5
+        sources:
+          - name: Direct APK Link
+            issue: GH-8175
+            apk:
+              sha256: b811b2a4ef81ec6ac6cb64771b3406317465c8557d1d2a00b851eeeacc6ecfcf
+              link: https://codeberg.org/979/2fa/releases/download/10023001/twofactorauthenticator-standard-vc-10023001.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-8175
+            apk:
+              sha256: f01c68cc4f841ea552dd37a4bc6c9768ae8f7e3f5ae8fa15cbdcc41defb34fc3
   - package: app.ninesevennine.twofactorauthenticator.accrescent
     signature:
       - fingerprint: E5:B2:8E:A1:E0:51:C2:32:DE:A9:4C:27:C0:59:2E:2C:00:2D:17:C5:CA:81:78:8B:51:30:6D:60:8A:FE:52:C5
