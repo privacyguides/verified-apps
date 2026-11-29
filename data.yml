@@ -15637,6 +15637,19 @@ packages:
             issue: GH-5458
             apk:
               sha256: 2f0a92056bfaef0b719b5d9ff888458c7803633503cd46f0df4bd33589d38ad7
+  - package: com.sleepsecret.sleep_secret
+    signature:
+      - fingerprint: 8B:8A:54:D2:DB:D7:2A:6E:E9:42:02:E7:90:E4:8C:1B:F1:A8:17:E1:0D:2E:13:B3:E8:A3:47:B6:A2:51:95:21
+        sources:
+          - name: Direct APK Link
+            issue: GH-7566
+            apk:
+              sha256: 2fdae6b72481dcf268a25714e508a1952366d698179c4e80c19d52154cafe2c6
+              link: https://github.com/14790897/sleep-secret/releases/download/v2.19.4/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-7566
+            apk:
+              sha256: d808fb3ff1f057641b771dd2c33d2b74bf2a32e8745ac8efbf47320ec17ea052
   - package: com.smbc_card.vpass
     signature:
       - fingerprint: 10:18:A2:EB:10:EF:51:1F:52:F8:48:4B:11:39:42:FE:99:12:41:26:C0:E1:AF:16:D9:95:3E:AC:5B:84:76:2C
