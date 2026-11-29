@@ -10007,6 +10007,12 @@ packages:
             issue: GH-239
             apk:
               sha256: 27e83f4ed50d0ff5fe57e22353ddafa79704ef6ba97e36d6af70756669e793c5
+      - fingerprint: 24:A3:D4:75:6C:62:DD:69:C8:6D:F6:9A:A7:FA:32:7B:2A:6B:F5:5F:55:C4:A1:74:9F:99:BD:1D:A7:59:06:BB
+        sources:
+          - name: F-Droid
+            issue: GH-1519
+            apk:
+              sha256: c7056f611c66fc91a8e290e18268a0d708e813704f51c66e4af1534d468f6790
   - package: com.idunnololz.summit.fdroid
     signature:
       - fingerprint: 3C:51:00:7D:D6:FF:62:BE:38:02:6F:29:4F:73:1E:F0:69:16:1E:BB:8C:25:4D:F3:54:24:9B:35:BB:5B:FE:D1
