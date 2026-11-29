@@ -11558,6 +11558,19 @@ packages:
             issue: GH-8173
             apk:
               sha256: 72f58138ec99ca8a59efbdf35d03a472b4b89b13f37ddce4fb61345714026b87
+  - package: com.onemoresecret
+    signature:
+      - fingerprint: A2:72:4F:D0:B5:49:90:4A:9B:61:41:24:61:B3:F8:86:02:9E:A1:97:B7:38:C1:B4:6C:2E:9A:81:32:57:67:0F
+        sources:
+          - name: Direct APK Link
+            issue: GH-6044
+            apk:
+              sha256: 5af66584acbb9231883bf051d44d3a69f5626fc85826d8b1de6bbc59cacf5f25
+              link: https://github.com/stud0709/OneMoreSecret/releases/download/v1.0/app-foss-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6044
+            apk:
+              sha256: f187a9fbabb5590d9815921242cd2e9f0db9a94d696187a72fa1bf1f1f6a2c6e
   - package: com.onepassword.android
     signature:
       - fingerprint: B3:5B:68:D5:CE:84:50:55:7C:6A:55:FD:64:B5:1F:EA:C1:10:CB:36:D6:A3:52:1C:59:48:DB:3A:38:0A:34:A9
