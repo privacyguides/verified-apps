@@ -9502,6 +9502,12 @@ packages:
             issue: GH-6370
             apk:
               sha256: 9fa20a0f5918fae480b9c1899cf1cdc912f04b57df95c7bc5aa96fc9ba087119
+      - fingerprint: D7:2B:C5:2C:B7:98:7B:13:68:36:97:0E:B4:97:70:26:14:BA:F6:61:21:AC:17:BB:2E:94:A1:4F:A3:8F:AB:5A
+        sources:
+          - name: F-Droid
+            issue: GH-6631
+            apk:
+              sha256: f755dbd3b5cacba377612499c6fa1651818a40bde7ad7a8cee7071f3f9ab7d21
   - package: com.jmstudios.redmoon
     signature:
       - fingerprint: 66:85:06:F3:98:AF:7C:EF:CC:AB:8C:21:C2:F1:40:9A:9D:00:51:CD:2D:9D:4A:B3:22:19:6B:67:EE:5B:34:47
