@@ -16478,6 +16478,19 @@ packages:
             issue: GH-4988
             apk:
               sha256: 327afc1dfac360778448ff41bb53b1e0b9feea0fedf50d6fe084ca456487a62c
+  - package: dev.argus
+    signature:
+      - fingerprint: 4C:09:63:3E:64:CF:98:76:B0:DA:68:2F:5F:25:93:83:AF:8D:22:74:2A:AD:D9:3E:F2:73:B9:F2:C7:3C:CA:6B
+        sources:
+          - name: Direct APK Link
+            issue: GH-5079
+            apk:
+              sha256: 0113dbbe0ace3110f2c4ad44b46490f2c06692210cc491a276eaf4fb1293016b
+              link: https://github.com/JackRushante/argus/releases/download/v0.3.3/argus-1002.apk
+          - name: F-Droid
+            issue: GH-5079
+            apk:
+              sha256: b83a3b7a95e5cccbd71289aadc53364226b52e0a28a89b9655231e69788b1533
   - package: dev.arthurcose.languagedex
     signature:
       - fingerprint: 17:24:D4:E4:FB:0B:E3:17:6B:84:E0:05:C8:40:5F:98:FD:BD:D6:21:93:FB:5F:35:9F:6D:1B:2C:12:52:D6:0C
