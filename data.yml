@@ -10966,6 +10966,19 @@ packages:
             issue: CB-10
             apk:
               sha256: 8db7456c7713cd9a4066451dc8a63196f37a814fe8fc58afc7a39a3025f840f2
+  - package: com.phoebesoftware.xrooster
+    signature:
+      - fingerprint: 16:29:94:FB:20:56:7F:E9:35:F8:FD:36:50:5D:AB:47:58:DF:1D:73:83:96:58:9D:13:4C:FC:82:00:72:30:70
+        sources:
+          - name: Direct APK Link
+            issue: GH-4851
+            apk:
+              sha256: 25c42437f90428ec28a4f2d5ba203ddf86d60eab68499d5a2f4ce125fd869130
+              link: https://github.com/PhoebeSoftware/xrooster/releases/download/v1.2.0/app-armeabi-v7a-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4851
+            apk:
+              sha256: 1f78656e308a6a777ab2c5bcc7c0b2310b8ff7253a472e60b0a849968b8ec045
   - package: com.phonepe.app
     signature:
       - fingerprint: 53:35:BC:49:61:58:0B:2E:39:CF:E6:61:35:53:86:63:68:40:68:6A:D0:0B:8D:C1:60:61:D2:22:36:AA:7D:13
