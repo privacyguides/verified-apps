@@ -10850,6 +10850,19 @@ packages:
             issue: GH-261
             apk:
               sha256: e62d0c8000c7e64cc65c4fd6529baaa6d5bb48a04323227a24fdeffa0911bcfb
+  - package: com.mohamedaminelouati.feedora
+    signature:
+      - fingerprint: F9:73:2C:9B:34:41:DB:04:6F:36:0B:44:13:4A:10:8F:03:08:03:9C:6B:6A:DB:3C:BD:54:6C:6D:42:BD:54:D2
+        sources:
+          - name: Direct APK Link
+            issue: GH-6248
+            apk:
+              sha256: 4595ce458f0856f093c31cadec18a5282dff73d65d4f5375287a6c03f78e231b
+              link: https://github.com/mohamedaminelouati/Feedora/releases/download/v1.0.0/Feedora-v1.0.0.apk
+          - name: F-Droid
+            issue: GH-6248
+            apk:
+              sha256: 4595ce458f0856f093c31cadec18a5282dff73d65d4f5375287a6c03f78e231b
   - package: com.mohasi.glucoglance
     signature:
       - fingerprint: 1E:08:73:22:9D:06:17:97:A9:74:C8:41:DA:73:8C:3C:55:77:C6:33:18:DF:C1:D8:1B:F5:BD:FB:89:4A:17:AB
