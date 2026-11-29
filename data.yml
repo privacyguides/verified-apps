@@ -300,6 +300,19 @@ packages:
             issue: GH-4722
             apk:
               sha256: a24de0bf85d6068b2057f8b2246a83200b5297ed8bf31d87895e12a920f440ac
+  - package: app.devswitch
+    signature:
+      - fingerprint: 16:15:28:67:F6:11:7A:20:AB:8C:4F:3B:40:96:84:2B:95:BA:29:C0:51:CD:EF:99:E4:FE:C3:D1:2E:21:84:45
+        sources:
+          - name: Direct APK Link
+            issue: GH-6354
+            apk:
+              sha256: 6207ee2edb419ab2753154b13566e3b774847c436856d979bf36267170d9d844
+              link: https://github.com/retransmit/DevSwitch/releases/download/v1.0.1/DevSwitch-1.0.1.apk
+          - name: F-Droid
+            issue: GH-6354
+            apk:
+              sha256: b5cd55286e3c106266ad2adc4971287e482734443d370cd4ee200375ab82c64b
   - package: app.dielinke.wahlkampf
     signature:
       - fingerprint: 19:BE:4E:B4:C1:E5:E6:CE:79:08:FC:24:CF:F8:F8:30:35:33:90:35:45:95:32:9B:0F:3A:3E:64:A3:CA:D8:FC
