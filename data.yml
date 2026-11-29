@@ -4469,6 +4469,19 @@ packages:
             issue: GH-6601
             apk:
               sha256: 2161cfce3e36a47f94874a0ec1d1ec8b0de8f95779f73a185f90fa13137bb543
+  - package: com.cho3ek89.ChronoRover
+    signature:
+      - fingerprint: EA:B6:17:41:7C:36:65:45:D5:51:50:60:60:08:B5:ED:D4:30:8D:D8:96:52:92:FA:4C:F8:66:4A:9A:8E:1B:A2
+        sources:
+          - name: Direct APK Link
+            issue: GH-6304
+            apk:
+              sha256: 6d9fe8a0c3228584714854a50d908e04854af0deb13da2e5ea45c7d6a2a0eeff
+              link: https://github.com/cho3ek89/ChronoRover/releases/download/release%2F1.1.1/ChronoRover_android-arm_1.1.1.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6304
+            apk:
+              sha256: c516ae75f8f6d3be3e132d027c3eb71b5b3610ef2bc8dc401706e3bd0dca55a3
   - package: com.cisco.anyconnect.vpn.android.avf
     signature:
       - fingerprint: 48:2B:9D:63:DC:26:39:53:B2:62:97:3E:C3:06:89:8B:89:2B:EB:09:7E:DF:32:99:82:6E:A9:37:27:51:3E:D8
