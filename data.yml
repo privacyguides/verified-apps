@@ -6557,6 +6557,19 @@ packages:
             issue: GH-1036
             apk:
               sha256: 88289dfff4227f54a00ee1343ea2b5c4debebe97917874a2b2f3b4bd07ed7e0a
+  - package: com.github.soundpod
+    signature:
+      - fingerprint: 49:1C:A2:14:62:80:90:9F:3A:2A:89:9D:45:27:0C:A1:5A:96:36:B0:4E:D6:D4:75:EB:51:77:C0:1A:9A:18:3B
+        sources:
+          - name: Direct APK Link
+            issue: GH-5048
+            apk:
+              sha256: e0cca41432595d3a14618f8df7e7f3a40974889c6cdf0ebe64a1cdd24a1c4884
+              link: https://github.com/arunnechully/SoundPod/releases/download/v1.3.6/SoundPod-v1.3.6-fdroid-release.apk
+          - name: F-Droid
+            issue: GH-5048
+            apk:
+              sha256: 54d3cc46e354dacfb8ccdabdedcbb7a9756ef92b64deef25961e1c45aaf5deed
   - package: com.github.stenzek.duckstation
     signature:
       - fingerprint: A6:35:79:57:D2:96:B3:B0:3E:DE:B6:2D:A3:17:CB:34:7E:CD:E6:3B:65:77:97:7F:FC:BF:E0:D9:A6:97:54:50
