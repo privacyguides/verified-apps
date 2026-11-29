@@ -9197,6 +9197,19 @@ packages:
             issue: CB-295
             apk:
               sha256: fb835bcdc614eed53cf17ead6735ce553934f9972842e496af0682a2b6dd918e
+  - package: com.kolakek.pimiwidget
+    signature:
+      - fingerprint: 1F:72:B6:44:5F:F6:E0:26:64:8A:9F:BA:57:AC:AF:66:A1:A5:A2:76:0A:B8:93:4C:1C:12:CC:78:B4:FE:4A:DA
+        sources:
+          - name: Direct APK Link
+            issue: GH-5694
+            apk:
+              sha256: 3c4c1666a0246b6648bd7fb5fa4fc7fbd6d1063304c753d349c59a82a256ab9a
+              link: https://github.com/kolakek/pimi-widget/releases/download/v3.0.0/pimi-widget-v3.0.0.apk
+          - name: F-Droid
+            issue: GH-5694
+            apk:
+              sha256: 2d09cef90b7025ea7c5ba1964a11d27daeface626b67d1d16509f33f91a6f57c
   - package: com.kollectivemobile.euki
     signature:
       - fingerprint: EA:52:2B:12:5F:40:1A:12:98:3F:D5:76:1D:A3:AF:18:52:21:66:20:ED:31:E6:03:52:5C:D5:9F:2D:03:41:57
