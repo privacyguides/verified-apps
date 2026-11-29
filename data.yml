@@ -9727,6 +9727,19 @@ packages:
             issue: GH-5675
             apk:
               sha256: 658b87be4a210e99f1eb44953329bcb6bc2cab3c7632186227e33abdb7fca9ba
+  - package: com.luchowl.flybook
+    signature:
+      - fingerprint: 4F:DA:DC:3A:AB:DD:07:B0:B4:2B:7C:21:F7:F7:D4:26:69:9C:10:31:34:08:ED:4D:06:C7:64:42:04:AC:C2:57
+        sources:
+          - name: Direct APK Link
+            issue: GH-5717
+            apk:
+              sha256: 5cfd2dcca20addd920ae0e76754814749999f3eda378279f58664a248c029aad
+              link: https://github.com/Luchowl/flybook/releases/download/v1.0.1/flybook-1.0.1.apk
+          - name: F-Droid
+            issue: GH-5717
+            apk:
+              sha256: 3ec1fed16f7cfc015aae045240dbd585e8aa339fd73862c4b26d3e0a1c6641e9
   - package: com.lufthansa.android.lufthansa
     signature:
       - fingerprint: AF:75:72:3A:86:9D:50:C9:20:04:D8:B2:D5:74:46:48:DE:70:14:CA:D8:33:38:86:8E:5F:4C:AA:0B:B8:A8:8E
