@@ -239,6 +239,16 @@ domains:
         fingerprints:
           - 36:CE:D8:76:0F:08:32:D7:64:C6:D9:B6:F0:CD:AC:69:6C:7F:61:FD:4F:5A:67:5F:BF:60:72:A6:3A:02:C7:3A
           - 73:F1:67:3B:2A:D7:3D:83:2E:98:FA:1A:A6:97:BE:0D:6D:17:2E:2A:38:C2:86:A7:A2:72:3F:33:A6:E0:80:D6
+  - domain: app.substack.com
+    method: https
+    issue:
+      - GH-8437
+    checked: "2026-11-29T08:32:13Z"
+    packages:
+      - package: com.substack.app
+        fingerprints:
+          - 43:77:86:E8:2E:B2:97:0B:8A:6C:BF:64:71:02:3F:D8:57:A1:64:81:50:53:AB:75:C1:A5:50:63:56:DF:E8:36
+          - 9F:6F:3F:65:08:0D:E1:EC:EF:3E:39:61:AD:46:8F:F3:20:4B:D9:97:6D:6C:88:CF:95:D9:A3:46:22:65:3C:F5
   - domain: appverifier.roundsalmon4.com
     method: dns
     issue:

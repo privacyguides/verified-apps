@@ -17009,6 +17009,16 @@ packages:
             issue: GH-8017
             apk:
               sha256: 39d22fcb5f1eddf6522a7f6408e5956a8b74883c33beea97dd62284bb4c03a1e
+  - package: com.substack.app
+    signature:
+      - fingerprint: 9F:6F:3F:65:08:0D:E1:EC:EF:3E:39:61:AD:46:8F:F3:20:4B:D9:97:6D:6C:88:CF:95:D9:A3:46:22:65:3C:F5
+        sources:
+          - name: Google Play
+            issue: GH-8437
+            apk:
+              sha256: 1c9dab286a059054a954cf86b89f9a3524cbc939cd747f43aed946dbbf18106f
+          - name: HTTPS Verified Domain
+            issue: GH-8437
   - package: com.subtlesignals.gradientweather
     signature:
       - fingerprint: EB:45:0E:3E:D0:41:55:2C:8E:7F:A5:0E:3D:8D:5D:8D:58:6D:67:48:5E:EB:CC:53:78:5F:8B:26:85:7E:54:AC
