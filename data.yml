@@ -19008,6 +19008,19 @@ packages:
             issue: GH-513
             apk:
               sha256: 37b15f34ceab1251b93024ef449907020707f91436c442a0cab7997e6ec6a109
+  - package: de.pritcloud.scalelauncher
+    signature:
+      - fingerprint: C8:A1:1D:01:CC:DE:33:49:A9:08:7B:23:AC:83:22:73:F7:EE:03:BD:77:29:E4:87:ED:26:69:48:5C:20:C9:18
+        sources:
+          - name: Direct APK Link
+            issue: GH-6989
+            apk:
+              sha256: e90cda7c53b458f4a09fc121dfcde360c43054eb25c7378b814f3e77979353a5
+              link: https://github.com/1260er/ScaleLauncher/releases/download/v1.7.0/ScaleLauncher-1.7.0.apk
+          - name: F-Droid
+            issue: GH-6989
+            apk:
+              sha256: e90cda7c53b458f4a09fc121dfcde360c43054eb25c7378b814f3e77979353a5
   - package: de.quantumphysique.trale
     signature:
       - fingerprint: A2:6E:7B:1B:C1:9F:7F:11:81:C0:F1:5C:96:BF:B9:5E:99:9D:FD:28:4F:E0:5F:96:7D:60:45:E1:6C:41:14:38
