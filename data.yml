@@ -6384,6 +6384,19 @@ packages:
             issue: GH-4831
             apk:
               sha256: 20eb6df6613c9631b22b3b58a2cf1992a40d6fc9c5e7edc6388ee3b4484e61b9
+  - package: com.galaxyrio.sudokusolver
+    signature:
+      - fingerprint: 2A:FE:EF:94:6B:75:9E:C1:ED:62:0C:9B:98:16:6A:0D:C0:D2:58:9A:6D:DC:39:8C:EF:0D:74:5E:04:BB:DD:AF
+        sources:
+          - name: Direct APK Link
+            issue: GH-5388
+            apk:
+              sha256: be935c6dd6bbc0753ad54f76b2023a6ac3520ede1703d26d0e0126b6d540c2d9
+              link: https://github.com/Galaxy-rio/SudokuYou/releases/download/v2.0.2/SudokuYou_2.0.2.apk
+          - name: F-Droid
+            issue: GH-5388
+            apk:
+              sha256: 817486b0a4f6ecc32e1b9bd1ece793c8da7dc7bbd5b88441bded9eb458739ead
   - package: com.game.asteroids_revenge
     signature:
       - fingerprint: 41:8B:E8:50:04:4B:7B:CF:23:6A:B4:FB:2F:41:47:26:8C:49:A9:7C:D3:CF:23:2B:3D:35:CF:37:93:D2:09:97
