@@ -28233,6 +28233,19 @@ packages:
             issue: GH-1418
             apk:
               sha256: 5cfff11dae63cf58abaed25525956a543da9c5dafa21896ace6faf3a9a312c33
+  - package: tts.smartvoice
+    signature:
+      - fingerprint: 80:A1:89:D4:11:98:D5:85:D6:0C:DB:37:E6:DD:BF:7F:FD:1D:AE:74:0A:00:E9:2A:F6:80:28:DE:50:1B:6D:D1
+        sources:
+          - name: Direct APK Link
+            issue: GH-6736
+            apk:
+              sha256: b9e43f9c47fd3a3856a5d02c11e9e3e8c2142b8869cd5701e59e769a8f6dc284
+              link: https://github.com/poretsky/SmartVoice5/releases/download/v5.0.1/SmartVoice-5.0.1.apk
+          - name: F-Droid
+            issue: GH-6736
+            apk:
+              sha256: 3e5286b80aa57a24e95ab1110f1d9b47237ccc339d0991d14d0fc2509f4b79ae
   - package: tv.plex.labs.plexamp
     signature:
       - fingerprint: E5:86:93:82:D6:BA:E4:7E:C1:66:31:11:8E:7C:52:2A:7B:98:82:8E:1B:0E:86:B1:18:CB:50:86:CB:9B:21:6B
