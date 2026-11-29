@@ -2083,6 +2083,23 @@ packages:
             apk:
               sha256: b5ca3cae04991b5ff2117f60fd138bc9ca451774a5d46a2da1293ca064b1dc3a
               link: https://github.com/pablo03v/Overload/releases/download/v.0.17.2/app-release.apk
+  - package: cloud.phylum.drive
+    signature:
+      - fingerprint: B4:29:F1:DD:24:DB:2C:4D:97:93:FC:0E:A3:21:57:20:64:10:E9:9F:ED:A4:2D:3C:06:34:10:15:39:C9:C5:FB
+        sources:
+          - name: Direct APK Link
+            issue: GH-8050
+            apk:
+              sha256: 2cd12abd355b4dcd4cc846aa56ff2213da6b195d1b30abe061f1c93e9eaf389a
+              link: https://codeberg.org/shroff/phylum/releases/download/releases%2Fv0.11.0/phylum-0.11.0-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-8050
+            apk:
+              sha256: 5362c2b6ca3dcbbda5021303e211b64894bbbdefa6778c47db88d8761266c567
+          - name: Google Play
+            issue: GH-8050
+            apk:
+              sha256: 0d06793d2df075c352f98ce9114c80a1262c48f3efbdf9970358d3058a486ba5
   - package: cloud.shelly.smartcontrol
     signature:
       - fingerprint: 14:8D:EC:31:D0:49:E9:76:B9:45:04:C7:FE:BA:4A:85:E8:B3:E8:0D:6B:F9:A6:A6:BA:82:5F:E4:50:FF:24:57
