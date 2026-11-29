@@ -6100,6 +6100,19 @@ packages:
             issue: GH-3673
             apk:
               sha256: babd40503569ccbdbbfa2649767c8be17b3addf2e6293204b65d64334e344a7e
+  - package: com.flashbyte
+    signature:
+      - fingerprint: C3:9D:5D:3C:34:8F:1E:AD:6C:29:F9:74:91:DD:4E:76:02:D0:36:6D:0B:88:1D:82:C1:50:CE:A5:39:6B:26:57
+        sources:
+          - name: Direct APK Link
+            issue: GH-5718
+            apk:
+              sha256: 1ebbb20958a2df848d4902b0acfda723a44b121169fdd437cac9e0036f6898ef
+              link: https://github.com/iamsami101/Flashbyte/releases/download/v2.1.2/flashbyte-android-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-5718
+            apk:
+              sha256: 4fd11fdc6c65904ca929e6815a5c9d251ed0be96618f8443e2b7e48b33f6a78c
   - package: com.flashsphere.privatednsqs.nolauncher
     signature:
       - fingerprint: B2:D8:A4:70:8B:05:94:73:D9:04:D0:F8:27:07:D7:1E:3E:72:58:6F:50:BA:2D:11:83:CC:FA:B1:DF:D8:45:C4
