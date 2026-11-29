@@ -17013,6 +17013,19 @@ packages:
             issue: GH-1601
             apk:
               sha256: 8dbcba9c9bf04f33f3b8f539e392289a0dd31d4b4f9e559b52c1bd01584a4807
+  - package: dev.shadoe.delta
+    signature:
+      - fingerprint: 1B:FC:E5:01:43:EA:B0:DF:7D:AF:C4:38:C8:B3:87:03:89:9A:EB:37:36:15:F0:F7:6A:DC:76:E3:07:3D:9E:F9
+        sources:
+          - name: Direct APK Link
+            issue: GH-5093
+            apk:
+              sha256: 25bc8089f5ae26a44990792297dafe621dc216da80e934a1d8ebe7537afdc42b
+              link: https://github.com/supershadoe/delta/releases/download/2025.08%2B0/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5093
+            apk:
+              sha256: 25bc8089f5ae26a44990792297dafe621dc216da80e934a1d8ebe7537afdc42b
   - package: dev.soupslurpr.appverifier
     signature:
       - fingerprint: 3A:04:A8:0B:2A:88:33:4C:74:74:85:F0:B2:15:16:40:A3:8B:B3:D2:D7:3A:8E:AB:81:DF:50:3E:0F:02:02:B2
