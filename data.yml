@@ -17815,6 +17815,19 @@ packages:
             issue: GH-1830
             apk:
               sha256: b34a2589c89eafaab177595e0dad300acd4cd933699b162f7ddf4863e0a6ef95
+  - package: com.willian.willdo
+    signature:
+      - fingerprint: 98:9A:3F:AB:64:A0:BE:CE:16:5E:23:97:A3:01:97:29:9B:10:F1:CD:EC:BF:60:F1:F3:38:28:4B:3A:16:DC:4C
+        sources:
+          - name: Direct APK Link
+            issue: GH-7442
+            apk:
+              sha256: df5dd4f60e586beb826a9ce9231249e585d8d59c0d12bb19f0c8e3a363b4925b
+              link: https://github.com/willf444/faz-agora/releases/download/v2.3.15/faz-agora-v2.3.15-351.apk
+          - name: F-Droid
+            issue: GH-7442
+            apk:
+              sha256: 011342aa73492647122d2771d77f53d74a7d2e514ec9d77bb354d06aac78bf1d
   - package: com.windscribe.vpn
     signature:
       - fingerprint: 9F:B3:57:CA:2D:7F:0A:CC:7B:31:21:98:55:34:49:0D:0A:A7:0F:5D:C6:1C:A8:EC:59:3F:3D:A1:E9:CD:33:9B
