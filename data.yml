@@ -6845,6 +6845,12 @@ packages:
               sha256: 344ae4411e22475a0921416820a66822b6df60a15f0b7fd4ead266936da60661
   - package: com.github.meypod.al_azan
     signature:
+      - fingerprint: 49:21:C7:15:2A:29:85:6F:DB:AB:D9:15:E2:DC:2F:1D:DC:F1:24:4F:F1:90:36:A8:C3:D2:1D:54:0D:18:03:C3
+        sources:
+          - name: F-Droid
+            issue: GH-5622
+            apk:
+              sha256: 64c9ed73caf9129a3196453c92e21a8c945bec125f605767e98d7adf715a5b02
       - fingerprint: F8:78:9B:90:87:29:A9:DA:FC:79:A1:C1:C6:D5:83:22:A6:5E:D0:62:30:0D:85:AA:CA:96:8C:F7:2A:52:55:E3
         sources:
           - name: Google Play
