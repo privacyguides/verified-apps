@@ -16569,6 +16569,19 @@ packages:
             issue: GH-2687
             apk:
               sha256: ddbc0cf24c7ac722d392caab7cadc3ea6c5ed8dcd04a788d1b46552b969fda53
+  - package: de.marionoll.wgautoconnect
+    signature:
+      - fingerprint: 10:1A:60:11:90:16:C6:1A:E9:A9:CD:98:CE:B6:E9:AD:6E:D5:7C:D6:D7:42:E0:FE:CA:92:EE:B5:2D:B4:72:C8
+        sources:
+          - name: Direct APK Link
+            issue: GH-5475
+            apk:
+              sha256: a701108e6792f6219fa1f742ac71cb853c3b9b9770e21ef14aac35742f728a19
+              link: https://github.com/MarioNoll/WG-Auto-Connect/releases/download/1.1.1/app-release.apk
+          - name: F-Droid
+            issue: GH-5475
+            apk:
+              sha256: a701108e6792f6219fa1f742ac71cb853c3b9b9770e21ef14aac35742f728a19
   - package: de.markusfisch.android.binaryeye
     signature:
       - fingerprint: 9E:CD:BF:06:77:DD:50:60:9C:76:C2:BA:05:DB:E3:62:23:23:27:B1:0A:1C:37:CD:58:72:29:93:D9:FE:5D:57
