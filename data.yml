@@ -26324,6 +26324,19 @@ packages:
             issue: GH-6234
             apk:
               sha256: a0968bc07bea32d9d97a5f69b0c1d13fc4884ced2f4e2f011977786a03d9b270
+  - package: org.codeberg.patkek.ascomplete
+    signature:
+      - fingerprint: DF:02:AD:DA:BD:BF:11:CC:BE:31:E7:F0:BA:8F:CC:C2:54:23:1A:92:8D:F5:E0:54:38:04:56:9D:D5:CC:72:DA
+        sources:
+          - name: Direct APK Link
+            issue: GH-7424
+            apk:
+              sha256: 3c685aeefad88368c02ea2c299867978c47d570b425496ab47574aa420271f29
+              link: https://codeberg.org/Patkek/ASComplete/releases/download/v0.3.0/ascomplete-0.3.0-app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-7424
+            apk:
+              sha256: 054034a32db2e30d0c624327fc3d5e8b8750316d9c096846f3d5461b6b549baa
   - package: org.connectbot
     signature:
       - fingerprint: 08:78:9B:AD:18:CE:8E:C7:B6:63:7B:5E:70:24:5A:76:3A:E5:02:4F:4D:49:AC:85:32:40:47:FB:06:B5:DA:8A
