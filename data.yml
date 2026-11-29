@@ -22357,6 +22357,19 @@ packages:
             issue: GH-5250
             apk:
               sha256: e6abea0f6430743e6da1a43a22c38e963b78cf57bdc6c20b58a08b9daf147162
+  - package: net.helcel.fidelity
+    signature:
+      - fingerprint: D1:96:54:FE:1D:79:16:76:47:D7:A6:12:0E:F6:AB:7D:56:9D:45:AD:FD:41:EF:D6:FA:80:9D:26:52:73:F6:EC
+        sources:
+          - name: Direct APK Link
+            issue: GH-6047
+            apk:
+              sha256: f1ad2749adb2ee05ce1549a4848bff1a6b455161a1d36fc0f6b4ae45d4f5c318
+              link: https://github.com/helcel-net/keepass-fidelity/releases/download/1.4/app-signedRelease.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6047
+            apk:
+              sha256: f1ad2749adb2ee05ce1549a4848bff1a6b455161a1d36fc0f6b4ae45d4f5c318
   - package: net.i2p.android
     signature:
       - fingerprint: 22:65:8C:C6:9F:48:D6:3F:63:C3:D6:4E:20:41:C8:17:14:E2:74:9F:3F:6E:54:45:C8:25:29:7A:00:DD:C5:B6
