@@ -975,7 +975,7 @@ jobs:
       !cancelled() &&
       needs.commitAsIsPush.result == 'success' &&
       contains(github.event.issue.labels.*.name, 'Import Codeberg')
-    uses: ./.github/workflows/sync-codeberg-issue-state.yml
+    uses: ./.github/workflows/sync-codeberg-issue.yml
     secrets: inherit
     with:
       issueNumber: ${{ github.event.issue.number }}

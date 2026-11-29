@@ -17,8 +17,6 @@ updates:
     ignore:
       # privacyguides/.github has no release tags; SHA bumped manually
       - dependency-name: "privacyguides/.github/.github/workflows/sign-artifact.yml"
-      # privacyguides/verified-apps uses date-based tags, not semver; SHA bumped manually
-      - dependency-name: "privacyguides/verified-apps/.github/workflows/create-artifact.yml"
 
   - package-ecosystem: "pip"
     directory: "/scripts"

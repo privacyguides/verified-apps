@@ -1,0 +1,86 @@
+name: Sync Codeberg Issue
+
+# Mirrors a GitHub issue's labels and its open or closed state to the Codeberg issue it came
+# from. Other workflows call this after they close an issue with the job token, because an
+# event caused by that token does not start workflows.
+on:
+  issues:
+    types:
+      - opened
+      - closed
+      - reopened
+      - labeled
+      - unlabeled
+  workflow_call:
+    inputs:
+      issueNumber:
+        description: GitHub issue number linked to the Codeberg issue
+        required: true
+        type: string
+      issueAction:
+        description: GitHub issue action to mirror (opened, closed, or reopened)
+        required: true
+        type: string
+      issueBody:
+        description: GitHub issue body (it names the Codeberg issue)
+        required: true
+        type: string
+
+# A label change and a state change are separate runs, and each cancels only an older run of
+# its own kind. A call always mirrors a state, whatever event started the caller.
+concurrency:
+  group: codeberg-issue-${{ inputs.issueNumber || github.event.issue.number }}-${{ (inputs.issueAction == '' && contains(github.event.action, 'labeled')) && 'labels' || 'state' }}
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    name: Sync labels or state to Codeberg
+    runs-on: ubuntu-latest
+    # A called workflow sees the caller's event name, never "workflow_call", so a call is
+    # recognised by its input.
+    if: inputs.issueNumber != '' || contains(github.event.issue.labels.*.name, 'Import Codeberg')
+
+    permissions:
+      contents: read
+
+    env:
+      # A caller names the action to mirror; its own event (a label being added) is not it.
+      ACTION: ${{ inputs.issueAction || github.event.action }}
+      ISSUE_BODY: ${{ inputs.issueBody || github.event.issue.body }}
+
+    steps:
+      - name: Require the Codeberg token
+        env:
+          CB_SYNC_TOKEN: ${{ secrets.CB_SYNC_TOKEN }}
+        run: |
+          if [[ -z "${CB_SYNC_TOKEN:-}" ]]; then
+            echo "CB_SYNC_TOKEN is not configured." >&2
+            exit 1
+          fi
+
+      - name: Download repository
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: "false"
+          sparse-checkout: |
+            .github/actions/signature-lib
+          sparse-checkout-cone-mode: false
+
+      - name: Sync issue labels to Codeberg
+        if: env.ACTION == 'labeled' || env.ACTION == 'unlabeled'
+        env:
+          CB_SYNC_TOKEN: ${{ secrets.CB_SYNC_TOKEN }}
+          ISSUE_LABELS: ${{ toJSON(github.event.issue.labels.*.name) }}
+        run: |
+          set -euo pipefail
+          source .github/actions/signature-lib/signatures.lib.sh
+          signatures_sync_codeberg_issue_labels "$CB_SYNC_TOKEN" "$ISSUE_BODY" "$ISSUE_LABELS"
+
+      - name: Sync open or closed state to Codeberg
+        if: env.ACTION != 'labeled' && env.ACTION != 'unlabeled'
+        env:
+          CB_SYNC_TOKEN: ${{ secrets.CB_SYNC_TOKEN }}
+        run: |
+          set -euo pipefail
+          source .github/actions/signature-lib/signatures.lib.sh
+          signatures_sync_codeberg_issue_state "$CB_SYNC_TOKEN" "$ISSUE_BODY" "$ACTION"

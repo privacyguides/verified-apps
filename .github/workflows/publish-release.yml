@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   download:
-    uses: privacyguides/verified-apps/.github/workflows/create-artifact.yml@fb4058746d264f7ef5ba1f16dc40c499aeaf5a4d
+    uses: ./.github/workflows/create-artifact.yml
 
   attest:
     needs: download
