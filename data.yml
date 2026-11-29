@@ -30599,13 +30599,19 @@ packages:
         sources:
           - name: Accrescent
             issue: GH-115
-          - name: F-Droid (IzzyOnDroid)
-            issue: GH-115
           - name: Direct APK Link
             issue: GH-115
             apk:
               sha256: 41cfde6d0adc4a3b18237eb9819e43f9f88af679d0343bcbf51d11641f8a096b
               link: https://codeberg.org/NextPush/nextpush-android/releases/download/2.4.1/nextpush.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-115
+      - fingerprint: BE:6B:68:16:67:94:4B:E9:1A:62:BC:0F:05:20:0C:5F:CB:9B:C7:76:A3:A9:0B:5B:67:EE:0B:9B:9B:06:3D:B4
+        sources:
+          - name: F-Droid
+            issue: GH-8083
+            apk:
+              sha256: d0eaa2f0b6d672d0f0b4fae563acca5bcf44bc77ffb1ba33e3a682d1b1f8b423
   - package: org.unifiedpush.distributor.sunup
     signature:
       - fingerprint: 3B:33:D7:8A:5B:CA:C1:B9:52:75:6B:08:FE:88:30:CE:D3:87:AB:B6:B9:56:B0:2A:47:EF:80:32:1D:4A:2B:88
