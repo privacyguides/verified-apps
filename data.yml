@@ -20538,6 +20538,19 @@ packages:
             issue: GH-545
             apk:
               sha256: 3f9f260dc3e32a1281cb8803eea6f926eef897579f68a5d35f922523974b84b9
+  - package: net.helcel.cowspent
+    signature:
+      - fingerprint: D3:EE:68:A8:5A:7F:35:A1:14:D2:74:B4:50:AA:CE:8C:ED:68:EA:C8:1A:A2:22:E2:7F:F5:0E:98:4C:C6:29:72
+        sources:
+          - name: Direct APK Link
+            issue: GH-5250
+            apk:
+              sha256: e26507488327d230e49b898a19dfddf68ca990edf6f13d08599451f9afca9b54
+              link: https://github.com/helcel-net/cowspent/releases/download/1.4.1/app-signedRelease.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5250
+            apk:
+              sha256: e6abea0f6430743e6da1a43a22c38e963b78cf57bdc6c20b58a08b9daf147162
   - package: net.i2p.android
     signature:
       - fingerprint: 22:65:8C:C6:9F:48:D6:3F:63:C3:D6:4E:20:41:C8:17:14:E2:74:9F:3F:6E:54:45:C8:25:29:7A:00:DD:C5:B6
