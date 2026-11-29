@@ -22195,6 +22195,19 @@ packages:
             issue: GH-5204
             apk:
               sha256: d5a1e434bd54270dadee55217758568c05c3f89f93693d9a9c2e8a065b9690ee
+  - package: io.github.capitan0n.droynis
+    signature:
+      - fingerprint: 36:04:C5:D2:46:4C:F5:36:14:DF:4A:B9:44:D1:D5:E1:15:0E:61:44:DE:49:34:0B:05:95:3E:23:C6:7F:0C:AA
+        sources:
+          - name: Direct APK Link
+            issue: GH-7130
+            apk:
+              sha256: 6583028379b2bbb1a173478aa6ea9ffe54d28d58da5c42413183a13941971009
+              link: https://github.com/capitan0n/droynis/releases/download/v0.12.1/droynis-0.12.1.apk
+          - name: F-Droid
+            issue: GH-7130
+            apk:
+              sha256: 19488050c72cbe569c7b19649860b7d342994567117918229bc96ae52076095a
   - package: io.github.cheesymoon.drausible
     signature:
       - fingerprint: 33:19:22:EE:CC:7C:66:67:9C:2D:8B:C2:37:82:2B:2B:2A:53:1D:4B:D2:9E:3F:DF:F7:08:3D:34:F4:CF:32:65
