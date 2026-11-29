@@ -20201,6 +20201,19 @@ packages:
             apk:
               sha256: 554fdf79852087503fb2b5517b94c9e7b605234e2ae188fcb56811a91352796e
               link: https://github.com/openboard-team/openboard/releases/download/v1.4.5/app-release.apk
+  - package: org.dydlakcloud.resticopia
+    signature:
+      - fingerprint: D0:45:06:07:A6:35:6D:31:60:3D:22:04:88:8B:53:26:AA:F0:18:33:81:99:A8:07:CC:7F:81:A1:EB:76:29:BF
+        sources:
+          - name: Direct APK Link
+            issue: GH-4729
+            apk:
+              sha256: 4f81a85eb379ad4b142b2a1398680c5c37d9da3989004bcaa74ddafc81ef39a5
+              link: https://codeberg.org/dawdyd/resticopia/releases/download/0.8.8/resticopia-0.8.8-arm64-v8a-release.apk
+          - name: F-Droid
+            issue: GH-4729
+            apk:
+              sha256: 9e93009a80a604194c80ce99683c54cb0177d17221a5c9141706b858a17e696c
   - package: org.elnix.dragonlauncher
     signature:
       - fingerprint: 63:06:8D:94:E0:1E:EA:E5:0E:FC:B2:A0:C4:3D:FA:8A:C5:03:A4:21:CD:EA:F3:53:D4:5B:69:AB:93:3C:0A:06
