@@ -515,6 +515,15 @@ domains:
       - package: com.qobuz.club
         fingerprints:
           - 2C:E2:F1:9A:17:9C:13:FA:C9:EA:F1:39:C3:F0:84:D5:5B:02:64:58:96:29:52:D4:E6:B5:F2:F1:A2:9C:A2:1E
+  - domain: coin.zerodha.com
+    method: https
+    issue:
+      - GH-8451
+    checked: "2026-11-29T08:33:59Z"
+    packages:
+      - package: com.zerodha.coin
+        fingerprints:
+          - 52:12:44:23:C8:DE:2F:33:8A:F2:CB:A5:79:EB:58:D1:93:61:64:70:7F:2B:86:2A:94:05:8A:77:DA:01:4E:25
   - domain: coinbase.com
     method: https
     issue:
