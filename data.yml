@@ -28266,6 +28266,19 @@ packages:
             issue: GH-1614
             apk:
               sha256: 77f13fa643f810ae264a6a3fbcd892d96e840eabcfb7b509eebfc8b8b1be9954
+  - package: org.worldlabourvalues.wlv_panel
+    signature:
+      - fingerprint: 81:13:74:29:12:DA:E2:66:87:17:4B:D4:7B:C8:98:A5:F0:3D:FE:B9:00:06:37:37:B8:2E:3C:E4:35:3B:74:35
+        sources:
+          - name: Direct APK Link
+            issue: GH-7286
+            apk:
+              sha256: 3c24191f11d16f1ab2849098839caa5cf5f3c7e7c43b6ea366a200e4b0820aea
+              link: https://github.com/DistintiveLab/wlvapp/releases/download/v1.0.4/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-7286
+            apk:
+              sha256: 91acbfa48c89b6c3be917267c1d24ce35d82e6264a1f639224be913ea34c5f83
   - package: org.y20k.stayput
     signature:
       - fingerprint: 61:05:14:5F:84:E5:CB:D6:97:F0:F6:E1:2C:97:77:04:2E:9B:2D:B6:67:A7:FF:0D:A4:12:F6:74:35:31:6D:D8
