@@ -6993,6 +6993,19 @@ packages:
             issue: GH-2647
             apk:
               sha256: ca93d6a8ef5d7755dd5a0339c14aa544e8a2d7d32764b9b0460424c53956d0bb
+  - package: com.github.warren_bank.mock_location.silently
+    signature:
+      - fingerprint: 7C:2A:9C:3E:54:CF:F3:CB:E6:F9:F7:29:3A:EE:C4:65:40:3B:23:50:E0:3F:F8:5C:D0:DD:32:A2:3D:00:1C:EE
+        sources:
+          - name: Direct APK Link
+            issue: GH-5548
+            apk:
+              sha256: d694482b359e21fad956d61f2b6e8cfad64679e7121a90b0c5f698dab710fc93
+              link: https://github.com/warren-bank/Android-Mock-Location/releases/download/service%2Fv02.05.03/Mock-Silently-002.05.03-01API-withAllLanguageTranslations-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5548
+            apk:
+              sha256: d694482b359e21fad956d61f2b6e8cfad64679e7121a90b0c5f698dab710fc93
   - package: com.github.warren_bank.ptt_bluetooth_speaker.receiver
     signature:
       - fingerprint: 7C:2A:9C:3E:54:CF:F3:CB:E6:F9:F7:29:3A:EE:C4:65:40:3B:23:50:E0:3F:F8:5C:D0:DD:32:A2:3D:00:1C:EE
