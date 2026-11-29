@@ -20771,6 +20771,19 @@ packages:
             issue: GH-4852
             apk:
               sha256: aa467dfe17fdadb659182225e1007daae5ec82f387431a95073856f775d19f32
+  - package: me.timeto.app
+    signature:
+      - fingerprint: 69:34:15:94:49:96:7F:F5:44:6A:76:6D:0D:8B:6E:E9:C0:F6:8D:E7:0E:1B:B8:5C:61:40:59:9E:4E:47:77:93
+        sources:
+          - name: Direct APK Link
+            issue: GH-5470
+            apk:
+              sha256: 5447d0b828bfb01840c4e0e12a13e93bb409e5e45cdf2154c3bdf9fbf8f15613
+              link: https://github.com/Medvedev91/timeto.me/releases/download/v2026.09.03.620/fdroid-release.apk
+          - name: F-Droid
+            issue: GH-5470
+            apk:
+              sha256: cd9b731b257eb4f7eba3e2fb7672ef07ed82298812e103010535d1935cfaf684
   - package: me.timschneeberger.rootlessjamesdsp
     signature:
       - fingerprint: 95:0B:C2:0F:05:7A:CB:B2:C4:CA:D7:5F:08:C7:25:C9:72:DB:B6:73:B7:B0:78:5D:9F:DA:88:C2:F5:1D:F3:73
