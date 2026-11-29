@@ -19779,6 +19779,19 @@ packages:
             issue: GH-7563
             apk:
               sha256: 2cf860567c91353ab2c20629eb9b970d60c08feb5845eed79cb50bdf38831291
+  - package: de.knollfrank.extensionsformaps
+    signature:
+      - fingerprint: 45:C5:B9:2E:10:78:76:F5:8F:02:03:E7:95:DD:FB:01:7D:1F:D3:D1:72:62:8E:E3:CB:C1:47:0E:25:39:98:8E
+        sources:
+          - name: Direct APK Link
+            issue: GH-7736
+            apk:
+              sha256: 520e3a84e387ce7c7a146bfa8b96d378eb9d5fe460e0ecd538609e45961b2878
+              link: https://github.com/KnollFrank/ExtensionsForMaps/releases/download/v1.1.3/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7736
+            apk:
+              sha256: 41ccdd0344ace7d436e1abfad3cf60940797a13b42900b7c8e2a6530311feef3
   - package: de.komoot.android
     signature:
       - fingerprint: FD:AE:45:0B:98:A6:FF:14:22:9C:44:F2:FC:B2:2A:B4:A2:E9:DF:EF:63:4D:3B:FC:4A:D1:B7:96:0D:01:1A:A8
