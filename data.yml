@@ -12972,6 +12972,23 @@ packages:
             issue: GH-2055
             apk:
               sha256: 4f58018a1218c251bab19b11979c69fb8a8040ff8ad8bf802faf75b20988ab59
+  - package: com.rbn.qtsettings
+    signature:
+      - fingerprint: 97:66:C5:53:57:15:86:19:3A:9E:0F:A7:14:57:94:AF:F7:32:01:60:90:12:EA:8C:DA:FF:08:D8:59:41:98:7B
+        sources:
+          - name: Direct APK Link
+            issue: GH-6369
+            apk:
+              sha256: 3a9c06c1876e25468e2553336e2a1cb793ee197794525678c8142fb22e6aaec0
+              link: https://github.com/RBN-Apps/Quick-Tile-Settings/releases/download/v1.5.1/quick-tile-settings-1.5.1.apk
+          - name: F-Droid
+            issue: GH-6369
+            apk:
+              sha256: 3a9c06c1876e25468e2553336e2a1cb793ee197794525678c8142fb22e6aaec0
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6369
+            apk:
+              sha256: 3a9c06c1876e25468e2553336e2a1cb793ee197794525678c8142fb22e6aaec0
   - package: com.rbs.mobile.android.natwest
     signature:
       - fingerprint: 9E:AD:6F:DE:83:B2:1B:F1:BD:42:BC:ED:1D:A1:A1:0F:82:2B:63:45:B6:D3:CC:8A:FC:26:E6:6B:B2:0F:97:7F
