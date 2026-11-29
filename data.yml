@@ -11647,6 +11647,19 @@ packages:
               sha256: ec55a1c59073cfb85e6930da078825af70685bd831a8aafb6bd83fdaa2fc95fe
           - name: HTTPS Verified Domain
             issue: GH-8406
+  - package: com.pilcrowmd
+    signature:
+      - fingerprint: 1E:1B:98:79:42:79:8E:45:89:CA:12:3D:CD:63:27:B3:B3:9A:2B:C6:C3:35:CE:37:BC:37:80:54:16:57:78:5C
+        sources:
+          - name: Direct APK Link
+            issue: GH-5390
+            apk:
+              sha256: c4f122ca05ecc70e34c54ea37b005930ea3a54e35123f2949c531a306d81c2ce
+              link: https://github.com/pilcrowmd/pilcrow/releases/download/v1.0.6/app-release.apk
+          - name: F-Droid
+            issue: GH-5390
+            apk:
+              sha256: 4ff217647dde7d0ebb1278bb8f3199bb241e7cb334b89eea578b1e20ea708ad8
   - package: com.pinterest
     signature:
       - fingerprint: 34:1D:68:81:B1:EC:F3:83:61:FB:F8:C8:FB:AE:0A:A5:16:B4:53:75:C3:9E:F5:E7:8B:16:18:69:AC:C1:BC:FA
