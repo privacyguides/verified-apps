@@ -8439,6 +8439,19 @@ packages:
             issue: GH-4873
             apk:
               sha256: 6e246c1cef9f5b2fdcbfd73a6b286080b67aac4be81a29d0839f861e5de512dc
+  - package: com.grappim.hateitorrateit.fdroid
+    signature:
+      - fingerprint: 84:EF:A8:2B:2C:2A:84:E0:FC:15:4A:36:C8:B6:7F:90:1A:9A:70:D1:01:8D:75:C1:1C:D5:96:62:02:11:05:D4
+        sources:
+          - name: Direct APK Link
+            issue: GH-6595
+            apk:
+              sha256: d23f7847454e4f166e29f2845cdf7c3d6bfc24229c3e707c77789c9e7180f1b6
+              link: https://github.com/Grigoriym/HateItOrRateIt/releases/download/v1.5.3/app-fdroid-release.apk
+          - name: F-Droid
+            issue: GH-6595
+            apk:
+              sha256: d23f7847454e4f166e29f2845cdf7c3d6bfc24229c3e707c77789c9e7180f1b6
   - package: com.greenart7c3.nostrsigner
     signature:
       - fingerprint: 56:DC:63:19:96:A5:5C:22:84:79:04:48:C7:DC:9F:1D:D0:5D:F5:96:B2:CE:48:82:31:36:33:F5:60:2E:5F:E4
