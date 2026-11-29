@@ -11684,6 +11684,19 @@ packages:
             issue: GH-1588
             apk:
               sha256: d052bef24cedb6f6286013129e3b46ed0058f835b3dc57b071637b2e8d14b09f
+  - package: com.rohankhayech.choona
+    signature:
+      - fingerprint: C8:AA:2E:57:D2:17:7B:0F:72:15:63:EC:DC:C6:80:51:DA:AE:4C:01:77:39:0E:F8:27:94:3C:3D:7E:22:A3:7B
+        sources:
+          - name: Direct APK Link
+            issue: GH-4910
+            apk:
+              sha256: b846159ae23f24716976e847a42b51def99641ab22f26d940048e3bbac0c7c26
+              link: https://github.com/rohankhayech/Choona/releases/download/v1.6.1/Choona-Android-Open-v1.6.1.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4910
+            apk:
+              sha256: b846159ae23f24716976e847a42b51def99641ab22f26d940048e3bbac0c7c26
   - package: com.roozbehzarei.filester
     signature:
       - fingerprint: 5E:C5:A2:E3:4B:05:32:99:51:1D:C0:87:79:B4:20:37:5A:44:6D:6B:91:EB:E2:B8:13:25:2E:46:CB:EE:CC:37
