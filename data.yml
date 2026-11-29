@@ -17643,6 +17643,19 @@ packages:
             issue: GH-3338
             apk:
               sha256: 3ba7da9486fb8ea5860057d430877e7e0b12fd46ed4927dcfd3d96d8ea5265c5
+  - package: de.nielstron.simplenextcloud
+    signature:
+      - fingerprint: F4:A8:CD:71:0D:44:21:9E:51:A8:D5:79:9B:E3:60:4C:03:63:A6:61:8F:DF:9A:E3:8C:78:1B:95:B9:A9:9A:84
+        sources:
+          - name: Direct APK Link
+            issue: GH-6243
+            apk:
+              sha256: 514223b015a0b6a75fe78c88a812503fb46020c9ee651db28a50050aca2601d6
+              link: https://github.com/nielstron/simple_nextcloud/releases/download/v1.0.5/simple-nextcloud-1.0.5.apk
+          - name: F-Droid
+            issue: GH-6243
+            apk:
+              sha256: 079c2b2630d3a2601e31cdf33f5006ca2d971c2368de6c0a7a529561f45416fd
   - package: de.noisruker.openPasskeyAuth
     signature:
       - fingerprint: 5E:80:04:53:27:4D:72:D5:66:89:31:81:7F:82:BA:19:36:F2:42:3D:90:BD:16:30:D0:A2:EA:3B:CE:36:BC:CF
