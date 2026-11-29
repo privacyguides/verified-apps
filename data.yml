@@ -12864,6 +12864,19 @@ packages:
             issue: GH-6479
             apk:
               sha256: fc52fa3091cda7ae6b70219056e545953b251c2fb22ad7279a3fde7213e0d928
+  - package: com.noirdraco.pixelcomfort
+    signature:
+      - fingerprint: B9:B6:BB:0D:1B:94:BC:EC:2B:03:44:0C:32:C0:E6:D9:51:EF:06:E4:FA:D5:D3:74:2E:1C:9A:28:D6:E2:4F:7D
+        sources:
+          - name: Direct APK Link
+            issue: GH-7752
+            apk:
+              sha256: 93506906a77eceb656082695b060427311c54b3f963627e149c9de66d7d59c45
+              link: https://github.com/WEITERFUNKEN-Thomas/pixelcomfort/releases/download/v1.7/PixelComfort-v1.7.apk
+          - name: F-Droid
+            issue: GH-7752
+            apk:
+              sha256: 14031eb5dfc2bd5b61e41fcf9e1e3f5c3b1ae5e1e6eab3d31ea6d2abdea2538b
   - package: com.none.tom.exiferaser
     signature:
       - fingerprint: D9:10:86:7C:E2:CF:3D:CD:37:DB:51:85:3E:BE:F8:63:3F:D8:3A:14:2B:26:42:27:4E:D0:68:15:2F:F1:22:01
