@@ -14623,6 +14623,19 @@ packages:
             issue: GH-2148
             apk:
               sha256: 37e4b57a99d31a19fd067dc693ff430a6f647084d1f6dd7e49830f015484d44e
+  - package: com.skohscripts.kairos
+    signature:
+      - fingerprint: 38:85:39:9C:11:16:BE:A6:FE:D5:0C:E1:44:A1:CB:10:D5:16:BC:74:D9:C9:E0:77:3D:AD:23:A4:E8:FA:21:11
+        sources:
+          - name: Direct APK Link
+            issue: GH-6717
+            apk:
+              sha256: e431e2a3df74a6860904e0fe95acf4de09d863cc0e6d5b5b0ddce440c8686e44
+              link: https://github.com/SKOHscripts/Kairos/releases/download/v3.2.0/Kairos-android.apk
+          - name: F-Droid
+            issue: GH-6717
+            apk:
+              sha256: 97bd338ba782bbd8002400ec36ec3dba600b9825328fb66b5ea374427f9ecfa5
   - package: com.sl.SLBiljetter
     signature:
       - fingerprint: CB:5E:04:4D:55:D3:C1:60:7F:C7:C6:23:57:95:43:BD:2B:3A:9E:86:70:A6:57:30:A2:3C:79:18:C7:D8:E0:67
