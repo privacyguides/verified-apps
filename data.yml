@@ -19526,6 +19526,23 @@ packages:
             issue: GH-5204
             apk:
               sha256: d5a1e434bd54270dadee55217758568c05c3f89f93693d9a9c2e8a065b9690ee
+  - package: io.github.choganhq.chogan
+    signature:
+      - fingerprint: C3:F7:0A:1A:F8:A4:55:58:67:8D:1D:9B:41:34:15:D1:B0:A4:C3:20:88:35:CE:78:C1:F3:7C:4A:3A:00:88:39
+        sources:
+          - name: Direct APK Link
+            issue: GH-5633
+            apk:
+              sha256: 2ffdb4d8772cab52815ead7831ec7ccd003c3cf805e0c454d6136c41d437802f
+              link: https://github.com/choganhq/chogan/releases/download/v0.2.1/io.github.choganhq.chogan-0.2.1.apk
+          - name: F-Droid
+            issue: GH-5633
+            apk:
+              sha256: 3b946194f247e25fd5f6fdcd3941d0d99a3d2bcd7d5d7bb5bad28655490d58ca
+          - name: Google Play
+            issue: GH-5633
+            apk:
+              sha256: 6752c51077bbb9c44b7929299f1e2add354f9701b4b659ed2002e7936e5c36c1
   - package: io.github.chrisimx.scanbridge
     signature:
       - fingerprint: 7D:86:5E:A1:BF:4E:AD:70:55:90:6B:E7:7A:C7:5D:CE:55:8F:5F:32:89:CB:FA:DB:93:B0:25:EA:B8:74:66:CC
