@@ -635,6 +635,19 @@ packages:
             issue: CB-191
             apk:
               sha256: 2e1be368fdf337c688f7bd2c2f481512b4660006a47806eed5711ec9a8756661
+  - package: app.nightdrop
+    signature:
+      - fingerprint: D0:8B:8E:64:08:AF:F4:F4:35:56:C0:5B:81:9F:EF:25:AF:DD:69:12:BE:7A:67:8B:05:52:46:8A:45:82:C0:AC
+        sources:
+          - name: Direct APK Link
+            issue: GH-6383
+            apk:
+              sha256: 3c615430089e85395b83ff79fde384ba5867043ae101840d17d9fd6d9cd95481
+              link: https://github.com/nightdropapp/nightdrop/releases/download/v0.1.22/NightDrop-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-6383
+            apk:
+              sha256: b04a6aa105f4d13da67ec3a1bbd9c0863a9948b58dfa2aa09dd9025437168fb0
   - package: app.ninesevennine.twofactorauthenticator.accrescent
     signature:
       - fingerprint: E5:B2:8E:A1:E0:51:C2:32:DE:A9:4C:27:C0:59:2E:2C:00:2D:17:C5:CA:81:78:8B:51:30:6D:60:8A:FE:52:C5
