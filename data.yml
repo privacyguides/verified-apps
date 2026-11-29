@@ -5902,6 +5902,23 @@ packages:
             issue: GH-647
             apk:
               sha256: e02b988e3f72901b623b77f768ea38e82c5e1204f379360a1c73a04dff6346f1
+  - package: com.dessalines.habitmaker
+    signature:
+      - fingerprint: EA:71:95:CF:CE:63:8A:E6:B1:A8:00:2D:DC:0D:48:63:36:60:95:EA:5B:8D:95:C1:CD:5E:25:DB:0F:E2:E7:C3
+        sources:
+          - name: Direct APK Link
+            issue: GH-7525
+            apk:
+              sha256: 7bbb2c0a1fddaf2b4a135b7c730be4234e8c6652900b14a86f1a8bf2b1905661
+              link: https://github.com/dessalines/habit-maker/releases/download/0.0.58/habit-maker-fdroid-0.0.58.apk
+          - name: F-Droid
+            issue: GH-7525
+            apk:
+              sha256: 7bbb2c0a1fddaf2b4a135b7c730be4234e8c6652900b14a86f1a8bf2b1905661
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7525
+            apk:
+              sha256: 7bbb2c0a1fddaf2b4a135b7c730be4234e8c6652900b14a86f1a8bf2b1905661
   - package: com.dessalines.rankmyfavs
     signature:
       - fingerprint: EA:71:95:CF:CE:63:8A:E6:B1:A8:00:2D:DC:0D:48:63:36:60:95:EA:5B:8D:95:C1:CD:5E:25:DB:0F:E2:E7:C3
