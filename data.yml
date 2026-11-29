@@ -794,6 +794,27 @@ packages:
               link: https://static.paralino.com/downloads/ParalinoAndroidDirect.apk
           - name: HTTPS Verified Domain
             issue: GH-8180
+  - package: app.plugbrain.android
+    signature:
+      - fingerprint: 77:6D:FA:A2:4E:83:16:22:5B:D4:A1:CA:A0:0C:FD:FD:D8:7B:EB:17:57:1E:5B:34:69:CF:DB:92:45:3D:4B:A9
+        sources:
+          - name: Direct APK Link
+            issue: GH-7775
+            apk:
+              sha256: 4513bc2a23c60adb758173c757ce9a69abbf2935a069316c4a593bfd64516029
+              link: https://github.com/msbelaid/PlugBrain/releases/download/v1.6.2/app-release.apk
+          - name: F-Droid
+            issue: GH-7775
+            apk:
+              sha256: 1aac36ad13aeba62ebe4120956165648c6fbbc45585dd85b98c11d9878a19bf0
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7775
+            apk:
+              sha256: 1aac36ad13aeba62ebe4120956165648c6fbbc45585dd85b98c11d9878a19bf0
+          - name: Google Play
+            issue: GH-7775
+            apk:
+              sha256: 08647f7edb9e4b327d33709b80226477b973ab7caa98e2a7fbd1cc8be8da8935
   - package: app.podiumpodcasts.podium
     signature:
       - fingerprint: F4:F0:C3:D1:56:F2:85:B0:D6:6E:28:8E:43:8E:69:0B:C1:C6:97:BE:3D:BB:8F:A4:86:CE:A1:BF:C9:64:9B:8F
