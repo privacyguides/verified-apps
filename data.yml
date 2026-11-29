@@ -6980,6 +6980,19 @@ packages:
             issue: GH-2920
             apk:
               sha256: 9c336bd133db0743ac065b20a358a5df42a9591c39a15a7977e657c0326b35e2
+  - package: com.example.wiprober
+    signature:
+      - fingerprint: 2E:A2:91:77:E8:35:DD:5C:E7:FD:94:25:7E:75:89:A7:90:7C:4F:B4:A2:52:0D:09:FC:DB:44:8A:E5:5B:5B:46
+        sources:
+          - name: Direct APK Link
+            issue: GH-7929
+            apk:
+              sha256: e1ff812583c1c7985ce95504b60f18a6cece8be299c939155870f4a37724fa7b
+              link: https://github.com/htechno/WiProber/releases/download/v3.0.0-5-fdroid/WiProber-v3.0.0-5-fdroid.apk
+          - name: F-Droid
+            issue: GH-7929
+            apk:
+              sha256: e1ff812583c1c7985ce95504b60f18a6cece8be299c939155870f4a37724fa7b
   - package: com.exner.tools.fototimer
     signature:
       - fingerprint: 3F:15:74:55:61:AF:AE:58:A2:F7:3F:F9:7A:51:73:03:EB:A0:59:B7:C6:08:AA:C5:76:FA:B7:46:5D:F2:78:43
