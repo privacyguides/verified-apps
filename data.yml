@@ -13889,6 +13889,23 @@ packages:
             issue: GH-3766
             apk:
               sha256: 3e879776ea92632a88b89a064e48c4a45cdd03599d3ffe189076c255a0c31e3f
+  - package: com.siarheikuchuk.ftpsserver
+    signature:
+      - fingerprint: 4E:3A:2A:52:59:D8:B6:24:87:EC:E6:F5:9C:55:18:66:38:09:67:50:C1:59:86:F6:DB:80:6C:09:18:7F:42:27
+        sources:
+          - name: Direct APK Link
+            issue: GH-6275
+            apk:
+              sha256: a11b1b29c4c6b4450f77c1143edebc1ca810173dd4c7fff4170abc488100dd7f
+              link: https://github.com/drweb86/dotnet-ftps-server/releases/download/2026.09.20/ftpsserver_2026.09.20_android.apk
+          - name: F-Droid
+            issue: GH-6275
+            apk:
+              sha256: b8aab6d726528d3332dd939300c8d0041b85bdd17cedc9a683fc96b1ddfa9e42
+          - name: Google Play
+            issue: GH-6275
+            apk:
+              sha256: 76a2a3392c09cf20a73f5287a8f8a5255253e9505753ff49e151753555e74f59
   - package: com.siddharthagolu.fastlog
     signature:
       - fingerprint: 87:43:8F:24:D4:42:B1:8B:CB:F6:12:F0:12:6A:3C:BD:7A:BE:28:F7:EF:5A:CF:A8:53:FC:18:96:0C:68:F1:E2
