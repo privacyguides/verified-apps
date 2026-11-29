@@ -18646,6 +18646,19 @@ packages:
             issue: GH-1584
             apk:
               sha256: 9dbdd9f83a93be1cf2127474bf68a96adb017f9cd7c6128677685ba43f0ea126
+  - package: devs.org.calculator
+    signature:
+      - fingerprint: 1B:6A:72:F8:E4:C7:3A:7E:FD:E0:23:FE:9D:9F:77:40:CC:00:53:43:75:71:3D:66:23:2D:7E:43:52:99:9B:7F
+        sources:
+          - name: Direct APK Link
+            issue: GH-5849
+            apk:
+              sha256: e78d6f3ff7ea5db391b1e9eb7caddb87abc683f14f608bdf3569315c8e30683c
+              link: https://github.com/Binondi/Calculator-Hide-Files/releases/download/v2.0.3/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5849
+            apk:
+              sha256: a6952cc2904083f183c2d98f5e1838dd8c8a153f2ea85481adc4b45326cdaffd
   - package: digital.ventral.ips
     signature:
       - fingerprint: 03:24:3D:0C:0D:44:B6:E0:B4:1E:3C:B2:45:B1:DC:26:9B:E4:C3:FF:E1:77:F8:43:FC:00:5B:C4:EA:0C:74:26
