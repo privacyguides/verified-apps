@@ -19566,6 +19566,14 @@ packages:
             issue: GH-2524
             apk:
               sha256: d26f0b8d78370f3ba6257ac46fe2d31e15805ac5a3a5fea7ecba113676dcebf9
+  - package: com.xingin.xhs
+    signature:
+      - fingerprint: DB:F2:DD:FE:68:DC:6C:3D:7B:DB:D1:C7:0A:AE:13:99:3F:50:FA:99:B5:1D:6F:0C:66:8A:28:4E:E9:E6:FD:CD
+        sources:
+          - name: Google Play
+            issue: GH-8626
+            apk:
+              sha256: db68779d066eae4ed28d262ac4c79db0aabef21a84463232c542771b6090055b
   - package: com.xlollx.songport
     signature:
       - fingerprint: 21:EA:DF:26:8C:72:F8:55:65:96:1A:60:45:BF:4B:E5:AB:AF:25:6D:68:0D:1E:0D:80:8D:93:ED:22:D3:50:32
