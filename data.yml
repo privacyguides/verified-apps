@@ -4532,6 +4532,19 @@ packages:
             issue: GH-7483
             apk:
               sha256: 079d42d3360812b79e49bd431e554b0c3971c6b907b78248d6e766598f42694c
+  - package: com.byarchitect.linkstow
+    signature:
+      - fingerprint: 4A:19:AC:9D:13:14:12:E2:74:48:2B:98:0A:74:59:E8:5F:0F:3D:81:5A:91:F7:FE:53:17:5B:E9:04:B8:B5:A8
+        sources:
+          - name: Direct APK Link
+            issue: GH-7465
+            apk:
+              sha256: 9c2703ac8c654ac9ac5c5871b0ab7c566a40ea551748f2138cf31b25d0cb1f07
+              link: https://github.com/by-architect/KarakeepMobile/releases/download/v1.3.2/linkstow-1.3.2-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7465
+            apk:
+              sha256: 05722eb6df2466cb2baf559c96e65e727160deae50112f5dddb196783f2c24b2
   - package: com.byarchitect.operator
     signature:
       - fingerprint: 8C:74:AE:8F:D9:4D:71:22:D5:0D:6D:2D:B3:F5:0B:79:BE:06:E5:7B:82:AE:E1:D0:7E:6A:89:C4:5E:14:89:5E
