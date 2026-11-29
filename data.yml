@@ -31834,6 +31834,19 @@ packages:
             issue: GH-8236
             apk:
               sha256: 534e3c22efdff10f87add3b4901d179df6ee2cfe4d2503a89060db9be6721214
+  - package: tech.mmarca.openwatch
+    signature:
+      - fingerprint: 74:63:D9:C8:60:F0:0C:E9:0C:B9:17:36:75:A0:D5:01:56:87:71:0C:BF:A7:12:A6:42:F0:33:46:3C:42:A0:CE
+        sources:
+          - name: Direct APK Link
+            issue: GH-8307
+            apk:
+              sha256: 6ef7bbb9faa8cfcbe1f26d295b483b77f68f1260e3f6e00f82a624a2334e2578
+              link: https://github.com/Hale-MTU/OpenWatch/releases/download/v0.4.0/OpenWatch-v0.4.0.apk
+          - name: F-Droid
+            issue: GH-8307
+            apk:
+              sha256: 5beba30960e06fdf3d47fc51a9f2a3b4e6dcea664c8badd02894efc5725383fb
   - package: tech.techlore.plexus
     signature:
       - fingerprint: F0:2B:66:E8:E6:18:37:04:C3:FD:6A:E0:63:2F:62:40:DE:8E:EC:0D:6B:DB:E9:17:73:1C:41:AB:8C:7D:9A:AB
