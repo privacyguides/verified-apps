@@ -13887,6 +13887,23 @@ packages:
             issue: GH-4471
             apk:
               sha256: e48f59c9177be3802d40f76dfc728bf33e9b4e7d0e951d220a0e32b0d6a73ea8
+  - package: com.shalenmathew.quotesapp
+    signature:
+      - fingerprint: 69:88:A4:75:5F:42:37:97:5F:6A:C1:D6:D5:C3:CA:D9:5E:3D:55:B6:EF:69:52:A4:C4:57:4F:06:9B:79:D3:AE
+        sources:
+          - name: Direct APK Link
+            issue: GH-6368
+            apk:
+              sha256: 2171c01224e2cc18243bcc372958ee1e59fb938f461b2ea648ca283d4202e6a2
+              link: https://github.com/shalenMathew/Quotes-app/releases/download/v6.1/Quotes-app-v6.1.apk
+          - name: F-Droid
+            issue: GH-6368
+            apk:
+              sha256: 9fd82fb94b55691119cb8a006b577ec7f59de303d12a98cd4d01b15fca1e3ebb
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6368
+            apk:
+              sha256: 9fd82fb94b55691119cb8a006b577ec7f59de303d12a98cd4d01b15fca1e3ebb
   - package: com.shanga.walli
     signature:
       - fingerprint: A5:51:C3:3A:7B:CE:40:C2:E0:4D:AA:72:C4:72:67:D3:80:D0:06:F9:97:3C:DE:E3:E5:5F:12:11:11:05:AC:8D
