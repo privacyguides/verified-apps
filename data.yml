@@ -20435,6 +20435,19 @@ packages:
             issue: GH-1399
             apk:
               sha256: 252cba14ca56d04a536a037a2919de85827e2e6b4b3560396d5fccba00b9b8d9
+  - package: io.github.digvijaylp.OpenTeleScopeVR
+    signature:
+      - fingerprint: BD:94:F2:4A:73:21:80:F3:88:4C:BF:85:8F:CD:9F:0A:65:77:80:AF:F9:57:CA:5F:22:36:DC:1F:E9:FA:B5:14
+        sources:
+          - name: Direct APK Link
+            issue: GH-6140
+            apk:
+              sha256: 8853f734c36de9531091a240338a4cdba32b9804de99bc3c34af86012fef35d9
+              link: https://github.com/digvijaylp/OpenTeleScopeVR/releases/download/v0.4.6.oc.1.56.2/OpenTeleScopeVR-0.4.6.oc.1.56.2.apk
+          - name: F-Droid
+            issue: GH-6140
+            apk:
+              sha256: 8853f734c36de9531091a240338a4cdba32b9804de99bc3c34af86012fef35d9
   - package: io.github.divverent.aaaaxy
     signature:
       - fingerprint: 3A:03:6C:60:5F:89:04:73:71:B3:0A:78:D9:9F:45:C5:12:48:32:35:26:82:04:8C:72:18:03:B8:9D:EE:1F:C8
