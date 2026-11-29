@@ -21973,6 +21973,19 @@ packages:
             issue: GH-1522
             apk:
               sha256: 2a250ca66e9b712015da8563a3b91cbc8eaf8940d081bd352d8a60ba9089ea83
+  - package: io.github.bananguh.ErmChat
+    signature:
+      - fingerprint: E1:3E:88:F0:C0:B6:6E:E0:F5:29:98:12:14:5C:F5:8E:3A:06:E0:36:26:B5:AE:B0:36:69:65:76:96:35:DB:28
+        sources:
+          - name: Direct APK Link
+            issue: GH-6985
+            apk:
+              sha256: a3bf0a8562a3e231d7a18c22be2cb997fdde062076403900ce93ec7ffb46fc21
+              link: https://github.com/banan-guh/ErmChat/releases/download/v0.9.8/ErmChat-v0.9.8-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-6985
+            apk:
+              sha256: 88efbf0d82d688a3ba1903e7bf557c3c21bf84feeedd55811935c632af42cbcd
   - package: io.github.benderblog.traintime_pda
     signature:
       - fingerprint: 6A:C4:B4:2C:92:C3:3D:FF:15:6F:5A:1B:0F:15:4D:D3:51:11:5A:5F:BF:A2:D8:AE:40:6A:5F:37:4F:29:AC:67
