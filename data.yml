@@ -12893,6 +12893,19 @@ packages:
             issue: GH-3987
             apk:
               sha256: 6753712be46f2f3192ccc7312f646897c15eb3cc85194ce8f6d75a80bec674bc
+  - package: com.rowtine.app
+    signature:
+      - fingerprint: 4A:85:CA:D2:64:22:67:B1:FA:54:67:5B:34:B3:F7:C0:7F:21:93:7B:0C:22:AC:9C:D2:AA:0A:7C:93:91:FA:A5
+        sources:
+          - name: Direct APK Link
+            issue: GH-6038
+            apk:
+              sha256: 213485aa8a20fb58d7b15993b4b078aff58d6af49e2160167acbcf56bce832a4
+              link: https://github.com/alxia0/rowtine/releases/download/v1.2.3/rowtine-v1.2.3.apk
+          - name: F-Droid
+            issue: GH-6038
+            apk:
+              sha256: 69223e39ec9c065e09669bdc3c7c859444c8225ba5839b9686c866e0614e76fe
   - package: com.rrajath.grove
     signature:
       - fingerprint: 10:DF:57:1D:83:64:8D:28:FF:86:B6:C1:61:6E:F4:1D:D3:EA:45:8C:CC:D3:84:02:88:BB:63:CB:84:B2:A0:06
