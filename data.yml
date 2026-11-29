@@ -26406,6 +26406,19 @@ packages:
             issue: GH-1094
             apk:
               sha256: d5cb6c0bb40b5a82fe4ea5689599aa871bb725c25f0d6d1bde44120b696073b9
+  - package: org.darknetcrawler.mobile
+    signature:
+      - fingerprint: 02:95:BF:53:D9:AB:E8:62:1E:41:51:0C:DC:1B:D8:DC:AF:99:27:45:62:1A:6B:CF:F3:3E:EB:6F:3F:87:01:06
+        sources:
+          - name: Direct APK Link
+            issue: GH-7423
+            apk:
+              sha256: a8436e870e06ad98b5dc4052d071f6a7a02c474d339eff78bc669c9f102fcd69
+              link: https://codeberg.org/sookoothaii/digital-spyglass-android/releases/download/v4.0.1/ghost-v4.0.1-release.apk
+          - name: F-Droid
+            issue: GH-7423
+            apk:
+              sha256: e73e48f4bc5c27092d9b592607a5aeb527a5ad0df93ef68fdbf28908513efb5f
   - package: org.dayup.stocks
     signature:
       - fingerprint: 80:EF:CC:BB:BC:82:2A:79:9F:F7:E7:87:B8:89:D0:2F:33:76:CC:4B:82:98:75:EA:A2:37:AD:F1:9E:57:81:96
