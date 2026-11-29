@@ -12664,6 +12664,19 @@ packages:
             issue: GH-1972
             apk:
               sha256: 2f100d2eafe2c8dbc3ddf04fbe871fab36d9848593dc275016dd736bbd078cbf
+  - package: com.nic.roam
+    signature:
+      - fingerprint: 12:FB:18:F4:88:A7:D8:67:38:53:21:E7:FB:A7:59:CA:F1:BF:4A:62:31:E0:55:BA:BC:FB:8F:E2:3C:06:BD:F0
+        sources:
+          - name: Direct APK Link
+            issue: GH-7595
+            apk:
+              sha256: d7903f4cdb5d5e87d2d7a70aef0a9eaaf3d73a81e8fe7b80701d16615b613fe7
+              link: https://github.com/Nicsilver/roam/releases/download/v1.1.0/app-release.apk
+          - name: F-Droid
+            issue: GH-7595
+            apk:
+              sha256: 7bf434e19007603f61dd48ce5e3eb853942fb1607e6f115d753449cfc6650af5
   - package: com.niksoftware.snapseed
     signature:
       - fingerprint: 3D:12:CC:11:F4:C4:BE:82:23:5F:70:F9:04:69:BE:0B:9C:96:29:AE:C5:FC:B9:49:CB:32:B1:FA:37:5B:FC:3E
