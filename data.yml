@@ -26719,6 +26719,14 @@ packages:
             issue: GH-2449
             apk:
               sha256: 79b39a52f463abb64ddc9c07ebb0690ee3cff5dcaccd64c88ae93cc10d078984
+  - package: jp.nonbili.noutube
+    signature:
+      - fingerprint: 75:80:76:54:FE:0A:95:23:97:95:1E:50:68:BE:3A:BA:FC:54:70:4D:3C:49:52:29:51:F1:04:97:A2:C9:15:55
+        sources:
+          - name: F-Droid
+            issue: GH-8622
+            apk:
+              sha256: 204105bb4d9e6ef0d2baa4d7d63f78f04f682947202fdd581ae830aff93b34e9
   - package: jp.or.nhk.nhkworld.tv
     signature:
       - fingerprint: 84:88:CE:F8:71:B6:53:F1:90:48:1E:6D:32:80:1D:94:2E:B0:E3:A9:36:61:4E:EA:DB:2B:F5:AE:75:08:07:B7
