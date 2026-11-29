@@ -8,29 +8,18 @@ inputs:
     description: Numeric GitHub user id of the labeler
     required: true
   submitterLogin:
-    description: Login of the submission author on GitHub (fetched from issueNumber when omitted)
-    required: false
-    default: ""
+    description: Login of the submission author on GitHub
+    required: true
   submitterId:
-    description: Numeric GitHub user id of the submitter (fetched from issueNumber when omitted)
-    required: false
-    default: ""
+    description: Numeric GitHub user id of the submitter
+    required: true
   codebergToken:
     description: Codeberg sync token for live Codeberg author lookup
     required: false
     default: ""
   issueBody:
-    description: Full issue body (when omitted, issueNumber and ghRepo are used to fetch it)
-    required: false
-    default: ""
-  issueNumber:
-    description: GitHub issue number (required when issueBody is empty)
-    required: false
-    default: ""
-  ghRepo:
-    description: Repository owner/name for gh issue view
-    required: false
-    default: ${{ github.repository }}
+    description: Full issue body (a submission mirrored from Codeberg names its Codeberg issue there)
+    required: true
 outputs:
   author:
     description: Commit author identity for the submitter
@@ -52,32 +41,15 @@ runs:
         SUBMITTER_LOGIN: ${{ inputs.submitterLogin }}
         SUBMITTER_ID: ${{ inputs.submitterId }}
         ISSUE_BODY: ${{ inputs.issueBody }}
-        ISSUE_NUMBER: ${{ inputs.issueNumber }}
-        GH_REPO: ${{ inputs.ghRepo }}
         GH_TOKEN: ${{ github.token }}
       run: |
         set -euo pipefail
         source "${GITHUB_ACTION_PATH}/../signature-lib/signatures.lib.sh"
 
-        issue_body="$ISSUE_BODY"
-        submitter_login="$SUBMITTER_LOGIN"
-        submitter_id="$SUBMITTER_ID"
-
-        if [[ -z "$issue_body" || -z "$submitter_login" || -z "$submitter_id" ]]; then
-          [[ -n "$ISSUE_NUMBER" ]] || {
-            echo "issueNumber is required when issueBody or submitter identity is omitted" >&2
-            exit 1
-          }
-          issue_json=$(gh issue view "$ISSUE_NUMBER" --repo "$GH_REPO" --json body,author)
-          [[ -z "$issue_body" ]] && issue_body=$(printf '%s' "$issue_json" | jq -r .body)
-          [[ -z "$submitter_login" ]] && submitter_login=$(printf '%s' "$issue_json" | jq -r .author.login)
-          [[ -z "$submitter_id" ]] && submitter_id=$(printf '%s' "$issue_json" | jq -r .author.id)
-        fi
-
-        cb_author=$(signatures_codeberg_submission_author "${CB_SYNC_TOKEN:-}" "$issue_body" || true)
+        cb_author=$(signatures_codeberg_submission_author "${CB_SYNC_TOKEN:-}" "$ISSUE_BODY" || true)
         author=$(submission_resolve_commit_author \
-          "$submitter_login" "$submitter_id" "$cb_author")
+          "$SUBMITTER_LOGIN" "$SUBMITTER_ID" "$cb_author")
         trailer=$(submission_resolve_coauthor_trailers \
-          "$LABELER_LOGIN" "$LABELER_ID" "$submitter_login" "$submitter_id" "$cb_author")
+          "$LABELER_LOGIN" "$LABELER_ID" "$SUBMITTER_LOGIN" "$SUBMITTER_ID" "$cb_author")
         gha_write_multiline_output author "$author"
         gha_write_multiline_output trailer "$trailer"

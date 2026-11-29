@@ -1371,13 +1371,6 @@ submission_build_entry_file() {
     _submission_add_proposal "$proposals_file" "$fp" "$name" "$submission_issue_ref" "$sha" "$link" "$repo"
   }
 
-  if [[ -n "${SUBMITTER_SOURCE:-}" ]]; then
-    _submission_add_source "$user_sig" "$SUBMITTER_SOURCE"
-    _submission_assemble_entry_from_proposals "$proposals_file" "$entry_file" "$PACKAGE"
-    rm -f "$proposals_file"
-    return 0
-  fi
-
   if [[ -n "${FDROID_RESULTS_DIR:-}" && -d "$FDROID_RESULTS_DIR" ]]; then
     while IFS= read -r result_file; do
       [[ -z "$result_file" ]] && continue
@@ -1487,39 +1480,6 @@ signatures_prune_empty() {
   [[ -f "$data_file" && -s "$data_file" ]] || return 0
   yq -i '(.packages[].signature) |= map(select((.sources // []) | length > 0))' "$data_file"
   yq -i '.packages |= map(select((.signature // []) | length > 0))' "$data_file"
-}
-
-# Merge into <dest_data> every package whose stanza in <src_data> is new or differs from <dest_data>
-submission_merge_data_delta() {
-  local src="$1" dest="$2"
-  local src_json dest_json changed pkg entry merged=0
-
-  src_json=$(yq -o=json -I0 '[.packages[]?]' "$src" 2>/dev/null) || src_json="[]"
-  [[ -n "$src_json" ]] || src_json="[]"
-  if [[ -f "$dest" && -s "$dest" ]]; then
-    dest_json=$(yq -o=json -I0 '[.packages[]?]' "$dest" 2>/dev/null) || dest_json="[]"
-  else
-    dest_json="[]"
-  fi
-  [[ -n "$dest_json" ]] || dest_json="[]"
-
-  # Package names present in src whose stanza is absent from / differs from dest (jq compares
-  # objects by content, key-order-insensitive).
-  changed=$(jq -rn --argjson a "$dest_json" --argjson b "$src_json" '
-    ($a | map({key: .package, value: .}) | from_entries) as $A
-    | $b[] | select(. != ($A[.package] // null)) | .package')
-
-  while IFS= read -r pkg; do
-    [[ -z "$pkg" ]] && continue
-    export _SMD_PKG="$pkg"
-    entry="$(mktemp)"
-    yq -o=yaml '.packages[] | select(.package == strenv(_SMD_PKG))' "$src" > "$entry"
-    submission_merge_entry_into_data_yml "$entry" "$dest"
-    rm -f "$entry"
-    merged=$((merged + 1))
-  done <<< "$changed"
-
-  printf '%s' "$merged"
 }
 
 # Write one package stanza as it appears under packages: in data.yml.

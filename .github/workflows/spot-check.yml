@@ -223,10 +223,8 @@ jobs:
           fi
 
   # --- Post-merge: re-attest data.yml and sync mirrors --------------------------------------
-  # pr-commit-as-is is additive-only and only accepts new/* branches, so spot-check PRs (which
-  # may delete entries) are merged manually. A plain merge to main does not refresh the
-  # attestation, so we capture the merged data.yml and re-attest it here, mirroring the
-  # submission flow (merge -> capture -> sign-artifact -> sync mirrors).
+  # Spot-check PRs are merged by hand. A plain merge to main does not refresh the attestation,
+  # so we capture the merged data.yml and re-attest it here (capture -> sign-artifact).
   captureMerged:
     name: Capture merged data.yml
     if: >-

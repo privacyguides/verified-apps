@@ -29,7 +29,7 @@ runs:
         GH_REPO: ${{ github.repository }}
         NUMBER: ${{ inputs.currentIssue }}
       run: |
-        for label in "Run Checks" "Create PR" "Commit As-Is"; do
+        for label in "Run Checks" "Commit As-Is"; do
           gh issue edit "$NUMBER" --repo "$GH_REPO" --remove-label "$label" || true
         done
 

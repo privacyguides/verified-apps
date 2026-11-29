@@ -1,16 +1,11 @@
 name: Check merge-blocking labels
-description: Fail when the submission issue or pull request has Do Not Merge or Needs a +1
+description: Fail when the submission issue has Do Not Merge or Needs a +1
 inputs:
   issueNumber:
     description: Submission issue number
-    required: false
-    default: ""
-  pullRequestNumber:
-    description: Pull request number
-    required: false
-    default: ""
+    required: true
   actionDescription:
-    description: Short description of the blocked action (e.g. "Create PR")
+    description: Short description of the blocked action (e.g. "Commit As-Is")
     required: false
     default: "this workflow"
   issueBody:
@@ -25,13 +20,6 @@ inputs:
 runs:
   using: composite
   steps:
-    - name: Require an issue or pull request number
-      if: inputs.issueNumber == '' && inputs.pullRequestNumber == ''
-      shell: bash
-      run: |
-        echo "At least one of issueNumber or pullRequestNumber is required." >&2
-        exit 1
-
     - name: Look for a blocking label
       id: block
       shell: bash
@@ -39,57 +27,19 @@ runs:
         GH_TOKEN: ${{ github.token }}
         GH_REPO: ${{ github.repository }}
         ISSUE_NUMBER: ${{ inputs.issueNumber }}
-        PR_NUMBER: ${{ inputs.pullRequestNumber }}
-        ACTION: ${{ inputs.actionDescription }}
       run: |
         set -euo pipefail
-        # stdin: label names, one per line. Prints the blocking label, if any.
-        blocking() {
-          local labels blocker
-          labels=$(cat)
-          for blocker in 'Do Not Merge' 'Needs a +1'; do
-            if grep -qxF "$blocker" <<< "$labels"; then
-              printf '%s' "$blocker"
-              return
-            fi
-          done
-        }
-
-        label=""
-        where=""
-        if [[ -n "$ISSUE_NUMBER" ]]; then
-          label=$(gh issue view "$ISSUE_NUMBER" --repo "$GH_REPO" --json labels -q '.labels[].name' | blocking)
-          where="issue GH-${ISSUE_NUMBER}"
-        fi
-        if [[ -z "$label" && -n "$PR_NUMBER" ]]; then
-          label=$(gh pr view "$PR_NUMBER" --repo "$GH_REPO" --json labels -q '.labels[].name' | blocking)
-          where="pull request GH-${PR_NUMBER}"
-        fi
-        if [[ -n "$label" ]]; then
-          {
-            echo "label=$label"
-            echo "where=$where"
-            echo "message=Cannot run **${ACTION}**: ${where} has the **${label}** label. Remove that label before retrying."
-          } >> "$GITHUB_OUTPUT"
-        fi
-
-    - name: Comment on the pull request
-      if: steps.block.outputs.label != '' && inputs.pullRequestNumber != ''
-      shell: bash
-      env:
-        GH_TOKEN: ${{ github.token }}
-        GH_REPO: ${{ github.repository }}
-        PR_NUMBER: ${{ inputs.pullRequestNumber }}
-        MESSAGE: ${{ steps.block.outputs.message }}
-      run: |
-        gh pr comment "$PR_NUMBER" --repo "$GH_REPO" --body "$MESSAGE"
+        # Read the labels on their own line: if this call fails the step must fail, not pass.
+        labels=$(gh issue view "$ISSUE_NUMBER" --repo "$GH_REPO" --json labels -q '.labels[].name')
+        label=$(grep -xF -m1 -e 'Do Not Merge' -e 'Needs a +1' <<< "$labels" || true)
+        echo "label=$label" >> "$GITHUB_OUTPUT"
 
     - name: Comment on the issue
-      if: steps.block.outputs.label != '' && inputs.issueNumber != ''
+      if: steps.block.outputs.label != ''
       uses: ./.github/actions/issue-comment
       with:
         issueNumber: ${{ inputs.issueNumber }}
-        body: ${{ steps.block.outputs.message }}
+        body: "Cannot run **${{ inputs.actionDescription }}**: issue GH-${{ inputs.issueNumber }} has the **${{ steps.block.outputs.label }}** label. Remove that label before retrying."
         issueBody: ${{ inputs.issueBody }}
         codebergToken: ${{ inputs.codebergToken }}
 
@@ -97,8 +47,8 @@ runs:
       if: steps.block.outputs.label != ''
       shell: bash
       env:
-        WHERE: ${{ steps.block.outputs.where }}
+        ISSUE_NUMBER: ${{ inputs.issueNumber }}
         LABEL: ${{ steps.block.outputs.label }}
       run: |
-        echo "::error::${WHERE} has the ${LABEL} label; refusing to proceed."
+        echo "::error::issue GH-${ISSUE_NUMBER} has the ${LABEL} label; refusing to proceed."
         exit 1

@@ -5,7 +5,7 @@ inputs:
     description: Branch to push the commit to
     required: true
   author:
-    description: 'Commit author identity "Name <email>" (the submission''s submitter)'
+    description: 'Commit author identity "Name <email>"'
     required: true
   messageFile:
     description: Path to the prepared commit message file
@@ -18,7 +18,7 @@ inputs:
     description: SSH private key used for commit signing (from secrets.ACTIONS_SSH_KEY)
     required: true
   force:
-    description: Force-push the ref (only when replacing a submission PR branch; never for main)
+    description: Force-push the ref (only to replace a commit on a pull request branch; never for main)
     required: false
     default: "false"
 outputs:
@@ -53,7 +53,7 @@ runs:
           done <<< "$FILES"
         fi
 
-        # Authored by the submitter; committed and signed by the Privacy Guides bot above.
+        # Authored as given; committed and signed by the Privacy Guides bot above.
         git commit -F "$MESSAGE_FILE" --author="$AUTHOR"
 
         if [[ "$FORCE" == "true" ]]; then
