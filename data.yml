@@ -7830,6 +7830,19 @@ packages:
             issue: CB-381
             apk:
               sha256: d17ff390debcf57bbe59c34dd530f3a02bdb2104b164af08c6fcf9de797d3e09
+  - package: com.hfut.schedule
+    signature:
+      - fingerprint: 64:D1:58:37:3D:30:91:CA:A8:AD:70:AF:31:5F:EB:65:A6:A3:21:83:79:AD:E8:F6:CA:8D:FF:FF:7F:5C:52:09
+        sources:
+          - name: Direct APK Link
+            issue: GH-5233
+            apk:
+              sha256: 6f60e46f3d092b24f2cda89485964982c540b63905c8590b512957124cda3dd1
+              link: https://github.com/Chiu-xaH/HFUT-Schedule/releases/download/v4.21/4.21-arm64-v8a.apk
+          - name: F-Droid
+            issue: GH-5233
+            apk:
+              sha256: 53becd5256ee4e79f6a98dd3d53470fb008a4231ecb3787694ffdc43f7bda988
   - package: com.hifnawy.caffeinate
     signature:
       - fingerprint: 95:0A:5B:F9:8A:6C:43:76:9D:80:0A:AC:37:1E:83:B8:A6:32:B5:5D:E9:83:49:C0:1D:C5:41:9E:90:ED:B1:AB
