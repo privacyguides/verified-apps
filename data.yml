@@ -22728,6 +22728,19 @@ packages:
             issue: GH-4253
             apk:
               sha256: aed58d6028f70822bf7d50d2f279447b02d96ab128bc939f8931a68ce2667863
+  - package: io.github.mority.gloomy
+    signature:
+      - fingerprint: AB:F2:C4:64:26:3D:CE:F7:3C:3A:15:23:CA:30:BD:CA:9E:DE:DB:31:EA:C5:38:A8:A9:A0:73:6D:7E:DB:DD:A4
+        sources:
+          - name: Direct APK Link
+            issue: GH-7150
+            apk:
+              sha256: fc8767026124b87f8227cea828e9d61e2b70385bb3b7c102116636165add5da2
+              link: https://github.com/mority/gloomy/releases/download/v1.1/app-release.apk
+          - name: F-Droid
+            issue: GH-7150
+            apk:
+              sha256: c3ec3ccb9394c0f1a3bbfaa472ad221d7e11f7426400c7960968dad21088a3c9
   - package: io.github.mouse233.localsendkotlin
     signature:
       - fingerprint: 2F:09:93:FB:0B:F4:B4:B8:98:64:CB:8E:C0:E0:CC:A4:C6:5F:A6:F6:F0:14:AA:20:D0:0F:91:A9:40:0F:8D:E5
