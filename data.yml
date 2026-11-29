@@ -13872,6 +13872,19 @@ packages:
             issue: GH-2359
             apk:
               sha256: 6ea0ceefcc3b2b35b36245a0cedc4e5a7c3296a9c4b2048bb3ff3280d7a82003
+  - package: com.tristinbaker.idlefantasy
+    signature:
+      - fingerprint: 99:A9:80:A9:34:CB:01:49:BF:BD:D5:F4:35:84:71:FF:E6:93:02:E0:46:7B:AE:4D:85:74:D4:FE:ED:A3:40:10
+        sources:
+          - name: Direct APK Link
+            issue: GH-5212
+            apk:
+              sha256: 8b096e27f8b68e4833c20d2b12bed678ec653f05422e3e4777a6856c32e5281f
+              link: https://github.com/tristinbaker/IdleFantasy/releases/download/v1.14.5/IdleFantasy-v1.14.5.apk
+          - name: F-Droid
+            issue: GH-5212
+            apk:
+              sha256: b9b3b1c7954ccab01b79453b79b6cedf906ac9a784ff118e9a37f355c7a455fc
   - package: com.trisven.safenotes
     signature:
       - fingerprint: 68:29:8D:7D:13:1B:9E:9E:33:4D:A4:DC:56:5A:2A:2E:69:B6:0E:7B:44:4A:0C:30:62:5A:2C:91:AC:C3:D7:C0
