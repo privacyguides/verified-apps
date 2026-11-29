@@ -3449,6 +3449,19 @@ packages:
             issue: GH-2741
             apk:
               sha256: a15a63ed4063be09e78e9e9edcf8d0aeabd240303ab8af577495e05be49b4d61
+  - package: com.blockdrop.game
+    signature:
+      - fingerprint: 01:1E:E1:A6:E4:E5:EC:D6:75:F6:7F:BF:3D:78:AD:82:61:4A:7A:7A:3F:24:ED:71:CC:9C:41:71:54:A0:F0:FD
+        sources:
+          - name: Direct APK Link
+            issue: GH-5119
+            apk:
+              sha256: a3682cf17a1eb87563a0467b87a65167becfdd210ddc6c5a884e395bc7161fe3
+              link: https://github.com/brandonp2412/BlockDrop/releases/download/v1.0.47/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-5119
+            apk:
+              sha256: 928a1a811ba9b7b7dae894149008d1e48fa8b4edc067f2a64e26b0391b7b9181
   - package: com.bnyro.clock
     signature:
       - fingerprint: B3:BC:73:B1:17:DF:5D:FE:38:13:0C:6C:2B:94:68:52:AE:70:88:55:7F:E8:E4:33:F0:D9:98:3A:6B:55:CC:95
