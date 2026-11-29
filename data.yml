@@ -2436,6 +2436,14 @@ packages:
             issue: GH-503
             apk:
               sha256: fa5ef32e3318d55123a2f208c90dab27ec5cc244bbd6afdcd7cae87bb407e2f5
+  - package: com.abc.abcnews
+    signature:
+      - fingerprint: 84:FF:A7:41:2F:76:77:7E:76:A2:2F:5B:51:87:4E:01:2B:D8:16:07:11:0C:1B:2B:DA:3E:60:08:C4:BC:75:BE
+        sources:
+          - name: Google Play
+            issue: GH-8470
+            apk:
+              sha256: 2309082c27db16aa2c521c75baef3f7d15d5f3ab506653d30a690330144e9ab0
   - package: com.abcbank.pushtan
     signature:
       - fingerprint: 31:E2:A9:0E:CE:AD:1E:13:5D:B5:16:2E:0C:53:57:B0:E5:04:CE:82:2D:D4:42:27:32:C7:26:33:02:FA:8D:4A
