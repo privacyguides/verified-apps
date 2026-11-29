@@ -19498,6 +19498,19 @@ packages:
             issue: GH-6035
             apk:
               sha256: 3f1c3d6955a295547710429ab095a27c6a8db766287b427a8e61d9d33ce44b54
+  - package: de.kewl.fullscreendy
+    signature:
+      - fingerprint: A3:C6:99:C2:ED:75:99:7A:5D:FD:D7:69:45:29:BF:C1:8B:C6:72:E9:9E:D8:88:3A:3F:F5:1C:43:9A:5A:82:D7
+        sources:
+          - name: Direct APK Link
+            issue: GH-7563
+            apk:
+              sha256: 2cf860567c91353ab2c20629eb9b970d60c08feb5845eed79cb50bdf38831291
+              link: https://github.com/Glenn-Dandy/fullscreendy/releases/download/v0.4.12/FullScreendy-0.4.12-release.apk
+          - name: F-Droid
+            issue: GH-7563
+            apk:
+              sha256: 2cf860567c91353ab2c20629eb9b970d60c08feb5845eed79cb50bdf38831291
   - package: de.komoot.android
     signature:
       - fingerprint: FD:AE:45:0B:98:A6:FF:14:22:9C:44:F2:FC:B2:2A:B4:A2:E9:DF:EF:63:4D:3B:FC:4A:D1:B7:96:0D:01:1A:A8
