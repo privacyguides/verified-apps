@@ -9675,6 +9675,19 @@ packages:
             issue: GH-8271
             apk:
               sha256: eb54b3ee0b2aaa3aab14986b78e6b4ac7a149e78e889c6ba10a310ab6af76d09
+  - package: com.luc4n3x.levyra
+    signature:
+      - fingerprint: 90:22:1B:5D:B8:3E:C6:05:C3:49:FB:25:6E:FE:68:01:A4:B0:F2:E6:ED:5D:A1:9E:18:DB:A6:FA:1F:23:E9:7B
+        sources:
+          - name: Direct APK Link
+            issue: GH-5675
+            apk:
+              sha256: 5dd1e2704d7030d8eb901b47f68c435c3298f2370298eb906979c8d29905ff46
+              link: https://github.com/LUC4N3X/Levyra-deepsound/releases/download/v2.5.3/LEVYRA-2.5.3.apk
+          - name: F-Droid
+            issue: GH-5675
+            apk:
+              sha256: 658b87be4a210e99f1eb44953329bcb6bc2cab3c7632186227e33abdb7fca9ba
   - package: com.lufthansa.android.lufthansa
     signature:
       - fingerprint: AF:75:72:3A:86:9D:50:C9:20:04:D8:B2:D5:74:46:48:DE:70:14:CA:D8:33:38:86:8E:5F:4C:AA:0B:B8:A8:8E
