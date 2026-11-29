@@ -8083,6 +8083,12 @@ packages:
               sha256: b697cd91ef7cd212a895d0ae3b295d7f32e8f74fd8aa0f48b29b06d2875cecef
   - package: com.geeksville.mesh
     signature:
+      - fingerprint: 42:17:52:DC:57:40:38:B5:6B:86:61:1C:2F:47:DB:2B:0F:A2:EA:59:E1:18:9C:AA:90:8D:37:D6:CD:40:0E:BB
+        sources:
+          - name: Google Play
+            issue: GH-2691
+            apk:
+              sha256: e5f146f93ac21225e184665f40abf9e3f9d089bfa3c71be2ae7e20d7d163e170
       - fingerprint: A9:3B:45:65:68:C1:75:DB:08:00:A0:9F:06:77:7F:89:2D:81:24:32:AD:B8:A3:DF:73:BC:3E:7F:06:C8:0C:6D
         sources:
           - name: Direct APK Link
