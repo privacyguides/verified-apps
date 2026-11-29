@@ -29737,6 +29737,19 @@ packages:
             issue: GH-707
             apk:
               sha256: 8438d17705b6d6e2d0dabeb1d6908ef4079d7b54939019609c82e636c03d234f
+  - package: org.prauga.messages
+    signature:
+      - fingerprint: B8:BF:A2:2A:BA:CB:FF:2E:62:A4:B3:B3:9F:49:C7:04:C9:3E:0F:B0:70:32:E8:F3:0B:F3:C7:BA:DC:A2:D9:DA
+        sources:
+          - name: Direct APK Link
+            issue: GH-8043
+            apk:
+              sha256: 73c6a968e8b59260019b799b229e604aafa9a47ad6c0bfaf2c3aace878ccf6fc
+              link: https://github.com/PVOT-OSS/Messages/releases/download/v1.0.10/Messages-v1.0.10-release.apk
+          - name: F-Droid
+            issue: GH-8043
+            apk:
+              sha256: 73c6a968e8b59260019b799b229e604aafa9a47ad6c0bfaf2c3aace878ccf6fc
   - package: org.primftpd
     signature:
       - fingerprint: 71:51:AE:6D:56:F1:56:E6:72:24:E7:CA:3F:9C:00:DA:6F:70:30:B6:6C:C8:44:3F:3B:B4:D3:F8:4E:EB:5C:95
