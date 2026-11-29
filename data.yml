@@ -4770,17 +4770,23 @@ packages:
               sha256: 30892c174b1e554a3e16542c7adcce8056b5b1ee87edc7de6530015f655e82f8
   - package: com.brouken.player
     signature:
+      - fingerprint: 0D:D3:7A:73:5F:F7:5F:06:D0:9A:A6:61:BA:F7:9A:8D:12:86:4F:41:AE:B0:31:1D:81:7D:BC:85:F1:DE:D7:F8
+        sources:
+          - name: F-Droid
+            issue: GH-2001
+            apk:
+              sha256: 89e459ee69f2350f5006fb514d7a7e7f2f9b4e590c3b03b1f4e66c0ffc16d1a2
       - fingerprint: 3C:B9:7D:BA:57:D3:D0:BC:19:0B:AE:5F:1F:3A:84:16:43:BC:D9:39:9B:C3:10:28:CE:25:77:5D:93:D0:10:9D
         sources:
           - name: Accrescent
-            issue: GH-109
-          - name: Google Play
             issue: GH-109
           - name: Direct APK Link
             issue: GH-109
             apk:
               sha256: 52bda2653b0f21c2c82b61f0935a068e7eb7a8300a66e659929e68adc227b9b4
               link: https://github.com/moneytoo/Player/releases/download/v0.211/Just.Player.v0.211.apk
+          - name: Google Play
+            issue: GH-109
   - package: com.brubank
     signature:
       - fingerprint: 73:80:E0:4A:50:F7:81:C6:61:86:4C:17:7B:2C:51:AA:98:C0:B5:01:83:BF:CE:46:66:64:6D:E7:C9:12:E9:F4
