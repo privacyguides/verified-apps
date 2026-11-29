@@ -21983,6 +21983,23 @@ packages:
         sources:
           - name: F-Droid
             issue: GH-36
+  - package: net.kollnig.greasemilkyway
+    signature:
+      - fingerprint: 68:D8:43:DE:49:06:9D:3B:8B:C6:5C:0C:A2:69:01:5F:02:BD:2F:16:0A:2F:74:C0:69:0E:65:69:33:E1:F9:9E
+        sources:
+          - name: Direct APK Link
+            issue: GH-5768
+            apk:
+              sha256: 1ca2b38076e3c123bf72c600ecbe30d1ad8e3e11a85e40f4b024ca447188c4c9
+              link: https://github.com/digitalhabits/dh-focus-android/releases/download/26090801/app-standard-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5768
+            apk:
+              sha256: 1ca2b38076e3c123bf72c600ecbe30d1ad8e3e11a85e40f4b024ca447188c4c9
+          - name: Google Play
+            issue: GH-5768
+            apk:
+              sha256: 4202224f56638106070fd5c07ae7f7bacb352d66c5fe0d16e2d147f0bc5339fc
   - package: net.kollnig.missioncontrol
     signature:
       - fingerprint: 7F:48:F7:47:81:63:20:67:CA:E3:34:73:4F:F2:BD:F5:4E:B2:A9:77:C0:61:A3:27:49:9C:A9:10:92:02:D6:80
