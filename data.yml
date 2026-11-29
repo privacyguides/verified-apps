@@ -9012,6 +9012,19 @@ packages:
             issue: GH-4876
             apk:
               sha256: f2c98b12d2f9f034158417a1f982804f595258f2b03047adfb7ad55724268989
+  - package: com.kingzcheung.xime
+    signature:
+      - fingerprint: 48:F3:D4:27:D3:5D:44:63:1B:B3:8D:A8:F4:88:00:EF:DF:7B:A3:B2:E1:15:E6:BA:6E:C3:A1:65:1E:79:10:C7
+        sources:
+          - name: Direct APK Link
+            issue: GH-5389
+            apk:
+              sha256: e8a56a4d01c20c8048aaaffeccba5cf3e574407478a2877f5dd6b83223c8ff85
+              link: https://github.com/ximeiorg/Xime/releases/download/v2.8.0-beta2/Xime-2.8.0-beta2-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-5389
+            apk:
+              sha256: 095b0bc4008d8932521a44059cccfde648d6d22b572203acc93ff9520204dfbf
   - package: com.kitsumed.shizucallrecorder
     signature:
       - fingerprint: 9D:35:65:F7:C5:6E:00:AD:83:0B:E8:57:26:84:BB:95:B2:F2:A5:55:E1:C3:CA:40:3F:94:88:19:12:58:77:EA
