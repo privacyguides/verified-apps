@@ -16959,6 +16959,19 @@ packages:
             issue: GH-7352
             apk:
               sha256: f268b328a55ec6d2b94c36c19d7beef404b148e6a1822043d55842fd6b7fd441
+  - package: dev.zwander.installwithoptions
+    signature:
+      - fingerprint: E6:56:5E:92:74:0A:44:D5:55:0A:03:DC:34:F1:B2:A7:36:F8:B1:3F:60:A2:A5:F2:9F:1F:B9:36:4B:6F:C5:6E
+        sources:
+          - name: Direct APK Link
+            issue: GH-5074
+            apk:
+              sha256: e448eb297733b7a194b27f47b502f2ae14d17b97e98b799925eb3dc0e15f937f
+              link: https://github.com/zacharee/InstallWithOptions/releases/download/0.9.2/InstallWithOptions_0.9.2-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5074
+            apk:
+              sha256: e448eb297733b7a194b27f47b502f2ae14d17b97e98b799925eb3dc0e15f937f
   - package: dev.zwander.peertuberedirect
     signature:
       - fingerprint: 75:5C:46:BD:7C:E6:95:65:D9:80:04:C5:B1:38:3D:F9:BD:5B:4F:27:0D:E8:0F:39:92:FB:42:D8:22:11:3D:0B
