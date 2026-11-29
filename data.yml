@@ -20121,6 +20121,19 @@ packages:
             issue: GH-60
           - name: AppVerifier
             issue: GH-60
+  - package: dev.steamy.bitcointicker
+    signature:
+      - fingerprint: FB:2D:09:35:F7:0E:B3:2E:D8:3A:35:12:EC:DD:13:73:E1:01:60:19:44:A2:24:6A:76:C3:4E:A0:9D:46:50:43
+        sources:
+          - name: Direct APK Link
+            issue: GH-6746
+            apk:
+              sha256: 429cbfdfbef394cee12068683df7535153cc7ec577749d15448d2e6abf4eb555
+              link: https://github.com/Chiptrip19845/Bitcoin-price-widget/releases/download/v2.7.1/BitcoinTicker-v2.7.1.apk
+          - name: F-Droid
+            issue: GH-6746
+            apk:
+              sha256: 429cbfdfbef394cee12068683df7535153cc7ec577749d15448d2e6abf4eb555
   - package: dev.thomasbuilds.spectre
     signature:
       - fingerprint: C4:11:40:9B:94:F3:6B:67:8C:A8:C9:57:B6:75:D2:F1:AD:5B:7F:C0:1A:35:2B:FF:4C:99:ED:2F:FB:C1:1B:39
