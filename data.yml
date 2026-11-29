@@ -23844,6 +23844,19 @@ packages:
             issue: GH-2779
             apk:
               sha256: 79588927ddf0da3849b2ccc6ca0ab9b4fb530ab4dc3e6307130e4a22411bebdf
+  - package: nodomain.neonbranch.treasurehunt
+    signature:
+      - fingerprint: 25:23:84:13:A8:9A:41:35:54:E5:E9:41:4D:62:F0:B8:AC:07:14:73:0A:93:0C:57:C3:2C:F8:F1:4A:5D:97:BA
+        sources:
+          - name: Direct APK Link
+            issue: GH-6374
+            apk:
+              sha256: fcb3201753f7aa7b69dbe53f56135386ca93768abf754bc28678422e0d83daac
+              link: https://codeberg.org/neonbranch/treasurehunt/releases/download/v0.7.1/treasurehunt-0.7.1.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6374
+            apk:
+              sha256: c758c7c9fe4dca0a84f6bf7e7c8e7c649bd189593f2225cad0837a9ba35a0c4b
   - package: nodomain.synapp.neurocalm
     signature:
       - fingerprint: 91:ED:EB:AA:58:30:3C:EE:E2:5C:79:C8:F0:B9:90:2C:28:53:96:52:9C:33:EC:B6:A2:73:F5:D1:C3:0D:81:B0
