@@ -2006,6 +2006,19 @@ packages:
             issue: GH-4786
             apk:
               sha256: dce574b8cb73bb5e5eed5744628a8f8bbb1005ee8f639d5373b56ab763a6f171
+  - package: com.acutis.firewall
+    signature:
+      - fingerprint: B5:B1:7F:C6:F5:48:A8:92:76:5C:41:ED:E2:FD:5E:C0:41:34:E2:8C:D1:0A:65:2E:D0:EA:96:1A:B6:42:69:EB
+        sources:
+          - name: Direct APK Link
+            issue: GH-5579
+            apk:
+              sha256: 62242d0622d0932c66597392ff00de125b23d61b111be54739092fb4b0d9cb8e
+              link: https://github.com/phasnox/acutis_firewall_android/releases/download/v1.0.6/acutis-firewall-1.0.6-signed.apk
+          - name: F-Droid
+            issue: GH-5579
+            apk:
+              sha256: 885d2a1063a2079b91665caa0304935df30c4759ee78e272000abe5aeaf48b8f
   - package: com.addev.listaspam
     signature:
       - fingerprint: 71:84:EC:EA:2F:16:A4:1A:C1:1F:E5:E7:DD:8F:4A:8E:91:1F:F0:7E:2E:08:88:73:B9:85:24:F9:8D:72:D0:51
