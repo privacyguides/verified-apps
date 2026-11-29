@@ -21787,6 +21787,19 @@ packages:
             issue: GH-6612
             apk:
               sha256: c941775c9200514d7c2d4ccfc693ef9b3974dbc6be9893c22752a2f7ce07ad5f
+  - package: io.github.dcmcand.gymlog
+    signature:
+      - fingerprint: 65:74:C5:FD:76:58:26:57:92:B3:42:C5:32:46:20:5F:74:3F:DC:BF:A3:5D:DF:02:55:E0:88:5E:30:B9:E4:B7
+        sources:
+          - name: Direct APK Link
+            issue: GH-6744
+            apk:
+              sha256: f512aee5aea30845890f57a7bb4955ef36a14a1ce66419f8372c8b3a27b11b89
+              link: https://github.com/dcmcand/gymlog/releases/download/v2.0.2/app-release.apk
+          - name: F-Droid
+            issue: GH-6744
+            apk:
+              sha256: f512aee5aea30845890f57a7bb4955ef36a14a1ce66419f8372c8b3a27b11b89
   - package: io.github.devhyper.openvideoeditor
     signature:
       - fingerprint: 84:DF:64:4C:C5:DB:D4:EA:50:60:2B:9F:23:E4:FB:F3:B2:2E:E5:CD:21:82:43:7B:EF:72:C7:C7:99:F1:2D:B6
