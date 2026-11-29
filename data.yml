@@ -15195,6 +15195,16 @@ packages:
             issue: GH-5479
             apk:
               sha256: c8bb14a699d4820fb27d4e82f72e2eed112d2de078d06d465ed069475e339147
+  - package: com.replit.app
+    signature:
+      - fingerprint: 3D:27:4F:C0:BF:F8:CE:59:BB:9C:ED:49:E5:D3:25:37:B8:5F:AD:40:C2:D3:5E:87:DC:D6:E2:05:80:DD:FA:6E
+        sources:
+          - name: Google Play
+            issue: GH-8469
+            apk:
+              sha256: 546285e7905f78ed882b7ea929bffbe422ace3e6a969a6cc80b59695ff085154
+          - name: HTTPS Verified Domain
+            issue: GH-8469
   - package: com.resolvecommunity.awaydoomscrollin
     signature:
       - fingerprint: C5:9C:79:A5:93:D1:E0:26:F9:2F:5A:B2:64:62:6D:FC:07:99:04:6D:F6:B7:EE:83:B2:54:86:3D:B8:AB:87:16
