@@ -5118,6 +5118,19 @@ packages:
             issue: GH-3037
             apk:
               sha256: 60b8af66464feb345b0bfa358a90f6c8621c79267131b163ea2d117ea2e45a35
+  - package: com.dev.tunedetectivex
+    signature:
+      - fingerprint: 20:9E:82:40:62:03:6E:B6:13:82:5D:F7:B8:11:44:25:B7:B6:10:09:FC:AF:5E:6F:B2:D9:B3:A9:6F:AE:10:57
+        sources:
+          - name: Direct APK Link
+            issue: GH-5884
+            apk:
+              sha256: 4c67b3035c80c257e2c8aa9d4f196e476dfa9bc8a91b95dc18fbb5909c9b79d1
+              link: https://github.com/nooowavailable/tunedetectivex/releases/download/v1.6/app-github-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5884
+            apk:
+              sha256: 4c67b3035c80c257e2c8aa9d4f196e476dfa9bc8a91b95dc18fbb5909c9b79d1
   - package: com.devhd.feedly
     signature:
       - fingerprint: B4:EF:58:DB:C0:76:3C:0B:F3:EE:D7:B1:5C:96:11:AE:A8:03:1E:97:36:0E:B9:85:D5:2E:DA:CC:2C:63:77:5E
