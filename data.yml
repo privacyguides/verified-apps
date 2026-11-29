@@ -404,6 +404,19 @@ packages:
             issue: GH-4884
             apk:
               sha256: f2db78293a95838f4ad8c4cc634f4c6e1438693d56cc41c0815f925a8c181075
+  - package: app.gridlink
+    signature:
+      - fingerprint: 17:FA:C1:D9:74:0C:DC:F9:FD:B1:E6:85:78:31:B2:FA:98:73:F0:86:9A:64:32:E3:09:80:AA:AD:73:2D:CA:96
+        sources:
+          - name: Direct APK Link
+            issue: GH-6255
+            apk:
+              sha256: 3ca4b25dc6a9d91f353624e8078073482caeb17076982b9bcac707eb5f418575
+              link: https://github.com/tatelink/gridlink-mail/releases/download/v1.0.0/gridlink-mail-1.0.0.apk
+          - name: F-Droid
+            issue: GH-6255
+            apk:
+              sha256: 9b38f4df2dd0da8b3282b34af6bf3892a5b26e3e9be183b2989ef3f6543a5276
   - package: app.hoarder.hoardermobile
     signature:
       - fingerprint: 0A:9F:4A:6B:90:0B:DA:E4:D4:AD:7E:F3:E7:D7:73:90:1D:87:08:84:1A:DB:29:4C:49:4B:18:2A:1E:81:C3:D9
