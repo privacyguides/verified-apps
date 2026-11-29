@@ -26207,6 +26207,19 @@ packages:
             issue: CB-51
             apk:
               sha256: 1651df0d655e26dc19bcbf2ed09424976f5c0bb9bcef28fb1d352b3eea379667
+  - package: org.jpi59.ethichandoff
+    signature:
+      - fingerprint: E9:91:10:79:D4:88:DA:1C:38:68:7D:08:32:EC:0A:E8:D9:85:C2:44:2A:45:31:1D:A4:11:9B:6D:CA:AC:7D:98
+        sources:
+          - name: Direct APK Link
+            issue: GH-6887
+            apk:
+              sha256: 078f55b72624cff1e159f9b29c7d64b74741a010ae435d36f54ab25ad670e752
+              link: https://github.com/IDEH-Labs/ethic-one-call/releases/download/v0.1.1/ethic-one-call-0.1.1.apk
+          - name: F-Droid
+            issue: GH-6887
+            apk:
+              sha256: 078f55b72624cff1e159f9b29c7d64b74741a010ae435d36f54ab25ad670e752
   - package: org.jshobbysoft.cameraalign
     signature:
       - fingerprint: 0A:54:7B:FD:35:F8:A3:A6:AF:B4:D9:46:F3:DE:23:5E:46:46:79:18:47:EC:31:3A:07:55:29:FD:73:3F:06:61
