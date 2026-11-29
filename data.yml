@@ -20198,6 +20198,19 @@ packages:
             issue: GH-2550
             apk:
               sha256: e203b682f743fd4fb587fb6247f05b8c59759068784253e43a19a1f4a625d690
+  - package: dev.cosmoslab.boxbreathing
+    signature:
+      - fingerprint: 3B:7E:ED:3C:52:73:15:A5:81:99:59:2D:78:A0:FF:0F:CA:24:1F:3F:4A:5F:C9:7D:48:58:F3:3F:57:39:53:5C
+        sources:
+          - name: Direct APK Link
+            issue: GH-7209
+            apk:
+              sha256: c79cbae46a655b6481eb7a9cd7bea7afd17bf47f86d151ba52e5605d708a2c97
+              link: https://github.com/cosmoslab58/box-breathing/releases/download/v1.0.5/box-breathing.apk
+          - name: F-Droid
+            issue: GH-7209
+            apk:
+              sha256: 3b2c2f2f70331f112e93e466296beb94089f2d814fc78c9a1141ff17efc324f1
   - package: dev.daika.davy
     signature:
       - fingerprint: 96:89:89:B0:DA:66:C9:C4:A8:51:FB:51:A6:80:01:C5:53:9A:82:8F:F2:00:E1:B8:77:E5:0E:2D:5A:44:3D:95
