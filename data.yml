@@ -12493,6 +12493,19 @@ packages:
             issue: GH-3066
             apk:
               sha256: d8f3371eb5f0b60f3a6ff348297212b555e6192a9ff692aa1b51d5231f4f9c08
+  - package: com.pyamsoft.tetherfi
+    signature:
+      - fingerprint: CC:6F:EC:7D:42:6E:F1:F0:B2:8B:BF:79:81:7B:44:6C:E1:D8:96:06:AC:E7:7D:CB:8A:26:C5:B8:C2:C4:35:CF
+        sources:
+          - name: Direct APK Link
+            issue: GH-6172
+            apk:
+              sha256: 9668a619752df0fe659d350f6382c1b41fe03347ae098a92a7ad4a24a42839e1
+              link: https://github.com/pyamsoft/tetherfusenet/releases/download/75/tetherfusenet-fdroid.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6172
+            apk:
+              sha256: 14498d597c892317603446f97bfb32cbe47f8126ac081647d1dbd12244048f41
   - package: com.q2e.pawtucket5040android.pcumobile.uwnmobile
     signature:
       - fingerprint: 2C:0A:A9:4C:64:24:91:D7:D3:A9:F8:57:F9:9E:D4:1C:00:8B:B4:28:F0:D0:E8:5B:4F:08:9A:E1:3E:E6:AD:41
