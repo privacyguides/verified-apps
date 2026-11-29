@@ -4288,6 +4288,19 @@ packages:
             issue: GH-1244
             apk:
               sha256: 8eec7437cfda087acdf25944427dcd427bd7400746b86192686bfa16f790ad0b
+  - package: com.blazify.music
+    signature:
+      - fingerprint: 9E:25:8A:A0:0A:D2:29:1B:67:B8:1F:69:5A:F0:65:DC:72:6F:99:E0:DF:31:D0:44:D3:A6:1D:06:33:84:3E:45
+        sources:
+          - name: Direct APK Link
+            issue: GH-7767
+            apk:
+              sha256: 46aa3fd1a3455fcb168eec1089d7db6fdf5cfaebf71d95cae88b401ae359b48e
+              link: https://github.com/rajendra7169/blazify/releases/download/v9.18.0/Blazify-izzy-9.18.0.apk
+          - name: F-Droid
+            issue: GH-7767
+            apk:
+              sha256: 31d2698cb2ca84e14e4d7096546ac42d7a4aab48e7c0c56401757c2485853dc1
   - package: com.blizzard.messenger
     signature:
       - fingerprint: F7:83:85:9E:ED:6E:4A:40:A4:EB:D0:20:57:8D:36:E0:0A:62:CF:9C:F2:7D:A3:95:F7:7D:1D:73:A6:A9:A4:1F
