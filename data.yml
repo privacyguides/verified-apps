@@ -26643,6 +26643,19 @@ packages:
             issue: GH-3810
             apk:
               sha256: 88c289883b16167db93fd32d026fdd09b631bdc4eb853f64adfc0632be2e710e
+  - package: xyz.hub13.remindiary
+    signature:
+      - fingerprint: A7:92:98:E4:43:36:DD:CB:4D:63:B7:28:D7:0D:DA:77:23:81:27:42:74:CB:B4:46:09:BD:AA:6F:F2:E2:F3:28
+        sources:
+          - name: Direct APK Link
+            issue: GH-6054
+            apk:
+              sha256: 1462afd52291e4d4ef080c8c9529b1ef27173f504c44a8ebaa2ec38774b0ebbb
+              link: https://github.com/grantstephens/ReminDiary/releases/download/v1.0.7/remindiary-v1.0.7-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-6054
+            apk:
+              sha256: 8c105b8168f44fff9d9632c474dadbd221c310dfcbe58442c53aefe6ab79232e
   - package: xyz.lepisma.harp
     signature:
       - fingerprint: 2B:A3:CA:9F:3A:34:1E:5A:26:75:76:37:B6:BC:B7:55:8C:DF:4F:FF:05:22:1F:86:49:8A:98:49:93:3F:D9:15
