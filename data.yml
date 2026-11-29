@@ -26204,6 +26204,19 @@ packages:
             apk:
               sha256: 60f878f4d705dd97f26950b82069e6ccc54794cfe4ef28b26eb6eedf8864426f
               link: https://github.com/leinelissen/jellyfin-audio-player/releases/download/v2.4.6/fintunes-v2.4.6.apk
+  - package: nl.neerdael.projectm
+    signature:
+      - fingerprint: EE:51:37:0F:48:53:25:D7:03:AD:BC:A4:D8:11:98:9D:90:E0:44:DA:61:81:F7:62:99:65:E6:AD:D0:3C:FC:EF
+        sources:
+          - name: Direct APK Link
+            issue: GH-7520
+            apk:
+              sha256: 46d45a0f4ce87532fb95d20f1e06a1b4dbbd46bb33d8fb287da41a11a522023d
+              link: https://github.com/johnneerdael/ProjectM-Android/releases/download/v2.3.57/projectM-Android-FDroid-2.3.57.apk
+          - name: F-Droid
+            issue: GH-7520
+            apk:
+              sha256: 46d45a0f4ce87532fb95d20f1e06a1b4dbbd46bb33d8fb287da41a11a522023d
   - package: nl.negentwee
     signature:
       - fingerprint: 7A:D4:A3:50:37:39:80:3A:8E:EC:7F:2F:8D:9A:4E:67:8D:6F:33:F9:B7:7D:5B:E8:1E:2C:08:93:71:35:2A:F6
