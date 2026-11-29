@@ -15073,6 +15073,19 @@ packages:
             issue: GH-550
             apk:
               sha256: 8b0f5469708b6ebc71779d862a3cca2641256e680761f42f2026ece5e74af3fa
+  - package: com.xxxx.parcel
+    signature:
+      - fingerprint: ED:59:AA:C2:99:80:63:99:67:BC:8C:AF:25:8F:DC:74:31:87:C0:7D:0B:D5:F0:63:E0:BE:1B:F8:A7:F4:0D:B5
+        sources:
+          - name: Direct APK Link
+            issue: GH-5213
+            apk:
+              sha256: 05e468a2ef9e5b61af5cb1227d06a14eb54000472f5625abe24098ab5573117d
+              link: https://github.com/shareven/parcel/releases/download/v1.0.67/parcel-v1.0.67.apk
+          - name: F-Droid
+            issue: GH-5213
+            apk:
+              sha256: eec42f4a16693c07b70ccc60bb27f229797a0be118b9df741b1bf9fef7539baa
   - package: com.yahoo.mobile.client.android.finance
     signature:
       - fingerprint: D3:F1:FB:1B:2C:81:E0:96:E3:F5:80:9A:50:3A:FD:A0:CF:AF:56:B9:D3:9D:ED:C6:56:EE:26:60:AC:EF:61:4C
