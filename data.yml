@@ -23759,6 +23759,19 @@ packages:
             issue: GH-3882
             apk:
               sha256: 3aaa8f791bcf75c5cd9057721b519c26befe1d559dbf0c41a93946998be0b248
+  - package: org.codeberg.pako.tubester
+    signature:
+      - fingerprint: 4D:88:2E:5B:23:2E:07:E6:9D:44:B9:B1:30:FD:ED:A2:BF:9B:A6:4A:51:EC:48:62:8C:D1:D0:DB:19:66:5D:13
+        sources:
+          - name: Direct APK Link
+            issue: GH-6234
+            apk:
+              sha256: 5e9fc6d8fd66d5de606efd9f8ae55fe20171638a7d8de6e79bd4cfbc22e6050d
+              link: https://codeberg.org/pako/tubester/releases/download/v1.0.0/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-6234
+            apk:
+              sha256: a0968bc07bea32d9d97a5f69b0c1d13fc4884ced2f4e2f011977786a03d9b270
   - package: org.connectbot
     signature:
       - fingerprint: 08:78:9B:AD:18:CE:8E:C7:B6:63:7B:5E:70:24:5A:76:3A:E5:02:4F:4D:49:AC:85:32:40:47:FB:06:B5:DA:8A
