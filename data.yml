@@ -23987,6 +23987,19 @@ packages:
             issue: GH-6505
             apk:
               sha256: 0672fdaa4454f881ada4c42a9e5c8cf6eaada5fef140e9758a8a14739b62e30b
+  - package: io.github.lunchwine.spacetraderclassic
+    signature:
+      - fingerprint: 40:19:B1:D2:3F:26:E0:D3:70:60:DC:9D:24:5F:E4:04:DC:52:47:91:3A:D0:FC:4E:2E:4F:17:D9:B7:8B:7B:26
+        sources:
+          - name: Direct APK Link
+            issue: GH-7743
+            apk:
+              sha256: 87cbbb0a085e035b4d0f2883683541738a0ac484c088d4987ba4e6679a742ac6
+              link: https://github.com/lunchwine/space-trader-classic/releases/download/v0.9.5/space-trader-classic-0.9.5.apk
+          - name: F-Droid
+            issue: GH-7743
+            apk:
+              sha256: 87cbbb0a085e035b4d0f2883683541738a0ac484c088d4987ba4e6679a742ac6
   - package: io.github.melastore.stanza
     signature:
       - fingerprint: C0:A8:40:76:71:17:55:1D:EF:E6:28:24:99:CF:23:A1:0C:58:6A:42:DA:67:A8:BB:4F:03:8E:F2:97:D6:A4:05
