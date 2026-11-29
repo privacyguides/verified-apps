@@ -5089,6 +5089,19 @@ packages:
             issue: GH-5182
             apk:
               sha256: d9330cb4d11e61f244eef2c81a5fdd0ebbe1ee0a84bd0673bc53e9c418379be7
+  - package: com.dsalmun.luxalarm
+    signature:
+      - fingerprint: 32:6C:B2:FD:81:45:4D:4B:8C:88:81:E4:9C:69:78:90:84:94:83:19:D4:DB:83:2F:A7:59:B5:99:8E:59:15:A7
+        sources:
+          - name: Direct APK Link
+            issue: GH-5137
+            apk:
+              sha256: ecd3943e6406fc574400817dcbf7c9460c58cfb35fa5f6e7e02f77ca9f753911
+              link: https://github.com/salmundani/LuxAlarm/releases/download/v2.4.1/luxalarm.apk
+          - name: F-Droid
+            issue: GH-5137
+            apk:
+              sha256: e05faa807fafc80d630f1b4697f970b038c844dc949d7e3a1b782c966b2e09da
   - package: com.dsemu.drastic
     signature:
       - fingerprint: 81:FB:B6:04:02:BA:CF:84:DD:55:BD:BA:40:9A:34:CB:F1:E1:01:C3:CB:12:4D:3F:CD:84:51:28:57:B5:BF:80
