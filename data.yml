@@ -13019,6 +13019,19 @@ packages:
             issue: GH-3609
             apk:
               sha256: 73aab8692097161b68f62b5fe8b5bac7a582e484f1f1cfdffa90ae3b7be9bd14
+  - package: com.supernova.networkswitch
+    signature:
+      - fingerprint: 0A:7D:D8:E3:0F:F8:B9:18:4E:8B:5D:F3:F4:3F:DC:50:55:B4:DC:36:54:4F:10:01:34:E7:10:2D:4D:82:5F:3A
+        sources:
+          - name: Direct APK Link
+            issue: GH-5091
+            apk:
+              sha256: 29cc70db20c866b0eccefa8467b07fe156f5a62962fbcb6c02b95e63e89c3841
+              link: https://github.com/aunchagaonkar/NetworkSwitch/releases/download/v1.1.0/NetworkSwitch-v1.1.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5091
+            apk:
+              sha256: 29cc70db20c866b0eccefa8467b07fe156f5a62962fbcb6c02b95e63e89c3841
   - package: com.superproductivity.superproductivity
     signature:
       - fingerprint: 16:3C:87:6B:91:7D:76:20:A3:92:92:CC:9D:7C:3C:DF:0C:3C:65:93:24:AB:45:9D:5D:AF:D9:B9:97:11:17:AA
