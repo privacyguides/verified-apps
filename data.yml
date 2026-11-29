@@ -23692,6 +23692,19 @@ packages:
             issue: GH-6648
             apk:
               sha256: 7fc867730b2744cd3fa4c99c268a622c028110034d36b829e46252c7890f25a6
+  - package: io.github.aedev.flow
+    signature:
+      - fingerprint: 43:22:29:4E:D4:CA:A2:D4:29:41:40:09:58:18:08:0F:FE:8A:CC:1F:BE:3C:DC:76:10:7D:F4:5C:52:86:BE:40
+        sources:
+          - name: Direct APK Link
+            issue: GH-7900
+            apk:
+              sha256: fedcfdeefce84ac43b776ca0ad7bae8e89aa717f187dc23dfbffefa0ceb3a53d
+              link: https://github.com/Flow-Tube/Flow/releases/download/v3.0.0/flow-foss-arm64-v8a.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7900
+            apk:
+              sha256: ceab67dc6f22bc6f0afc2dcf6cf07ecd59ddcdff4bb82ce9511d2a807a2867ff
   - package: io.github.akarimarisa.tumblrdownloader
     signature:
       - fingerprint: B8:51:97:50:DE:10:B9:C6:55:19:C0:BB:FA:77:3E:DA:01:70:0A:EB:7E:46:5F:66:09:B4:00:6D:87:D6:E6:F4
