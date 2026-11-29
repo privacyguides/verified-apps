@@ -1939,6 +1939,23 @@ packages:
             issue: GH-793
             apk:
               sha256: 6faf58dae01287869f7bb85717359e6929a366ea5f9ec6eb1325e0dcdd0e70d1
+  - package: com.acszo.redomi.repo
+    signature:
+      - fingerprint: D5:9A:22:5E:71:65:BA:A3:E3:67:AC:43:C6:BE:05:2A:B4:0E:CD:5A:AB:2A:E1:5E:98:9B:8D:66:5A:4F:9B:70
+        sources:
+          - name: Direct APK Link
+            issue: GH-5402
+            apk:
+              sha256: 2676e93a0179356df0cccb9c760e7c56b114eb049c5e539893014586c489bfc9
+              link: https://github.com/acszo/Redomi/releases/download/1.4.3/redomi-release-no-updater.apk
+          - name: F-Droid
+            issue: GH-5402
+            apk:
+              sha256: 2676e93a0179356df0cccb9c760e7c56b114eb049c5e539893014586c489bfc9
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5402
+            apk:
+              sha256: 2676e93a0179356df0cccb9c760e7c56b114eb049c5e539893014586c489bfc9
   - package: com.activision.callofduty.shooter
     signature:
       - fingerprint: 79:AF:5C:28:6E:D6:54:BA:73:44:2D:E7:66:68:BD:4F:A7:FC:92:EC:C3:00:31:67:8B:EC:A8:7C:7F:61:00:70
