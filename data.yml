@@ -1617,6 +1617,23 @@ packages:
             issue: GH-5341
             apk:
               sha256: 81e07d94e7d1146123356fa6c7de4e9078511dff91e15a95df6c2a4db6ae8bf2
+  - package: ch.pete.adbclipboard
+    signature:
+      - fingerprint: DA:12:98:CD:9E:46:79:45:43:E3:38:C3:86:BC:8D:B2:5F:2B:51:21:A1:F8:3D:B8:9F:A9:E3:F9:27:69:6D:78
+        sources:
+          - name: Direct APK Link
+            issue: GH-6907
+            apk:
+              sha256: 0d0cccf7471ffc566d89886ee50813ec3551eba7b36d37c4dbdbf540786da878
+              link: https://github.com/PRosenb/AdbClipboard/releases/download/v3.2/AdbClipboard-3.2_6-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6907
+            apk:
+              sha256: 0d0cccf7471ffc566d89886ee50813ec3551eba7b36d37c4dbdbf540786da878
+          - name: Google Play
+            issue: GH-6907
+            apk:
+              sha256: baf6d5898c35c64b0ea4502f9ef92f0ea0194da9d1cb567ceddef835474bc17a
   - package: ch.pocketpc.nearbyglasses
     signature:
       - fingerprint: 3E:F5:9D:2B:F9:3C:75:64:21:5B:7C:01:6A:D1:DC:28:96:4E:CB:D3:09:5D:FA:56:61:17:4F:B0:01:04:EB:A4
