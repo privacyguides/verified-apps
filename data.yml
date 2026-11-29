@@ -4536,6 +4536,19 @@ packages:
             issue: GH-5697
             apk:
               sha256: e2c0c5d2a1194d26c6cfd78de80317ce5144509e3af1db1f6c6769bf32978c28
+  - package: com.c3r5b8.telegram_monet
+    signature:
+      - fingerprint: 5A:B8:FB:14:2E:CF:82:59:75:13:AA:77:45:A1:E8:5C:86:87:DB:84:0E:DC:A1:3E:59:BC:76:F2:B0:BC:9C:80
+        sources:
+          - name: Direct APK Link
+            issue: GH-7378
+            apk:
+              sha256: 6de68123d8c62cddca84b870d53b3a25a1672d66e234746232cba957262fd49b
+              link: https://github.com/mi-g-alex/Telegram-Monet/releases/download/v13.0.2/Telegram.Monet.13.0.2.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7378
+            apk:
+              sha256: 6de68123d8c62cddca84b870d53b3a25a1672d66e234746232cba957262fd49b
   - package: com.cajavalores.inversor
     signature:
       - fingerprint: 3D:8B:01:C7:C0:F8:DC:73:46:5E:41:0D:C5:48:AA:2E:DF:9B:8D:AA:83:B9:C2:A4:DA:35:9A:AE:AB:DA:B9:E1
