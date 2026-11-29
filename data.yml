@@ -5427,6 +5427,14 @@ packages:
             issue: GH-5679
             apk:
               sha256: b038677d7918f771d7fd43bf55a35068bab7fb7abea19d745a6e5650a1f38fd3
+  - package: com.cnn.mobile.android.phone
+    signature:
+      - fingerprint: C5:47:EA:CB:70:46:0F:12:37:4E:5A:56:B8:E7:65:98:19:91:05:16:1A:8D:75:6B:B5:A8:AC:B0:FD:13:E6:C0
+        sources:
+          - name: Google Play
+            issue: GH-8420
+            apk:
+              sha256: 90e2b7b6b37831db461911afc88c4e5f7cb715661d3676c104689d93704f1152
   - package: com.cocode.babakplayer
     signature:
       - fingerprint: 2C:70:C1:17:EA:37:A1:6A:9B:E5:AC:AB:A9:BB:DD:75:13:01:1D:E0:7D:D5:EA:32:79:B2:A2:32:EF:34:BC:EE
