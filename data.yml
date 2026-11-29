@@ -20440,6 +20440,19 @@ packages:
             issue: GH-7700
             apk:
               sha256: badd99e19644adb6d01ce3dd98afd8694020c080c5854e286754d9fc16900f84
+  - package: dev.sebaubuntu.athena
+    signature:
+      - fingerprint: 3D:3D:6D:87:BE:3C:40:F9:C7:24:32:C0:13:21:07:21:38:1A:89:EF:D6:75:54:61:3A:45:11:8A:BD:83:08:E9
+        sources:
+          - name: Direct APK Link
+            issue: GH-7011
+            apk:
+              sha256: 03d7823c598211808f2b81f6dae8ffad62a3c880cea64863fd3cd2084d91d577
+              link: https://github.com/SebaUbuntu/Athena/releases/download/v2.0.3/app-release.apk
+          - name: F-Droid
+            issue: GH-7011
+            apk:
+              sha256: 03d7823c598211808f2b81f6dae8ffad62a3c880cea64863fd3cd2084d91d577
   - package: dev.secam.simpletag
     signature:
       - fingerprint: 9B:30:CC:CC:B2:2C:D9:DF:FC:6E:F8:E4:FA:78:5C:F1:B4:F8:3F:9D:B1:FC:67:87:2D:09:A9:71:1C:AB:C4:88
