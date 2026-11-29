@@ -18115,6 +18115,19 @@ packages:
             issue: GH-7099
             apk:
               sha256: 238a024429f89a51bff13bdbfba29702fbc3d6b3d9b43563402311031c9b72a6
+  - package: cz.kutner.why
+    signature:
+      - fingerprint: A1:FF:DA:8A:D8:7D:2F:E0:03:3C:1A:35:81:FA:02:71:41:36:59:CF:53:14:B6:F9:54:8A:F6:90:BE:8B:40:A1
+        sources:
+          - name: Direct APK Link
+            issue: GH-7157
+            apk:
+              sha256: 021566cbb7eb500f403c194a9e64eb8f60c3341266e876a4e4a5b99979ddc825
+              link: https://github.com/tukak/why/releases/download/v1.0.2/why-1.0.2.apk
+          - name: F-Droid
+            issue: GH-7157
+            apk:
+              sha256: 883c41017b6f7ff3c08b7a07152894700a1ab926c03c33bb97f55c7a11837f03
   - package: cz.mts.phone
     signature:
       - fingerprint: 9B:02:09:21:6B:F0:48:4B:E6:0B:2F:E1:E5:B0:8B:9E:7B:D8:E9:46:CC:F6:FD:5E:B4:0F:82:03:E6:FF:68:9B
