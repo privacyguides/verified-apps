@@ -724,6 +724,19 @@ packages:
             issue: CB-87
             apk:
               sha256: 03cd6c64c5cb33653c6d250ba98ce3c84c0fa7eea96c9df6f214c131d14c7523
+  - package: app.zimly.backup
+    signature:
+      - fingerprint: FA:1B:72:00:CE:4A:A3:4D:41:AC:35:E4:47:4F:36:99:A4:A2:FB:C7:C6:20:19:49:5D:4B:2B:34:29:C9:4B:E7
+        sources:
+          - name: Direct APK Link
+            issue: GH-4739
+            apk:
+              sha256: 43ed539af99b8280ae6f8f352b9ac5f976844c69d0e9aa9deaf566e77ff5e75b
+              link: https://github.com/zimly/zimly-backup/releases/download/v3.4.1/zimly-app-release.apk
+          - name: F-Droid
+            issue: GH-4739
+            apk:
+              sha256: 43ed539af99b8280ae6f8f352b9ac5f976844c69d0e9aa9deaf566e77ff5e75b
   - package: appinventor.ai_ondraaudy.ADSBFT
     signature:
       - fingerprint: AA:66:5C:0F:41:D2:86:F8:08:23:17:4C:DB:3C:EE:F4:12:D7:20:B5:B2:31:8C:A7:46:FB:BF:08:EF:65:93:28
