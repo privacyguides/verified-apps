@@ -6489,6 +6489,19 @@ packages:
             issue: GH-1810
             apk:
               sha256: 71d3cecd69b644da81682d95fd0030caad4ce90227859236486250d885f2d67e
+  - package: com.freeftp.app
+    signature:
+      - fingerprint: 48:7A:89:F8:44:21:E7:6A:CD:81:69:5C:4F:83:8E:EF:E1:EF:A8:CD:DC:B9:01:2E:11:D7:39:B0:7A:4A:29:A0
+        sources:
+          - name: Direct APK Link
+            issue: GH-6250
+            apk:
+              sha256: 340b747b16e394dc51edfe490cb9d272de196905a3edd0c986a6a0b2cf1a65c8
+              link: https://github.com/builderpepc/free-ftp/releases/download/v1.9.1/FreeFTP-1.9.1.apk
+          - name: F-Droid
+            issue: GH-6250
+            apk:
+              sha256: 340b747b16e394dc51edfe490cb9d272de196905a3edd0c986a6a0b2cf1a65c8
   - package: com.freetime.ssmpc
     signature:
       - fingerprint: FB:4A:98:17:25:8A:42:86:62:BE:72:A7:73:6B:26:65:F4:87:8C:91:31:02:05:5C:F9:E7:6E:E9:F4:5F:62:A7
