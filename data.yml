@@ -5074,6 +5074,19 @@ packages:
             issue: GH-6359
             apk:
               sha256: 59055d1dd83f08d3d0914754eb2d47b7565a1c2eec6e43d5a4ae23920b584798
+  - package: com.cocode.linkqrwallet
+    signature:
+      - fingerprint: 62:B9:20:32:9F:2B:D8:D1:24:A8:6B:77:F5:73:AC:18:E5:1B:2B:A8:C0:ED:42:51:48:CB:69:BC:A9:5E:E2:4A
+        sources:
+          - name: Direct APK Link
+            issue: GH-7463
+            apk:
+              sha256: 78938196ea39f238e7d253d64eacd5fc38714ff886259853e3997a98789f04c8
+              link: https://github.com/cocodedk/LinkQRWallet/releases/download/v1.0.11/LinkQRWallet.apk
+          - name: F-Droid
+            issue: GH-7463
+            apk:
+              sha256: 78938196ea39f238e7d253d64eacd5fc38714ff886259853e3997a98789f04c8
   - package: com.codedead.advancedportchecker
     signature:
       - fingerprint: D7:B6:2E:97:1F:CE:13:67:8E:83:AE:54:83:37:42:7A:2B:8A:77:96:85:34:50:6F:F0:23:BA:C3:D7:3B:2D:B0
