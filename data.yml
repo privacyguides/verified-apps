@@ -26062,6 +26062,19 @@ packages:
             issue: GH-4350
             apk:
               sha256: 5606e03804b6316c18b4412b9e87616da75a5c66e24b44e92412665b4ee6e29f
+  - package: it.trenirt
+    signature:
+      - fingerprint: 6D:C3:22:4C:91:BF:51:B3:4B:9B:5C:9C:73:8A:1A:EC:9B:A0:05:CB:58:51:6D:0F:CB:91:B8:52:DA:9F:7B:EE
+        sources:
+          - name: Direct APK Link
+            issue: GH-8308
+            apk:
+              sha256: 94ccd239cc6e44df7e119e0ae8b1950bbabd3c2786bf1385b66df83d2f21f28f
+              link: https://github.com/rglauco/TreniRT/releases/download/1.7.3/TreniRT-1.7.3.apk
+          - name: F-Droid
+            issue: GH-8308
+            apk:
+              sha256: 822f08ad861499c5551b4ab32472c7d3d4e907798e8d7340eac6c4db165f72cb
   - package: jdm.apps.cryptotracker
     signature:
       - fingerprint: 2A:05:70:40:9F:41:A0:5D:F1:7E:D6:1F:FC:86:99:7D:CC:92:0C:81:2B:FF:DF:0D:CE:12:3C:ED:AE:BD:4B:0B
