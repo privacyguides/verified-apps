@@ -1751,6 +1751,16 @@ packages:
             issue: GH-2186
             apk:
               sha256: ba357e956478242473c8e925c5cbad6d656de0926117172bd58a8bfdd913b974
+  - package: capital.cocos.app.twa
+    signature:
+      - fingerprint: 48:88:C4:B2:9C:59:0D:04:E9:F3:83:11:EE:C7:8A:5E:8D:C4:CC:A5:55:77:4B:EA:FE:2A:C7:98:EA:B3:88:38
+        sources:
+          - name: Google Play
+            issue: GH-8554
+            apk:
+              sha256: 0c7e73249f4e24a2bdc019777f09e31825f1885760ab95dd1d728ad71b2e0e62
+          - name: HTTPS Verified Domain
+            issue: GH-8554
   - package: cat.mvmike.minimalcalendarwidget
     signature:
       - fingerprint: 9D:BD:19:1D:E5:F6:9A:66:B2:AF:5B:2C:80:F1:EF:A3:73:93:08:28:39:4D:61:A0:4C:AF:15:9E:1F:2F:5F:EA

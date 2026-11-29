@@ -165,6 +165,15 @@ domains:
         fingerprints:
           - 14:E6:70:A0:B3:F2:0E:5C:40:65:BC:8D:CD:60:3E:1E:B4:2B:28:EE:75:03:97:52:A7:1F:0A:7B:F5:A8:52:DA
           - 26:3F:42:88:D6:DD:54:B9:BE:2E:02:DC:AD:91:D8:C3:30:20:BF:11:BA:74:6C:68:A0:84:C5:3B:C3:08:BD:D2
+  - domain: app.cocos.capital
+    method: https
+    issue:
+      - GH-8554
+    checked: "2026-11-29T08:57:09Z"
+    packages:
+      - package: capital.cocos.app.twa
+        fingerprints:
+          - 48:88:C4:B2:9C:59:0D:04:E9:F3:83:11:EE:C7:8A:5E:8D:C4:CC:A5:55:77:4B:EA:FE:2A:C7:98:EA:B3:88:38
   - domain: app.deel.com
     method: https
     issue:
