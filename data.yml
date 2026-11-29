@@ -783,6 +783,19 @@ packages:
             apk:
               sha256: cba4c461553ea74eb25a7b2e1842419c7f4f40adc619b10d518c114204b7e846
               link: https://github.com/ReVanced/revanced-manager/releases/download/v2.6.0/revanced-manager-2.6.0.apk
+  - package: app.scratchpad.launcher
+    signature:
+      - fingerprint: E9:0C:58:22:94:67:37:8A:AA:50:46:33:39:69:FE:9A:19:9D:77:16:B8:86:3F:D1:42:27:B6:10:64:D3:AF:7C
+        sources:
+          - name: Direct APK Link
+            issue: GH-6720
+            apk:
+              sha256: 9c717e8018388ed351ae24fb6bf8960f1a779ace403da23a47f8ca4ebd79fc79
+              link: https://github.com/mstcgalis/scratchpad-launcher/releases/download/v1.1.11/ScratchpadLauncher-v1.1.11.apk
+          - name: F-Droid
+            issue: GH-6720
+            apk:
+              sha256: a1ad7184a13bfcb2ed8e05606067682ecf7e29c676932c481f68d1e66135eb12
   - package: app.simple.inure
     signature:
       - fingerprint: 4A:3F:71:11:42:25:08:05:C7:BB:5C:0A:5A:32:87:63:1B:DB:94:88:16:E6:F4:AF:C9:52:4D:0E:B4:6B:6B:1B
