@@ -20418,6 +20418,19 @@ packages:
             issue: GH-3258
             apk:
               sha256: a61a075c103f1c8a699655a9554479cbb434d807d981f225bf2344b99c945e45
+  - package: dev.tn3w.shelf
+    signature:
+      - fingerprint: 3E:2D:6F:28:66:C8:FA:3E:A8:92:7E:C5:97:47:AA:DA:5D:FD:52:16:2F:DF:08:75:68:00:20:95:AB:65:4A:7D
+        sources:
+          - name: Direct APK Link
+            issue: GH-6987
+            apk:
+              sha256: 7fac554981163bcc30325a7eca9a147495407272a2e33ccfd6078d981544e02e
+              link: https://github.com/tn3w/Shelf/releases/download/v1.2.1/shelf-fdroid.apk
+          - name: F-Droid
+            issue: GH-6987
+            apk:
+              sha256: b3db8602d7957a18e5024fa3494f396f0afa5f4a115089a7e4bc61750d1018bb
   - package: dev.tulis.readbear
     signature:
       - fingerprint: BA:29:5F:BF:D8:57:41:ED:AC:5C:37:72:43:0B:BA:B1:91:81:91:E8:99:90:D8:6C:87:17:B4:39:95:93:37:12
