@@ -5206,6 +5206,23 @@ packages:
             issue: GH-691
             apk:
               sha256: f79a68926d49f89116d3d7adf21bdeab444fb27132540f7d48f8c86fd84959dd
+  - package: com.daklok.biblelockscreen
+    signature:
+      - fingerprint: 37:46:EB:BE:2F:38:77:52:14:8C:BE:59:D1:FA:EA:F7:49:18:0E:03:DC:A0:58:00:D8:0B:BF:44:96:32:A9:D7
+        sources:
+          - name: Direct APK Link
+            issue: GH-6955
+            apk:
+              sha256: a8398b30735ab837555e32e4f419f16fc019cbef8af2031febe3b911c29c59ed
+              link: https://github.com/DaKlok/BibleLockScreen/releases/download/2.3/app-release.apk
+          - name: F-Droid
+            issue: GH-6955
+            apk:
+              sha256: c1a61109bfc9a65c43d6c1e26ee2e37dec65603cf40308c5dacded91f39fbdbd
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6955
+            apk:
+              sha256: c1a61109bfc9a65c43d6c1e26ee2e37dec65603cf40308c5dacded91f39fbdbd
   - package: com.danefinlay.ttsutil
     signature:
       - fingerprint: 23:AD:7A:69:53:F6:E6:AB:74:25:1F:53:4E:0D:E8:1E:7B:EB:18:F8:37:C7:AA:65:E7:F3:5B:D7:0F:77:8B:3D
