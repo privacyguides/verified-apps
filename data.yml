@@ -847,6 +847,19 @@ packages:
             issue: GH-5257
             apk:
               sha256: a220edc078efcc63f7d14b9f2d2a7b7079acd2e0f48c6ede9f9b9bcbdd5222d2
+  - package: app.sopadeletras
+    signature:
+      - fingerprint: 31:5A:91:40:A3:AD:2E:68:22:F0:DA:34:76:E1:F1:00:9D:E6:2D:32:54:6C:70:25:B5:A2:1F:AA:2B:6A:06:EE
+        sources:
+          - name: Direct APK Link
+            issue: GH-7124
+            apk:
+              sha256: 27568c59634e48e6d6dd874346889932bb915c01807a8f6ab17085ea361ffc0d
+              link: https://github.com/SyscallBrain/SopaDeLetras/releases/download/v1.0.4/SopaDeLetras-v1.0.4.apk
+          - name: F-Droid
+            issue: GH-7124
+            apk:
+              sha256: f6d08daf6d030372d10b2fa6d2ace4c1f9ede337edc2b395282d1cfd90c2e0e4
   - package: app.sterna
     signature:
       - fingerprint: CF:2D:00:7F:7B:FA:44:E0:8E:20:94:3D:E4:FE:17:FB:08:73:70:7F:D7:59:D6:DB:9C:AD:B1:F4:B2:AA:ED:C4
