@@ -6470,6 +6470,19 @@ packages:
             issue: GH-5211
             apk:
               sha256: ab8531fb190f9b0e77a1b7043adb18e1e40e7e0f1e09a0e202e3e1789ca8a4c6
+  - package: com.github.abakum.crocson
+    signature:
+      - fingerprint: 15:EA:33:2B:2B:0F:96:A2:FC:F1:CF:CB:77:D4:35:2C:F2:AE:5A:F6:4E:86:9E:9F:C5:16:27:AD:57:88:AD:5C
+        sources:
+          - name: Direct APK Link
+            issue: GH-5340
+            apk:
+              sha256: 6a7d1957ab206050ca92d6e564257bc7511ec3d72b442ef36f9393f42bc26643
+              link: https://github.com/abakum/crocson/releases/download/v1.11.77/crocson-arm.apk
+          - name: F-Droid
+            issue: GH-5340
+            apk:
+              sha256: 5f455690c7c359ec2c850f84740f52ab069d237e0b671eac111756afe05dc5ec
   - package: com.github.android
     signature:
       - fingerprint: DF:08:C9:F2:D8:09:18:9D:9D:50:64:97:C1:57:45:A7:39:5A:41:53:6E:FB:43:3E:3A:EE:1A:ED:BE:11:B2:61
