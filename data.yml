@@ -22913,6 +22913,19 @@ packages:
             issue: GH-3792
             apk:
               sha256: baa7dbeed6a2b2fd76ea22c472d6563d79fdbd6c3dda985e110311fd33b10a46
+  - package: io.github.fseixaspt.psyjournal
+    signature:
+      - fingerprint: B9:DA:7A:E5:F0:0C:C2:32:23:F4:58:20:83:5F:94:A3:26:14:9D:63:45:59:79:92:CD:66:01:EF:44:B7:04:8F
+        sources:
+          - name: Direct APK Link
+            issue: GH-7431
+            apk:
+              sha256: 987fc69c0025f594fde738416786c4557de4257dc1be6fe19082e5ba35c60a8b
+              link: https://github.com/FSeixasPT/PsyJournal/releases/download/v12.1.1/PsyJournal-12.1.1.apk
+          - name: F-Droid
+            issue: GH-7431
+            apk:
+              sha256: 987fc69c0025f594fde738416786c4557de4257dc1be6fe19082e5ba35c60a8b
   - package: io.github.giuig.auraninja
     signature:
       - fingerprint: A8:4D:E9:75:4F:65:37:68:5A:BB:56:CB:73:E0:66:FF:0D:0C:C0:E9:C1:EF:6B:29:A4:DB:A1:DE:49:3C:D4:D4
