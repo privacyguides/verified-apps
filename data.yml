@@ -2277,6 +2277,19 @@ packages:
             issue: GH-3522
             apk:
               sha256: 5144ae922af78bfa8b80721723c9abc72125c837d4dc4fe94c669b82f655d2e9
+  - package: com.ahmedsamy.purelink
+    signature:
+      - fingerprint: ED:DA:E3:44:1B:A1:9E:51:6C:DC:F0:4C:73:E9:9B:0B:C9:55:08:11:26:9B:83:4F:AB:F9:6E:60:B3:6D:FF:3B
+        sources:
+          - name: Direct APK Link
+            issue: GH-6376
+            apk:
+              sha256: 06d521009487cd0c6f5e980c54b26d7e29154a496fe82ad246823465af640b5e
+              link: https://github.com/ahmedthebest31/PureLink-Android/releases/download/v4.0.0/purelink-v4.0.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6376
+            apk:
+              sha256: 06d521009487cd0c6f5e980c54b26d7e29154a496fe82ad246823465af640b5e
   - package: com.ahnlab.v3mobileplus
     signature:
       - fingerprint: 68:1B:36:45:0F:DF:B8:08:A2:2F:ED:7E:61:0B:EF:B4:6C:19:FA:3A:58:00:0B:B0:D9:15:7E:30:01:09:82:31
