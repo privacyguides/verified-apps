@@ -23791,6 +23791,19 @@ packages:
             issue: GH-1522
             apk:
               sha256: 2a250ca66e9b712015da8563a3b91cbc8eaf8940d081bd352d8a60ba9089ea83
+  - package: io.github.antonkulaga.glucowatch
+    signature:
+      - fingerprint: 1C:92:CB:AE:CD:95:FD:EE:F8:69:58:4F:63:6D:02:18:0D:B2:2F:1E:36:39:12:D1:D0:96:AF:01:33:51:E6:D1
+        sources:
+          - name: Direct APK Link
+            issue: GH-7919
+            apk:
+              sha256: 9f23832b5983f81cb100214c38b371aaac74029d63abc795dfa9549294029cdc
+              link: https://github.com/GlucoseDAO/glucowatch/releases/download/v0.1.18/glucowatch-0.1.18.apk
+          - name: F-Droid
+            issue: GH-7919
+            apk:
+              sha256: 9f23832b5983f81cb100214c38b371aaac74029d63abc795dfa9549294029cdc
   - package: io.github.artcraftandroid.pdfcraft
     signature:
       - fingerprint: 73:56:D5:8A:E3:44:6B:3E:6C:C4:57:D0:B9:90:17:00:37:6C:78:73:10:C9:DB:A1:4E:9C:11:86:65:88:EE:B5
