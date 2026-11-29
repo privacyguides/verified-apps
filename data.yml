@@ -3028,6 +3028,19 @@ packages:
             issue: GH-6486
             apk:
               sha256: 5900853e5b08d46ccd9033086720baa5d2223c750bd186be312c0aa28f994f72
+  - package: com.andebugulin.nfcguard
+    signature:
+      - fingerprint: 75:0A:F0:89:0D:D1:20:B7:50:AF:BC:69:66:8E:B2:4F:59:F4:19:FE:FB:0A:61:6D:B3:19:61:75:A6:D3:B2:F4
+        sources:
+          - name: Direct APK Link
+            issue: GH-7467
+            apk:
+              sha256: 500f83f492ef46a28334fba815b31179b7ea8a4de040b6d68bef8a42783b69bb
+              link: https://github.com/Andebugulin/nfcGuard/releases/download/v1.3.2/nfcGuard_v1.3.2.apk
+          - name: F-Droid
+            issue: GH-7467
+            apk:
+              sha256: 1c59c481fd0f2891dc6020dc3ca9ce8cab1837a0c8f6b2cd299835a17dd80889
   - package: com.andoku.three.gp
     signature:
       - fingerprint: EF:B3:C2:A3:E3:BA:8B:95:7F:EA:31:6A:80:CF:5A:2D:9C:2B:52:4F:D3:41:0E:F0:DB:76:88:20:39:D3:93:C8
