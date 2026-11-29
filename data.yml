@@ -25105,6 +25105,23 @@ packages:
             issue: GH-2540
             apk:
               sha256: ff978a7ef07c4242bc637677c773ceb8648aec3816ba403604a91c3ff62a1891
+  - package: org.yrovas.linklater
+    signature:
+      - fingerprint: 51:26:BB:0A:02:DD:A4:83:A1:71:B6:FC:22:57:8B:39:02:42:7F:73:21:3D:76:22:5A:99:B5:63:48:62:AF:CA
+        sources:
+          - name: Direct APK Link
+            issue: GH-5880
+            apk:
+              sha256: b2b9dfc52b0ea62b5d4e37034dc0671d6d9359cb67ed5da844c9467f8a6fd403
+              link: https://github.com/danielyrovas/linklater/releases/download/2.2/linklater-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5880
+            apk:
+              sha256: 89e0d4af29d4cd86edc7cea4a38a0e4032e2b0b328cc03d6e20f5110f209d805
+          - name: Google Play
+            issue: GH-5880
+            apk:
+              sha256: a7f79ef661cbea34eca801f3aa1bd39bc6f0c0f6d07511454f5d216c931a0ac4
   - package: org.yuttadhammo.BodhiTimer
     signature:
       - fingerprint: 0F:C1:3F:96:AB:24:55:52:D6:32:59:B9:0C:FF:55:03:1D:56:F0:5A:7D:55:14:0C:A4:00:41:4C:F6:34:3E:0F
