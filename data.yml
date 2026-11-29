@@ -27905,6 +27905,19 @@ packages:
             issue: GH-4302
             apk:
               sha256: c888d9ac86d2f2efef0d5891722d47e4cfff6c42273319f6f87fede306f66065
+  - package: xyz.ptgms.tosdr
+    signature:
+      - fingerprint: 1F:DD:27:FE:6B:B7:7E:29:56:36:9C:36:DB:26:6F:4A:DA:F1:0A:2A:80:69:3E:4B:AC:55:F7:22:7F:05:B9:F0
+        sources:
+          - name: Direct APK Link
+            issue: GH-6470
+            apk:
+              sha256: 5e785e28a79e2193ca8a4d96a6638f1e27cee172c4d640dd340d07b14ce99232
+              link: https://github.com/tosdr/tosdr-android/releases/download/v2.1.2/app-foss-release.apk
+          - name: F-Droid
+            issue: GH-6470
+            apk:
+              sha256: 5e785e28a79e2193ca8a4d96a6638f1e27cee172c4d640dd340d07b14ce99232
   - package: xyz.zedler.patrick.doodle
     signature:
       - fingerprint: 64:50:87:9B:2C:3E:90:FF:37:99:03:A7:2A:ED:74:F2:E4:63:F7:96:43:3C:CC:B0:30:F6:BE:D7:78:43:78:B1
