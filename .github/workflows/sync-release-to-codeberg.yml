@@ -2,9 +2,9 @@ name: Sync Release to Codeberg
 
 on:
   release:
+    # "released" fires together with "published" and only started a second, identical run.
     types:
       - published
-      - released
       - edited
   workflow_dispatch:
     inputs:

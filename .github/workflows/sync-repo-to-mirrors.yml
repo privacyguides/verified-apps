@@ -3,10 +3,11 @@ name: Sync to Mirrors
 permissions:
   contents: read
 
+# A new branch or tag also sends a push event, so "create" is not listed: it only started a
+# second mirror run in the same second.
 on:
   push:
   delete:
-  create:
   workflow_call:
 
 # Ensures that only one mirror task will run at a time.
