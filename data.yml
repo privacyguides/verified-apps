@@ -17969,6 +17969,19 @@ packages:
             issue: GH-3258
             apk:
               sha256: a61a075c103f1c8a699655a9554479cbb434d807d981f225bf2344b99c945e45
+  - package: dev.uint.qrserv
+    signature:
+      - fingerprint: DF:B4:DA:EE:79:FF:F9:95:B8:F8:75:29:5E:01:CF:E3:B3:9C:11:1E:D9:03:DE:E0:13:A5:A9:CA:AD:2B:BA:65
+        sources:
+          - name: Direct APK Link
+            issue: GH-5521
+            apk:
+              sha256: d914de1e5df1d03ccda7da4661c7d389969985a53835db275aa71f34d9e40b0c
+              link: https://github.com/uintdev/qrserv/releases/download/v3.1.2/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5521
+            apk:
+              sha256: 93ddf230d23c0f32b02a0c529729e1f4d0b16b802f63293229fea0605d390c91
   - package: dev.xitee.sleeptimer
     signature:
       - fingerprint: 87:E5:FE:65:C5:8D:5B:84:06:D2:39:D6:8E:7A:9D:6D:7F:40:24:5E:E6:C3:A1:F4:58:E6:70:94:B0:A6:7F:B0
