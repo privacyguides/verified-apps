@@ -2011,6 +2011,19 @@ packages:
             issue: GH-7907
             apk:
               sha256: 6e4d6510c35b3d642e0259ab74b832ef11b9f68a6526df22c0b3c89299c197b8
+  - package: com.aka.alarm
+    signature:
+      - fingerprint: 22:CA:24:9C:6F:8A:BF:31:90:C9:E8:AA:B2:10:8C:E4:EC:6C:07:36:6C:1B:06:77:97:B4:4F:4A:3C:0D:D5:38
+        sources:
+          - name: Direct APK Link
+            issue: GH-4500
+            apk:
+              sha256: ea4de2ad36403b55205032e5d00127926b6fd25c3c2bf92573467d82e0f32850
+              link: https://github.com/seeingred/aka-alarm/releases/download/v1.1.4/aka-alarm-v1.1.4.apk
+          - name: F-Droid
+            issue: GH-4500
+            apk:
+              sha256: 5aa74e093f5e83ad0404cd2aac845fe8138835545a6e04ebf3d8d39f32939b05
   - package: com.akslabs.circletosearch
     signature:
       - fingerprint: F0:A7:83:EB:E9:ED:90:38:74:E9:9C:E3:5F:7D:10:89:7F:99:09:A0:E3:82:68:83:BD:D8:37:55:70:4E:D5:B5
