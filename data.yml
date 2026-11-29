@@ -11628,6 +11628,19 @@ packages:
             issue: GH-2752
             apk:
               sha256: 5a952ae5d883f03d885c56cdd898089cf2f049d5337afc42ff044e65af347e14
+  - package: com.mhdni.euphony
+    signature:
+      - fingerprint: CE:6A:67:A8:B1:2A:E6:CF:86:73:7C:E7:25:71:2D:B6:27:74:53:16:C4:91:9B:29:CD:25:36:4E:CA:C3:36:EA
+        sources:
+          - name: Direct APK Link
+            issue: GH-7452
+            apk:
+              sha256: f8c9fe0fc7d0626638c614b2474b711d71fcbc39c220a327d3f40f58992ddd5b
+              link: https://github.com/MohammedNihadv/Euphony/releases/download/v1.0.1/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-7452
+            apk:
+              sha256: 6db3e92ad3491ee124e08be9a3c00f28edd55f929ae0b8c182d132cefda0afff
   - package: com.mi.globalbrowser
     signature:
       - fingerprint: |-
