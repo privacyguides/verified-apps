@@ -23187,6 +23187,19 @@ packages:
             issue: GH-2059
             apk:
               sha256: cf77b706a59a56113c0ed0f92b35f9a720e5d074d39b25f4c6c559c3145c67ae
+  - package: org.asafonov.accelerace
+    signature:
+      - fingerprint: 35:D2:9B:4E:43:93:E3:DD:C7:DE:17:16:8D:A6:42:17:70:97:52:94:69:39:6F:9E:F9:D2:6E:A7:E6:20:BF:BD
+        sources:
+          - name: Direct APK Link
+            issue: GH-6074
+            apk:
+              sha256: fe705a1599e6ce0c86f6a288bc361c9ffb3f6885dcfcc0baacca1921fe7a5a9e
+              link: https://github.com/asafonov/accelerace.apk/releases/download/0.12/app-release.apk
+          - name: F-Droid
+            issue: GH-6074
+            apk:
+              sha256: fe705a1599e6ce0c86f6a288bc361c9ffb3f6885dcfcc0baacca1921fe7a5a9e
   - package: org.astermail.android
     signature:
       - fingerprint: 88:B0:A8:A6:FB:94:EE:73:A4:54:A0:F9:27:32:BD:40:8E:92:E5:1E:C1:E9:55:67:44:E5:F0:05:56:10:09:77
