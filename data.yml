@@ -10927,6 +10927,19 @@ packages:
             issue: GH-1624
             apk:
               sha256: 77d64f300534f9068fb8441fc62d8baa97698d2cf5e7b04e5133f0736399fc59
+  - package: com.noty.app
+    signature:
+      - fingerprint: C1:12:91:80:4C:FF:F1:C4:DF:08:BD:52:37:92:F6:4C:84:E0:3C:27:6A:B4:77:32:D9:FC:3E:3F:62:F7:8D:92
+        sources:
+          - name: Direct APK Link
+            issue: GH-5406
+            apk:
+              sha256: e8b8abb0884ff455ccccbf7211686fe1293471bf7f969823f0ece042619ee08d
+              link: https://github.com/usamaiqb/noty/releases/download/v1.0.3/noty-v1.0.3.apk
+          - name: F-Droid
+            issue: GH-5406
+            apk:
+              sha256: 47f5827a200d1622f59c1e349a03af96d20b0e3b323a377643294588cf63616d
   - package: com.novadial.phone
     signature:
       - fingerprint: FA:F2:7F:E0:B3:7E:52:05:74:C1:AC:A0:7B:82:10:98:20:96:F0:78:09:A9:E5:CC:79:57:10:40:75:18:46:AE
