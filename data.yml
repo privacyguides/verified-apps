@@ -22709,6 +22709,23 @@ packages:
             issue: GH-4183
             apk:
               sha256: f983f01f92fb8bb24260c0fd6de67d83541ef70b0b06cd498bf2e6d3ffe07a59
+  - package: eu.woshicado.circletoshare
+    signature:
+      - fingerprint: 45:4E:1A:49:73:0A:3D:AD:95:A9:08:D9:6E:42:50:3E:C9:47:28:AD:53:8B:02:AE:8D:4C:EC:53:82:BD:F6:36
+        sources:
+          - name: Direct APK Link
+            issue: GH-7920
+            apk:
+              sha256: b35107e2b64f5e84f23aae66e0ce52f6f8025615d191d56416471b62b6c5dbc9
+              link: https://github.com/woshicado/circle-to-share/releases/download/v0.3.3/circle-to-share-v0.3.3.apk
+          - name: F-Droid
+            issue: GH-7920
+            apk:
+              sha256: e2c9b6056c1bd5e35c91cb8d721e2923c3aa5e00fabe2c10ba8703183cf9cb2c
+          - name: Google Play
+            issue: GH-7920
+            apk:
+              sha256: 008fcfe6c80f3ba74ade5b63c382395e9f67418c6f2a0abd9d5764311d4cd141
   - package: eu.zimbelstern.tournant
     signature:
       - fingerprint: A2:3D:B5:FD:8A:AB:1B:88:05:11:25:E1:27:60:05:77:E3:DC:BC:80:FF:73:DD:FC:4A:8D:24:5B:17:65:C1:3F
