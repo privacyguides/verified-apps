@@ -4186,6 +4186,12 @@ packages:
               sha256: acc4c2c51d4a78eb74e0e0bca7c634e0db2cd69c74aabf5ef6bf55eac771c7a7
   - package: com.best.deskclock
     signature:
+      - fingerprint: 91:AE:C6:48:08:91:8F:21:CF:EC:27:33:9C:C5:BD:3F:52:97:59:FC:79:AC:32:BA:43:79:53:15:95:BD:37:5C
+        sources:
+          - name: F-Droid
+            issue: GH-7948
+            apk:
+              sha256: 2593a1d317aae96b17810b32749a35e7d8fe2658a4c44d5057ce058036b9d1f5
       - fingerprint: 95:8E:CB:D2:3C:F3:DC:04:3B:0A:34:37:2C:06:8E:34:27:5A:D8:C1:F2:A1:97:4D:77:91:63:A2:22:A8:99:9E
         sources:
           - name: Direct APK Link
