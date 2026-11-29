@@ -18848,6 +18848,19 @@ packages:
             issue: GH-6505
             apk:
               sha256: 0672fdaa4454f881ada4c42a9e5c8cf6eaada5fef140e9758a8a14739b62e30b
+  - package: io.github.mgdx.rouelibre
+    signature:
+      - fingerprint: 1D:E5:86:D6:80:F3:29:6F:2D:1A:A0:5D:D5:14:7F:D3:DE:18:7A:5D:A1:5A:1F:5D:88:7D:0A:82:A1:E6:ED:89
+        sources:
+          - name: Direct APK Link
+            issue: GH-5202
+            apk:
+              sha256: 0e2fe7a1fede4546ef745f8c62fa5298ab1414661e22a848a48af8f56ee3343b
+              link: https://github.com/mgdx/RoueLibre/releases/download/v1.2.3/roue-libre-1.2.3-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-5202
+            apk:
+              sha256: fbe7fb20861bda11cd815957db0dc2bade1bf1b83ebb3ce6cd4a14b49fe1b596
   - package: io.github.mlm_games.musicore
     signature:
       - fingerprint: 4A:ED:2F:69:1D:F6:4A:7B:0F:EA:25:A6:B8:C8:01:83:C6:DC:52:0E:04:9D:AC:01:78:DE:FA:1D:64:72:22:8F
