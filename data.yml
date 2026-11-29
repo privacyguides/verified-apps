@@ -8123,6 +8123,19 @@ packages:
             issue: GH-677
             apk:
               sha256: 8cc65dcaf4c1b82bfb9afd3e29194ec27563bdcc9533787381e70d9710d1f945
+  - package: com.inspiredandroid.kai
+    signature:
+      - fingerprint: 99:63:A2:72:DC:38:28:E2:3C:CD:DD:F2:12:1A:32:AD:42:8C:66:33:F1:88:C5:C2:63:B7:44:14:DC:20:A3:3F
+        sources:
+          - name: Direct APK Link
+            issue: GH-5247
+            apk:
+              sha256: a672ce9193406d5dd90a9764dd5cb2db592bbc2cfe60c303aba9f68d0aeefdf1
+              link: https://github.com/SimonSchubert/Kai/releases/download/v3.1.0/Kai-3.1.0-android.apk
+          - name: F-Droid
+            issue: GH-5247
+            apk:
+              sha256: c330df6420e5be9db2f9d60a6b277302fccb366fb3ff0e422145f5c1a8188735
   - package: com.instacart.client
     signature:
       - fingerprint: 63:B7:7B:DC:EC:15:67:5F:E0:15:15:6D:82:0F:04:02:1A:BD:A7:1C:3E:67:EC:00:F2:56:29:20:6B:21:0F:72
