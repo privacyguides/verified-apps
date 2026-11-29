@@ -10032,6 +10032,12 @@ packages:
               sha256: b5dc36da255c287403761302028663eac1892db91e4d4f20c3fc7b6881500986
   - package: com.kgurgul.cpuinfo
     signature:
+      - fingerprint: 1A:70:57:02:3B:8E:70:77:5A:4D:3F:86:F9:C5:1C:FF:1F:FB:35:51:AA:24:27:9F:3E:AA:32:F1:BB:10:37:E6
+        sources:
+          - name: F-Droid
+            issue: GH-7066
+            apk:
+              sha256: add5b106513c85c99689134959f1ed522bbd9ef54478d9e522b7d5658b33849d
       - fingerprint: AF:24:23:BE:B5:89:E5:5F:DF:95:1F:DE:2F:23:ED:AA:78:5F:57:C7:14:76:4A:FB:BD:D1:5A:85:F1:AE:D3:3C
         sources:
           - name: Google Play
