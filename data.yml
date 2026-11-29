@@ -18757,6 +18757,19 @@ packages:
             issue: GH-868
             apk:
               sha256: 8af44ab270b9a75d88b0933af5d508311858d02c7df41bf39c7c8b52f582f556
+  - package: io.github.rastislavpapp.justopenlinksinabrowser
+    signature:
+      - fingerprint: 45:14:C9:05:86:53:0D:50:22:C5:CE:C5:B2:49:8E:F7:78:77:77:78:55:3D:F1:CE:6C:1B:F2:CB:52:73:6C:D9
+        sources:
+          - name: Direct APK Link
+            issue: GH-5129
+            apk:
+              sha256: fc8fce3039e5b857daea3dd7a326001de855e079005848d9b0f95581f646c1a7
+              link: https://github.com/rastislavpapp/just-open-links-in-a-browser/releases/download/1.0.1/just-open-links-in-a-browser-1.0.1.apk
+          - name: F-Droid
+            issue: GH-5129
+            apk:
+              sha256: fc8fce3039e5b857daea3dd7a326001de855e079005848d9b0f95581f646c1a7
   - package: io.github.ratul.topactivity
     signature:
       - fingerprint: 09:25:2C:35:33:C4:37:89:57:D2:2E:AD:91:65:DB:D9:1F:B2:52:11:9E:7F:CE:7E:B5:95:DC:CA:6C:4B:67:48
