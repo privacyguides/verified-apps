@@ -1093,6 +1093,15 @@ domains:
       - package: com.newsblur
         fingerprints:
           - 5C:5E:93:50:3C:6A:C4:89:88:6A:29:BE:0C:28:6B:A6:04:82:E2:C2:5A:A6:D6:EF:56:84:FD:6E:8F:D7:C3:19
+  - domain: nextspaceflight.com
+    method: https
+    issue:
+      - GH-8502
+    checked: "2026-11-29T08:47:58Z"
+    packages:
+      - package: com.nextspaceflight.android.nextspaceflight
+        fingerprints:
+          - 51:2B:81:89:3B:13:FF:AD:9D:69:3C:EE:91:A4:16:0C:33:11:90:8F:36:95:29:F9:95:6E:7E:1D:E0:DE:10:F0
   - domain: nlziet.nl
     method: https
     issue:

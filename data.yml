@@ -13264,6 +13264,16 @@ packages:
             issue: GH-1349
             apk:
               sha256: b14698c03ca6bc44c0e4504ecc80eff6df597ab5629b42f4dcce4f7393f38bba
+  - package: com.nextspaceflight.android.nextspaceflight
+    signature:
+      - fingerprint: 51:2B:81:89:3B:13:FF:AD:9D:69:3C:EE:91:A4:16:0C:33:11:90:8F:36:95:29:F9:95:6E:7E:1D:E0:DE:10:F0
+        sources:
+          - name: Google Play
+            issue: GH-8502
+            apk:
+              sha256: fb30128a634a9c653ca497440be4fb7bcee72b3afd09c891f8b2ee62f0c0c1b3
+          - name: HTTPS Verified Domain
+            issue: GH-8502
   - package: com.nfcarchiver.banana_split
     signature:
       - fingerprint: 37:67:29:F4:72:5C:06:37:A4:2C:0D:C9:8B:E7:CD:D6:5C:28:3B:37:9C:3C:90:3F:87:5D:FB:09:6F:C6:D0:02
