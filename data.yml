@@ -19958,6 +19958,19 @@ packages:
             issue: GH-3253
             apk:
               sha256: 4448b88fbe686329a01d754e6ad58a37051ba86c2570ede884d00fa6dc1a93b9
+  - package: dev.alcini.cprbeat
+    signature:
+      - fingerprint: 12:9F:19:E1:CA:54:F1:79:FA:58:E0:F0:60:1F:6B:8B:F3:AA:9F:A4:35:C5:7D:3F:77:F1:E0:F0:64:BF:C5:23
+        sources:
+          - name: Direct APK Link
+            issue: GH-7210
+            apk:
+              sha256: c458a0e9f455d18a5745a9e0a24c5e2cd2fcae60e4f9b030550f682abec5356f
+              link: https://github.com/alessioalcini/cpr-beat/releases/download/v0.3.1/cpr-beat-0.3.1.apk
+          - name: F-Droid
+            issue: GH-7210
+            apk:
+              sha256: e486f542352982302f447212673dc5ed8a2354d6794a02fbe913e1ff84ecc7da
   - package: dev.anilbeesetti.nextplayer
     signature:
       - fingerprint: 60:6C:AE:7F:5F:88:12:2A:05:AB:88:61:60:E4:D4:D6:8F:23:F3:C6:7C:32:07:4D:96:35:58:A1:22:3C:48:90
