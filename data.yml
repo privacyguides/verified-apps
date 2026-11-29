@@ -4893,6 +4893,14 @@ packages:
               sha256: 3904536956da0f08934f602a9ecb86893eec87798505bce0b3a8d92aacc8e2dd
           - name: HTTPS Verified Domain
             issue: GH-7994
+  - package: com.brunoschalch.timeuntil
+    signature:
+      - fingerprint: 4A:FC:03:A2:7F:3B:F1:24:70:2E:24:12:17:56:1E:FF:16:49:FA:E6:F5:BA:55:08:A2:0B:1D:A2:EF:D1:F1:57
+        sources:
+          - name: Google Play
+            issue: GH-8673
+            apk:
+              sha256: 058039df9767befc8a68cc4548634fb74e92635371658d25d493a2f9dbddf8e4
   - package: com.budget.tracker_app
     signature:
       - fingerprint: DA:FB:B7:B4:4D:19:6D:98:0C:B1:49:F8:6C:7B:38:B4:D0:5D:E4:96:0E:1A:37:3D:89:27:AE:56:3A:77:9A:B6
