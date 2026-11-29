@@ -10957,6 +10957,19 @@ packages:
             issue: GH-6290
             apk:
               sha256: c58dcf67d8a573b2da6c02c14e6df766b564aa81dd7aa6487ed1fa5199c1638c
+  - package: com.pebblentn.app
+    signature:
+      - fingerprint: 75:EF:A3:EA:DD:E9:DA:62:4D:13:30:AB:F6:2E:AB:5E:6C:33:0D:83:61:15:6A:BD:F4:AF:1D:6E:41:A7:B4:6B
+        sources:
+          - name: Direct APK Link
+            issue: GH-5000
+            apk:
+              sha256: bcb26ef57814733d4237e41f39c7de2a2bdbb943262bf21c6de5078e70d1beea
+              link: https://github.com/optio/PebbleNTN/releases/download/v0.0.25/pebble-ntn.apk
+          - name: F-Droid
+            issue: GH-5000
+            apk:
+              sha256: c3fb2023a6fafaf24b29622a4b22db0a748d194a58bc827a345e5a2cc236dc1b
   - package: com.peer.topeer.global_send
     signature:
       - fingerprint: FD:03:DA:E4:A8:70:E0:33:50:99:F7:F8:35:E1:FE:9B:7B:9C:03:49:73:3C:F8:27:8D:EE:69:5A:7A:ED:E7:C4
