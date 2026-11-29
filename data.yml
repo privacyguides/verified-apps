@@ -20649,6 +20649,19 @@ packages:
             issue: GH-3569
             apk:
               sha256: 1992872aaa63f52dedef6814c694fce7c0e9f1968e9f7f585c18f0eefea4d965
+  - package: dev.cena.whyiamhere
+    signature:
+      - fingerprint: 17:EF:69:5C:03:F3:41:91:15:12:9E:1C:34:1E:94:D1:CB:43:F7:80:91:F0:2C:19:20:2B:AC:2C:F5:44:66:E9
+        sources:
+          - name: Direct APK Link
+            issue: GH-7562
+            apk:
+              sha256: 82fc2c66db147ae2ec23076a04a50fffee59fcea2b3138c67437c5765f4298c4
+              link: https://github.com/hlophlopgaming/whyiamhereAndroid/releases/download/v0.3.4/whyiamhere-0.3.4.apk
+          - name: F-Droid
+            issue: GH-7562
+            apk:
+              sha256: 82fc2c66db147ae2ec23076a04a50fffee59fcea2b3138c67437c5765f4298c4
   - package: dev.clombardo.dnsnet
     signature:
       - fingerprint: D7:6F:62:07:D8:18:2C:DC:1E:E2:DC:BF:E7:4D:B2:ED:F3:7F:36:B8:2D:08:4B:01:7F:79:FE:9F:06:71:21:E4
