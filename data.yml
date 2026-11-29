@@ -19536,6 +19536,19 @@ packages:
             issue: GH-2724
             apk:
               sha256: 7b43cf342d014f9c1803bdfde1645d535364dd8d407a6288845377dbffbd392e
+  - package: fir.tube
+    signature:
+      - fingerprint: 45:39:70:B5:F3:06:DB:01:F8:DF:63:82:3B:66:22:93:51:F3:71:B6:EA:A2:F5:34:C4:81:4F:88:4E:34:D2:9A
+        sources:
+          - name: Direct APK Link
+            issue: GH-6134
+            apk:
+              sha256: c24b3ac1e77dcae160a37810b834a36bcd5241337bd44d8176af0118f22e249c
+              link: https://github.com/sirdeepsleep/FirTube/releases/download/v4.0/app-release.apk
+          - name: F-Droid
+            issue: GH-6134
+            apk:
+              sha256: 4e88fc405193043e0b09d9111e1f833c4668d803fba2cabedef048e934598f8b
   - package: flar2.devcheck
     signature:
       - fingerprint: F8:16:AA:5F:F7:22:63:D1:A9:A6:AF:B8:1E:4C:25:E7:2F:BF:90:02:44:4F:80:A6:E0:43:F0:80:C7:01:09:90
