@@ -21579,6 +21579,12 @@ packages:
               sha256: b7c79fd97e336568b5763196bc0c89ad49e79a31785ced41ab15fe612b95c5bd
   - package: de.stephanlindauer.criticalmaps
     signature:
+      - fingerprint: 6C:E3:EA:AD:25:6B:55:03:3E:54:75:26:45:6A:0C:88:EA:7D:75:95:0B:32:E0:EB:6A:BF:0E:7C:DA:B3:D1:FA
+        sources:
+          - name: Google Play
+            issue: GH-8686
+            apk:
+              sha256: 9c35d2443c814c58c7dcf97caf0d67434101428505c96b2f25a1e68ca0683780
       - fingerprint: D4:0C:A6:9A:1E:4D:DD:81:B6:EC:A2:92:D3:DF:96:96:50:18:69:EC:E4:CA:19:63:7B:C5:7E:45:A8:B3:91:64
         sources:
           - name: F-Droid
