@@ -26551,6 +26551,12 @@ packages:
             apk:
               sha256: e8b8bd89351aae11876435df8265b9e300227f3bfec2640022a9a52d5d160439
               link: https://github.com/x13a/Clipeus/releases/download/v1.1.1/app-release.apk
+      - fingerprint: 46:55:BC:D6:60:D0:62:37:88:20:D4:F9:3F:57:AB:16:4B:9E:F7:67:B4:47:46:2D:05:D2:D2:C4:28:91:EC:D1
+        sources:
+          - name: F-Droid
+            issue: GH-1769
+            apk:
+              sha256: 5e807ae0315177395cf39451c566dc132650e9f9fe423c26afd653cffdbf6f94
       - fingerprint: 92:19:4A:00:76:56:98:05:06:6E:DF:1D:AB:F1:2F:AF:03:6E:3C:57:80:4C:0D:E8:C8:0F:D0:C9:83:6C:43:C6
         sources:
           - name: Google Play
