@@ -2086,6 +2086,21 @@ packages:
             issue: GH-4857
             apk:
               sha256: 36bc5f0c2aee2c3b552f4a374c8a1936b415e41fe7e8554d4b3eae26cfdbd174
+  - package: co.adityarajput.alarmetrics
+    signature:
+      - fingerprint: 56:0A:30:9B:4F:01:AC:3D:28:65:EA:C6:E3:C3:35:59:EC:C7:E9:AD:8E:A7:9E:CD:58:D2:56:B4:B6:45:8A:0E
+        sources:
+          - name: Direct APK Link
+            issue: GH-7774
+            apk:
+              sha256: 3862cbf46d300ca17586078f63bd3a4479a177b8a0941237401a8e646a00507f
+              link: https://github.com/BURG3R5/Alarmetrics/releases/download/v2.5.1/Alarmetrics_v2.5.1.apk
+          - name: F-Droid
+            issue: GH-7774
+            apk:
+              sha256: 626ad9f64b9d2eb84537c5a6054fc5432e4293f5aa9cee654d13c25ffd72a819
+          - name: HTTPS Verified Domain
+            issue: GH-7774
   - package: co.adityarajput.fileflow
     signature:
       - fingerprint: 56:0A:30:9B:4F:01:AC:3D:28:65:EA:C6:E3:C3:35:59:EC:C7:E9:AD:8E:A7:9E:CD:58:D2:56:B4:B6:45:8A:0E

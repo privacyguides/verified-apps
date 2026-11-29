@@ -40,7 +40,8 @@ domains:
       - GH-8209
       - GH-6052
       - GH-7186
-    checked: "2026-11-29T05:57:17Z"
+      - GH-7774
+    checked: "2026-11-29T07:10:42Z"
     packages:
       - package: co.adityarajput.alarmetrics
         fingerprints:
