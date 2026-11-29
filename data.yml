@@ -13175,6 +13175,19 @@ packages:
             issue: GH-1179
             apk:
               sha256: 0d6178e8d85ffdb7e534b85bd207aa07754351744d090c6b61aa7419035c52a2
+  - package: com.sleepguard
+    signature:
+      - fingerprint: 93:7E:B8:9C:4F:C4:35:64:77:D6:CF:69:53:A3:1B:77:24:08:48:2C:87:02:FB:CA:46:7B:58:58:D8:86:7B:01
+        sources:
+          - name: Direct APK Link
+            issue: GH-5458
+            apk:
+              sha256: 157766ecfa0fb57864a64eda817deed7b057a731ad6ca651778fa4678e7b0233
+              link: https://github.com/OlafDrechsler/SleepGuard/releases/download/v1.6.2/SleepGuard-v1.6.2.apk
+          - name: F-Droid
+            issue: GH-5458
+            apk:
+              sha256: 2f0a92056bfaef0b719b5d9ff888458c7803633503cd46f0df4bd33589d38ad7
   - package: com.smbc_card.vpass
     signature:
       - fingerprint: 10:18:A2:EB:10:EF:51:1F:52:F8:48:4B:11:39:42:FE:99:12:41:26:C0:E1:AF:16:D9:95:3E:AC:5B:84:76:2C
