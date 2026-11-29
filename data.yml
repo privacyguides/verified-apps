@@ -9210,6 +9210,19 @@ packages:
             issue: GH-659
             apk:
               sha256: 11759146484eb70ecff85c49b29a4f9bd5edf0613ce8e1a4596323c5d5bdbf32
+  - package: com.hydrohomie.app
+    signature:
+      - fingerprint: 5B:E2:21:C2:A8:AD:65:2C:FA:E0:F9:BD:83:C8:FA:E9:FB:42:0D:41:C7:AA:41:43:B1:46:1A:4F:A3:33:8C:A4
+        sources:
+          - name: Direct APK Link
+            issue: GH-7173
+            apk:
+              sha256: ff43a397f1acb85c69153baa6354d77702ed407cb472a303350a76dbf6e9e218
+              link: https://codeberg.org/rbiel/hydro-homie/releases/download/v1.2/hydro-homie-1.2.apk
+          - name: F-Droid
+            issue: GH-7173
+            apk:
+              sha256: ff43a397f1acb85c69153baa6354d77702ed407cb472a303350a76dbf6e9e218
   - package: com.i4season.supanesok
     signature:
       - fingerprint: 57:87:09:04:C4:53:36:E5:C0:C0:EF:65:72:04:BC:EA:AA:C2:4F:88:0A:68:BE:4F:F9:0A:2A:C5:3B:8A:A3:A5
