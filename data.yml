@@ -21508,6 +21508,19 @@ packages:
             issue: GH-6141
             apk:
               sha256: 7f3d2c95e3ad7d567bacffd715bab75802a46b8de80ccd356d30cc59402ce6a8
+  - package: io.github.d_rk.openpatience
+    signature:
+      - fingerprint: 8D:F8:A6:E8:BC:AC:97:4B:85:E6:66:EC:CB:79:99:63:BC:02:C1:CA:6D:0A:A8:3D:82:F7:AC:6E:20:FE:C4:23
+        sources:
+          - name: Direct APK Link
+            issue: GH-6612
+            apk:
+              sha256: c70db6c427438bd5d7b51ad928766b88705e226cb4d7f06efb01b155e38f5f7b
+              link: https://github.com/d-rk/open-patience/releases/download/v1.1.1/app-armeabi-v7a-production-release.apk
+          - name: F-Droid
+            issue: GH-6612
+            apk:
+              sha256: c941775c9200514d7c2d4ccfc693ef9b3974dbc6be9893c22752a2f7ce07ad5f
   - package: io.github.devhyper.openvideoeditor
     signature:
       - fingerprint: 84:DF:64:4C:C5:DB:D4:EA:50:60:2B:9F:23:E4:FB:F3:B2:2E:E5:CD:21:82:43:7B:EF:72:C7:C7:99:F1:2D:B6
