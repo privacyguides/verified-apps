@@ -17308,6 +17308,19 @@ packages:
             issue: GH-7099
             apk:
               sha256: 238a024429f89a51bff13bdbfba29702fbc3d6b3d9b43563402311031c9b72a6
+  - package: cz.mts.phone
+    signature:
+      - fingerprint: 9B:02:09:21:6B:F0:48:4B:E6:0B:2F:E1:E5:B0:8B:9E:7B:D8:E9:46:CC:F6:FD:5E:B4:0F:82:03:E6:FF:68:9B
+        sources:
+          - name: Direct APK Link
+            issue: GH-6482
+            apk:
+              sha256: a64e5df1ac550f4c4be7b7aad47c623b21957f25d72b00af35d1b5cb86a37aad
+              link: https://github.com/martintobola-cz/czmtsphone/releases/download/9.3.2/phone-932-core-release.apk
+          - name: F-Droid
+            issue: GH-6482
+            apk:
+              sha256: 2e816863448c7d4fb09805c5f047abc259cb11b61ebbf428afb48604f9d1f869
   - package: cz.sukl.ereceptpacient
     signature:
       - fingerprint: 66:CB:0B:3C:8E:A1:B5:0F:D1:5E:7E:E9:C9:5A:04:FD:12:3B:8B:02:EA:19:8C:1A:B5:16:92:92:16:ED:61:22
