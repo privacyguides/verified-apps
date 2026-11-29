@@ -15436,6 +15436,14 @@ packages:
             issue: GH-5565
             apk:
               sha256: 9f5c49d12ec13a888949b199996a2bc376e95c7ada792a99f32c68d2eb884696
+  - package: com.rtbishop.look4sat
+    signature:
+      - fingerprint: BC:A4:85:CD:B2:6A:2D:1D:83:2A:87:E3:93:99:58:88:C2:2A:37:4C:8F:2F:EB:C5:53:A7:DF:57:4C:3B:65:90
+        sources:
+          - name: F-Droid
+            issue: GH-8511
+            apk:
+              sha256: 2b6b840092abc2425ba91a693208960034cd644759ec37bd9a6e0f5746bb11de
   - package: com.ruizlenato.karabau
     signature:
       - fingerprint: 7A:66:E7:D1:CA:34:75:58:BC:DE:5F:C4:05:CB:04:78:F3:B8:1C:02:B1:01:81:CB:CE:58:F7:97:95:DA:D8:40
