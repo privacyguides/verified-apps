@@ -17043,6 +17043,12 @@ packages:
             apk:
               sha256: 79ee0a6c5cc8b7fc7c9ff3e2c4a858f4961ae127641c4efd5d21847b1968f9b8
               link: https://github.com/super-productivity/super-productivity/releases/download/v18.7.0/app-play-release.apk
+      - fingerprint: 46:D7:87:E6:92:97:44:59:A5:CA:2F:72:D9:FC:B2:52:C2:52:CF:73:96:E8:8A:CD:79:08:E9:91:6B:60:20:64
+        sources:
+          - name: F-Droid
+            issue: GH-7820
+            apk:
+              sha256: 7d7e16ca9352d3f97dfe3b1da306060ce99c76d334443f1675bf716e803e9c78
   - package: com.svenjacobs.app.leon
     signature:
       - fingerprint: 3E:94:E0:C5:89:4C:17:5F:7F:15:F5:17:D4:46:FE:E0:71:10:12:B1:B1:E7:62:ED:0C:B5:B2:8C:2C:20:13:5D
