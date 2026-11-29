@@ -18043,6 +18043,19 @@ packages:
             issue: GH-2343
             apk:
               sha256: 2eb1a967585b98ed3c77d012a644cd8d3859b43bf1f29ca84d5e154bcaaaf860
+  - package: dev.otaj.zelp
+    signature:
+      - fingerprint: F9:F5:F4:B3:9B:D9:44:37:B0:F1:7F:C9:B0:47:67:87:EB:F5:5B:EB:B2:48:4D:AC:05:35:60:42:BA:A2:C6:67
+        sources:
+          - name: Direct APK Link
+            issue: GH-5635
+            apk:
+              sha256: 7c16c33a43211c3288c9ff840babc3b92baa3d9c5cfbba8a45b8f0f7466be9dc
+              link: https://github.com/otaj/zelp/releases/download/v0.0.6/zelp-0.0.6-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-5635
+            apk:
+              sha256: 1b775e3a581a09706ea297ebd86a44401b14a524875d5f2e4c7c8ce71692fa4a
   - package: dev.patrickgold.florisboard
     signature:
       - fingerprint: 0B:80:71:64:50:8E:AF:EB:1F:BB:81:5B:E7:A2:3C:77:FE:68:9D:94:B1:43:75:C9:9B:DA:A9:B6:57:7F:D6:D6
