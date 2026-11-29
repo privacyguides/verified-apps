@@ -17809,6 +17809,19 @@ packages:
             issue: GH-6919
             apk:
               sha256: b239a2a82324194bc726a1fdd68f9137628e0eb8717729601f95692790140e4a
+  - package: de.froehlichmedia.adaptkey
+    signature:
+      - fingerprint: 32:01:50:9B:76:F2:6C:1C:20:9B:1A:39:AE:DB:36:A5:7F:E3:31:C4:B4:18:E0:C0:89:21:15:ED:3E:E3:66:6E
+        sources:
+          - name: Direct APK Link
+            issue: GH-6541
+            apk:
+              sha256: 6a2c6da56b42e2c9da97527132a30590cfd7cc5e2b5fc6479c1e5f483af24954
+              link: https://github.com/m-froehlich/adaptkey/releases/download/v1.2.70/AdaptKey.apk
+          - name: F-Droid
+            issue: GH-6541
+            apk:
+              sha256: 88bf96527d58fd96dee1ed843c78fdc91bfe61f3366f07c06bfb3afb97d5c92f
   - package: de.georgsieber.customerdb
     signature:
       - fingerprint: 4D:8A:9F:12:FA:76:92:15:4A:39:53:E5:B5:B4:02:B6:0A:D2:52:E6:3A:13:6C:BF:F2:39:05:41:C4:8D:84:3F
