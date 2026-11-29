@@ -15594,6 +15594,19 @@ packages:
             issue: CB-88
             apk:
               sha256: b5320fb923002ebcb8ef9efcbbecf8bcb37cb442190ccc6d962bcfd1d2b5d471
+  - package: com.zygisk_enc.notivault
+    signature:
+      - fingerprint: E3:A4:8D:62:65:8A:10:46:71:08:12:6D:D5:F8:88:98:D1:CA:5B:9F:94:BB:EE:CF:F7:08:F8:0D:BD:1C:BC:A1
+        sources:
+          - name: Direct APK Link
+            issue: GH-5339
+            apk:
+              sha256: b34e2ead844d6af9bb316f61f696530b2f832fc1558ae4d73a73f752965e9438
+              link: https://github.com/snap24/notification-vault/releases/download/v3.0.0/Notification_vault-signed-v3.0.0.apk
+          - name: F-Droid
+            issue: GH-5339
+            apk:
+              sha256: b34e2ead844d6af9bb316f61f696530b2f832fc1558ae4d73a73f752965e9438
   - package: coredevices.coreapp
     signature:
       - fingerprint: E1:62:46:18:4F:6F:C8:F7:A3:F2:73:14:A4:3C:30:08:54:55:6D:11:AC:F5:95:60:08:A4:DF:4F:FE:61:C3:9D
