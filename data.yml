@@ -15833,6 +15833,23 @@ packages:
             issue: GH-1949
             apk:
               sha256: 51e7593bfc8c8842a7c0b8cd0cd3816245b6f79763c957b34e6548420d40727a
+  - package: dev.djara.wafrn_rn
+    signature:
+      - fingerprint: 09:1A:D9:44:84:3E:18:0C:43:22:ED:E2:02:A7:33:09:4C:DC:07:DD:1A:CD:51:52:3F:E8:13:EA:E9:04:F4:87
+        sources:
+          - name: Direct APK Link
+            issue: GH-4549
+            apk:
+              sha256: b4bc97feacba9657c4a8a8260b78ad70407d001f482cc4a93b4fc704a074ef78
+              link: https://codeberg.org/wafrn/wafrn-rn/releases/download/v1.13.6/app-arm64-v8a-foss.apk
+          - name: F-Droid
+            issue: GH-4549
+            apk:
+              sha256: c7040981a48c01494abeecec5df44c767df5cf078e9e49cb851d75f7398a1527
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4549
+            apk:
+              sha256: c7040981a48c01494abeecec5df44c767df5cf078e9e49cb851d75f7398a1527
   - package: dev.easonhuang.heartwood
     signature:
       - fingerprint: BB:25:E0:66:72:2C:1B:AF:E1:96:0F:A1:1F:17:E8:EB:D3:D6:48:A5:FE:CA:01:2A:12:66:E5:E4:C1:7F:F5:19
