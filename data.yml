@@ -912,6 +912,19 @@ packages:
             issue: GH-7124
             apk:
               sha256: f6d08daf6d030372d10b2fa6d2ace4c1f9ede337edc2b395282d1cfd90c2e0e4
+  - package: app.starpath
+    signature:
+      - fingerprint: BC:A0:B3:FE:88:15:B9:8A:45:F6:1C:10:B1:7B:F5:85:1E:9A:86:6C:C5:E1:45:F1:13:23:D2:57:2A:A1:1F:83
+        sources:
+          - name: Direct APK Link
+            issue: GH-7470
+            apk:
+              sha256: 263f093cc89737db54f21924c89215c9f911742aeb8ddbcbd209698cbef450cb
+              link: https://github.com/LiberiFatali/starpath/releases/download/v0.19/starpath-v0.19.apk
+          - name: F-Droid
+            issue: GH-7470
+            apk:
+              sha256: 181a3db5148f50b5f58ffc41dba10e3e8cd397b1d67e32099461bf121391677f
   - package: app.sterna
     signature:
       - fingerprint: CF:2D:00:7F:7B:FA:44:E0:8E:20:94:3D:E4:FE:17:FB:08:73:70:7F:D7:59:D6:DB:9C:AD:B1:F4:B2:AA:ED:C4
