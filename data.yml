@@ -17393,6 +17393,19 @@ packages:
             issue: GH-2991
             apk:
               sha256: f84a2018608b28a0764a8b3b0599898a1974d289aad9be6766c7b195f5f61812
+  - package: dev.bikram.remember.gh
+    signature:
+      - fingerprint: 64:37:E8:BE:94:51:BD:7D:02:21:55:11:D3:E5:04:A8:8C:50:BE:72:B6:DD:05:AC:4B:5B:87:F5:A2:05:B6:87
+        sources:
+          - name: Direct APK Link
+            issue: GH-5415
+            apk:
+              sha256: 8edfb18aee5a9beb32dc562ce011226c341650706215e1d5271e0c4017cb54a7
+              link: https://github.com/bikram-agarwal/Remember/releases/download/v1.4.2/remember-v1.4.2-fdroid.apk
+          - name: F-Droid
+            issue: GH-5415
+            apk:
+              sha256: 9a61950ea4028a3305596660ce1b49e760efabe85f33e4d859d11aa039e0159b
   - package: dev.brgr.outspoke
     signature:
       - fingerprint: 1E:E2:43:3E:BF:79:58:42:00:FB:FC:F0:1C:F3:23:E5:87:6F:D4:91:39:57:0F:E6:90:44:8E:7C:33:04:E3:88
