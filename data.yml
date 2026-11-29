@@ -9277,6 +9277,23 @@ packages:
             issue: GH-6094
             apk:
               sha256: 724fa096e39e0d451be11381393d210ebd508045c4689420d2547dc2af987fce
+  - package: com.maxrave.simpmusic
+    signature:
+      - fingerprint: 76:C5:3B:D8:13:AE:8F:1C:E2:77:8F:78:14:B5:15:78:57:19:BF:9A:82:C6:BE:E0:3B:8B:2D:FD:70:60:55:A1
+        sources:
+          - name: Direct APK Link
+            issue: GH-4865
+            apk:
+              sha256: a81607a8aff2f312aefe14fff64b91794cbeaa80a9db48421b02fcb3e69285b8
+              link: https://github.com/maxrave-dev/SimpMusic/releases/download/v1.7.0/SimpMusic-full-arm64-v8a-release.apk
+          - name: F-Droid
+            issue: GH-4865
+            apk:
+              sha256: 6ff7151b4d56218aeb2a45dc9171fa54f614afb01a44052a7ebaf71d1fbd83af
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4865
+            apk:
+              sha256: 93f03af0a75603d19029c0cbfadf194834024d55e29da5bc8bcc4bf7d76d4128
   - package: com.mcu.reolink
     signature:
       - fingerprint: 5D:DB:D4:CF:DD:6E:4D:49:4B:64:3B:D1:61:4A:BD:8D:6A:1A:B3:C8:A4:49:E6:DB:E6:D4:7B:ED:A2:DE:C3:44
