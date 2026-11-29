@@ -2494,6 +2494,17 @@ packages:
             issue: GH-2844
             apk:
               sha256: 584ad5492d87ed7c672f60ca25b77c74241a940c02ee07b1e6c03add799f9ef1
+      - fingerprint: 67:E0:43:83:A9:6A:83:47:64:26:AD:CB:DD:95:C4:C7:5D:78:02:8A:5C:4A:DA:75:C0:03:34:B1:C7:A5:D7:06
+        sources:
+          - name: Direct APK Link
+            issue: GH-5232
+            apk:
+              sha256: 897b91fe6a1ea0c3a7f6e2b041d5ace0d582941f67cf454fb7778f031d89ce41
+              link: https://github.com/barbeau/gpstest/releases/download/v3.10.6/osmdroidRelease-v3.10.6.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5232
+            apk:
+              sha256: 897b91fe6a1ea0c3a7f6e2b041d5ace0d582941f67cf454fb7778f031d89ce41
   - package: com.android.vending
     signature:
       - fingerprint: |-
