@@ -19685,6 +19685,14 @@ packages:
               sha256: 53a563ca4bedd0585c1733fa523cc47a69c9951d8910c14791cae3e0169cf275
           - name: HTTPS Verified Domain
             issue: GH-8451
+  - package: com.zerodha.kite3
+    signature:
+      - fingerprint: 8A:C4:9E:2A:CE:64:73:98:B8:98:EA:D0:20:0F:52:46:6D:95:71:48:96:B9:2E:8A:B4:CF:AF:4A:21:97:88:22
+        sources:
+          - name: Google Play
+            issue: GH-8459
+            apk:
+              sha256: abca0de65acdf108ccd15d1178d76ad9f9ae42368678990706f0594a5725669c
   - package: com.zhangke.fread
     signature:
       - fingerprint: 9A:45:61:55:28:D4:38:69:FE:9D:D9:C2:5B:26:04:D7:A2:D9:5F:F1:A8:5B:CB:94:F8:FF:B7:4E:BA:75:2D:AB
