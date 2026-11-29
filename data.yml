@@ -16971,6 +16971,19 @@ packages:
             issue: GH-1641
             apk:
               sha256: 148a1af96ec47099c0ddbfbf76e9fd7288373bf3cb396d6cce06c520af22b2f1
+  - package: dev.sanmer.pi
+    signature:
+      - fingerprint: AC:EA:F8:37:DA:71:F3:26:9F:9D:14:92:54:B8:DA:4D:DD:ED:45:24:49:C4:03:63:61:06:E6:11:06:F4:D0:2E
+        sources:
+          - name: Direct APK Link
+            issue: GH-5090
+            apk:
+              sha256: 6a3c3309aab463a49b8c695b5a065a4d8acb09fea015b483c38b98993592412f
+              link: https://github.com/SanmerApps/PI/releases/download/v2.0.1/PI-2.0.1.9b1be7d-859-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5090
+            apk:
+              sha256: 13f448e52e0296ac4c09be772e2f3ae054f0d3b5b29d7388b42b5594cc4a53ef
   - package: dev.sasikanth.rss.reader
     signature:
       - fingerprint: E0:4B:94:11:C5:F1:20:1B:3C:07:81:EE:23:D1:A8:E4:C5:F0:AA:74:CE:B6:43:B1:F7:4C:C5:B4:02:11:CD:DD
