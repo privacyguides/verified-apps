@@ -20714,6 +20714,12 @@ packages:
             issue: GH-513
             apk:
               sha256: 37b15f34ceab1251b93024ef449907020707f91436c442a0cab7997e6ec6a109
+      - fingerprint: 2E:69:58:3A:E9:0F:79:5F:33:C1:05:94:CD:83:92:2E:73:24:B5:DA:90:47:76:9D:53:38:B8:DF:F3:83:B8:97
+        sources:
+          - name: F-Droid
+            issue: CB-93
+            apk:
+              sha256: 607e4d6d2970886f3f15da91373b2ab3bdc080090bfcd2f939a50e7e8417fcc6
   - package: de.pritcloud.appstow
     signature:
       - fingerprint: 25:FB:57:FD:D3:3C:BF:93:AD:A4:94:D0:24:4B:B4:F4:21:61:51:4F:F8:41:A4:F4:D0:CB:46:A9:83:3B:6A:EA
