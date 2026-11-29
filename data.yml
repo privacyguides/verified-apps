@@ -21019,6 +21019,19 @@ packages:
             issue: GH-6240
             apk:
               sha256: 97a6b43f4442aa3caf9aed0324a482c3ef7daa4bf33aafee4c5620b188dff208
+  - package: io.github.jens_3.socialdeductiongame
+    signature:
+      - fingerprint: B4:88:A7:FA:FA:66:96:2E:C9:EC:41:49:33:E3:13:BF:44:7C:CE:E3:CC:71:14:C0:4D:6B:18:0D:1A:81:CD:1C
+        sources:
+          - name: Direct APK Link
+            issue: GH-6273
+            apk:
+              sha256: c959287b3f3dc66284fbcb793fb4fcbe80c41a21bef354a1746ee7253772d345
+              link: https://github.com/Jens-3/SocialDeductionGame/releases/download/v0.9.0/SocialDeductionGame-v0.9.0.apk
+          - name: F-Droid
+            issue: GH-6273
+            apk:
+              sha256: 7042408d893e9cdc211f7819a16e142183d46ce029dd86868a2870eebd2d675e
   - package: io.github.jqssun.airplay
     signature:
       - fingerprint: 64:CA:1F:A3:9D:DF:9E:0E:89:C5:7D:73:FB:68:1D:2A:5B:35:AE:20:F0:71:77:1E:2E:B4:01:B5:03:2E:F1:A9
