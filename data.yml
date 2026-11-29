@@ -16436,6 +16436,19 @@ packages:
             issue: GH-3075
             apk:
               sha256: c496c9da6bca5766d42c83c7deef5948927e05a8abc35996a4df8c21dbfb1fcb
+  - package: com.zaelio.app
+    signature:
+      - fingerprint: CF:4F:45:E5:54:0E:0A:77:38:18:B3:07:FE:81:43:09:E7:97:70:CB:A6:86:33:B5:00:9E:E0:AD:24:D8:60:E3
+        sources:
+          - name: Direct APK Link
+            issue: GH-6146
+            apk:
+              sha256: 98271993972c2e387e9780dd9485892833962cbefc2268839bbb689d6e2475b9
+              link: https://github.com/braunbearded/zaelio/releases/download/v1.0.8/zaelio.apk
+          - name: F-Droid
+            issue: GH-6146
+            apk:
+              sha256: 0a2c1aef3d24d017404b072092d910a0baa292e952c27221388712f0ed1e974a
   - package: com.zaifears.locreminder
     signature:
       - fingerprint: E5:94:D9:5D:A8:57:CB:75:C7:AB:F9:91:91:57:22:08:66:71:81:5B:7E:E1:05:CF:9E:22:4B:EC:48:85:81:15
