@@ -5119,6 +5119,19 @@ packages:
         sources:
           - name: Developer's Website
             issue: GH-424
+  - package: com.erfangholami.solidshare
+    signature:
+      - fingerprint: 69:15:B7:42:F4:02:2B:0E:1A:0A:05:C0:C5:BA:C9:63:9A:26:0E:F1:23:95:3A:4F:DB:03:94:BA:C0:6F:F4:D6
+        sources:
+          - name: Direct APK Link
+            issue: GH-4581
+            apk:
+              sha256: 0d79f7c0506c3f78ce089c1866de177bf1778da9fb79e8bb9fef3895da7f225b
+              link: https://github.com/erfangholami/SolidShare/releases/download/v0.4.3/solidshare-0.4.3-foss.apk
+          - name: F-Droid
+            issue: GH-4581
+            apk:
+              sha256: 7fc5720c1fe542be55c0baf1e6e333b94a1f26db1e9e4b340364587a7b188aaf
   - package: com.espn.score_center
     signature:
       - fingerprint: 14:D2:37:B8:B9:32:A4:35:D0:F5:19:47:49:80:8F:19:BE:03:35:84:78:CC:FC:E2:B6:85:A6:AD:AA:8C:7B:7D
