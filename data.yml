@@ -73,6 +73,14 @@ packages:
             issue: GH-4803
             apk:
               sha256: f328acb7b89781e892615d0a487f9c7dc44e172c9d1c0eff0beb96b9988714d6
+  - package: acab.naiveha.upnpkino
+    signature:
+      - fingerprint: 51:2C:CE:F5:1A:B8:BA:40:5C:22:F1:93:EA:12:05:62:9F:78:88:BE:8B:E0:69:B6:7B:EA:76:8B:C0:E5:36:AC
+        sources:
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5330
+            apk:
+              sha256: 50a908ae75de950439de0cdf6d9f9fc30d541b4515259e8ff8f0619687bdd793
   - package: ai.ai1min.application
     signature:
       - fingerprint: 9D:F8:CA:9E:3C:77:1A:B6:81:F8:2B:6F:BF:F7:FC:29:D3:2C:0E:6B:DB:38:8A:CA:AF:77:FA:74:7F:44:7E:44
