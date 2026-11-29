@@ -23172,6 +23172,19 @@ packages:
             issue: GH-4980
             apk:
               sha256: a7af732f2a389bc621c1e694fda0bcce1b19b0c859d4752449bb12a311d603de
+  - package: io.github.wildebeast2521.kalimory
+    signature:
+      - fingerprint: BF:76:84:48:FB:8D:63:2F:FC:C3:C0:83:21:91:2C:AD:47:42:6F:C2:A0:94:AA:79:6E:33:CC:F6:CB:08:3E:AE
+        sources:
+          - name: Direct APK Link
+            issue: GH-7143
+            apk:
+              sha256: 9d8ece1fddf9c43fa6dbadcc3ee05e73d162f9fd768ed168dd20d8b6e6c9b5a9
+              link: https://github.com/WildeBeast2521/kalimory/releases/download/v1.0.2/Kalimory-1.0.2.apk
+          - name: F-Droid
+            issue: GH-7143
+            apk:
+              sha256: d853500487c846b85b349e828a4879166abe98da687c85e0c85f126e26f885dc
   - package: io.github.yamin8000.dooz
     signature:
       - fingerprint: C5:FC:36:A2:D1:80:57:15:5A:47:1F:45:62:16:F0:B1:F0:77:55:F3:31:47:F9:38:C9:2E:A6:27:5D:CE:D4:D2
