@@ -6130,6 +6130,19 @@ packages:
             issue: GH-2801
             apk:
               sha256: cbc52f2916ce35a2a1157718f39bf8048558628c1f2c571edd0fca54f4a71238
+  - package: com.droidrooter.virtualnet
+    signature:
+      - fingerprint: 91:C6:A6:0F:01:DB:87:82:D0:B0:59:54:A3:4B:1E:44:00:64:3B:D9:0B:DF:17:63:71:59:5A:8B:E4:75:E7:A2
+        sources:
+          - name: Direct APK Link
+            issue: GH-7457
+            apk:
+              sha256: 39e9d45d98782b32e44d7f6062c157c4af27c87aaff2c01417004a82e33d6908
+              link: https://github.com/saadnahid7/VirtualNet/releases/download/v1.0.5/VirtualNet-1.0.5.apk
+          - name: F-Droid
+            issue: GH-7457
+            apk:
+              sha256: 39e9d45d98782b32e44d7f6062c157c4af27c87aaff2c01417004a82e33d6908
   - package: com.druk.lmplayground
     signature:
       - fingerprint: C2:0F:81:71:07:A9:0B:C1:E0:D9:E1:30:93:B3:73:18:9E:13:B6:EF:20:4F:99:D4:28:78:C7:34:14:FA:94:F6
