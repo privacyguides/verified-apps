@@ -28417,6 +28417,23 @@ packages:
             issue: GH-1103
             apk:
               sha256: 93fb811d3b5d9e49ecc888f5e4e0a5e95ff799efaa9420f15df583ea18783cbf
+  - package: run.moritz.howmany
+    signature:
+      - fingerprint: 7F:C8:0F:91:84:C3:7C:39:F3:10:82:93:19:95:BD:97:C7:7B:EF:A7:4D:13:34:0C:95:B9:EF:9E:47:0F:F0:12
+        sources:
+          - name: Direct APK Link
+            issue: GH-7139
+            apk:
+              sha256: 93472f0b5f803fcc584a526c9fc305ab7a2aa2c1d88d9c1cda1fa29f84185b02
+              link: https://github.com/EiSiMo/howmany/releases/download/v0.2.0/howmany.apk
+          - name: F-Droid
+            issue: GH-7139
+            apk:
+              sha256: fd279082d7608d5e40b28462e3011dd18316f08112bb3db24af5bc8424fcfea9
+          - name: Google Play
+            issue: GH-7139
+            apk:
+              sha256: f998e7a3ff026d87e014789181ca1335a3f8bb359c5701c9a8b1b7af99a2b33c
   - package: s1m.hwfido2provider
     signature:
       - fingerprint: 94:BD:36:BA:46:48:D3:86:97:CD:FC:F3:38:5B:6C:00:88:FF:3D:55:1C:E9:FC:16:05:0E:E0:80:B9:55:3E:C5
