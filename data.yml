@@ -24343,6 +24343,19 @@ packages:
             issue: GH-868
             apk:
               sha256: 8af44ab270b9a75d88b0933af5d508311858d02c7df41bf39c7c8b52f582f556
+  - package: io.github.nongfsq.usbdebugguard
+    signature:
+      - fingerprint: AF:CE:E1:4B:04:B1:CB:3E:32:B2:F0:03:C1:2D:A1:B6:4E:0E:11:7D:05:BC:38:9F:CE:E2:26:C5:A9:E1:7E:6E
+        sources:
+          - name: Direct APK Link
+            issue: GH-7783
+            apk:
+              sha256: 9e67e30de7b60b9baa727ab0d109eebfa20902a95ecf5253c5d97d724eaee832
+              link: https://github.com/Nongfsq/usb-debug-guard/releases/download/v0.1.6/usb-debug-guard-v0.1.6-fdroid.apk
+          - name: F-Droid
+            issue: GH-7783
+            apk:
+              sha256: 9e67e30de7b60b9baa727ab0d109eebfa20902a95ecf5253c5d97d724eaee832
   - package: io.github.nyxar77.pulse
     signature:
       - fingerprint: EE:3D:16:E3:40:33:A3:9C:58:3C:DA:01:B6:DB:00:DD:4F:A4:A6:A5:AD:07:02:3D:3B:7B:FC:87:78:41:ED:65
