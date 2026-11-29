@@ -26700,6 +26700,18 @@ packages:
             issue: GH-924
             apk:
               sha256: 0601791915605f494d4d4c7736e14c24a41d9bc1ec041189c1fb8c703da72057
+  - package: org99managers.futsal_edition
+    signature:
+      - fingerprint: FB:0F:EB:C9:60:59:F6:D7:6F:07:7D:77:4F:01:34:F7:90:3D:66:A5:5E:8F:F1:FE:18:5C:49:C5:FF:E1:2B:7F
+        sources:
+          - name: F-Droid
+            issue: GH-6490
+            apk:
+              sha256: 02ffd4074a1387f2307eb60ae6c030bbe0d1d201926987df5e7d73e9ac2dcd30
+          - name: Google Play
+            issue: GH-6490
+            apk:
+              sha256: ad2529fea3603d084bdf380287788874d990bfa18e4d93e863cbaa5ef47a71fa
   - package: oss.krtirtho.spotube
     signature:
       - fingerprint: 38:DA:7C:14:27:90:C4:46:AF:A3:50:24:D5:8B:DC:FD:57:2B:B7:3F:83:D3:38:18:4D:EA:02:EA:C4:34:47:11
