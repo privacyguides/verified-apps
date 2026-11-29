@@ -2758,6 +2758,19 @@ packages:
             issue: GH-975
             apk:
               sha256: d32d9da15d88abfc1b9fd69a172e9342807e53c31ae77673acf4536cc99921bf
+  - package: com.anchor.chain
+    signature:
+      - fingerprint: 11:19:33:A1:62:59:86:DF:E6:35:F8:4B:2B:DE:81:46:66:09:D4:08:64:69:BB:B7:82:B6:9F:E8:53:4A:6C:F9
+        sources:
+          - name: Direct APK Link
+            issue: GH-6486
+            apk:
+              sha256: 243b14b2dd37d70f39afd1be4782f9f244c17c31cd6ae53a29b7db387e80f99d
+              link: https://codeberg.org/iic-mowa/anchor-chain/releases/download/v1.0/app-release.apk
+          - name: F-Droid
+            issue: GH-6486
+            apk:
+              sha256: 5900853e5b08d46ccd9033086720baa5d2223c750bd186be312c0aa28f994f72
   - package: com.andoku.three.gp
     signature:
       - fingerprint: EF:B3:C2:A3:E3:BA:8B:95:7F:EA:31:6A:80:CF:5A:2D:9C:2B:52:4F:D3:41:0E:F0:DB:76:88:20:39:D3:93:C8
