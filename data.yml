@@ -17376,6 +17376,19 @@ packages:
             issue: GH-1522
             apk:
               sha256: 2a250ca66e9b712015da8563a3b91cbc8eaf8940d081bd352d8a60ba9089ea83
+  - package: io.github.benderblog.traintime_pda
+    signature:
+      - fingerprint: 6A:C4:B4:2C:92:C3:3D:FF:15:6F:5A:1B:0F:15:4D:D3:51:11:5A:5F:BF:A2:D8:AE:40:6A:5F:37:4F:29:AC:67
+        sources:
+          - name: Direct APK Link
+            issue: GH-4662
+            apk:
+              sha256: d2c019236f98452ee15a1768ff3cc773459a8cf97d75e70f821fe0f7e63b86d8
+              link: https://github.com/BenderBlog/traintime_pda/releases/download/v1.6.4/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-4662
+            apk:
+              sha256: 51581392450d78c2132334037145c4f84cb4fdac5741f69adfc61b9b7610fe6b
   - package: io.github.benoitduffez.cupsprint
     signature:
       - fingerprint: 86:CA:30:07:16:94:6F:72:47:C5:92:CB:E7:65:03:64:36:85:61:89:EC:94:85:83:3F:63:71:F1:E3:01:02:68
