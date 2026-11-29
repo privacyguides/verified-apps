@@ -10015,6 +10015,19 @@ packages:
             issue: GH-5913
             apk:
               sha256: 486b1b3a2a15867e034cbd2b4482565616765bacc6284abe9e5787a87a76bf52
+  - package: com.leohearts.alternativeUnlockHook
+    signature:
+      - fingerprint: 90:44:F7:81:6D:41:51:F3:32:3C:ED:1A:0E:BE:3F:B8:4B:6A:AF:10:F4:3B:BB:05:C2:D7:BB:86:5F:BB:F8:5D
+        sources:
+          - name: Direct APK Link
+            issue: GH-6419
+            apk:
+              sha256: 94ee4ab89fb983c27a21dea07e6442d740dc04f1b301be69c206003d6d9a49d4
+              link: https://github.com/leohearts/AlternativeUnlockXposed/releases/download/1.7.1/app-release-signed.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6419
+            apk:
+              sha256: f02918eb929f4ae247dec5816ba7d40b682c8cba4db8e032da8ed2fc749c265c
   - package: com.letterboxd.letterboxd
     signature:
       - fingerprint: 4E:A9:E6:0E:75:13:70:C1:CC:D6:D1:C1:91:96:4C:83:40:A8:91:CB:BF:CC:2D:A1:56:8B:84:31:3B:9A:4E:74
