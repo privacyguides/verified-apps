@@ -24289,6 +24289,23 @@ packages:
             issue: GH-4189
             apk:
               sha256: 2460d0026375cc7e9f553f8ac813bda780f8ad86e1effd5c7bc176adcf80d99e
+  - package: io.github.chronosauros.contour
+    signature:
+      - fingerprint: C8:C8:CA:EA:76:16:28:ED:9D:50:5F:F0:73:42:EE:5E:A0:D4:66:A4:AD:71:8D:0D:B0:77:42:2B:A3:F7:E6:01
+        sources:
+          - name: Direct APK Link
+            issue: GH-8213
+            apk:
+              sha256: 4ac267d73e9c130f8725b4e243b5d2a0f1a013f19b38f005ceb283cce96ae719
+              link: https://github.com/Chronosauros/contour/releases/download/v1.8.0/contour-1.8.0.apk
+          - name: F-Droid
+            issue: GH-8213
+            apk:
+              sha256: 2724509f8005d1fad91f71d46aa21393355626be6a2a0fcdd85011cebbfcbce5
+          - name: Google Play
+            issue: GH-8213
+            apk:
+              sha256: 0417b6ae72ce69b03326372bca964d99bba5bcd53ebf014839a9c0078e47df12
   - package: io.github.customroutes.app
     signature:
       - fingerprint: B8:AD:FE:E4:9C:EE:6C:0D:D9:25:D5:DC:CB:02:50:A3:80:54:83:06:85:71:5D:00:4B:BD:F1:99:8D:63:BF:1C
