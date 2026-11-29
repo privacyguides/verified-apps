@@ -26651,6 +26651,21 @@ packages:
             issue: GH-1843
             apk:
               sha256: 087094a327ded703969996d92115904e951002724e39dd7dd44c8227388570a8
+  - package: works.bru
+    signature:
+      - fingerprint: 09:CC:90:C8:D6:56:1D:EE:F6:14:CF:37:E4:D3:95:8F:47:62:A8:AF:76:70:63:C1:6C:17:71:06:BA:61:63:10
+        sources:
+          - name: Direct APK Link
+            issue: GH-6061
+            apk:
+              sha256: 6d05e7351c331d5884de2e3c68b08c4c002528ba806d7b10078320dbba478040
+              link: https://github.com/sverrejb/bru/releases/download/v1.1.1/works.bru-armeabi-v7a.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6061
+            apk:
+              sha256: 313ac62f40378932cd39bb1d41311b38e157424354ef4255ccabca0efc0cea08
+          - name: HTTPS Verified Domain
+            issue: GH-6061
   - package: ws.xsoh.etar
     signature:
       - fingerprint: 3F:31:76:C3:CE:18:9C:98:05:4F:F9:E1:D3:2D:AE:CF:00:A4:15:72:F4:C7:BD:2B:2F:80:60:72:52:DD:B0:6E

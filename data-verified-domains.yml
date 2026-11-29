@@ -375,6 +375,16 @@ domains:
           - 07:59:D7:9A:D4:2C:83:76:40:69:3E:FF:61:B7:66:45:C8:AA:9C:2C:BB:08:C0:67:23:89:B3:0A:B9:74:3F:4C
           - 97:75:9F:60:C7:8F:DF:80:91:51:0F:3F:8F:FB:E3:D5:C3:6D:FB:26:AA:1F:F6:FE:00:43:89:19:04:B9:BA:7D
           - 9B:59:03:6F:9E:2B:C6:29:E5:F1:05:15:1E:A4:F8:77:E0:F2:7D:26:E8:F9:4E:8D:C2:5F:1F:6E:70:3F:A6:B4
+  - domain: bru.works
+    method: https
+    issue:
+      - GH-6061
+    checked: "2026-11-29T02:27:41Z"
+    packages:
+      - package: works.bru
+        fingerprints:
+          - 09:CC:90:C8:D6:56:1D:EE:F6:14:CF:37:E4:D3:95:8F:47:62:A8:AF:76:70:63:C1:6C:17:71:06:BA:61:63:10
+          - 1A:E5:6E:B3:97:6E:AB:E8:57:0E:45:76:AC:BE:D8:73:AF:43:F3:D9:60:F9:64:70:49:FA:76:7B:59:58:99:75
   - domain: brubank.com
     method: https
     issue:
