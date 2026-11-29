@@ -30,6 +30,19 @@ packages:
             issue: GH-1898
             apk:
               sha256: a47e6f7db8154d19a87ffc98596ef7d307149fc1677ab9edc5372584c3c26ca0
+  - package: ac.amalfi.cloudsound
+    signature:
+      - fingerprint: CD:13:28:FB:5C:2C:CF:50:CB:99:E3:FF:07:6E:B5:FE:88:29:8F:E2:83:66:98:9D:CF:9D:98:99:D5:EB:69:40
+        sources:
+          - name: Direct APK Link
+            issue: GH-7376
+            apk:
+              sha256: 1d3631ade101c5adad5b5696cf6dde6368a9bfdbe13766a4fee2889f7f318579
+              link: https://github.com/XilinJia/CloudSound/releases/download/v1.0.7/CloudSound-1.0.7.apk
+          - name: F-Droid
+            issue: GH-7376
+            apk:
+              sha256: 74dc22e26d6365f0abc43fa22d7b3547eb7812aa4d5a74b64a47ae78f179718d
   - package: ac.mdiq.Podcini.A
     signature:
       - fingerprint: CD:13:28:FB:5C:2C:CF:50:CB:99:E3:FF:07:6E:B5:FE:88:29:8F:E2:83:66:98:9D:CF:9D:98:99:D5:EB:69:40
