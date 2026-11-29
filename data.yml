@@ -10828,6 +10828,19 @@ packages:
             issue: GH-6526
             apk:
               sha256: f902748323f61219c4990e199272f1e32ca3b5074eb65a6735cc0eefde704323
+  - package: com.meteocompare.app
+    signature:
+      - fingerprint: F7:B0:43:27:51:CD:0D:18:3C:62:A4:0B:EB:98:95:74:B4:88:B2:90:F6:38:89:FC:17:7C:5F:93:DF:EE:2A:B3
+        sources:
+          - name: Direct APK Link
+            issue: GH-6484
+            apk:
+              sha256: cc5a93a8be9612ce5752790fe3c34736d0efcd3801859dd40c5bc725cd34530e
+              link: https://github.com/Pat0chat/meteocompare/releases/download/v1.11.3/MeteoCompare-1.11.3.apk
+          - name: F-Droid
+            issue: GH-6484
+            apk:
+              sha256: a0fb249b29b546b7a177ca823ef0c0eaaccc5222fca3cc69800519c5063db031
   - package: com.metrolinx.presto.android.consumerapp
     signature:
       - fingerprint: 58:D8:4F:F9:5E:F5:C7:E2:15:E8:C3:74:99:41:87:1A:0A:5F:B4:0B:50:58:5C:A2:BB:B3:44:50:8F:2A:C8:24
