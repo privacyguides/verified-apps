@@ -10778,6 +10778,19 @@ packages:
             issue: GH-2541
             apk:
               sha256: 939c2b450de955f00c31119ae633aaad5ed3159a8a42bdc72b93c733764c0cc3
+  - package: com.leftovers.app
+    signature:
+      - fingerprint: 69:57:E3:7E:32:68:27:14:3C:20:4A:E9:84:1B:8C:FB:16:04:D0:41:63:E3:93:D1:73:18:22:DB:CA:68:8A:D6
+        sources:
+          - name: Direct APK Link
+            issue: GH-7454
+            apk:
+              sha256: 6607dc698c5d3a704d187b8344fd18f93f5c57a7cf7e4b8361d42060d3a3a502
+              link: https://github.com/saisaharsh3/Leftovers/releases/download/v1.7.1/leftovers-v1.7.1.apk
+          - name: F-Droid
+            issue: GH-7454
+            apk:
+              sha256: 9e379d5b5b9df75c77705d4b9ee8ad89143a130eba83cf61932ae30f0b68e845
   - package: com.lego.legobuildinginstructions
     signature:
       - fingerprint: D9:51:A3:D0:75:64:63:20:E7:3D:F5:39:F9:40:5F:B0:1C:A4:B4:E6:FA:A7:A3:6C:F8:F8:6C:52:56:59:21:44
