@@ -10964,6 +10964,23 @@ packages:
             issue: GH-5533
             apk:
               sha256: 0cffa0e351be897807bbc5ed9c6ac5230c5b937ad84c095ed463d0cb7db25c17
+  - package: com.prajwalch.torrentsearch
+    signature:
+      - fingerprint: 62:9A:46:19:2B:89:E1:B8:9B:78:7C:CB:A0:1E:40:04:8A:DF:97:5D:6A:81:40:D4:49:F2:DB:5B:DE:39:60:64
+        sources:
+          - name: Direct APK Link
+            issue: GH-4796
+            apk:
+              sha256: 26d4ad8f871c6a3736ee9b8e712c6f2cb06fff5ec4424225baf70a4ba40e0011
+              link: https://github.com/prajwalch/TorrentSearch/releases/download/v0.5.1/torrentsearch-v0.5.1.apk
+          - name: F-Droid
+            issue: GH-4796
+            apk:
+              sha256: e4b0685be864fff0d7ee85853b226082a8ef6f4744007ca876e75ee70ac0f383
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4796
+            apk:
+              sha256: e4b0685be864fff0d7ee85853b226082a8ef6f4744007ca876e75ee70ac0f383
   - package: com.pranshulgg.weather_master_app
     signature:
       - fingerprint: C9:7F:59:2A:D5:A4:26:EF:17:AA:4B:11:3A:A8:F9:C1:BC:3C:2F:26:75:C8:57:AD:86:BD:AC:C0:5F:BE:EE:01
