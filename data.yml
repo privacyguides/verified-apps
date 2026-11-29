@@ -8486,6 +8486,19 @@ packages:
             issue: GH-817
             apk:
               sha256: 6d652bdf7c72127fa651b5a83594ba2810edef3e08fbc62ddefe4a92b3de0fd1
+  - package: com.kinetica.keyboard
+    signature:
+      - fingerprint: E4:92:9A:5E:7B:DA:83:84:76:40:49:19:89:BC:08:4B:4C:C7:C7:A0:65:3A:47:DF:C2:53:4C:A1:5C:2E:BE:C3
+        sources:
+          - name: Direct APK Link
+            issue: GH-4924
+            apk:
+              sha256: f529b3325442884a54898ee14565eeb320a9ca3266dfd6542b25a8369c7dca69
+              link: https://github.com/EZ-eta/kinetica/releases/download/v1.0.4/kinetica-1.0.4.apk
+          - name: F-Droid
+            issue: GH-4924
+            apk:
+              sha256: 966265300d2cd30110337f690b2661078fa51ab03ac719f8f5844bc1ae9e526f
   - package: com.kingsoopers.mobile
     signature:
       - fingerprint: 13:14:5D:46:1D:E6:99:42:15:FE:15:51:AF:38:70:BB:89:85:45:AE:3A:73:5F:C0:8C:F4:24:9B:B3:2A:1A:1C
