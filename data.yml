@@ -13421,6 +13421,19 @@ packages:
             issue: GH-1855
             apk:
               sha256: f7eadc12eab6bfdb0459edf109c631a0e91d3ee715259a5100b071d022cb39c1
+  - package: com.tacticmaster
+    signature:
+      - fingerprint: 7D:FE:73:96:00:29:74:A2:D4:D7:EC:50:FB:A9:73:66:E3:87:2D:52:E4:B2:A7:C9:87:2A:97:9D:77:3B:62:57
+        sources:
+          - name: Direct APK Link
+            issue: GH-5295
+            apk:
+              sha256: 074f28ccffc98857ef1bf236c879754d6683849b4333fe218c633690ad896e91
+              link: https://github.com/jazzm0/tactic-master/releases/download/1.0.42/app-release.apk
+          - name: F-Droid
+            issue: GH-5295
+            apk:
+              sha256: 784805376e13dbba0b4692508143ebb2bab52e73935c266fcd654b86ca5e0ec0
   - package: com.tailscale.ipn
     signature:
       - fingerprint: 37:05:F1:84:CB:67:D6:83:E7:6E:CC:20:3C:C9:CC:35:7E:64:48:C5:0E:59:00:24:19:08:5B:4C:28:6D:F0:E8
