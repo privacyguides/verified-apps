@@ -15230,6 +15230,14 @@ packages:
             issue: GH-1264
             apk:
               sha256: 275af7bb8723cbd01917169851a7c212e4b53686029e957eaee3e01176f9484a
+  - package: com.safekey.authenticator
+    signature:
+      - fingerprint: B6:5B:B0:13:1C:AA:22:C4:5D:99:EA:4E:2C:3E:99:B3:98:0E:AE:0D:C5:64:71:90:F4:1A:28:78:E6:D8:84:12
+        sources:
+          - name: F-Droid
+            issue: GH-7792
+            apk:
+              sha256: 3bf20ad192884df72a18b3e5f4aaa68c39a05bc6808b24884ed30a373b11b88b
   - package: com.sagiadinos.garlic.player
     signature:
       - fingerprint: FC:D5:B2:1B:F2:20:69:6A:49:15:52:AF:D9:34:1C:8D:4A:2D:05:2C:35:59:DF:62:DE:47:48:06:2E:26:BF:59
