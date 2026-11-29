@@ -11946,6 +11946,23 @@ packages:
             issue: GH-5556
             apk:
               sha256: b6e4b5eed644d1cc0034d6c1fc7b1f4d6a4a8c93c96031b33c8af73f583fea2a
+  - package: com.poppingmoon.aria
+    signature:
+      - fingerprint: B4:7F:49:78:1B:7D:CD:4D:F6:9C:6E:43:79:99:D0:7D:EF:E2:74:21:F0:06:B9:FB:6A:13:75:68:80:92:8E:E2
+        sources:
+          - name: Direct APK Link
+            issue: GH-5671
+            apk:
+              sha256: 4624934e404fadab5e9a9ae57eb3d7622b089b8aa627e53fcabe81efd0d85670
+              link: https://github.com/poppingmoon/aria/releases/download/v1.5.13/aria-v1.5.13-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-5671
+            apk:
+              sha256: 94c4da0af73fd474680ed86c34fbd9bff687e62e3fef15a4c9cfe4e7763cc6d1
+          - name: Google Play
+            issue: GH-5671
+            apk:
+              sha256: d25d95a0ed3a326ad4d0d6b5470d7604ee6bae99b3e71c35ddd64fba33c2a9c7
   - package: com.porter.tvremote
     signature:
       - fingerprint: 4E:23:35:AF:A6:5E:6A:6F:0B:42:A3:0E:F9:1F:32:FC:AD:61:C9:5D:8A:E1:53:69:6F:32:93:FD:F8:CB:F5:63
