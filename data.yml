@@ -30082,6 +30082,14 @@ packages:
             issue: GH-4936
             apk:
               sha256: 322ba5a9732d82cbfbf143d60f06b0b53f7299911a18b2f3e8f5e8878147fdb5
+  - package: org.npr.android.news
+    signature:
+      - fingerprint: 54:A9:CF:E9:72:F1:13:A8:55:B4:1C:65:80:96:D0:C5:8E:EA:2F:D7:97:13:81:EB:5E:43:D8:1E:01:E7:4F:40
+        sources:
+          - name: Google Play
+            issue: GH-8458
+            apk:
+              sha256: cacce8d8d5a3fa00e013c4267c599e455eaddf3213288df9f27c0bd65d5e2b95
   - package: org.nqmgaming.aneko
     signature:
       - fingerprint: 7E:54:67:45:82:B3:DA:8A:2C:0F:B5:58:10:06:E6:1C:25:2E:10:24:02:8F:C6:AB:60:9C:28:A4:C3:83:D8:08
