@@ -1263,6 +1263,19 @@ packages:
             issue: GH-4460
             apk:
               sha256: 4297596ff296e263b3f0f05add5626a1abb5eb72a27e9715357bfb92460ae19f
+  - package: bengtsson.net.svampkompass
+    signature:
+      - fingerprint: 6C:0A:87:18:35:93:9E:42:73:05:BA:7E:46:81:E6:1F:C1:B5:A4:7A:70:CA:27:CD:B7:7A:DA:82:59:79:D5:37
+        sources:
+          - name: Direct APK Link
+            issue: GH-6622
+            apk:
+              sha256: 9d96caf778cf9667e9e3f850e2bf54dd58c7aea5041bfc5ea823d08cd0fbe545
+              link: https://github.com/duelago/svampkompass/releases/download/v1.0.2/20031-armeabi-v7a-fdroid.apk
+          - name: F-Droid
+            issue: GH-6622
+            apk:
+              sha256: ab0fdde011248794fd0f0030045cb01d1c9f3b18458f2d45f291ed552fedcd24
   - package: bilalsul.rzr
     signature:
       - fingerprint: 9E:DE:7A:8F:86:D2:B7:A4:32:F0:16:F7:8B:CD:1C:AD:A5:89:27:BA:FD:73:8B:1A:1C:44:B4:63:6D:3A:97:5D
