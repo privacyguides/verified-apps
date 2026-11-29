@@ -22637,6 +22637,23 @@ packages:
             issue: GH-6650
             apk:
               sha256: 633f379bdd79ca996c31c1de668e3020e5685dcea0b963198f209912ec561733
+  - package: fr.s1m.share
+    signature:
+      - fingerprint: 4F:43:8F:ED:8F:B5:09:3A:C6:70:78:04:38:9E:29:3E:07:E1:4A:5D:78:FC:F4:1E:58:78:D6:E2:CA:81:39:A8
+        sources:
+          - name: Direct APK Link
+            issue: GH-7694
+            apk:
+              sha256: d6a69a16fed347579ff40e945321feba91f8dd1925426fd7324b192578a446d4
+              link: https://codeberg.org/s1m/bubble-share/releases/download/0.2.0/bubbleshare.apk
+          - name: F-Droid
+            issue: GH-7694
+            apk:
+              sha256: b02f5c2bdb71cdce7bb3ce735f7ab662dbe959363575f02d097892d29bc5fd7e
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7694
+            apk:
+              sha256: b02f5c2bdb71cdce7bb3ce735f7ab662dbe959363575f02d097892d29bc5fd7e
   - package: fr.schiller.remoteScreen
     signature:
       - fingerprint: FF:BA:EC:12:8E:25:5A:52:54:04:18:CC:8C:E1:21:E5:79:50:96:F0:AD:C5:70:A9:AC:A2:83:BC:C6:BD:C1:6E
