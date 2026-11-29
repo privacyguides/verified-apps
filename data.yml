@@ -21895,6 +21895,19 @@ packages:
             issue: GH-1084
             apk:
               sha256: bd6ca8ec343ccbd974cf9f0719cff55a9d1001106c7190a6bab42dff9f77c536
+  - package: me.jaival.files
+    signature:
+      - fingerprint: 6B:C2:A6:78:C1:0E:7E:94:2E:D9:B6:A4:83:97:4E:0A:E4:AF:48:67:FC:77:AE:A7:38:82:1F:6E:37:69:73:9A
+        sources:
+          - name: Direct APK Link
+            issue: GH-6138
+            apk:
+              sha256: a4aeb7636b2dc5e01c146ee9cc7ee2fdedaabd01e0dd23cf7f66208b0a98dcb9
+              link: https://github.com/jaival-11/Simple-File-Manager/releases/download/v1.0.2/Simple-File-Manager-1.0.2.apk
+          - name: F-Droid
+            issue: GH-6138
+            apk:
+              sha256: a4aeb7636b2dc5e01c146ee9cc7ee2fdedaabd01e0dd23cf7f66208b0a98dcb9
   - package: me.lecaro.breakout
     signature:
       - fingerprint: 9E:B8:0B:A1:5D:A3:41:94:49:3F:16:93:77:B2:60:0E:61:A9:FA:BA:0F:E7:5B:2F:F3:6C:C5:52:A8:D1:7E:F6
