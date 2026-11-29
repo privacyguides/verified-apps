@@ -4830,6 +4830,19 @@ packages:
             issue: GH-6359
             apk:
               sha256: 59055d1dd83f08d3d0914754eb2d47b7565a1c2eec6e43d5a4ae23920b584798
+  - package: com.codedead.advancedportchecker
+    signature:
+      - fingerprint: D7:B6:2E:97:1F:CE:13:67:8E:83:AE:54:83:37:42:7A:2B:8A:77:96:85:34:50:6F:F0:23:BA:C3:D7:3B:2D:B0
+        sources:
+          - name: Direct APK Link
+            issue: GH-6732
+            apk:
+              sha256: 683ac46b3c17f61028dc6e2da684e7def7c71a194b9db675205e70f44e1f59f1
+              link: https://github.com/CodeDead/Advanced-PortChecker-android/releases/download/v1.5.6/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6732
+            apk:
+              sha256: 89e0635f761ae19cf58a783f39e294862e810fb86b618879dec8e518274eb3bc
   - package: com.codedead.deadhash
     signature:
       - fingerprint: 33:46:CF:D5:67:6A:EF:D9:A2:7E:A2:5B:9F:13:A1:20:C2:F6:F6:8E:E2:6E:6F:8B:76:84:5C:EA:27:4E:A7:EE
