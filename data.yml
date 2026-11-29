@@ -30212,6 +30212,12 @@ packages:
               sha256: aea035d36c59cb7c88ad88a42f507054125cd18b97b06e5ce0b4b82ecf771824
   - package: org.schabi.newpipe
     signature:
+      - fingerprint: 96:4D:FA:41:8E:66:39:01:10:B0:C0:61:A0:49:7C:BB:D7:39:5B:8B:25:26:BE:E4:DE:CE:95:59:7E:B5:E9:D4
+        sources:
+          - name: F-Droid
+            issue: GH-3306
+            apk:
+              sha256: 576228432fd261ab3d34b30ea9d5a23b3d53022e18c98f5b5e2e18b885988f05
       - fingerprint: CB:84:06:9B:D6:81:16:BA:FA:E5:EE:4E:E5:B0:8A:56:7A:A6:D8:98:40:4E:7C:B1:2F:9E:75:6D:F5:CF:5C:AB
         sources:
           - name: F-Droid
