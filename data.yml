@@ -22122,6 +22122,19 @@ packages:
             issue: GH-4203
             apk:
               sha256: c2880c0202272ed3f221d21e5139c898bfa7c33d81302a94a4aebf0c14584466
+  - package: io.github.all3f0r1.oubliettes
+    signature:
+      - fingerprint: 00:91:BD:59:AE:FA:EF:F4:A4:F7:5F:B2:5E:CD:28:66:EA:80:C8:12:03:6B:A3:92:88:FA:5A:BB:7F:EE:DB:68
+        sources:
+          - name: Direct APK Link
+            issue: GH-7132
+            apk:
+              sha256: 60bb4269c1b3616b0d700ab47615ccd9944aa09ba60eead8a53da0630a4dc32a
+              link: https://github.com/all3f0r1/oubliettes/releases/download/0.8/oubliettes-0.8.apk
+          - name: F-Droid
+            issue: GH-7132
+            apk:
+              sha256: 8fb3c8b7b11c85803a807d5c730d8b05abbc2925c1cade5922c96d9fc438a93d
   - package: io.github.anrinion.baseline
     signature:
       - fingerprint: 3A:82:D3:EF:19:A0:5C:AD:02:18:77:78:13:84:AA:A0:6E:17:D7:11:36:83:1A:7D:DE:C9:9C:FB:51:F9:91:14
