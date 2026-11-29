@@ -10069,6 +10069,14 @@ packages:
             issue: GH-2962
             apk:
               sha256: 9c6099fdc608e8265b785629c599269ddb150f02d97d648f9d1e25a4388f66bb
+  - package: com.hulu.plus
+    signature:
+      - fingerprint: CF:BD:F8:DC:D9:64:69:24:3D:DE:61:8A:D6:A1:2F:A3:76:85:BA:98:F5:C6:F4:C7:78:BA:9F:BF:75:A8:B1:45
+        sources:
+          - name: Google Play
+            issue: GH-8483
+            apk:
+              sha256: 499a90db39c43093c87479ec20f181d3c47afca46a1bd6b1032124acf9426d71
   - package: com.hushed.release
     signature:
       - fingerprint: 8D:7F:DF:E7:FE:0A:09:0A:88:CB:BC:8A:97:BD:90:69:DE:55:A7:90:E6:54:F0:30:7D:29:17:48:25:43:1E:ED
