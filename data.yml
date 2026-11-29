@@ -1022,6 +1022,23 @@ packages:
             issue: GH-5568
             apk:
               sha256: 59d6efea5d03c065ad3fff1eb42bbe774cce9c0296f1af9661eb261820f04ff7
+  - package: be.robinj.distrohopper
+    signature:
+      - fingerprint: 6D:80:55:B5:08:C9:42:6B:5F:9D:0F:F4:83:BE:C3:C1:60:C0:A2:A8:75:3D:FE:E7:20:CE:BE:A3:64:BB:D9:97
+        sources:
+          - name: Direct APK Link
+            issue: GH-4460
+            apk:
+              sha256: e3fbf5c6dc9dc8512c12cc5f7aee0ca052d1a2ddee9803841dca11a2e9919c14
+              link: https://github.com/RobinJ1995/DistroHopper/releases/download/v3.0.0/DistroHopper-v3.0.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4460
+            apk:
+              sha256: d773fe1ae96227737cb56ca2721102d6f5572d2a7b63491e151aa68c714eb962
+          - name: Google Play
+            issue: GH-4460
+            apk:
+              sha256: 4297596ff296e263b3f0f05add5626a1abb5eb72a27e9715357bfb92460ae19f
   - package: biz.binarysolutions.healthybatterycharging
     signature:
       - fingerprint: EA:F4:52:66:86:4C:7F:DB:07:EB:33:BB:8C:4A:1C:87:25:9F:7E:E2:8F:7D:30:89:10:03:36:AD:26:52:93:C6
