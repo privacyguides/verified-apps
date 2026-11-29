@@ -861,6 +861,19 @@ packages:
             issue: GH-6720
             apk:
               sha256: a1ad7184a13bfcb2ed8e05606067682ecf7e29c676932c481f68d1e66135eb12
+  - package: app.scrubby.scrubby
+    signature:
+      - fingerprint: 01:1E:E1:A6:E4:E5:EC:D6:75:F6:7F:BF:3D:78:AD:82:61:4A:7A:7A:3F:24:ED:71:CC:9C:41:71:54:A0:F0:FD
+        sources:
+          - name: Direct APK Link
+            issue: GH-7607
+            apk:
+              sha256: 12778fa237417b81e7a940ba1864796a74c99f5dce6e4c9e7cd8a54b80cc6d95
+              link: https://github.com/brandonp2412/Scrubby/releases/download/1.0.29/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-7607
+            apk:
+              sha256: 77fb2f7965baecbca9e50e7a0a8d82999d7e9d756b7b29c7eca519c518cc2b2b
   - package: app.simple.inure
     signature:
       - fingerprint: 4A:3F:71:11:42:25:08:05:C7:BB:5C:0A:5A:32:87:63:1B:DB:94:88:16:E6:F4:AF:C9:52:4D:0E:B4:6B:6B:1B
