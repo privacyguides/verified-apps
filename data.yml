@@ -4737,6 +4737,19 @@ packages:
             issue: GH-6304
             apk:
               sha256: c516ae75f8f6d3be3e132d027c3eb71b5b3610ef2bc8dc401706e3bd0dca55a3
+  - package: com.chrbayer.mathe_trainer
+    signature:
+      - fingerprint: 7E:85:B3:25:8C:FD:28:05:92:78:88:7F:77:1D:0B:E0:FE:B7:B8:1C:81:43:90:31:29:F8:52:99:37:A6:11:A1
+        sources:
+          - name: Direct APK Link
+            issue: GH-6946
+            apk:
+              sha256: 2da08338499b927e76d78607d3266626bdb5577c603a914eb7bbc049c832f03a
+              link: https://github.com/chrbayer/mt/releases/download/v2.15.1/mt-2.15.1-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-6946
+            apk:
+              sha256: ae54e572c13df53aa8cf2d367e37d46d9fb57c203a5820e5f6fd80f372b3e48b
   - package: com.cisco.anyconnect.vpn.android.avf
     signature:
       - fingerprint: 48:2B:9D:63:DC:26:39:53:B2:62:97:3E:C3:06:89:8B:89:2B:EB:09:7E:DF:32:99:82:6E:A9:37:27:51:3E:D8
