@@ -17324,6 +17324,19 @@ packages:
             issue: GH-7664
             apk:
               sha256: a46c652c103d2bfd7d396f503689f9502903c77676fd3f8fd63cb0c31fcd5ad5
+  - package: com.werdeil.lyriondashboard
+    signature:
+      - fingerprint: 6B:B5:AF:62:73:57:90:59:48:92:25:8E:FE:46:09:65:FD:D1:9C:95:69:6E:62:36:06:13:8D:93:B8:C2:7D:0A
+        sources:
+          - name: Direct APK Link
+            issue: GH-7042
+            apk:
+              sha256: 845864ccc53fb9f0e193d94c1d4b31643fd9a01842c1c47ec2b32c8b8e2bd6d0
+              link: https://github.com/werdeil/lyrion-dashboard/releases/download/v0.3.1/lyrion-dashboard-v0.3.1.apk
+          - name: F-Droid
+            issue: GH-7042
+            apk:
+              sha256: 112b5c43ae202afe7e6ad1861dc14221d0d15b05facdb514d94ffc0296d99fb3
   - package: com.wesaphzt.privatelock
     signature:
       - fingerprint: C2:81:E4:42:E2:E0:58:F1:7C:06:43:B2:AB:78:59:0A:43:FF:53:74:B8:55:B5:43:D3:19:08:B0:57:53:09:B8
