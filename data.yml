@@ -4428,6 +4428,14 @@ packages:
             issue: GH-1249
             apk:
               sha256: 252614c39e02d1abb53f1ee5e700770bb9f51d1b84f8bb8b76978488cc776bbe
+  - package: com.bobek.compass
+    signature:
+      - fingerprint: 9D:CA:AA:64:A4:9D:0C:2A:08:13:9E:31:C7:2C:38:E1:E9:C6:AF:DF:AE:9B:C4:CC:0F:A6:98:D5:B9:C2:CC:D7
+        sources:
+          - name: F-Droid
+            issue: GH-7978
+            apk:
+              sha256: 655562ee772152d4b925c741b8046c2a035a3ffb10faaa80130e78fe82cac42f
   - package: com.bolindadigital.BorrowBoxLibrary
     signature:
       - fingerprint: A6:7D:FE:44:7C:B3:49:B7:7A:57:BF:A9:35:AD:42:F5:1E:2C:69:56:A0:CE:4C:9F:65:F2:06:FC:B6:11:81:D5
