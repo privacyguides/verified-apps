@@ -16888,6 +16888,12 @@ packages:
             issue: GH-1231
             apk:
               sha256: 113623ab584b3752b7c971c169fc812761a3c87904842faac3261c8c0b645211
+      - fingerprint: D8:03:83:52:8A:16:B6:54:3F:40:63:56:02:CD:61:2C:D2:20:60:FD:CF:D9:51:2D:E6:8D:4D:9A:BD:C1:FC:9B
+        sources:
+          - name: F-Droid
+            issue: GH-1685
+            apk:
+              sha256: 0acb74d62d09a53507a06f75bbf009c2799b3fdd3bf945bae66d5fcbedce2cc5
   - package: com.stremio.one
     signature:
       - fingerprint: 7E:6A:97:9C:96:8F:77:1E:3F:BC:F2:C2:E8:71:8C:E6:1E:70:8D:87:CA:F9:1F:C1:3E:2D:4C:19:A8:02:2C:6B
