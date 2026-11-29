@@ -19660,6 +19660,19 @@ packages:
             issue: GH-2810
             apk:
               sha256: 343ab85f2f0c3b1ad29888cf7d5cd18ef74b59acdbe384b1b7edce21d2d07ef2
+  - package: fr.sudotiz.duper
+    signature:
+      - fingerprint: 70:C9:00:BD:34:D2:A5:8F:B3:68:91:9D:D9:C8:6C:A5:A3:AE:6D:64:6F:3C:36:09:A3:1E:F2:00:4B:99:3B:98
+        sources:
+          - name: Direct APK Link
+            issue: GH-6058
+            apk:
+              sha256: 7b14b431ffa73376a0b1e6061da6eccbebe3f4a7c94c49a410d596dad916027b
+              link: https://github.com/sudo-Tiz/Duper/releases/download/v1.1.5/app-release.apk
+          - name: F-Droid
+            issue: GH-6058
+            apk:
+              sha256: b80d456f7d70a6741eb920b42d6ef2b6fdced246969309299f473511707f71e3
   - package: fr.vinted
     signature:
       - fingerprint: A0:6A:61:7E:8C:14:A1:EA:65:F6:4D:6E:79:30:39:9B:45:1A:00:1C:A8:87:C1:4C:A4:09:D1:87:8E:1B:2E:5B
