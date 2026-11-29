@@ -18137,6 +18137,19 @@ packages:
             issue: GH-542
             apk:
               sha256: 8532183018801665d9d6e6957805450a58ecade97bf866924a49329cf48f467d
+  - package: dev.co508.soundboard
+    signature:
+      - fingerprint: D9:8C:77:E9:5F:22:BC:39:47:FE:86:A7:05:80:77:20:85:2C:BA:CC:8A:40:FA:1C:8C:4D:08:14:A7:77:62:67
+        sources:
+          - name: Direct APK Link
+            issue: GH-5916
+            apk:
+              sha256: 4d54eed6c63b8e02b9abd4b8d9d9587b7e8325aa08de831c8a23529c0cd09954
+              link: https://github.com/508-dev/soundboard/releases/download/soundboard-v0.1.2/soundboard-0.1.2.apk
+          - name: F-Droid
+            issue: GH-5916
+            apk:
+              sha256: 7f02f941c95f4c0b47c79bcc48d0330aa7247b93072bd535add60e241b251efa
   - package: dev.cognitivity.chronal
     signature:
       - fingerprint: 40:27:26:26:D1:86:0B:44:F3:8A:DD:83:8F:EA:D1:94:5B:6F:FB:CB:95:FB:A0:B7:D9:55:9E:D4:79:23:4C:1F
