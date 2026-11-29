@@ -23323,6 +23323,19 @@ packages:
             issue: GH-6356
             apk:
               sha256: 8eae8db04163e8c65d299a10ff4678edcc0fb35a8956adb3d79c2aa7bf6acb73
+  - package: io.github.pintofi.beanbook.expert
+    signature:
+      - fingerprint: D7:03:9D:79:B2:AF:A3:FF:C8:1A:EB:A7:BC:8D:BF:45:A7:3B:07:B9:4F:98:2C:A9:13:D6:50:28:B9:B2:FF:55
+        sources:
+          - name: Direct APK Link
+            issue: GH-7427
+            apk:
+              sha256: f83f706a376d8cc37d72302a49956de86bfee21a7e2aa11245a514132d1351ee
+              link: https://github.com/pintofi/beanbook/releases/download/v1.0.1/beanbook-1.0.1-arm64-v8a.apk
+          - name: F-Droid
+            issue: GH-7427
+            apk:
+              sha256: ce60dccf156dec408e09236c0a04699c8647382a5b8e990b43a63957551fc0fd
   - package: io.github.poretsky.tuningfork
     signature:
       - fingerprint: 83:D7:71:55:12:3E:62:CE:B4:1F:CD:89:6C:79:B1:80:B7:A2:E2:5D:B2:CB:29:90:E2:34:19:2E:78:12:74:90
