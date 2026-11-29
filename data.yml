@@ -12335,6 +12335,12 @@ packages:
             issue: GH-1411
             apk:
               sha256: daa95017e673f8f533fbcfa6839673ad76d66f1ad17f288d2220f751fcc258a6
+      - fingerprint: AA:CF:7C:F8:A5:4D:B2:93:08:BD:A2:73:C0:9E:69:F7:96:B4:C3:18:B1:69:1B:67:CC:65:E9:54:40:96:3E:50
+        sources:
+          - name: Google Play
+            issue: GH-8518
+            apk:
+              sha256: cc2282afcda171ef570caa383b508fbfd6c39d1a6391a1ab08b81255900211ca
   - package: com.mensinator.app
     signature:
       - fingerprint: 27:44:C7:E7:00:29:93:21:B9:2A:47:48:48:3A:03:12:6E:FC:E8:28:4E:2A:DF:33:8E:DB:8A:69:EE:58:BB:67
