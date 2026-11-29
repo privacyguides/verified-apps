@@ -19568,6 +19568,19 @@ packages:
             issue: GH-2550
             apk:
               sha256: e203b682f743fd4fb587fb6247f05b8c59759068784253e43a19a1f4a625d690
+  - package: dev.daika.davy
+    signature:
+      - fingerprint: 96:89:89:B0:DA:66:C9:C4:A8:51:FB:51:A6:80:01:C5:53:9A:82:8F:F2:00:E1:B8:77:E5:0E:2D:5A:44:3D:95
+        sources:
+          - name: Direct APK Link
+            issue: GH-6727
+            apk:
+              sha256: c2723a52cb25de9d4b3b44737e131c623a9e218be9acf70560e68a2523751998
+              link: https://github.com/AsfhtgkDavid/davy/releases/download/v1.3.0/davy-1.3.0.apk
+          - name: F-Droid
+            issue: GH-6727
+            apk:
+              sha256: 594c29c37519a690aab6675b2c8913109430a07f6a5c1c45b2e6409c67bc1001
   - package: dev.davidv.motionsickness
     signature:
       - fingerprint: 2B:38:06:E7:45:D8:09:01:8A:51:BE:58:D0:63:5F:FC:74:CC:97:33:43:94:07:AB:1E:D0:42:4A:4D:B3:E1:FB
