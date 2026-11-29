@@ -20492,6 +20492,19 @@ packages:
             issue: GH-868
             apk:
               sha256: 8af44ab270b9a75d88b0933af5d508311858d02c7df41bf39c7c8b52f582f556
+  - package: io.github.rajnishkmehta.dhwanicontrol
+    signature:
+      - fingerprint: 05:0A:42:11:30:20:95:89:AC:72:BD:F2:56:49:FF:74:FA:14:87:20:A1:4E:8D:82:B9:5B:25:1A:D5:77:ED:03
+        sources:
+          - name: Direct APK Link
+            issue: GH-5927
+            apk:
+              sha256: 776372f6e2a9d6aec372ef96c02da9bd2a8011f0088e2b002511e96ce985ac12
+              link: https://github.com/RajnishKMehta/DhwaniControl/releases/download/v1.2.2/DhwaniControl.apk
+          - name: F-Droid
+            issue: GH-5927
+            apk:
+              sha256: ade5d1880aa0318e11643c159d5c9bbc901ed5d554d0979f85922307c6fd5890
   - package: io.github.rastislavpapp.justopenlinksinabrowser
     signature:
       - fingerprint: 45:14:C9:05:86:53:0D:50:22:C5:CE:C5:B2:49:8E:F7:78:77:77:78:55:3D:F1:CE:6C:1B:F2:CB:52:73:6C:D9
