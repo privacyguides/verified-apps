@@ -17422,6 +17422,19 @@ packages:
             issue: GH-2323
             apk:
               sha256: 24f98d2338dc355d2ac6932f016f70f8eea4e2480d52dc1cfff912e9e417923c
+  - package: fr.luteal.app
+    signature:
+      - fingerprint: 12:3B:04:B0:CF:E1:63:47:74:C5:0E:48:93:FE:D6:70:04:9F:F3:90:33:6C:FA:85:2A:36:B5:1F:CC:15:02:8C
+        sources:
+          - name: Direct APK Link
+            issue: GH-4932
+            apk:
+              sha256: 98003cbdba920d1fb160e47894f0ec7139f6f766e792b762fa415a8f78572909
+              link: https://github.com/JoeriKaiser/luteal/releases/download/v1.4.0/luteal-v1.4.0.apk
+          - name: F-Droid
+            issue: GH-4932
+            apk:
+              sha256: dc9db0cff835e0d4627fc67eb9e94553ef56440267096585f923aefb7fb172fa
   - package: fr.neamar.kiss
     signature:
       - fingerprint: EF:C8:22:3B:D3:CB:92:B3:FD:7C:80:D0:1E:B8:7D:F4:79:0C:21:5F:01:C5:23:5A:0B:8F:BF:03:F5:77:5F:4B
