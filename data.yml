@@ -22069,6 +22069,19 @@ packages:
             issue: GH-5634
             apk:
               sha256: 4a235a9bd11a0c1e83ded1e79f0de1738019b2a29c218b8ba6cc4116362a8d5f
+  - package: dev.vulcanlauncher
+    signature:
+      - fingerprint: DA:45:4F:94:A5:9D:15:CB:8B:61:19:48:3D:05:CF:B9:71:A2:C6:1C:86:95:BA:5F:53:F8:0B:7C:9F:CA:A5:55
+        sources:
+          - name: Direct APK Link
+            issue: GH-7921
+            apk:
+              sha256: d94221cb6dca92d60c8d92f5c47120971fa6d002676beb59958b651fc8582b05
+              link: https://github.com/krishnanunnir/vulcan-launcher/releases/download/v0.28/vulcan-launcher.apk
+          - name: F-Droid
+            issue: GH-7921
+            apk:
+              sha256: da460d5c3ffcad7cb3e4cdcb738ba7704a5862172d135eccda33d4039c5f1032
   - package: dev.xitee.sleeptimer
     signature:
       - fingerprint: 87:E5:FE:65:C5:8D:5B:84:06:D2:39:D6:8E:7A:9D:6D:7F:40:24:5E:E6:C3:A1:F4:58:E6:70:94:B0:A6:7F:B0
