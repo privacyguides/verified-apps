@@ -13934,6 +13934,19 @@ packages:
             issue: GH-5752
             apk:
               sha256: bd06f0c56a2d63702dff622899a3826823762e8a3ddef39e9cd9bc5257e22ffa
+  - package: com.vadhod.apkextractor
+    signature:
+      - fingerprint: 9A:7A:E2:54:B7:6D:1D:77:AA:91:A1:4B:14:4B:FB:49:CE:7A:E6:73:4B:D3:FF:64:D6:32:96:A6:C0:4D:91:8D
+        sources:
+          - name: Direct APK Link
+            issue: GH-5069
+            apk:
+              sha256: 5cd3211e0c0ba57a329bd89cfbfc5b1351eeda7300cd22b59661b131647ddf55
+              link: https://github.com/pgxor/com.vadhod.apkextractor/releases/download/v1.0.2/vadhod-apk-extractor-v1.0.2.apk
+          - name: F-Droid
+            issue: GH-5069
+            apk:
+              sha256: 5cd3211e0c0ba57a329bd89cfbfc5b1351eeda7300cd22b59661b131647ddf55
   - package: com.vakarux.instadownload
     signature:
       - fingerprint: E1:A5:67:FC:CC:F9:80:D5:85:19:95:78:06:00:0C:24:33:C6:8A:BF:2F:B4:D1:C2:F6:80:47:FA:DB:3A:5A:FA
