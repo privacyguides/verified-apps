@@ -43,6 +43,19 @@ packages:
             issue: GH-7376
             apk:
               sha256: 74dc22e26d6365f0abc43fa22d7b3547eb7812aa4d5a74b64a47ae78f179718d
+  - package: ac.ella.peerpop
+    signature:
+      - fingerprint: CD:13:28:FB:5C:2C:CF:50:CB:99:E3:FF:07:6E:B5:FE:88:29:8F:E2:83:66:98:9D:CF:9D:98:99:D5:EB:69:40
+        sources:
+          - name: Direct APK Link
+            issue: GH-7377
+            apk:
+              sha256: 171830c5da7de7ec75832614eb990c5b2a6029cf3245be30063d04e6604c5fad
+              link: https://github.com/XilinJia/PeerPop/releases/download/v1.1.8/PeerPop-1.1.8.apk
+          - name: F-Droid
+            issue: GH-7377
+            apk:
+              sha256: 83f1485b51e6e2c63b07a5eb86feedcc6087dd69e314ca44dc1c6a89a86287fd
   - package: ac.mdiq.Podcini.A
     signature:
       - fingerprint: CD:13:28:FB:5C:2C:CF:50:CB:99:E3:FF:07:6E:B5:FE:88:29:8F:E2:83:66:98:9D:CF:9D:98:99:D5:EB:69:40
