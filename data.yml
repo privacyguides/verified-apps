@@ -22484,6 +22484,19 @@ packages:
             issue: GH-3091
             apk:
               sha256: 2b49b3365a0954ccc435ae1f3346c20b4f0cbdf36d8595b6575fbaf0ab17ae28
+  - package: ie.xav.tetherbug
+    signature:
+      - fingerprint: E7:AA:04:EF:B2:6F:F7:0B:23:8C:42:FF:2B:59:A7:96:96:4D:71:2B:A0:86:61:5C:8F:E8:69:19:BC:48:8F:7F
+        sources:
+          - name: Direct APK Link
+            issue: GH-7522
+            apk:
+              sha256: cd49c701d26267638e1b1dfca291495d5baec175ca80ef260fdd57192bc2c3bc
+              link: https://github.com/xav-ie/Tetherbug/releases/download/v0.1.1/tetherbug-v0.1.1.apk
+          - name: F-Droid
+            issue: GH-7522
+            apk:
+              sha256: cd49c701d26267638e1b1dfca291495d5baec175ca80ef260fdd57192bc2c3bc
   - package: im.cwtch.flwtch
     signature:
       - fingerprint: 82:0B:2C:24:A1:C3:D3:BB:99:87:BB:5D:DD:D0:DF:E1:F8:89:3C:0C:0A:7C:C1:A3:A7:53:7C:DA:2C:29:CC:77
