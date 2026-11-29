@@ -5328,6 +5328,23 @@ packages:
             issue: GH-5136
             apk:
               sha256: 5dda91bf1981bb79b215453a91c790128837f1ee7ee4f2eabd9b3c06e8278e85
+  - package: com.davidtakac.bura
+    signature:
+      - fingerprint: 76:C2:09:14:D1:91:00:58:F1:83:AB:BB:F4:80:36:03:1A:49:F8:A8:7D:77:BB:9A:C9:BC:71:5F:46:8F:E4:68
+        sources:
+          - name: Direct APK Link
+            issue: GH-6954
+            apk:
+              sha256: 6e58ef090a9eb3220cb1d76c2b21690102483db20ad7c368f505894d1dfce268
+              link: https://github.com/davidtakac/bura/releases/download/1.9.0/bura-1.9.0.apk
+          - name: F-Droid
+            issue: GH-6954
+            apk:
+              sha256: fc471368c390895cbb782acefc6ad70b7bb1b14260ceb7cc4e9208d1a5040a2c
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6954
+            apk:
+              sha256: fc471368c390895cbb782acefc6ad70b7bb1b14260ceb7cc4e9208d1a5040a2c
   - package: com.davisinstruments.weatherlink
     signature:
       - fingerprint: D2:0E:84:DB:D1:46:32:98:73:40:8D:A5:3B:04:DA:E5:5F:1D:21:32:78:A6:1B:16:B4:26:78:9F:5C:27:E8:08
