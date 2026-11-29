@@ -21411,6 +21411,19 @@ packages:
             issue: GH-6356
             apk:
               sha256: 8eae8db04163e8c65d299a10ff4678edcc0fb35a8956adb3d79c2aa7bf6acb73
+  - package: io.github.poretsky.tuningfork
+    signature:
+      - fingerprint: 83:D7:71:55:12:3E:62:CE:B4:1F:CD:89:6C:79:B1:80:B7:A2:E2:5D:B2:CB:29:90:E2:34:19:2E:78:12:74:90
+        sources:
+          - name: Direct APK Link
+            issue: GH-6367
+            apk:
+              sha256: 9c7a65d021fd4046d9412ff9ad0bdedac87335db5f31eaa71b271b225647ca42
+              link: https://github.com/poretsky/TuningFork/releases/download/v1.0.4/TuningFork-1.0.4.apk
+          - name: F-Droid
+            issue: GH-6367
+            apk:
+              sha256: 9c7a65d021fd4046d9412ff9ad0bdedac87335db5f31eaa71b271b225647ca42
   - package: io.github.rajnishkmehta.dhwanicontrol
     signature:
       - fingerprint: 05:0A:42:11:30:20:95:89:AC:72:BD:F2:56:49:FF:74:FA:14:87:20:A1:4E:8D:82:B9:5B:25:1A:D5:77:ED:03
