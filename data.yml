@@ -30852,6 +30852,12 @@ packages:
             apk:
               sha256: bee57062ad28e7609ddf9d362ffb5a6fe95a78b96bdd39676a82975b11b0fd57
               link: https://github.com/KRTirtho/spotube/releases/latest/download/Spotube-android-all-arch.apk
+      - fingerprint: 49:FA:0D:D9:90:CD:68:87:75:45:B6:61:36:0F:05:38:24:5C:79:1E:5B:8B:53:84:A5:4F:40:DE:01:3D:AD:FB
+        sources:
+          - name: F-Droid
+            issue: GH-2774
+            apk:
+              sha256: f853b511a6c7461b34c4c9f01c47de3416eb5d2dea1dbcd0b1e11fcde2706add
   - package: page.ooooo.geoshare
     signature:
       - fingerprint: 1B:27:B1:7A:9D:F0:53:21:A9:3A:47:DF:31:ED:0D:66:45:EB:E5:5D:0E:89:90:81:57:D7:1C:10:32:D1:7C:10
