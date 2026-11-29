@@ -29945,6 +29945,19 @@ packages:
             issue: GH-2027
             apk:
               sha256: 5980c654bbb9e4535191d03fdac2253a5d34b5db784c561822e5797ad8ee1290
+  - package: space.avinal.nikki
+    signature:
+      - fingerprint: DA:50:AB:FD:5B:3B:E0:27:6E:03:A1:2E:D4:1E:E1:8E:4D:D2:F9:27:FA:FF:49:5E:4A:2C:F3:50:0C:5D:85:4B
+        sources:
+          - name: Direct APK Link
+            issue: GH-7543
+            apk:
+              sha256: 94e1d4cc3cf838bdeb4b5132d5591dfbae0b024dc2f3fbd1581f1da8bd048f10
+              link: https://github.com/avinal/nikki/releases/download/v1.4.2/nikki-v1.4.2.apk
+          - name: F-Droid
+            issue: GH-7543
+            apk:
+              sha256: 88af0e4ab48d02d08c51f701f224a051edced85eb31abb8d57e50d5e20869f24
   - package: space.o4bit.projectasteria.foss
     signature:
       - fingerprint: 93:24:2A:01:77:D9:2D:25:F8:3C:E4:30:06:B8:08:90:0F:08:28:43:00:DC:A3:5C:89:55:09:F7:82:3E:DE:19
