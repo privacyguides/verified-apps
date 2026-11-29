@@ -32627,6 +32627,14 @@ packages:
             issue: GH-6697
             apk:
               sha256: 964943a5b16088aa93ea8c19d33d67ed8328e9b8fd2f7cc93c952b3aa922ef22
+  - package: uk.co.arrivabus
+    signature:
+      - fingerprint: 07:19:6C:BC:BB:21:AF:80:DF:E9:D2:A1:B3:5C:B1:29:72:40:6E:30:39:EC:B6:EE:62:E1:AA:42:AE:74:A8:92
+        sources:
+          - name: Google Play
+            issue: GH-8510
+            apk:
+              sha256: 8e8b047025a6fcf32355b4bad1be7d4b1b12cd2934300eeef42a1d523143870f
   - package: uk.co.brennan.brennanapp
     signature:
       - fingerprint: B5:CF:67:40:DC:A4:A0:3A:11:41:93:6E:F5:6E:5B:A8:7C:BD:F7:60:8E:2D:21:DC:F9:5F:39:A2:A3:A2:23:DB
