@@ -10680,6 +10680,14 @@ packages:
             issue: GH-1440
             apk:
               sha256: 815e57ae6881e4f73e0ea73f2c2f494cc23df380c5f264a6b1b796ca91119263
+  - package: com.osfans.trime
+    signature:
+      - fingerprint: 5B:C7:7B:5D:6D:6C:B8:9C:BC:73:6D:7D:DC:15:1F:A7:9F:62:C4:5B:8A:AC:54:13:F5:02:B4:6C:D9:D0:79:2C
+        sources:
+          - name: F-Droid
+            issue: GH-4887
+            apk:
+              sha256: 8d22585a15c70996202f8a723bf7f19921996bb50b281c1bc3b1b28ee30adf1c
   - package: com.ost.ecowitt
     signature:
       - fingerprint: 56:B1:04:FB:B7:D5:54:AE:9A:AC:19:65:37:63:EB:F8:67:36:AC:99:E2:C5:FC:6A:B6:59:60:2C:0D:81:FE:99
