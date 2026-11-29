@@ -517,6 +517,17 @@ domains:
           - 7A:F4:8E:E5:0F:6E:3A:54:19:A8:9B:82:34:08:0C:37:A6:B9:84:8C:6F:8E:4D:E7:EC:71:C5:79:4D:11:84:E2
           - AC:46:AB:A9:23:6E:BD:5A:ED:35:99:4E:9E:88:EE:75:D1:D6:B5:10:E1:D5:F1:41:B7:19:DA:62:DC:35:86:FA
           - B1:7E:82:01:B1:28:E1:E7:4C:C0:23:51:0A:B7:EA:03:AC:27:DD:E5:0D:32:D8:10:EA:15:77:75:8F:1C:C0:98
+  - domain: counted.fr
+    method: https
+    issue:
+      - GH-7559
+    checked: "2026-11-29T06:33:04Z"
+    packages:
+      - package: fr.counted.app
+        fingerprints:
+          - 0D:C9:87:ED:BB:16:27:61:1B:65:4B:3A:F2:D5:20:2B:B1:11:0F:9D:F8:31:7F:5F:CC:D7:45:6A:E5:A4:94:44
+          - 4C:1E:7D:F5:2C:FB:D6:03:14:C2:0B:E4:AA:7E:9E:7D:30:19:1C:50:24:3B:F5:09:1A:21:F4:B1:30:98:A6:DC
+          - D8:D4:02:6F:49:6F:3C:21:54:F1:38:E8:17:10:33:2E:A5:28:8A:AA:B8:56:7A:2F:8D:0E:71:3D:E1:D5:93:E8
   - domain: dictcc.dict.cc
     method: https
     issue:

@@ -22134,6 +22134,21 @@ packages:
             issue: GH-2322
             apk:
               sha256: 129799fb390abb5db24db3759be1d1a9c476617d85026f2e61cf63f8ef21566a
+  - package: fr.counted.app
+    signature:
+      - fingerprint: D8:D4:02:6F:49:6F:3C:21:54:F1:38:E8:17:10:33:2E:A5:28:8A:AA:B8:56:7A:2F:8D:0E:71:3D:E1:D5:93:E8
+        sources:
+          - name: Direct APK Link
+            issue: GH-7559
+            apk:
+              sha256: 1cb928a9cf63d07f8d7461f2a5de584a5642b2d1ff2732b532ab3ef0706b3527
+              link: https://github.com/counted-labs/counted/releases/download/mobile-v3.2.6/Counted-3002006.apk
+          - name: F-Droid
+            issue: GH-7559
+            apk:
+              sha256: 7819c8f9ce6e8f40b3c13821d329d8a1451406aafa3ca7a3f39a927bcca5e7b7
+          - name: HTTPS Verified Domain
+            issue: GH-7559
   - package: fr.croustillapp
     signature:
       - fingerprint: D3:FF:69:1A:B3:30:01:AC:54:EF:EF:71:8D:EB:F4:86:70:E6:DF:5E:0D:D6:0F:25:63:B9:36:E7:0C:2B:4F:05
