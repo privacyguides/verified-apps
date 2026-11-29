@@ -1185,6 +1185,19 @@ packages:
             issue: GH-4460
             apk:
               sha256: 4297596ff296e263b3f0f05add5626a1abb5eb72a27e9715357bfb92460ae19f
+  - package: bilalsul.rzr
+    signature:
+      - fingerprint: 9E:DE:7A:8F:86:D2:B7:A4:32:F0:16:F7:8B:CD:1C:AD:A5:89:27:BA:FD:73:8B:1A:1C:44:B4:63:6D:3A:97:5D
+        sources:
+          - name: Direct APK Link
+            issue: GH-5384
+            apk:
+              sha256: 4e9de02e590a8c5b7a096dbaf272965f973bf94b9ff0ef85d7b8086b472fc1c2
+              link: https://github.com/bilalsul/rzr/releases/download/v0.6.9/RZR-android-0.6.9-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-5384
+            apk:
+              sha256: 8b2fd5c6b19332c5c342dcffa304ebb39811b0377cfdc8863c93ff60c3cd23f2
   - package: bitscoper.bitscoper_cyberkit
     signature:
       - fingerprint: 11:7B:F0:21:DF:EF:47:FD:61:8B:14:2E:4C:11:6B:00:8E:C4:41:D7:84:6D:EF:D2:3F:B3:07:36:36:70:A9:A0
