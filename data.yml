@@ -7741,6 +7741,19 @@ packages:
             issue: GH-3382
             apk:
               sha256: cb082e7c6213b081438ba00bcd886e01482e11ac1f5e1f4230e65acbea46bc7c
+  - package: com.garfiec.librechat
+    signature:
+      - fingerprint: 66:8A:71:96:6A:07:06:14:D1:44:95:5D:83:E7:23:6A:3C:ED:77:F8:64:08:57:C3:FA:84:B0:3C:CD:E4:0E:59
+        sources:
+          - name: Direct APK Link
+            issue: GH-7754
+            apk:
+              sha256: 58a5e1724754e15a9bf3e8fd7fc9c73065b87a396c1c9d786dccd010915120ad
+              link: https://github.com/garfiec/Librechat-Mobile/releases/download/v2026.10.8/switchboard-v2026.10.8.apk
+          - name: F-Droid
+            issue: GH-7754
+            apk:
+              sha256: 2e2728e652db9480d2db466824b616ffc4ec4507066e5220f31a98fe23f08670
   - package: com.garmin.android.apps.connectmobile
     signature:
       - fingerprint: 84:FF:2B:FA:39:5C:5A:21:E5:3A:E2:96:33:E4:A6:E6:8B:6B:5C:67:07:BB:60:84:C2:5B:70:F8:66:B7:17:29
