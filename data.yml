@@ -28735,6 +28735,19 @@ packages:
             issue: GH-3995
             apk:
               sha256: 3807ccbba68b3c6e2a2c280d3d93a6ded1a8653101d61e6e7a5862b729b429ac
+  - package: studio.coldstream.waste_works
+    signature:
+      - fingerprint: 08:86:43:E5:47:E4:A1:4F:02:0B:5F:A8:92:B7:3F:C8:5F:47:32:F2:7F:3A:65:28:7F:40:2C:5A:DC:54:F7:1F
+        sources:
+          - name: Direct APK Link
+            issue: GH-7133
+            apk:
+              sha256: a2afab6297e2d0db7042d97238949dd827b5d051ad5623d7bf25041706c5d170
+              link: https://codeberg.org/mathewmolt/WasteWorks/releases/download/v0.2.0/WasteWorks-0.2.0-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7133
+            apk:
+              sha256: 46343cd412f848320f24e548d1a3b9ef9e814ea7c39fcb50347d879d4ea4f625
   - package: su.mya.mocklock
     signature:
       - fingerprint: DA:23:1F:5A:42:A8:AB:3C:9E:BF:AB:D5:73:5A:F3:53:DF:5E:15:EB:71:B0:17:8F:6A:9C:77:D1:56:99:DB:E2
