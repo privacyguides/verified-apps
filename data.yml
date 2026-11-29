@@ -8138,6 +8138,19 @@ packages:
               sha256: 6e0fe0fb43ba589c209dc753bdbb1f2501cd8647d7d3212497d72383864de89e
           - name: HTTPS Verified Domain
             issue: GH-8297
+  - package: com.kaleedtc.nitterium
+    signature:
+      - fingerprint: 3F:92:8C:35:E5:61:61:A0:63:80:74:9B:BC:F8:02:A6:8D:E6:7D:8D:88:10:0A:B1:79:6E:4E:BE:7B:27:DA:AF
+        sources:
+          - name: Direct APK Link
+            issue: GH-4727
+            apk:
+              sha256: 3afe06a69bc654691660daf289d98606482c6128ed509f8bb9f6f3c2afae8e7c
+              link: https://github.com/kaleedtc/Nitterium/releases/download/v1.5.2/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4727
+            apk:
+              sha256: 2d2878e6138d00b993c159910e39490d3e7190700f0bec35abfb885e3d255ef3
   - package: com.kaleedtc.privacium
     signature:
       - fingerprint: 5E:43:03:AF:D0:D8:C8:5E:2A:1B:0A:FD:76:41:97:A5:33:96:02:CF:29:14:09:34:1B:AD:DF:DF:23:43:60:34
