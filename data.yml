@@ -28347,6 +28347,19 @@ packages:
             issue: GH-2941
             apk:
               sha256: 5dfe18498375d68aa2f2eef1d7cb2ff565c235d031230fd8eae730a0df795f26
+  - package: org.vpilo.babymonitor
+    signature:
+      - fingerprint: D8:83:85:AC:83:3B:AF:8E:06:DA:43:23:6A:A8:E3:EF:9A:51:7F:01:19:48:B0:3C:DB:7F:91:CB:E1:E9:61:52
+        sources:
+          - name: Direct APK Link
+            issue: GH-7419
+            apk:
+              sha256: 5302da64d8797b58723320419d95cfa3af6c3ac51e7f25fcc36e3291a128122b
+              link: https://github.com/vpilo/nanna-baby-monitor/releases/download/5.3.7/org.vpilo.babymonitor-5.3.7-release.apk
+          - name: F-Droid
+            issue: GH-7419
+            apk:
+              sha256: 38c010a6b864f7c9c7bfb764a45e04068757e577b570f2d2cadd179aba4278ee
   - package: org.vystarcu.vystar
     signature:
       - fingerprint: 1D:86:2E:C6:96:D5:FE:63:25:FF:C4:D5:C4:01:95:30:C3:F2:86:1C:EF:35:B8:75:65:3A:5C:DA:C4:70:53:EB
