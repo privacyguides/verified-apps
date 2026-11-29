@@ -4658,6 +4658,14 @@ packages:
             issue: GH-1951
             apk:
               sha256: c83204e6d3f7b3ad78c4523b2baf2a831ae48df2e237143c29dfc862af8f77ec
+  - package: com.boycat.app
+    signature:
+      - fingerprint: 70:AB:8F:C0:AC:3A:9A:C0:1A:15:F9:AB:D6:5F:38:46:1C:E1:D9:D9:77:BD:6E:B6:3A:96:7A:C5:7D:14:3B:D4
+        sources:
+          - name: Google Play
+            issue: GH-8601
+            apk:
+              sha256: 96b5ebcc568b2e0e8dc9a9ffe13652cf700f73fd8685ff7039c791a7769a5b56
   - package: com.bradycorp.expresslabels
     signature:
       - fingerprint: 7C:06:5F:0D:96:7E:78:0A:BF:00:6B:31:EA:59:31:F3:2F:79:96:CE:5F:52:7D:FD:10:3C:71:98:34:AE:90:E8
