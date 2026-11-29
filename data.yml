@@ -11715,6 +11715,19 @@ packages:
             issue: GH-3678
             apk:
               sha256: 120073a68d3749dd3774bb63790a18f20a849c04a0b437069eed5ae63bd0408c
+  - package: com.searchlauncher.app
+    signature:
+      - fingerprint: 55:3F:62:80:23:AC:57:39:ED:10:CF:DF:AD:26:E9:C7:9A:D5:EF:66:9C:D1:87:C8:EF:FA:97:C7:33:B1:D6:B0
+        sources:
+          - name: Direct APK Link
+            issue: GH-4700
+            apk:
+              sha256: 260c9e9ccb9f71f261918fff07e6cf2054f9ed2bef34eda1b114c4b009b48181
+              link: https://github.com/ontola/searchlauncher/releases/download/v0.0.18/app-release.apk
+          - name: F-Droid
+            issue: GH-4700
+            apk:
+              sha256: 42a1b14819847d90e3fc7b903b6489b866d8148dd9a977bb04d24fe6e1356517
   - package: com.seazon.feedme
     signature:
       - fingerprint: FB:09:A0:5C:BA:58:43:3B:AE:84:22:63:C3:7A:79:C2:AE:20:DC:55:07:F6:D8:25:09:C3:43:49:F8:6D:8D:FA
