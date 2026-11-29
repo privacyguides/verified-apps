@@ -27709,6 +27709,19 @@ packages:
             issue: GH-4625
             apk:
               sha256: 0915eae783198bbb2411e22462f7dbda42af5910ec26128d504f55b4e7d4fa89
+  - package: rocks.poopjournal.vacationdays
+    signature:
+      - fingerprint: 01:11:EE:02:B4:12:3C:DB:F7:D4:7D:54:A2:E3:84:72:14:2E:E6:76:F8:42:AD:E5:11:D5:6E:D4:66:F1:BE:53
+        sources:
+          - name: Direct APK Link
+            issue: GH-6810
+            apk:
+              sha256: 0d15ce3c30e88501edeb45c41c998b8034b927deb6ed68c45fa287c37dbe4175
+              link: https://github.com/Crazy-Marvin/VacationDays/releases/download/v17.2/VacationDays-17.2-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6810
+            apk:
+              sha256: 0d15ce3c30e88501edeb45c41c998b8034b927deb6ed68c45fa287c37dbe4175
   - package: rs.in.dbase.downloader
     signature:
       - fingerprint: DF:48:1A:26:A9:D4:A9:AA:CF:3C:1A:5E:19:57:69:7F:B4:53:2B:BB:CD:F3:B8:40:6C:4B:E9:4F:E7:CC:93:76
