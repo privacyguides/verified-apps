@@ -12034,6 +12034,19 @@ packages:
             issue: GH-6303
             apk:
               sha256: 31a6c368b83bca6fd0b065009e43864e50f7da4aee74d217e0eea756e6afa015
+  - package: com.ounben.amaradio
+    signature:
+      - fingerprint: 11:F8:8A:DF:EE:8F:90:87:2D:6B:58:0A:05:A9:EE:CE:A9:E6:FE:64:19:37:4C:00:BE:4A:DA:47:6F:DC:71:62
+        sources:
+          - name: Direct APK Link
+            issue: GH-6358
+            apk:
+              sha256: 60a797908f09cb792c5ebd579bc643a7f63398ab08377656be86b6a7b2133ac3
+              link: https://github.com/ounben/AMARadio/releases/download/1.37/AMARadio_1.37_foss.apk
+          - name: F-Droid
+            issue: GH-6358
+            apk:
+              sha256: 733001ae3b540360a788906689c5cb1c95ebf68771be291eaf5ec5d6c5b1cbb4
   - package: com.ouraring.oura
     signature:
       - fingerprint: 88:22:27:AD:1D:06:58:1D:88:20:C3:4E:6C:21:52:DD:11:59:8C:D2:A5:40:9B:A3:7F:F7:6B:04:A3:A6:40:42
