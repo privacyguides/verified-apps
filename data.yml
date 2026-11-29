@@ -6313,6 +6313,19 @@ packages:
             issue: GH-1446
             apk:
               sha256: ba990648e44739d9b0171ddafebfe215e626a0e832cd3bc795f699a1537e6590
+  - package: com.github.db1996.taskerha
+    signature:
+      - fingerprint: E5:A3:FF:41:7E:2F:FC:49:75:B4:B7:BE:93:A2:B5:FA:BB:01:C9:01:60:40:B3:6F:59:5C:B6:A7:C7:00:24:60
+        sources:
+          - name: Direct APK Link
+            issue: GH-5046
+            apk:
+              sha256: af18428a823542074cf418442147b801d228d23e0d1d36e68c9ffb926462221b
+              link: https://github.com/db1996/TaskerHa/releases/download/v2.0.4/TaskerHa.v2.0.4.apk
+          - name: F-Droid
+            issue: GH-5046
+            apk:
+              sha256: 000c7017c3ace5d8726418278d0792912c3c45cf7f15994109f0bf491edde29e
   - package: com.github.digitallyrefined.androidipcamera
     signature:
       - fingerprint: 11:11:BE:81:C8:61:E1:99:C6:48:5D:36:7C:37:68:0C:4B:77:8F:BA:30:19:80:D2:F0:F9:A2:80:0F:77:F7:0A
