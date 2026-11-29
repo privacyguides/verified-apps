@@ -31341,6 +31341,19 @@ packages:
             issue: GH-7415
             apk:
               sha256: 28531f8a550d7ad6b376b41872e70db75d5659d3976a3b4cb329c50418c9e08a
+  - package: wiki.asaf.wikisayit
+    signature:
+      - fingerprint: 63:31:F6:8E:FF:E9:4C:F4:82:D5:61:32:6D:22:ED:34:70:F2:9F:F5:DA:15:E5:3F:F1:BA:63:17:3C:C9:AA:63
+        sources:
+          - name: Direct APK Link
+            issue: GH-7776
+            apk:
+              sha256: 7332c61b21abeec06e078490dd90f3dc9d8d34d743b197164ec024e0a6c0faf4
+              link: https://github.com/abartov/wikisayit/releases/download/v0.2.10/Wiki-Say-It.-v0.2.10.apk
+          - name: F-Droid
+            issue: GH-7776
+            apk:
+              sha256: 7332c61b21abeec06e078490dd90f3dc9d8d34d743b197164ec024e0a6c0faf4
   - package: works.bru
     signature:
       - fingerprint: 09:CC:90:C8:D6:56:1D:EE:F6:14:CF:37:E4:D3:95:8F:47:62:A8:AF:76:70:63:C1:6C:17:71:06:BA:61:63:10
