@@ -2167,6 +2167,19 @@ packages:
             issue: GH-2114
             apk:
               sha256: 503c4067339523b286b5c4f433672eb64ed135adb71756ecadd810312bc8f125
+  - package: com.aipos.aipospm
+    signature:
+      - fingerprint: 1B:36:20:A7:EC:39:D9:B0:2B:D1:29:60:D2:43:A1:35:5E:DE:F2:13:C6:4D:50:56:FC:FC:E8:CD:50:04:B0:46
+        sources:
+          - name: Direct APK Link
+            issue: GH-5476
+            apk:
+              sha256: edca284943bb99b3ce9bf8cd0371b378e56f7429bc16f2d91ddfdeaca7c95bc5
+              link: https://github.com/gininaba/AIPOSPasswordManager/releases/download/v1.2.2/app-release.apk
+          - name: F-Droid
+            issue: GH-5476
+            apk:
+              sha256: 7795d5a2969e77a8cb567ec586b788b7b028348671d8b596d5b84895ea4c3d28
   - package: com.airbnb.android
     signature:
       - fingerprint: 43:7B:7C:9A:94:6C:3C:E9:F2:49:A4:30:86:14:F5:42:C1:4D:7C:7A:3B:C9:77:89:98:4E:02:47:CD:23:01:FB
