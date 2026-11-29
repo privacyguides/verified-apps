@@ -21350,6 +21350,19 @@ packages:
             issue: GH-5172
             apk:
               sha256: 0eba5ec6489c6a53827e727d61678412074a67f7c6f3cc0afaa724344c0d64d6
+  - package: io.theficos.quire
+    signature:
+      - fingerprint: 3C:18:14:B1:49:9C:7C:79:96:11:08:35:99:5D:41:12:A3:94:49:F8:DA:82:43:33:EA:77:AA:73:43:94:8F:F3
+        sources:
+          - name: Direct APK Link
+            issue: GH-6132
+            apk:
+              sha256: f3c93695800e8f325b337545c0a7ddea15d083c45fe76bc57a36c10fa5dbc7e4
+              link: https://github.com/vitofico/quire/releases/download/v2026.09.18.241/app-release.apk
+          - name: F-Droid
+            issue: GH-6132
+            apk:
+              sha256: 014c195c8900c2846368fd4bce4a0c02e37d7655d90b4d66e91ee3827eb306d8
   - package: io.timelimit.android.open
     signature:
       - fingerprint: 0C:26:D7:E9:18:58:89:F3:2F:BC:AD:1C:F2:71:C0:3E:A2:D0:70:69:1A:08:5A:2E:8F:D9:20:C1:CC:02:F2:4E
