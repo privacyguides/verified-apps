@@ -6618,6 +6618,23 @@ packages:
             apk:
               sha256: bbe436bed7e3ae7b3eb00a8437d29ae91ecff8e1c2d31dce80108cb761604956
               repo: https://app.futo.org/fdroid/repo/
+  - package: com.futsch1.medtimer
+    signature:
+      - fingerprint: 69:BC:7C:72:E4:99:04:5B:44:C8:7F:C8:46:3F:59:94:72:DE:B4:08:C4:8D:E3:8D:E8:55:4A:E7:75:4B:9D:84
+        sources:
+          - name: Direct APK Link
+            issue: GH-6221
+            apk:
+              sha256: 3ee5bd2a7214b9b9c516fb970c12e8b7366db3a2c1e687cb2437dd2a6921332d
+              link: https://github.com/Futsch1/medTimer/releases/download/v1.25.3/MedTimer-foss-release-signed.apk
+          - name: F-Droid
+            issue: GH-6221
+            apk:
+              sha256: 236fd1e8370bfea66443b0e07b0035677538d4c7a222f9f66eb7e951bd663dc3
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6221
+            apk:
+              sha256: 236fd1e8370bfea66443b0e07b0035677538d4c7a222f9f66eb7e951bd663dc3
   - package: com.futuremark.dmandroid.application
     signature:
       - fingerprint: 32:43:8E:A0:EB:BE:9B:3E:7E:DD:3A:13:54:D9:6C:89:83:C3:CD:5E:24:DA:5A:1A:AE:23:6B:8F:B8:64:27:8E
