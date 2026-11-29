@@ -2786,6 +2786,19 @@ packages:
             issue: CB-34
             apk:
               sha256: c72d0fac595600514d493c836df0d9a2cefa90ec50714eea7ef645c569ceaf54
+  - package: com.alftendev.notlistener
+    signature:
+      - fingerprint: 09:CB:30:AB:94:A7:59:7C:D1:15:C5:E1:17:72:6A:A4:5A:5F:FE:80:E1:D4:67:F3:73:43:5C:6C:86:85:6A:8D
+        sources:
+          - name: Direct APK Link
+            issue: GH-7381
+            apk:
+              sha256: 965f3e202eb3ebe2069e4d83519b612527d93ddcf327a20d738f40c70517ec98
+              link: https://github.com/Alfio010/notification-listener-android/releases/download/v2.7.6/notifications-recovery-2.7.6.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7381
+            apk:
+              sha256: 965f3e202eb3ebe2069e4d83519b612527d93ddcf327a20d738f40c70517ec98
   - package: com.alibaba.aliexpresshd
     signature:
       - fingerprint: 4F:C3:B2:67:39:3E:A2:35:1C:47:16:B3:7E:69:10:51:7F:19:7E:B4:79:BC:43:D9:C9:A5:A4:6D:49:DD:70:0E
