@@ -14264,6 +14264,19 @@ packages:
             issue: GH-5654
             apk:
               sha256: 3b059a2b38da45fb0d9108157b181e4d7eaacbf83d175aabccf62efb0fbe6315
+  - package: com.thomaskuenneth.tkweek
+    signature:
+      - fingerprint: 7D:6B:D0:ED:4E:9E:4A:1E:6E:3D:A0:CC:2D:78:3A:25:F7:21:A3:96:1C:7D:A3:15:53:6C:45:19:D8:55:45:B2
+        sources:
+          - name: Direct APK Link
+            issue: GH-5666
+            apk:
+              sha256: 37feb938372d537f4c23eda4a4883f608332af2eb00e60873874be281424f8a0
+              link: https://github.com/tkuenneth/TKWeek/releases/download/2.4.1/app-release.apk
+          - name: F-Droid
+            issue: GH-5666
+            apk:
+              sha256: 457beeec5f0c8f406128a03341f4245d8009fb33787363d485de110bd6d543dd
   - package: com.threesixtyentertainment.nesn
     signature:
       - fingerprint: B8:AC:76:C8:AB:8C:BD:34:A2:9C:71:E0:42:EF:6E:05:8A:7A:77:37:77:F3:FF:CB:3D:6C:59:BE:F6:A0:7C:42
