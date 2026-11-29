@@ -11898,6 +11898,19 @@ packages:
             issue: GH-1404
             apk:
               sha256: b1a631ce3771586bc9826cfff8ee5d88df01f6166f54c400a0693930bec726e3
+  - package: com.saadibra.graymatter
+    signature:
+      - fingerprint: C8:23:49:DA:79:EA:20:BE:E3:32:A5:F1:62:CE:7E:A2:DA:53:78:79:97:5C:C6:D5:F4:4E:7D:D1:01:EB:C9:E0
+        sources:
+          - name: Direct APK Link
+            issue: GH-5070
+            apk:
+              sha256: 7c926f2116704dba84c17b18b9a4ba32cb5ccae11e2ead12ad42f87851ec6e99
+              link: https://github.com/saad-ibra/gray-matter/releases/download/v1.8/androidApp-release.apk
+          - name: F-Droid
+            issue: GH-5070
+            apk:
+              sha256: b05dfc2182b42ed4afd166a5360c2aeecb748bdd0be9e44da3c6ecc96db3b866
   - package: com.sadellie.unitto
     signature:
       - fingerprint: B2:D9:93:8C:97:FA:77:DF:78:14:2C:31:1D:23:4A:AE:9E:70:6F:10:CC:BA:16:7F:2A:2A:3E:33:52:8C:1D:CF
