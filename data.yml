@@ -21882,6 +21882,19 @@ packages:
             issue: GH-4836
             apk:
               sha256: 47328d38a5a1d9a77244b195ffaba6c1a9db3933a7445869fde453e605f52c6a
+  - package: io.github.jcastell7.modernt9
+    signature:
+      - fingerprint: 10:53:58:63:FA:89:66:D8:02:13:75:53:65:B4:24:C4:CF:3A:8A:E9:16:2E:53:04:BB:83:C8:8A:AB:0E:9C:F8
+        sources:
+          - name: Direct APK Link
+            issue: GH-6714
+            apk:
+              sha256: a451215163fa79ce631a15a1c547025890c6b7243f5ddf9c4db7b91dfd4b4aee
+              link: https://github.com/jcastell7/modern-t9/releases/download/v1.0.4/modern-t9-1.0.4.apk
+          - name: F-Droid
+            issue: GH-6714
+            apk:
+              sha256: a451215163fa79ce631a15a1c547025890c6b7243f5ddf9c4db7b91dfd4b4aee
   - package: io.github.jd1378.otphelper
     signature:
       - fingerprint: 83:2D:24:30:2A:EA:88:12:20:52:17:AE:A7:81:EB:5A:28:43:5D:8A:D3:BE:CE:92:B4:C6:94:0B:1E:E6:A4:DB
