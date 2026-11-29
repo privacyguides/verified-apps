@@ -22645,6 +22645,23 @@ packages:
             issue: GH-1116
             apk:
               sha256: ca60fa7522dd57f9ed88de8f6f3ec72722cf413511773067de48803c749008da
+  - package: io.github.kotchwane.bonavortaro
+    signature:
+      - fingerprint: B2:26:DE:C0:DE:9E:E7:D8:92:A4:FE:51:5F:F5:BD:09:45:83:EB:0E:22:97:99:FF:60:19:4B:FE:79:16:95:A3
+        sources:
+          - name: Direct APK Link
+            issue: GH-7152
+            apk:
+              sha256: b8ba6444f1d77c4926ef2d3e36d201aab67b540cdd977d63fbe4e8e10a259dcc
+              link: https://github.com/kotchwane/bona-vortaro/releases/download/v0.3/bona-vortaro-0.3.apk
+          - name: F-Droid
+            issue: GH-7152
+            apk:
+              sha256: be92b25884c0b24b06d02b17a2d009498b59b552355d9e1057d5287904ae9b51
+          - name: Google Play
+            issue: GH-7152
+            apk:
+              sha256: 08708499eb69b3aeaf8a52e9c20dfdee73f591f8c4cb1bf07d6485c3cbb3e662
   - package: io.github.lauworks.p02multicounter
     signature:
       - fingerprint: E3:2E:E3:CA:17:99:EB:64:A1:87:66:64:87:7A:BD:E2:A4:ED:7A:E4:6B:26:11:46:A9:FB:B3:36:09:3F:43:A9
