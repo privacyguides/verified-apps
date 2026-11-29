@@ -12231,6 +12231,19 @@ packages:
             issue: GH-5708
             apk:
               sha256: 760a06cce88a1da588715b09ef5407937fc91e8191e50f8612f23b29be1c3180
+  - package: com.openrecorder.app
+    signature:
+      - fingerprint: F0:3D:10:BA:67:60:58:94:E8:EE:3A:E6:DA:3A:4E:B7:B5:00:E3:A4:8F:AE:50:92:90:59:FE:64:6E:FC:2E:F6
+        sources:
+          - name: Direct APK Link
+            issue: GH-6545
+            apk:
+              sha256: d2cc8c623d6cd03a4a25ca61597fd31a73cd14cd48804698a4d736fa4c0959b8
+              link: https://github.com/NoneBaiano/OpenRecorder/releases/download/v1.0.1/OpenRecorder-1.0.1.apk
+          - name: F-Droid
+            issue: GH-6545
+            apk:
+              sha256: b44bb29e2e2772ef19159805cceb998c30eb99c209f9bcf0782544dd197e8ca6
   - package: com.orange.mobinilandme
     signature:
       - fingerprint: |-
