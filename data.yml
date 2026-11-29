@@ -8183,6 +8183,19 @@ packages:
             issue: GH-4495
             apk:
               sha256: 9e3f9482bf5e34562dbb8b9100c8f3afeeefd10654355e0496f86cb87039bf52
+  - package: com.je.fontsmanager.samsung
+    signature:
+      - fingerprint: 8F:30:C8:AC:0C:AB:1B:DA:35:6E:7F:E6:E0:75:71:14:D2:E7:09:BF:0E:94:D3:06:6C:F0:A2:48:EA:18:69:4F
+        sources:
+          - name: Direct APK Link
+            issue: GH-5089
+            apk:
+              sha256: 678013764f460c6d2b87c83da23bedf79bae299c7dc64d0887acebc83a03de87
+              link: https://codeberg.org/dryerlint/fontsmanager/releases/download/v1.6/fontsmanager.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5089
+            apk:
+              sha256: 6ec58eb85ac5d72fc14dbb39e570ee45b9f2a7c0ec369543cb39ef9d3192fe97
   - package: com.jemcik.jemrec
     signature:
       - fingerprint: 50:AE:AB:36:30:F0:19:8E:A3:84:5D:B5:14:13:B1:AD:29:58:2F:78:24:0F:A2:DF:6F:E5:5B:A8:53:7A:FD:F8
