@@ -15355,6 +15355,19 @@ packages:
             issue: GH-459
             apk:
               sha256: a0f6c8d32b3a328a46359d7b7a76ec5bbd8f1443ebc464e47a918f0d61fe887a
+  - package: com.wirelessalien.android.moviedb
+    signature:
+      - fingerprint: FF:F2:AC:2B:BF:EA:ED:30:30:51:CA:F1:38:C1:4F:CD:98:0A:92:6F:56:29:65:43:DF:05:C2:55:FD:89:A6:B7
+        sources:
+          - name: Direct APK Link
+            issue: GH-5409
+            apk:
+              sha256: 73ed3dc221b36ac9cc38a490a6cd5640ed3b193507d1d529d91c3d1f2201fc42
+              link: https://github.com/WirelessAlien/MovieDB/releases/download/v4.8.1/showcase-v4.8.1.apk
+          - name: F-Droid
+            issue: GH-5409
+            apk:
+              sha256: 73ed3dc221b36ac9cc38a490a6cd5640ed3b193507d1d529d91c3d1f2201fc42
   - package: com.wirelessalien.zipxtract
     signature:
       - fingerprint: FF:F2:AC:2B:BF:EA:ED:30:30:51:CA:F1:38:C1:4F:CD:98:0A:92:6F:56:29:65:43:DF:05:C2:55:FD:89:A6:B7
