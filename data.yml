@@ -8866,6 +8866,19 @@ packages:
             issue: GH-4461
             apk:
               sha256: 68a6403e36184f21e7cee7c556240a7ebe3bf60b235613bde1efd1c06668f1e5
+  - package: com.matelsky.coppelia
+    signature:
+      - fingerprint: D9:CE:87:8C:3E:5B:5E:33:A7:5E:2D:8F:66:96:52:A3:19:AD:AC:C3:46:D3:77:7C:37:30:2C:31:33:C4:67:E4
+        sources:
+          - name: Direct APK Link
+            issue: GH-4467
+            apk:
+              sha256: 6d2a4f581a8fcd55e78f98b401100ab9ae4e13c2c008816d2c6384d4bef2039b
+              link: https://github.com/j6k4m8/coppelia/releases/download/v0.1.2/Coppelia-android-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-4467
+            apk:
+              sha256: f79997a6d3194728d01254617993c02926970b54852fbfc16d63eb4c30077500
   - package: com.mateusrodcosta.apps.share2storage
     signature:
       - fingerprint: 2A:0B:90:54:1C:F2:E4:83:B7:2F:E1:F4:01:AC:DF:20:2F:EE:FA:D9:0B:33:5A:31:D6:DB:AC:3B:A0:E0:60:87
