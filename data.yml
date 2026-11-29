@@ -12525,6 +12525,19 @@ packages:
             issue: GH-5164
             apk:
               sha256: 28c31f8cb72800ff39d3a63a7e8c83809dd2b563490e80b8687fe03ba4eaa5b0
+  - package: com.terminator.app
+    signature:
+      - fingerprint: 2C:EC:CB:E5:71:E7:6D:60:D4:67:76:D5:9C:58:15:8D:BF:46:34:9E:81:EB:3B:0D:70:0F:37:EA:2F:9E:34:34
+        sources:
+          - name: Direct APK Link
+            issue: GH-4584
+            apk:
+              sha256: fa64c17cbc0b1d4678b75ee2d3429a1024d3a1e0fdd6f8a6a8f6268751735fc0
+              link: https://github.com/8dmusichannels-star/terminator/releases/download/v0.3.6/app-arm64-v8a-release.apk
+          - name: F-Droid
+            issue: GH-4584
+            apk:
+              sha256: 9739fd99ea63b5bbcdbaafd5671fff5d5bb7e3a3e5c5d9f4df93ee76353325ad
   - package: com.termux
     signature:
       - fingerprint: 22:8F:B2:CF:E9:08:31:C1:49:9E:C3:CC:AF:61:E9:6E:8E:1C:E7:07:66:B9:47:46:72:CE:42:73:34:D4:1C:42
