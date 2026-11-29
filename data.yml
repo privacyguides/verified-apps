@@ -5936,6 +5936,19 @@ packages:
             issue: GH-8081
             apk:
               sha256: 14631551f7302d0c56f958919d3b8c750cfe0b3e32f8af22a622692e40f70264
+  - package: com.fairytrick.fairymahjong
+    signature:
+      - fingerprint: 6E:1D:80:30:32:8C:0B:A9:18:1D:A7:17:09:BC:9D:8F:B3:7F:FB:B9:C7:98:C7:A4:DF:E1:99:4D:86:33:32:1A
+        sources:
+          - name: Direct APK Link
+            issue: GH-6039
+            apk:
+              sha256: 7c3a586624e8bd72eb4169f5daae0beef3bf88434f0836e5045f7cce640f517e
+              link: https://github.com/FairyTrick/FairyMahjong/releases/download/v0.1.3/FairyMahjong-0.1.3.apk
+          - name: F-Droid
+            issue: GH-6039
+            apk:
+              sha256: 88a4cbbea3e365c1d2a931c88e915d5e69b6b0ac45e742e0e1cb18e371f6bc2d
   - package: com.faltenreich.diaguard
     signature:
       - fingerprint: 6F:67:B5:55:A0:FA:64:C4:F0:F1:6C:85:FA:57:96:E4:07:E9:F9:97:7D:B3:54:06:E6:2E:0F:42:34:60:45:CD
