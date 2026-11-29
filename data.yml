@@ -15787,6 +15787,19 @@ packages:
             issue: GH-8296
             apk:
               sha256: 282a06fcc5ce5d889799113a1c6edf5e408b0902acc542308ad21051a2a7cc2b
+  - package: com.vtrack
+    signature:
+      - fingerprint: E2:81:2A:44:B6:62:9C:06:5C:17:7D:A4:71:C3:4F:91:06:81:84:26:63:84:EC:AD:42:3E:5B:38:03:4E:AE:15
+        sources:
+          - name: Direct APK Link
+            issue: GH-6118
+            apk:
+              sha256: a2528094a65e86f94deb61c3184fc0c5aadb50bdf0b12a878fbc7056e48cbf44
+              link: https://github.com/curiousfyre/vtrack/releases/download/v1.1.2/app-release.apk
+          - name: F-Droid
+            issue: GH-6118
+            apk:
+              sha256: a2528094a65e86f94deb61c3184fc0c5aadb50bdf0b12a878fbc7056e48cbf44
   - package: com.vttm.vietteldiscovery
     signature:
       - fingerprint: 37:AF:C5:DE:7D:6C:C3:40:D1:0D:72:CF:88:F9:EF:E4:1D:5B:1A:4D:6C:84:B9:07:87:95:A8:D5:6A:9C:2A:6C
