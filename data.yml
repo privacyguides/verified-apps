@@ -11424,6 +11424,19 @@ packages:
             issue: GH-5857
             apk:
               sha256: f5a3110366eeed7d926586fa1f84336ceffbd693d3ebfce22c1f170fa9173b5e
+  - package: com.retekey
+    signature:
+      - fingerprint: 9E:DF:10:F8:08:8E:6E:EE:CE:98:31:68:7F:DE:92:DC:B7:37:C7:74:F1:D3:9E:C3:7C:59:69:05:AE:02:0C:35
+        sources:
+          - name: Direct APK Link
+            issue: GH-4832
+            apk:
+              sha256: 908d93d996adc38aa673eb971cc926d7fbe1d55c9bb9fbc314cc9a87a9319411
+              link: https://github.com/rubidus-api/retekey_apk/releases/download/v0.1.120/retekey.apk
+          - name: F-Droid
+            issue: GH-4832
+            apk:
+              sha256: 8cc3801d4ce7605fbe52d10a68ffb4cc62b56f99832029eb4fd9f5daefc3d979
   - package: com.retroarch
     signature:
       - fingerprint: D7:A5:EA:B3:09:02:C9:B2:77:5A:F6:FB:4E:AC:2D:29:4A:64:63:4F:B4:7D:D1:38:2B:C3:AC:5B:F6:69:98:2E
