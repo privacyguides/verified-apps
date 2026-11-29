@@ -22021,6 +22021,19 @@ packages:
             issue: GH-3883
             apk:
               sha256: e6bd9b32327dc6a9d23283de06f4bfda4af7e05bdaf88749f8ad4830ce0e3c69
+  - package: rocks.mucke.github
+    signature:
+      - fingerprint: 1C:2B:CA:1F:73:A9:31:04:3A:5E:80:43:F9:EA:18:1A:33:4A:11:6D:B2:A4:D7:BA:07:F9:0A:59:C7:87:EE:E5
+        sources:
+          - name: Direct APK Link
+            issue: GH-4625
+            apk:
+              sha256: 22ba284152d3b4c2b0da36eae5b7a06ee478ffa0befbdfaad2f4befaa57e1b07
+              link: https://github.com/moritz-weber/mucke/releases/download/v1.6.0/app-github-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4625
+            apk:
+              sha256: 0915eae783198bbb2411e22462f7dbda42af5910ec26128d504f55b4e7d4fa89
   - package: ru.aleshin.timeplanner
     signature:
       - fingerprint: 87:06:F5:1A:36:65:C1:99:0C:7A:1C:BA:B0:9F:19:16:1C:F9:26:57:33:1E:3C:E4:42:77:CE:16:40:96:40:05
