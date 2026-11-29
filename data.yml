@@ -17768,6 +17768,19 @@ packages:
             issue: GH-1452
             apk:
               sha256: d8f61f0ae358402b15f6f7ee1e9557973d751ea822e4a78a6c7fe59cf9d3fcef
+  - package: com.twig.app
+    signature:
+      - fingerprint: 19:6F:63:3E:94:2B:F4:F3:2F:87:5B:98:C8:FF:18:11:38:25:6B:A3:29:A6:33:64:E3:A3:9F:15:4C:1A:5E:62
+        sources:
+          - name: Direct APK Link
+            issue: GH-7985
+            apk:
+              sha256: facc294bccc4fd71228af549bb555f5e6c4763c2104bf291455248150e8fc771
+              link: https://github.com/dev2ex/twig/releases/download/v1.17.0/Twig-1.17.0-full-arm64-v8a.apk
+          - name: F-Droid
+            issue: GH-7985
+            apk:
+              sha256: cd7945405114cdb57d3e9486e65c31ece0158195056a907feadeb271fc658251
   - package: com.twitter.android
     signature:
       - fingerprint: 0F:D9:A0:CF:B0:7B:65:95:09:97:B4:EA:EB:DC:53:93:13:92:39:1A:A4:06:53:8A:3B:04:07:3B:C2:CE:2F:E9
