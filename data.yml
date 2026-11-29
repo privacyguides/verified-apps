@@ -24565,6 +24565,19 @@ packages:
             issue: GH-4224
             apk:
               sha256: e71bed4f7342af4756313b44a91552133700fae8135982326b81b06e148d2a1f
+  - package: io.github.halilkhrmn.dpimech
+    signature:
+      - fingerprint: DD:5E:5E:13:F1:0E:02:6A:49:4C:95:C7:E2:3A:0B:8F:CA:47:5A:F7:1C:71:0D:69:00:69:A3:24:95:ED:26:CA
+        sources:
+          - name: Direct APK Link
+            issue: GH-8212
+            apk:
+              sha256: 19fb15f8f38ec5a362dc821559b7b3e406b482e3a64a018ad665cacc466a8b0f
+              link: https://github.com/halilkhrmn/dpimech-android/releases/download/v0.3.0/dpimech-0.3.0-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-8212
+            apk:
+              sha256: 696769a786b44d6aa3e4bb02d5be06f0a08f7f50db8f8399c8482e9b43c397ab
   - package: io.github.hddq.restoid
     signature:
       - fingerprint: F1:5F:66:10:3E:E8:DA:AF:23:C3:91:30:25:50:0F:08:EF:36:08:49:A6:9C:42:7B:ED:7D:B7:01:6C:3B:14:D3
