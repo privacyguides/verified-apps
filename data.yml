@@ -23489,6 +23489,19 @@ packages:
             issue: GH-4913
             apk:
               sha256: 12bf89163f2505ebc458115151972d883c31ad68b3fcae51b3a2818b0baaafc8
+  - package: lu.knaff.alain.share_to_folder
+    signature:
+      - fingerprint: 9E:29:C6:F8:A7:AD:20:38:8B:18:10:E8:38:1B:38:FB:EB:9E:A5:98:F7:91:1F:C7:3A:EA:DB:7C:3C:DA:E6:E6
+        sources:
+          - name: Direct APK Link
+            issue: GH-6949
+            apk:
+              sha256: 2feef185ba7f451abf88e085e14d87cc5b0934cc17f235d4b4e30b860ce30ab9
+              link: https://github.com/AlainKnaff/share-to-folder/releases/download/0.1.10/share-to-folder_0.1.10.apk
+          - name: F-Droid
+            issue: GH-6949
+            apk:
+              sha256: 64f15bde232a85787d65c55c26d25a362ee3a198d49c1cb7d8a82297aa34c8eb
   - package: luci.sixsixsix.powerampache2.fdroid
     signature:
       - fingerprint: BA:F0:B1:5A:78:40:D7:78:2C:05:E4:BD:8B:99:D3:A6:C5:37:51:97:65:A9:36:88:FD:77:45:31:27:E1:E6:51
