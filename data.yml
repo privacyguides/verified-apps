@@ -847,6 +847,19 @@ packages:
             issue: GH-6105
             apk:
               sha256: a268b5e68ebb80651a6eef4e93ee05dd486f56300a1b91d292c30702874b4f07
+  - package: app.sinceus
+    signature:
+      - fingerprint: 39:12:BC:3B:58:59:65:3B:47:DA:D0:0A:D3:5B:D9:34:E3:61:B4:51:38:71:73:65:44:B9:B8:FA:63:3F:6B:5B
+        sources:
+          - name: Direct APK Link
+            issue: GH-7163
+            apk:
+              sha256: ad59c4797c5ca26037940e19824bfbd1a488afee2a36fe244886b3651b24a5f2
+              link: https://github.com/DerDieDasLian/sinceus/releases/download/v2.12.3/SinceUs-v2.12.3.apk
+          - name: F-Droid
+            issue: GH-7163
+            apk:
+              sha256: 11309b2eb882d233107be4ae2d5cffcbe6e3c2e96a6a28ea55b8d18ac9f135ef
   - package: app.smallthingz.reverb
     signature:
       - fingerprint: 38:66:BC:43:D3:DD:58:BC:0C:FA:9C:71:6A:93:AA:A6:F3:4A:BD:FA:A7:31:5A:3B:92:40:79:39:7D:1D:EC:FE
