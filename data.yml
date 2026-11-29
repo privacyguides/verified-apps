@@ -22901,6 +22901,23 @@ packages:
             issue: GH-208
             apk:
               sha256: a49862cec4e8e6b8c1ffcb065ce828fc21af070b0c6637cf809fe3f50ee554cb
+  - package: ru.wohlsoft.opnmidiplayer
+    signature:
+      - fingerprint: 16:74:71:BD:11:1C:86:B0:15:A6:E1:9F:F7:A8:52:68:41:EE:48:75:0F:E5:AB:14:E3:94:5C:6F:69:E4:5A:3A
+        sources:
+          - name: Direct APK Link
+            issue: GH-4895
+            apk:
+              sha256: 84287f31d985d06d91fb36230cf2d5735d9a7c4056707c1aab42cf022d78946c
+              link: https://github.com/Wohlstand/OPNMIDI-Player-Java/releases/download/v1.6.2/OPNMIDI-Player-android-v1.6.2.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4895
+            apk:
+              sha256: 84287f31d985d06d91fb36230cf2d5735d9a7c4056707c1aab42cf022d78946c
+          - name: Google Play
+            issue: GH-4895
+            apk:
+              sha256: 2aa55f62dcfe11f9f6d8b701641485997a785e090eb03ab4cc353efcae8a5493
   - package: ru.yandex.mail
     signature:
       - fingerprint: AC:A4:05:DE:D8:B2:5C:B2:E8:C6:DA:69:42:5D:2B:43:07:D0:87:C1:27:6F:C0:6A:D5:94:27:31:CC:C5:1D:BA
