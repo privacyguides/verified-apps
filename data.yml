@@ -8298,6 +8298,12 @@ packages:
               sha256: 5306cdc7e55fc3fdab9ad30fc7db7f9adf3802a65c21cbd4a34e70a2172aed4e
   - package: com.github.gotify
     signature:
+      - fingerprint: 5D:73:C2:2F:A3:A4:66:D6:02:C5:04:17:74:DC:B0:5B:E6:24:EA:8E:08:0D:ED:75:2C:14:25:B1:A3:9C:99:6B
+        sources:
+          - name: F-Droid
+            issue: GH-2000
+            apk:
+              sha256: 26d9e6b4175586024545e5a18f57ecb4cc5acb9bae9a643c07110fc183871e6e
       - fingerprint: 7A:4C:46:88:B9:24:21:8A:BC:A2:41:9A:6A:73:AA:F3:1A:F6:B9:D4:45:5A:4B:02:47:06:5E:33:F6:7A:8F:75
         sources:
           - name: Google Play
