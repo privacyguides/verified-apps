@@ -17554,6 +17554,19 @@ packages:
             issue: GH-3054
             apk:
               sha256: 0e9f0b591857c41f26bfb64f1594a807205f7f61b5bdb10d08f50fe9ae237a92
+  - package: de.storchp.fdroidbuildstatus
+    signature:
+      - fingerprint: 42:44:FB:47:5D:6B:30:FA:AF:A2:3E:30:EB:1A:B5:38:F3:17:73:66:38:B8:AC:15:61:A9:41:7A:6C:E4:EC:E3
+        sources:
+          - name: Direct APK Link
+            issue: GH-5881
+            apk:
+              sha256: 7465df55ac683ccf2a8c70f02cefa9a70707d26c896a3290b3e73f2a3bd4bf3d
+              link: https://codeberg.org/pstorch/F-Droid_Build_Status/releases/download/5.15.0/de.storchp.fdroidbuildstatus_5.15.0.apk
+          - name: F-Droid
+            issue: GH-5881
+            apk:
+              sha256: 7465df55ac683ccf2a8c70f02cefa9a70707d26c896a3290b3e73f2a3bd4bf3d
   - package: de.storchp.opentracks.osmplugin
     signature:
       - fingerprint: A3:FA:2A:B1:5D:34:07:94:C0:A0:A2:30:F7:D0:61:9C:6B:A3:5F:B8:D1:E7:DC:54:1F:5B:9C:EF:47:69:B6:D8
