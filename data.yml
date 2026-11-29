@@ -23258,6 +23258,19 @@ packages:
             issue: GH-6056
             apk:
               sha256: 8f99f7f6fdb96b3bf9c9e7cf4c9d4cce4784731a099cb06ab6921275c090831c
+  - package: io.github.omegadestroyer.pairfree
+    signature:
+      - fingerprint: 33:8C:33:BC:DC:B8:C0:EB:2A:04:BD:57:EC:63:C0:8A:FC:C9:B2:A8:93:58:02:11:CA:A8:BB:50:F5:4F:5E:B8
+        sources:
+          - name: Direct APK Link
+            issue: GH-7397
+            apk:
+              sha256: 145747674f18864373570408abd09fb9c565f8ff08acdc3268929d186219f3d2
+              link: https://github.com/Omega-Destroyer/PairFree/releases/download/v0.2.0/PairFree-0.2.0.apk
+          - name: F-Droid
+            issue: GH-7397
+            apk:
+              sha256: 4559c7dbad6339cc9fef50d07cf48531505429164a88b5e8c2058b4edea44eda
   - package: io.github.openchordbook
     signature:
       - fingerprint: 5A:0B:2B:E7:13:42:08:9E:1E:DD:EF:9D:47:89:14:DB:E3:11:5D:3A:83:90:79:1A:11:DA:EC:89:F7:30:AA:EA
