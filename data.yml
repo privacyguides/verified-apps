@@ -13421,6 +13421,19 @@ packages:
             issue: GH-1855
             apk:
               sha256: f7eadc12eab6bfdb0459edf109c631a0e91d3ee715259a5100b071d022cb39c1
+  - package: com.sztorm.notecalendar
+    signature:
+      - fingerprint: 74:E0:55:A5:1A:BB:CB:06:1B:D8:A6:97:50:AD:B0:1A:6D:6F:7A:4E:9E:F1:64:50:5D:1C:6F:B0:38:1E:28:87
+        sources:
+          - name: Direct APK Link
+            issue: GH-5324
+            apk:
+              sha256: 8c5f06e1a856f659f877c2c5c27cdde732f4af2c94fb7bbfab8c4002f25e3080
+              link: https://github.com/Sztorm/NoteCalendar/releases/download/2.0.0/com.sztorm.notecalendar-2.0.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5324
+            apk:
+              sha256: e14ec8edb40c9274856e288dc95c4c7a23fa0e5eb3e5acdd1037ba144f5dfcf0
   - package: com.tacticmaster
     signature:
       - fingerprint: 7D:FE:73:96:00:29:74:A2:D4:D7:EC:50:FB:A9:73:66:E3:87:2D:52:E4:B2:A7:C9:87:2A:97:9D:77:3B:62:57
