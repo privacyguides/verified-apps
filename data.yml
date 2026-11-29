@@ -9857,6 +9857,19 @@ packages:
             issue: GH-3971
             apk:
               sha256: 004627bb1b79bddf833eda88d56c394dff3fd094da503c50305c10d678063341
+  - package: com.martinhammer.tickdroid
+    signature:
+      - fingerprint: A3:98:F8:29:A8:4C:52:C9:A8:BB:F2:C1:35:7F:03:6B:8E:82:2B:71:CA:86:F5:6E:DE:BE:36:BD:A8:BA:1C:3C
+        sources:
+          - name: Direct APK Link
+            issue: GH-5674
+            apk:
+              sha256: 356e43b9da4c2b67f1b1f5a47685c066b3f0ffac8bd1dbe570c4b536b8958544
+              link: https://github.com/martinhammer/tickdroid/releases/download/v1.0.6/tickdroid-1.0.6.apk
+          - name: F-Droid
+            issue: GH-5674
+            apk:
+              sha256: 6f840834c6939d08eeb5f375e2eb2a21e5b8903978932da9ea491e1aed98bba6
   - package: com.martinmimigames.simplefileexplorer
     signature:
       - fingerprint: F8:B1:87:62:BB:8F:E3:9A:3E:5A:CB:F2:C3:C7:49:E5:78:4E:D4:D7:38:1C:95:00:36:52:67:ED:FA:C3:F5:7E
