@@ -27,7 +27,9 @@ runs:
       run: |
         set -euo pipefail
         source "${GITHUB_ACTION_PATH}/fdroid.lib.sh"
-        echo "bin=$(fdroid_install_cli)" >> "$GITHUB_OUTPUT"
+        # Assigned first: a failed hash check inside echo "$(...)" would not stop the step.
+        bin=$(fdroid_install_cli)
+        echo "bin=$bin" >> "$GITHUB_OUTPUT"
 
     - name: Work out the cache key for this repo
       shell: bash

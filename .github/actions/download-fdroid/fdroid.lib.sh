@@ -8,15 +8,24 @@
 
 # Pinned fdroidcl release — the single source of truth for the version and download URL.
 FDROIDCL_VERSION="${FDROIDCL_VERSION:-v0.8.1}"
+# SHA-256 of fdroidcl_<version>_linux_amd64. Change it together with the version.
+FDROIDCL_SHA256="${FDROIDCL_SHA256:-7d1feba37d2663e3e28d8b1be8ace874ca2a8c3a03ff4c0df5b8aed842d0b5d5}"
 
 # Download the pinned fdroidcl binary into <dir> (default: current directory) and echo its
-# absolute path. Idempotent: skips the download when the binary is already present.
+# absolute path. Idempotent: skips the download when the binary is already present. Returns 1
+# when the download does not have the pinned hash.
 fdroid_install_cli() {
   local dir="${1:-$PWD}"
   local name="fdroidcl_${FDROIDCL_VERSION}_linux_amd64"
   local bin="${dir%/}/${name}"
   if [[ ! -x "$bin" ]]; then
     wget -q -O "$bin" "https://github.com/Hoverth/fdroidcl/releases/download/${FDROIDCL_VERSION}/${name}"
+    # A release file can be replaced upstream, so only a file with the pinned hash may run.
+    # It is made executable only after the check, so the skip above never trusts an unchecked file.
+    if ! echo "${FDROIDCL_SHA256}  ${bin}" | sha256sum -c - >&2; then
+      rm -f "$bin"
+      return 1
+    fi
     chmod +x "$bin"
   fi
   printf '%s' "$bin"
