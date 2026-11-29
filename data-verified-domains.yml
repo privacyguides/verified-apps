@@ -257,6 +257,15 @@ domains:
       - package: com.asksakis.freegate
         fingerprints:
           - 3B:F1:A6:F7:4A:92:28:AA:0F:59:0E:84:54:3A:5A:8F:C9:C8:C9:C3:0C:49:8C:A1:F3:3B:E3:5A:DA:9E:BB:A6
+  - domain: audio.c3lingo.org
+    method: https
+    issue:
+      - GH-8211
+    checked: "2026-11-29T07:46:25Z"
+    packages:
+      - package: org.c3lingo.audio
+        fingerprints:
+          - A8:CB:02:01:AD:33:A0:28:FD:C4:3C:F2:99:5C:62:FE:E7:E2:6B:16:D4:63:2C:1D:5E:F0:49:3E:8D:C8:38:A9
   - domain: auspost.com.au
     method: https
     issue:
