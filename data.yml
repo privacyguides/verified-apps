@@ -10161,6 +10161,19 @@ packages:
             issue: GH-3605
             apk:
               sha256: 20ece359ad187cd62fb46df1bfd69f89a13b13f402b5f10cfaa861f2ce9dda27
+  - package: com.lcdcode.moodcairns
+    signature:
+      - fingerprint: 49:36:09:B8:13:7B:AB:CD:A2:D5:96:84:CD:A7:11:2F:CC:7E:B5:2E:9D:32:DD:DA:8D:74:F8:57:EF:13:15:1B
+        sources:
+          - name: Direct APK Link
+            issue: GH-6658
+            apk:
+              sha256: c0057f678894f8956f90017ff2edd31a126d5ee532874a2fe69520ecb078457f
+              link: https://github.com/lcdcode/mood-cairns/releases/download/v1.2.0/mood-cairns-1.2.0-release.apk
+          - name: F-Droid
+            issue: GH-6658
+            apk:
+              sha256: 34b3405745fef96129bdc6580feade6bedae0793b567a48b70edbb7373eab93d
   - package: com.leadaxe.lxbox
     signature:
       - fingerprint: 79:87:AE:C4:1D:65:21:B5:6B:DE:EC:20:2E:38:3E:DC:FF:27:96:39:18:B1:09:B6:97:91:BF:1F:66:36:C1:C4
