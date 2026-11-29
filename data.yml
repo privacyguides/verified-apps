@@ -22202,6 +22202,19 @@ packages:
             issue: GH-2842
             apk:
               sha256: 3cff97a1986ca511e75052d58258199e5d02746ecc0e13b1f353329dc5638bf7
+  - package: fr.gildasledrogoff.fwknop
+    signature:
+      - fingerprint: 70:66:AC:35:E4:67:52:FD:52:3B:94:57:24:C9:B9:E5:18:4D:47:93:FB:A4:07:93:3E:83:C1:F7:76:D0:BE:EC
+        sources:
+          - name: Direct APK Link
+            issue: GH-7558
+            apk:
+              sha256: acba7bc2245addc84f8cabce3e0d603bc00d690adeaee1d0a73e9b4c03548576
+              link: https://github.com/gildas-le-drogoff/FwKnop-ng/releases/download/v2.1.2/FwKnop-ng-2.1.2.apk
+          - name: F-Droid
+            issue: GH-7558
+            apk:
+              sha256: a3902705c4c575feda19d4d458d165253d87c2c87dde6ae1aa6157af84692c88
   - package: fr.gouv.etalab.mastodon
     signature:
       - fingerprint: 30:60:0C:C0:D4:30:A5:BD:1C:66:C1:21:C7:5F:7F:B9:E3:0D:E9:9D:85:97:E7:09:7F:A5:D7:58:01:16:46:9A
