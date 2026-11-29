@@ -13359,6 +13359,19 @@ packages:
             issue: CB-8
             apk:
               sha256: a2dd80e8e08c996392382c9d0acdd1092ebc6c960c518c3da793fd773d3e67a4
+  - package: com.soul_99.suIMD
+    signature:
+      - fingerprint: 37:D3:DA:6F:42:1A:B3:C2:47:21:83:60:9C:7A:34:AC:6B:47:E0:54:62:46:4C:E4:A7:26:9E:E7:B9:56:D4:6E
+        sources:
+          - name: Direct APK Link
+            issue: GH-5554
+            apk:
+              sha256: a5bcd01a39f0dfe9b7da906dfc5f03c7bc3ee392e87383f5375c29f227f15493
+              link: https://github.com/soul-99/SU_IMD/releases/download/v3/IMD_app-release_v3.apk
+          - name: F-Droid
+            issue: GH-5554
+            apk:
+              sha256: a5bcd01a39f0dfe9b7da906dfc5f03c7bc3ee392e87383f5375c29f227f15493
   - package: com.soundcloud.android
     signature:
       - fingerprint: AF:F9:30:D6:71:FA:0A:57:B8:C4:1D:16:78:CC:2A:8E:A7:17:07:5A:74:E3:46:94:2A:14:0A:FA:44:13:39:D2
