@@ -6227,6 +6227,14 @@ packages:
             issue: GH-3268
             apk:
               sha256: 44c7b7cc0c2d0bb8846b522ba0982f1fe5f61362a76efda72b269a033073918b
+  - package: com.dena.automotive.taxibell
+    signature:
+      - fingerprint: 06:12:51:97:D2:88:E2:2B:72:50:F5:89:17:95:56:12:F1:AA:A5:01:DE:FC:1F:CE:3E:D6:79:53:FC:ED:CC:DD
+        sources:
+          - name: Google Play
+            issue: GH-8476
+            apk:
+              sha256: e6f98168102a65dfbe5ab5d6b7068c218926b6ffbd2102644fed19193b09a8a9
   - package: com.deniscerri.ytdl
     signature:
       - fingerprint: 26:36:45:CB:52:72:EB:29:07:59:FE:1F:59:14:9A:E2:4D:F6:CE:17:1E:9F:66:66:EE:AD:98:1D:3F:C6:4C:95
