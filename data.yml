@@ -25609,6 +25609,19 @@ packages:
             issue: GH-7673
             apk:
               sha256: 68c74dcdea511df10cddb3ffd889d88bd95ebb8aee726553ad06f3fa9d730c68
+  - package: uk.org.retallack.slimbook
+    signature:
+      - fingerprint: 8C:BA:8D:1B:DA:58:6D:65:14:49:34:53:76:93:F4:53:97:AC:A0:45:34:45:EF:5E:DE:C8:83:88:BD:4D:08:55
+        sources:
+          - name: Direct APK Link
+            issue: GH-5628
+            apk:
+              sha256: 73c06104db3edd4647ca588f7a773c62c5865dd2b333e57d9a14ec507b8fae78
+              link: https://github.com/mretallack/SlimBook/releases/download/v1.0/app-release.apk
+          - name: F-Droid
+            issue: GH-5628
+            apk:
+              sha256: b6f4ea0b7f71d03941298e6b663ca8fbeebdf5900f6349fcd5d76b6d00cc69f1
   - package: universe.constellation.orion.viewer
     signature:
       - fingerprint: 75:4B:55:8A:C1:E7:09:18:DA:C5:2E:11:12:6A:A8:05:47:16:1F:AF:47:D1:A1:79:96:1C:D0:26:B1:8C:08:90
