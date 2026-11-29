@@ -19033,6 +19033,19 @@ packages:
             issue: GH-5860
             apk:
               sha256: 765f29c40b8324ac74c8776e989eb036a95e384a1507b99b3bd701339949af9a
+  - package: duress.ultimate
+    signature:
+      - fingerprint: 90:64:CE:15:E6:97:19:BB:30:7C:98:FF:5B:90:88:19:80:9E:40:7E:53:9A:BA:E7:F5:4B:57:DE:A7:E3:1F:80
+        sources:
+          - name: Direct APK Link
+            issue: GH-6142
+            apk:
+              sha256: 9ee38d34c9be28cef5ea36f8c4142d9a69e99f4e4a3f9f53c68aeb8f19e72230
+              link: https://github.com/pofesk0/DuressUltimate/releases/download/v17.0/app-release.apk
+          - name: F-Droid
+            issue: GH-6142
+            apk:
+              sha256: 87d6cea3423c10b93dc716b600c54776e45bdb5c3f414ecd86b65bb948f093eb
   - package: edge.roll
     signature:
       - fingerprint: 2F:E0:9F:50:18:0D:92:E3:B3:20:49:92:FF:C9:A8:C5:98:08:7B:9A:7B:AC:0B:12:D3:F2:3A:1E:36:87:FD:7F
