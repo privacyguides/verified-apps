@@ -15378,6 +15378,14 @@ packages:
             issue: GH-3711
             apk:
               sha256: cca45ed2286bc546eecd13884b73029b3b580eb8b98550b67e4faac924fccd4e
+  - package: com.rma.bsnl
+    signature:
+      - fingerprint: 20:9C:33:3C:37:E5:71:90:82:55:C5:BE:38:64:5C:15:31:1C:B0:6E:1A:50:4E:E8:DB:0A:16:A4:B5:E0:C4:E0
+        sources:
+          - name: Google Play
+            issue: GH-8450
+            apk:
+              sha256: a7ca7c8e46a3f20ccca9313da74b2fca1c3d582b009ed8e5d3c18be9d4352b2a
   - package: com.robinhood.android
     signature:
       - fingerprint: 82:59:FA:51:3C:FD:54:A6:AA:8D:93:43:50:1B:FA:13:45:8C:55:D2:5E:27:C5:8F:8D:CA:03:EF:E2:F0:02:E5
