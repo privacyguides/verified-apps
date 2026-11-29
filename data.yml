@@ -9187,6 +9187,19 @@ packages:
             issue: GH-3215
             apk:
               sha256: d2056c4543995243a4a5373b88628b8295c544fffd7824977879153e5911406c
+  - package: com.kasette.app
+    signature:
+      - fingerprint: FB:2C:74:3E:5B:5C:F8:8A:42:17:A4:D4:18:4F:79:7B:88:44:89:4C:E9:DE:3C:76:1B:2D:07:0F:B5:9A:C3:66
+        sources:
+          - name: Direct APK Link
+            issue: GH-6059
+            apk:
+              sha256: 6c9e299b9f3de28fb9d80baa1aef3ecafdd58fb8f3e74592a77669d511e45a44
+              link: https://github.com/nico-alvz/kasette/releases/download/v1.3.2/app-release.apk
+          - name: F-Droid
+            issue: GH-6059
+            apk:
+              sha256: e8b5b478e48562977e94cffe6f4d7c55aec7b1c00cd18228df0ff5ca58b920eb
   - package: com.kazumaproject.markdownhelperkeyboard.lite.fdroid
     signature:
       - fingerprint: EC:67:6C:30:F0:5F:39:47:A1:AE:C8:6D:02:EC:EA:D1:50:F7:72:79:0B:35:FC:AF:8A:F4:84:C1:DD:5E:B4:C0
