@@ -3284,6 +3284,19 @@ packages:
             issue: GH-5190
             apk:
               sha256: 0bc92762c4feadb6c01a6a2dc4c0624f58928ffb367d8530b97a4300b114cc01
+  - package: com.axiel7.anihyou
+    signature:
+      - fingerprint: 99:6C:E0:9E:45:E3:C1:43:9B:2E:82:C7:86:AB:5F:8A:61:B5:EA:29:39:0A:4E:BF:C9:A4:6A:10:B8:EC:7D:B0
+        sources:
+          - name: Direct APK Link
+            issue: CB-364
+            apk:
+              sha256: 8206be9b2c1f796318ca7efbb5db7b01dee9ca393e23297cb0e5ce033072326d
+              link: https://github.com/axiel7/AniHyou-android/releases/download/v1.6.1/anihyou-1.6.1-foss-universal-release.apk
+          - name: F-Droid
+            issue: CB-364
+            apk:
+              sha256: 6578c6c43289350ba6d1fe7e80880c503cfedfed1f1cab7a08184a5e590443de
   - package: com.axlebolt.standoff2
     signature:
       - fingerprint: CD:29:02:A2:CF:38:54:91:75:95:13:A1:01:74:CC:71:98:F8:E0:8B:6D:B7:75:6E:1F:8A:E2:E3:A1:B2:06:3D
