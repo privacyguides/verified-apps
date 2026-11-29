@@ -7552,6 +7552,23 @@ packages:
             issue: GH-1487
             apk:
               sha256: d10766afcfb0a4382e95de9cff80babe960ce815e314593cb063d829e3b7fe06
+  - package: com.iiordanov.freebVNC
+    signature:
+      - fingerprint: 8D:A4:6E:51:38:4B:C9:94:FC:6A:DE:6A:CA:E2:A5:0A:4C:A9:E4:51:AA:D7:A7:77:C7:1B:A1:B2:F8:D7:C9:FE
+        sources:
+          - name: Direct APK Link
+            issue: GH-4636
+            apk:
+              sha256: f5a2eec906943b14b89c3722b492d1aca98723bb72406fe9c716eeaaaa5efdf5
+              link: https://github.com/iiordanov/remote-desktop-clients/releases/download/RELEASE-v6.4.5/freebVNC-v6.4.5_0-arm64-v8a.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4636
+            apk:
+              sha256: 7fba54ca0c598b1d37e41024e34ada56fdf9191d3364182e8e5463f5dc4d8ccd
+          - name: Google Play
+            issue: GH-4636
+            apk:
+              sha256: 48f49288f17557170341f0897f0143a732aed1f6e8707a30dd1903705f2a36f3
   - package: com.imangi.templerun2
     signature:
       - fingerprint: F5:F6:53:1C:BD:88:53:16:5E:64:81:4F:8F:D8:C9:28:72:CE:DB:85:AB:AF:29:85:EE:54:93:68:17:21:9E:A6
