@@ -21070,6 +21070,19 @@ packages:
             issue: GH-4703
             apk:
               sha256: cd775a02e5cb717fc0d36e09ef24e875aa4eb09a5886293238ed9c2585e12553
+  - package: dev.msfjarvis.claw.android
+    signature:
+      - fingerprint: 02:B3:98:0C:66:9E:1D:46:27:7B:40:7B:F3:C4:11:92:CF:C7:65:23:43:EC:12:DD:7F:7D:74:19:8B:3D:D9:D9
+        sources:
+          - name: Direct APK Link
+            issue: GH-7492
+            apk:
+              sha256: 74d712bfbea7bc05496b282b4988503a9695de5e45603c81fa7a9ae3bad04609
+              link: https://github.com/msfjarvis/compose-lobsters/releases/download/v1.75.0/Claw-fossRelease-1.75.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7492
+            apk:
+              sha256: 922ad3d519e309559042ac7f99ae361a5ad48dc12c9ba3bc4b5c36d6356f770d
   - package: dev.n4n5.sms2call
     signature:
       - fingerprint: 73:7B:94:A6:7C:43:72:28:46:90:48:D6:C8:A5:42:B7:FD:EA:7C:0D:12:BA:42:8D:19:D8:5A:8C:F2:90:29:D9
