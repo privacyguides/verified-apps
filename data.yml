@@ -12514,6 +12514,19 @@ packages:
             issue: GH-2830
             apk:
               sha256: db159043b49b0c87a6ccd69323e8016d9ec0fbcdb5f3460ab52d98f536c60583
+  - package: com.quad9.aegis
+    signature:
+      - fingerprint: 55:78:20:BD:0F:0E:C5:AC:38:7E:A4:DA:0C:9B:72:19:92:CF:29:32:D5:53:93:26:FF:B6:4B:33:47:15:5F:DB
+        sources:
+          - name: Direct APK Link
+            issue: GH-6151
+            apk:
+              sha256: f69de8bbb8c1433961b393daca860eda55863cfe9a65f32e8d45ad98344bf4c9
+              link: https://github.com/Quad9DNS/quad9-connect/releases/download/1.2.4/quad9-aegis-fdroid-release.apk
+          - name: F-Droid
+            issue: GH-6151
+            apk:
+              sha256: f69de8bbb8c1433961b393daca860eda55863cfe9a65f32e8d45ad98344bf4c9
   - package: com.quantum_prof.vtscansuite
     signature:
       - fingerprint: A1:5A:53:19:48:0A:98:DA:0E:3A:B7:1D:3D:8D:68:4A:A3:A2:8E:16:8D:2D:15:63:7A:80:3C:BA:61:39:2D:F8
