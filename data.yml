@@ -1458,6 +1458,23 @@ packages:
             issue: GH-5384
             apk:
               sha256: 8b2fd5c6b19332c5c342dcffa304ebb39811b0377cfdc8863c93ff60c3cd23f2
+  - package: bim.app
+    signature:
+      - fingerprint: 3F:D4:E0:9D:D9:BD:5A:EB:59:43:37:BE:38:CB:27:CA:D8:BD:E5:6E:1D:5E:F8:30:2D:3D:D5:CA:DF:BD:E9:3F
+        sources:
+          - name: Direct APK Link
+            issue: GH-7592
+            apk:
+              sha256: 1eb5bff145e810c56e9b311f386244c76fac0244273551b65bf54d65a4ed0e40
+              link: https://github.com/j-jorge/bim/releases/download/v17/bim-17.apk
+          - name: F-Droid
+            issue: GH-7592
+            apk:
+              sha256: 711e03303f5702a01ff372dd0d04611cd62544ba424290dc509f2eb0197e577c
+          - name: Google Play
+            issue: GH-7592
+            apk:
+              sha256: 14a60b3e750a11069b19c6d03735ee2932ae1724b437f97d89b4d057ed4c965c
   - package: bitscoper.bitscoper_cyberkit
     signature:
       - fingerprint: 11:7B:F0:21:DF:EF:47:FD:61:8B:14:2E:4C:11:6B:00:8E:C4:41:D7:84:6D:EF:D2:3F:B3:07:36:36:70:A9:A0
