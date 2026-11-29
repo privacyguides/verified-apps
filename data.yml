@@ -10097,6 +10097,14 @@ packages:
             issue: GH-5247
             apk:
               sha256: c330df6420e5be9db2f9d60a6b277302fccb366fb3ff0e422145f5c1a8188735
+  - package: com.inspiredandroid.linuxcommandbibliotheca
+    signature:
+      - fingerprint: 73:D5:6F:21:D9:A6:AE:BE:AC:88:E0:E0:91:16:D7:5A:FF:DC:FD:B0:CB:82:D5:3F:AE:A2:DA:08:6E:3D:1B:E9
+        sources:
+          - name: F-Droid
+            issue: GH-7977
+            apk:
+              sha256: 8f8c37b689eccffb5bdcd4ea9612bfa3baaef543ae37cf02fb3bdddc39236072
   - package: com.instacart.client
     signature:
       - fingerprint: 63:B7:7B:DC:EC:15:67:5F:E0:15:15:6D:82:0F:04:02:1A:BD:A7:1C:3E:67:EC:00:F2:56:29:20:6B:21:0F:72
