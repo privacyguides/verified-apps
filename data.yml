@@ -11459,6 +11459,23 @@ packages:
             issue: GH-6833
             apk:
               sha256: 28c68b713982be55e4e9ea718a11e293963f6404c388a07e7d22b157b88f7213
+  - package: com.neatcode.tabgreater
+    signature:
+      - fingerprint: 71:BE:FE:E9:92:EE:60:7E:AB:CD:BC:69:54:2C:7F:7B:E4:61:3C:91:17:1E:59:9A:47:D4:EA:55:94:B3:A6:35
+        sources:
+          - name: Direct APK Link
+            issue: GH-6485
+            apk:
+              sha256: bbe1c2755552bef07fcdc46899c5f9acb93767ba768e0d3a6efb8c08b6450b49
+              link: https://github.com/NeatCode-Labs/TabGreater/releases/download/v1.1.0/TabGreater-1.1.0-foss.apk
+          - name: F-Droid
+            issue: GH-6485
+            apk:
+              sha256: f5c2e4e1b834683aba8726be640c0d7a880d291ee93320c670cd188970eeb5d2
+          - name: Google Play
+            issue: GH-6485
+            apk:
+              sha256: 64c5061415ff09ceda8560aa9f5a6d54d277eecf96346390926935fe6baab81f
   - package: com.nemesis.mocktraffic
     signature:
       - fingerprint: 95:17:B2:B8:E6:0F:CF:33:99:37:95:16:69:FF:18:A4:7D:24:DF:B9:FF:6C:FC:91:5D:2A:EE:80:16:67:94:8A
