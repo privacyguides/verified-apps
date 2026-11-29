@@ -7800,6 +7800,19 @@ packages:
             issue: GH-3623
             apk:
               sha256: c2248f59141157c467fb7b1f5ca42b8672503ed7704fec97c3076029da6005db
+  - package: com.je.dejpeg
+    signature:
+      - fingerprint: 8F:30:C8:AC:0C:AB:1B:DA:35:6E:7F:E6:E0:75:71:14:D2:E7:09:BF:0E:94:D3:06:6C:F0:A2:48:EA:18:69:4F
+        sources:
+          - name: Direct APK Link
+            issue: GH-4495
+            apk:
+              sha256: 9e3f9482bf5e34562dbb8b9100c8f3afeeefd10654355e0496f86cb87039bf52
+              link: https://codeberg.org/dryerlint/dejpeg/releases/download/latest/dejpeg-arm64-v8a.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4495
+            apk:
+              sha256: 9e3f9482bf5e34562dbb8b9100c8f3afeeefd10654355e0496f86cb87039bf52
   - package: com.jemcik.jemrec
     signature:
       - fingerprint: 50:AE:AB:36:30:F0:19:8E:A3:84:5D:B5:14:13:B1:AD:29:58:2F:78:24:0F:A2:DF:6F:E5:5B:A8:53:7A:FD:F8
