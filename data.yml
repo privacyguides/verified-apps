@@ -4776,6 +4776,14 @@ packages:
             issue: GH-5120
             apk:
               sha256: 5219f10d3fbbcace415c89da04bca684203054994c9d2981da89f0ea92a07699
+  - package: com.brother.mfc.mobileconnect
+    signature:
+      - fingerprint: 3B:53:F5:3B:91:B5:D0:53:5A:A3:D6:A6:5B:C1:42:69:86:52:2A:C9:DE:28:D8:71:57:2D:D5:11:7F:7D:4D:14
+        sources:
+          - name: Google Play
+            issue: GH-8472
+            apk:
+              sha256: 849a8b1b338c8130e8d8314dc8f9be8a79a62def2f7dba76f98fd31eb1e0b208
   - package: com.brother.printservice
     signature:
       - fingerprint: 3B:53:F5:3B:91:B5:D0:53:5A:A3:D6:A6:5B:C1:42:69:86:52:2A:C9:DE:28:D8:71:57:2D:D5:11:7F:7D:4D:14
