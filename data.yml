@@ -3906,6 +3906,19 @@ packages:
             issue: GH-5026
             apk:
               sha256: fd0cc79315e75b8dd3f755664cc0070b9e03c8079ded54009af80f4926bef897
+  - package: com.catpuppyapp.hahanote
+    signature:
+      - fingerprint: 48:A2:3E:C0:89:CB:F1:A5:0A:42:78:9D:D0:CC:44:E1:13:99:B3:C1:3B:50:6C:09:55:1B:CE:BF:00:BE:DB:E9
+        sources:
+          - name: Direct APK Link
+            issue: GH-5139
+            apk:
+              sha256: ecbb5e96a68b08712ad46c545e11a9916275c4faed20a5756ed4009cc72d462f
+              link: https://github.com/catpuppyapp/HahaNote-Release/releases/download/v1.0.10/app-armeabi-v7a-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5139
+            apk:
+              sha256: 8ea53b3b29eebfa17743472c61853fef2517093f5babeb4a08b91a368d5bbab1
   - package: com.cbouvat.android.saracroche
     signature:
       - fingerprint: 53:4C:A5:DD:7D:98:74:0D:70:D1:A3:E5:E1:64:AD:38:F8:4E:6B:28:E4:11:4F:B8:46:B3:10:3C:65:7A:41:0F
