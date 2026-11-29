@@ -22621,6 +22621,19 @@ packages:
             issue: GH-6985
             apk:
               sha256: 88efbf0d82d688a3ba1903e7bf557c3c21bf84feeedd55811935c632af42cbcd
+  - package: io.github.barqallayl.burkan
+    signature:
+      - fingerprint: 53:A1:EE:8E:69:A0:5A:6C:6C:DD:9A:C8:DB:4A:9E:2B:A1:43:35:74:13:53:94:EC:E2:A5:05:31:89:48:09:3B
+        sources:
+          - name: Direct APK Link
+            issue: GH-7434
+            apk:
+              sha256: 2020977fdb2606b6ad29d87d5e6da6bec82b366a9fbec35cec82cfb0ca0fdce6
+              link: https://github.com/barq-al-layl/Burkan/releases/download/v1.1.1/Burkan-1.1.1.apk
+          - name: F-Droid
+            issue: GH-7434
+            apk:
+              sha256: ea067081ec4e8b06efcfa327dde85a330ac73ebce63846bcc65c97a80fbf3c0c
   - package: io.github.benderblog.traintime_pda
     signature:
       - fingerprint: 6A:C4:B4:2C:92:C3:3D:FF:15:6F:5A:1B:0F:15:4D:D3:51:11:5A:5F:BF:A2:D8:AE:40:6A:5F:37:4F:29:AC:67
