@@ -17221,6 +17221,14 @@ packages:
             issue: GH-3198
             apk:
               sha256: 2c76f45b3b416f46b3f074a99701a88a64260fb191c697080033f45fa37c9e42
+  - package: com.tk.quicksearch
+    signature:
+      - fingerprint: 2B:04:DE:47:0F:C4:D9:54:3A:EF:5C:06:C9:CB:F4:D7:82:2C:97:CA:20:B7:70:06:20:67:42:75:A8:EF:E0:80
+        sources:
+          - name: F-Droid
+            issue: GH-7903
+            apk:
+              sha256: e7301693e7a263c235c37e4f7cb9da0e495952160f08bed401ed212c28c7c181
   - package: com.tmdev.fasttimes
     signature:
       - fingerprint: F6:85:B7:AE:A1:3D:5B:3B:A7:52:90:D0:93:D0:37:C5:2E:3A:64:6C:C4:2A:3E:A0:2F:E6:E9:37:E6:60:E6:B4
