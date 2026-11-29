@@ -22647,6 +22647,19 @@ packages:
             issue: GH-4662
             apk:
               sha256: 51581392450d78c2132334037145c4f84cb4fdac5741f69adfc61b9b7610fe6b
+  - package: io.github.benediktburger.cycleapp
+    signature:
+      - fingerprint: 0A:A5:74:98:04:B8:ED:9E:3C:20:7F:85:1B:59:02:77:5D:76:22:07:D6:0C:24:85:A2:6B:5D:75:EF:F5:35:5B
+        sources:
+          - name: Direct APK Link
+            issue: GH-7433
+            apk:
+              sha256: 863fc5aa5ebc730f9f4f619e8088298cac9f6480d8a0847fae3797c33e4c6f7a
+              link: https://github.com/BenediktBurger/cycle-app/releases/download/v0.4.0/cycle-app-0.4.0-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7433
+            apk:
+              sha256: 66a47bf766add92527b1a9c606fb135f264c9bbe1c9f17fee3db5f0561c1b2b3
   - package: io.github.benoitduffez.cupsprint
     signature:
       - fingerprint: 86:CA:30:07:16:94:6F:72:47:C5:92:CB:E7:65:03:64:36:85:61:89:EC:94:85:83:3F:63:71:F1:E3:01:02:68
