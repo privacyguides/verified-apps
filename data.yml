@@ -18111,6 +18111,19 @@ packages:
             issue: GH-3341
             apk:
               sha256: 914b1990348d21d3751352f308e7362a002911acb7da4fd0472a805f9fbaf5c6
+  - package: de.binauralbeats.app.foss
+    signature:
+      - fingerprint: B0:FE:17:8E:FD:C1:03:23:50:48:BA:A3:33:11:6B:0F:A4:33:66:EC:2D:A0:53:E4:23:79:74:5F:A0:0D:AE:1A
+        sources:
+          - name: Direct APK Link
+            issue: GH-6991
+            apk:
+              sha256: bf3dd36ec54ce587ddcef1c1ba57fa96994a4e351dd517cb7195d05e4e195121
+              link: https://github.com/mandres747/DeepWave/releases/download/v1.5.1/DeepWave-1.5.1-foss.apk
+          - name: F-Droid
+            issue: GH-6991
+            apk:
+              sha256: bf3dd36ec54ce587ddcef1c1ba57fa96994a4e351dd517cb7195d05e4e195121
   - package: de.blau.android
     signature:
       - fingerprint: AC:5D:0C:28:7A:06:0C:1F:D0:51:F1:D2:03:C4:CE:33:FF:70:08:73:5F:2D:38:D1:95:1A:90:0C:BD:67:39:69
