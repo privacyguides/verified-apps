@@ -17965,6 +17965,19 @@ packages:
             issue: GH-2318
             apk:
               sha256: ce1aa63f8d72e5ad4ab83d11c4c7ff866300eb9b2ec3040feabf12268cb75517
+  - package: in.sunilpaulmathew.appvaultx
+    signature:
+      - fingerprint: B4:27:A2:47:88:CE:5C:44:24:32:84:A6:4F:F6:29:C5:BB:72:AC:30:93:56:A1:F1:EE:7D:24:13:33:9F:E4:24
+        sources:
+          - name: Direct APK Link
+            issue: GH-5085
+            apk:
+              sha256: 7941a93a06ea3b6b2d1200aeec1c9df080a5ca5b8567579af7071c70538a4f55
+              link: https://github.com/sunilpaulmathew/AppVaultX/releases/download/v0.5/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5085
+            apk:
+              sha256: 23699fb4f92ef24608e1815b7df37776727d99ec78c0447c3c91f10a43a9bd92
   - package: in.sunilpaulmathew.ashell
     signature:
       - fingerprint: B4:27:A2:47:88:CE:5C:44:24:32:84:A6:4F:F6:29:C5:BB:72:AC:30:93:56:A1:F1:EE:7D:24:13:33:9F:E4:24
