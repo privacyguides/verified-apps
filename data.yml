@@ -14023,6 +14023,19 @@ packages:
             issue: GH-841
             apk:
               sha256: 09d1a31494b82a242d2d573da53df59797d82c641869817ca337575e49d6e002
+  - package: com.viktorholk.apipushnotifications
+    signature:
+      - fingerprint: D5:25:C1:D5:97:48:B9:70:40:90:AB:0E:DD:7C:78:7D:9C:75:ED:A8:FA:AE:FF:77:87:6C:17:8D:24:C1:F6:06
+        sources:
+          - name: Direct APK Link
+            issue: GH-4897
+            apk:
+              sha256: ed831def483a5e590f5752d66abe08977c1fa186eab5b14061ebed5a0bf944d3
+              link: https://github.com/viktorholk/push-notifications-api/releases/download/1.3.1/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4897
+            apk:
+              sha256: ed831def483a5e590f5752d66abe08977c1fa186eab5b14061ebed5a0bf944d3
   - package: com.virginaustralia.vaapp
     signature:
       - fingerprint: C8:8F:A9:C8:DE:DC:75:E8:C3:95:6F:55:17:6C:25:C7:71:73:47:C0:DD:98:05:DF:28:6B:C2:C2:A1:69:AB:1A
