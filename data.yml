@@ -21539,6 +21539,19 @@ packages:
             issue: GH-3280
             apk:
               sha256: 7ec3865de41977ffbe47991dba8998f71e605d7d1100c910940611bc8e9a1bcc
+  - package: net.yumicoradio.android
+    signature:
+      - fingerprint: B3:8B:45:18:07:43:F0:DE:26:32:A6:4B:2F:E4:0C:05:19:F2:A5:35:DD:A1:1E:99:8B:5B:FA:F1:32:D0:10:77
+        sources:
+          - name: Direct APK Link
+            issue: GH-5420
+            apk:
+              sha256: e0f805d78c7c560ac9f5632ab4b90e380ce4cd305bf78fed3ac1f8d6d9e56f31
+              link: https://github.com/Pixwell85/YumiCoRadio-Android/releases/download/v0.65.0109/yumicoradio-0.65.0109.apk
+          - name: F-Droid
+            issue: GH-5420
+            apk:
+              sha256: 04d3f7a566ba522932b4caf4a4c4ab257a319d8898eb9af68bcf92e37dd04167
   - package: network.loki.messenger.fdroid
     signature:
       - fingerprint: 99:1C:37:C7:C7:62:F6:D4:4B:99:94:C4:AE:06:6A:51:84:91:95:61:B8:3C:8A:FD:7A:35:13:DA:A6:93:A8:9A
