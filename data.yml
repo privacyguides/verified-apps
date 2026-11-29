@@ -21006,6 +21006,19 @@ packages:
             issue: GH-6746
             apk:
               sha256: 429cbfdfbef394cee12068683df7535153cc7ec577749d15448d2e6abf4eb555
+  - package: dev.tagmacro
+    signature:
+      - fingerprint: CD:99:82:DC:5C:BB:52:39:0B:91:CD:01:9E:29:4A:CA:E8:88:4D:BB:6C:7E:3F:7B:78:2F:6F:D1:23:CE:6A:A2
+        sources:
+          - name: Direct APK Link
+            issue: GH-7437
+            apk:
+              sha256: 441343ca716b404aeae92968dee5468aa164192816555b8125a5314b6e325da0
+              link: https://github.com/Unpiloted0852/TagMacro/releases/download/v1.0/TagMacro-v1.0.apk
+          - name: F-Droid
+            issue: GH-7437
+            apk:
+              sha256: fac07f716e2bfefc836ea8a597d69297b539066fe34e15b69afaa17d42908525
   - package: dev.thomasbuilds.spectre
     signature:
       - fingerprint: C4:11:40:9B:94:F3:6B:67:8C:A8:C9:57:B6:75:D2:F1:AD:5B:7F:C0:1A:35:2B:FF:4C:99:ED:2F:FB:C1:1B:39
