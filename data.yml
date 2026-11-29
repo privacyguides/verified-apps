@@ -13649,6 +13649,23 @@ packages:
             issue: GH-5479
             apk:
               sha256: c8bb14a699d4820fb27d4e82f72e2eed112d2de078d06d465ed069475e339147
+  - package: com.resolvecommunity.awaydoomscrollin
+    signature:
+      - fingerprint: C5:9C:79:A5:93:D1:E0:26:F9:2F:5A:B2:64:62:6D:FC:07:99:04:6D:F6:B7:EE:83:B2:54:86:3D:B8:AB:87:16
+        sources:
+          - name: Direct APK Link
+            issue: GH-6889
+            apk:
+              sha256: 0fc9848e1c796d8546c6f2d6750ce599c69691a1489b1f6aee3bb17fd28284af
+              link: https://github.com/ResolveCommunity/AwayDoomscrollin/releases/download/v1.2.0/AwayDoomscrollin-v1.2.0.apk
+          - name: F-Droid
+            issue: GH-6889
+            apk:
+              sha256: 75ff47e23f552b72d0123c758c175781af2824b8d1396c9907836a2da3ca2bd9
+          - name: Google Play
+            issue: GH-6889
+            apk:
+              sha256: 6a62b54c33edba491ebba6f0b31d09004ad64f575b08088fe9f1fa1e4ef190b0
   - package: com.resonance.music
     signature:
       - fingerprint: 42:F5:DE:30:AF:D8:31:84:D9:DE:C0:57:B2:BE:62:86:E4:63:62:10:5C:E4:C2:4A:39:48:7B:1F:2D:4A:5F:64
