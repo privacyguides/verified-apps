@@ -25719,6 +25719,19 @@ packages:
             issue: GH-4625
             apk:
               sha256: 0915eae783198bbb2411e22462f7dbda42af5910ec26128d504f55b4e7d4fa89
+  - package: rs.in.dbase.downloader
+    signature:
+      - fingerprint: DF:48:1A:26:A9:D4:A9:AA:CF:3C:1A:5E:19:57:69:7F:B4:53:2B:BB:CD:F3:B8:40:6C:4B:E9:4F:E7:CC:93:76
+        sources:
+          - name: Direct APK Link
+            issue: GH-6055
+            apk:
+              sha256: 856d6dadf96d30f39265be7ca4da163399512d1af36d2f0c70373e6982da2d95
+              link: https://github.com/DBase-In-Rs/Downloader/releases/download/v1.0.11/app-armeabi-v7a-fdroid-release.apk
+          - name: F-Droid
+            issue: GH-6055
+            apk:
+              sha256: 821b75ffc4592bc5f2e3384dfe0aea925cde3c03342f968dae6e519b4ee31626
   - package: ru.aleshin.timeplanner
     signature:
       - fingerprint: 87:06:F5:1A:36:65:C1:99:0C:7A:1C:BA:B0:9F:19:16:1C:F9:26:57:33:1E:3C:E4:42:77:CE:16:40:96:40:05
