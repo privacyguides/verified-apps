@@ -19799,6 +19799,12 @@ packages:
               sha256: 2e9f2fb47c7c0d6a7433ce6ac69b94c650e107ecc66264ce3aaef70c22218be1
   - package: de.astubenbord.paperless_mobile
     signature:
+      - fingerprint: 06:AC:2A:81:FC:C9:24:03:44:58:54:66:3B:63:2E:98:C9:05:9F:85:E5:01:D8:A2:AF:91:AF:BC:81:3E:72:51
+        sources:
+          - name: Google Play
+            issue: GH-4675
+            apk:
+              sha256: 92e32f1e58552f178895acd35ed0c86108495093bfbf9a9e9d482609e81920f5
       - fingerprint: 55:B1:8F:9C:A4:08:9F:BA:70:C2:E5:7C:E5:09:F2:40:B8:12:94:EF:69:1B:0D:D1:B1:9D:44:1E:57:64:02:A8
         sources:
           - name: Direct APK Link
