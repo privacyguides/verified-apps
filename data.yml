@@ -6317,6 +6317,19 @@ packages:
             issue: GH-579
             apk:
               sha256: c97ebafa99bafd75628d25883287499e35907dc3d525111e267f0615d4fc6c83
+  - package: com.food.opencook
+    signature:
+      - fingerprint: A5:67:B7:BB:65:BD:9C:28:4F:28:43:D2:0D:7C:D0:09:F8:C7:BB:E0:0A:32:50:37:61:24:59:A9:CA:EB:30:26
+        sources:
+          - name: Direct APK Link
+            issue: GH-6040
+            apk:
+              sha256: 6ca471b7c1d75b4304de5684ef5fac8626cc05dd5f703ce0d1dec03340c2c637
+              link: https://github.com/oliexdev/openCook/releases/download/v0.3/openCook-0.3-release.apk
+          - name: F-Droid
+            issue: GH-6040
+            apk:
+              sha256: 6c3b6edfac1aad45089b6b6d7720ec0a47ed1b510149f731fd99ffb9859e7975
   - package: com.fooview.android.fooview
     signature:
       - fingerprint: D7:B1:7C:41:05:DA:96:4F:6B:50:F4:AF:3F:43:AE:66:E8:C5:26:43:D6:E2:27:05:7F:1F:BB:17:5D:BA:9E:5A
