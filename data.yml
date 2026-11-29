@@ -15484,6 +15484,19 @@ packages:
             issue: GH-2292
             apk:
               sha256: db042e3d867046cc56ca9b7678191be026fe674c725beed087b1823f9d7dbf1d
+  - package: com.simon.harmonichackernews
+    signature:
+      - fingerprint: FB:12:DB:F6:D0:69:25:12:ED:70:18:15:06:37:A1:93:2E:AB:09:D6:7D:BF:99:00:45:70:96:A5:52:F8:8E:C6
+        sources:
+          - name: Direct APK Link
+            issue: GH-7493
+            apk:
+              sha256: de65ca1f2ba6c6287cc464c4883c8db32d6b562bf56614aff0fe43869f4e1f00
+              link: https://github.com/SimonHalvdansson/Harmonic-HN/releases/download/v3.1.2/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7493
+            apk:
+              sha256: 0ef77e7302bf0e4ed4ff3f3fdc1ffd4e809a54bc30e0687f4bfa61ea1a5b8883
   - package: com.simple.mSimple_Student
     signature:
       - fingerprint: 8E:03:78:6C:87:0B:F0:23:AF:0E:A3:F7:9C:66:E2:04:43:90:6B:7C:7B:1A:E8:26:66:69:DB:CB:51:2C:C9:ED
