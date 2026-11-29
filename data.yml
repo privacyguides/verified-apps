@@ -19995,6 +19995,23 @@ packages:
             issue: GH-3777
             apk:
               sha256: 7ed504cfefd5b5fd84f6002efd93553bbac1e56e3308009d47ed455e7385ab80
+  - package: io.github.yamin8000.owl
+    signature:
+      - fingerprint: C5:FC:36:A2:D1:80:57:15:5A:47:1F:45:62:16:F0:B1:F0:77:55:F3:31:47:F9:38:C9:2E:A6:27:5D:CE:D4:D2
+        sources:
+          - name: Direct APK Link
+            issue: GH-5505
+            apk:
+              sha256: 6ff3329e0925f488953e9bd75c512b2c42ac1003f89493c0dab0a625bc66e586
+              link: https://github.com/yamin8000/freeDictionaryApp/releases/download/1.8.4/io.github.yamin8000.owl-v58-n1.8.4-release.apk
+          - name: F-Droid
+            issue: GH-5505
+            apk:
+              sha256: 9a90146555df32edb6ae2e7a08cf86e2a41caeefabd47443378706ad8a86823b
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5505
+            apk:
+              sha256: 9a90146555df32edb6ae2e7a08cf86e2a41caeefabd47443378706ad8a86823b
   - package: io.gitlab.libre_librivox_listener
     signature:
       - fingerprint: 5A:23:99:44:CC:A0:F2:45:13:03:BD:03:15:88:DD:0D:D0:BC:63:F1:17:83:E6:2F:39:B7:9A:A3:7B:D5:F0:7C
