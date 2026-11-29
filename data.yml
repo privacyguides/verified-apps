@@ -9356,6 +9356,19 @@ packages:
             issue: GH-1048
             apk:
               sha256: ca46b96cbadba42d126caebf94136c1aa6de05440fb38cd4937a64652362313d
+  - package: com.lorenzomarci.sosring
+    signature:
+      - fingerprint: 8F:43:5F:FF:3A:B4:E7:FB:7B:26:DF:67:B6:AE:82:51:83:0A:CB:BA:33:29:29:1C:17:29:E7:28:E7:D6:02:4D
+        sources:
+          - name: Direct APK Link
+            issue: GH-5291
+            apk:
+              sha256: 0dda9b1557ab2a5f926b1203325fb21848cff185052b11ca156a755fee7aa458
+              link: https://github.com/JackRushante/SOSRing/releases/download/v2.20.0/SOSRing-release.apk
+          - name: F-Droid
+            issue: GH-5291
+            apk:
+              sha256: 2d3b797bbe43ccf0f89aa7749055839e710b9380f82df1cb97f9e0cd8b86c382
   - package: com.lorenzovainigli.foodexpirationdates.foss
     signature:
       - fingerprint: A4:4B:8D:A1:8B:45:6C:5F:0D:F1:A7:DC:5A:F9:9A:04:54:8A:80:0E:84:B7:9C:B6:68:9E:3B:22:CB:B4:1A:F7
