@@ -8703,6 +8703,12 @@ packages:
               sha256: f9aac673dfa0749e7502868b0c1af49a7c94a7b30bf3f180f0a6e3e9ff07f06b
   - package: com.gitlab.mudlej.MjPdfReader
     signature:
+      - fingerprint: 61:F9:98:1B:A0:D6:F5:D7:75:75:8E:C8:32:31:37:5F:FD:AE:FB:59:36:79:84:BF:24:B3:DA:B5:C8:64:A9:D1
+        sources:
+          - name: F-Droid
+            issue: GH-8316
+            apk:
+              sha256: 026d0a38638f2680f75f30b40720eb9fa71e823f6e3d6b4812aff313a9fdaf98
       - fingerprint: AF:92:A1:A8:1B:45:B9:D6:A5:D9:F1:63:7F:D6:BE:98:FD:88:9B:48:12:8C:00:9D:A9:AF:D7:BA:0F:C2:F0:89
         sources:
           - name: Direct APK Link
