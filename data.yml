@@ -5244,6 +5244,14 @@ packages:
             issue: GH-346
             apk:
               sha256: 385217b2b6c58694f54d81986f3e4eb703fce8d50efe46b3b1e17e86b1886b04
+  - package: com.enclavd.app
+    signature:
+      - fingerprint: 3D:E5:4B:88:8E:22:10:98:05:9A:AA:E5:69:F1:7D:EA:FA:CD:2A:E9:32:88:C5:EA:73:A0:00:12:63:BB:17:05
+        sources:
+          - name: F-Droid
+            issue: GH-4830
+            apk:
+              sha256: 83501747c96b43372183747b90ffca9b3f045003eb9336d03c57e51a27595a63
   - package: com.enphaseenergy.myenlighten
     signature:
       - fingerprint: F6:6D:80:CA:D4:96:AC:6E:02:FD:85:2A:04:69:02:9F:7F:7B:16:3D:CF:39:09:76:63:D7:7F:F0:F3:00:B2:4B
