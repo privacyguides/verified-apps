@@ -12357,6 +12357,19 @@ packages:
             issue: GH-3175
             apk:
               sha256: b3989c7357ce9f1d4a3c1366bcc3e3b59610b8af06790c4545eb1dcd4b4d2dda
+  - package: com.stefansundin.sshremote
+    signature:
+      - fingerprint: BF:8F:E8:56:55:C4:AF:24:8B:E8:E2:D2:10:59:CB:30:14:66:0C:B4:B1:6E:20:40:A4:C8:35:CE:51:E0:A4:25
+        sources:
+          - name: Direct APK Link
+            issue: GH-4745
+            apk:
+              sha256: 32959e66698c7e330a49b13830c0542cdd8c7f7d9ec66f4702bfff689449f422
+              link: https://github.com/stefansundin/SSHRemote/releases/download/v1.0.0/ssh-remote-1.0.0-release.apk
+          - name: F-Droid
+            issue: GH-4745
+            apk:
+              sha256: 32959e66698c7e330a49b13830c0542cdd8c7f7d9ec66f4702bfff689449f422
   - package: com.stockanalysis.app
     signature:
       - fingerprint: 20:9B:71:35:14:DA:06:1D:EA:EC:E5:BC:D4:DC:AE:3D:0F:B7:C9:E3:EC:D3:DC:FE:4A:AD:18:3F:63:63:97:43
