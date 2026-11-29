@@ -14396,6 +14396,19 @@ packages:
             issue: GH-6579
             apk:
               sha256: e93957a514eb33276e27239fa7e586a7e1056aea32b5c386e2aaf2d8877b93e7
+  - package: com.pronaycoding.blankee
+    signature:
+      - fingerprint: 7D:72:22:B1:BA:2D:22:B7:4B:7A:84:32:B9:21:02:3C:8E:55:1D:AE:01:15:55:9C:9B:E3:5E:4A:D1:6E:BC:22
+        sources:
+          - name: Direct APK Link
+            issue: GH-7794
+            apk:
+              sha256: 6f263e0debee37aec695ac9542e10872b5305adbc6306565b0067bbe0cc0a8b0
+              link: https://github.com/itsPronay/blankee/releases/download/v1.1.6/app-release.apk
+          - name: F-Droid
+            issue: GH-7794
+            apk:
+              sha256: 80e48a99c9058dbeebea9cf4b6257da7b1b3b0b15f9087569d8701d4346a911b
   - package: com.prosegur.smart20
     signature:
       - fingerprint: 39:49:AB:3B:71:A8:69:53:D4:47:7D:D5:51:5D:7B:4B:92:27:9B:69:7B:C5:77:4D:27:B4:24:8D:B6:E1:F8:8D
