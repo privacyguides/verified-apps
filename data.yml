@@ -16949,6 +16949,19 @@ packages:
             issue: GH-1066
             apk:
               sha256: b100a6d0333d53f68f23f58209c9618f936f2eb5ef4bbf283ae89a3acb1021b3
+  - package: de.radiozeit.freiesradio.fdroid
+    signature:
+      - fingerprint: 29:21:17:C4:BC:81:17:F7:18:B9:83:07:2F:DD:19:9D:94:41:DF:97:4B:D4:46:70:24:E4:B3:C3:50:77:4D:48
+        sources:
+          - name: Direct APK Link
+            issue: GH-5571
+            apk:
+              sha256: 47e58dcbbfa25324163313ea5115d6c6a61263b8187f1b3c1a2bb0877ffb3846
+              link: https://github.com/mixdtv/freies-radio-app/releases/download/v1.0.4/freiesradio-fdroid-231.apk
+          - name: F-Droid
+            issue: GH-5571
+            apk:
+              sha256: 2c7e940e1ec8b25964e476617791de847cb7506e5baf0d91c1adab16fdacff0d
   - package: de.rossmann.app.android
     signature:
       - fingerprint: 17:D2:C7:65:FD:56:2F:4B:25:4F:1E:BB:95:74:30:2A:39:04:B1:73:99:1D:56:E8:8E:91:78:62:F1:2D:C2:74
