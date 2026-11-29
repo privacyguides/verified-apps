@@ -16019,6 +16019,27 @@ packages:
             issue: GH-857
             apk:
               sha256: c0f03515dedf62c4a38d96397111c59e8e04646a2d1877200008c56a0ab80c45
+  - package: dev.dettmer.simplenotes
+    signature:
+      - fingerprint: 42:A1:C6:13:BB:C6:73:04:5A:F3:DC:81:91:BF:9C:B6:45:6E:E4:4C:7D:CE:40:C7:CF:B5:66:FA:CB:69:F1:6A
+        sources:
+          - name: Direct APK Link
+            issue: GH-4726
+            apk:
+              sha256: b12c58861d0d96ad9c76faf7efa14768bdf4ec8b1508eda462e70c6bdaeae692
+              link: https://github.com/inventory69/simple-notes-sync/releases/download/v2.14.0/simple-notes-sync-v2.14.0-fdroid.apk
+          - name: F-Droid
+            issue: GH-4726
+            apk:
+              sha256: 4b069f1f3c21fda277dffde81c7495e68ff6e36c5684a7f86239df617bebc9f0
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4726
+            apk:
+              sha256: 4b069f1f3c21fda277dffde81c7495e68ff6e36c5684a7f86239df617bebc9f0
+          - name: Google Play
+            issue: GH-4726
+            apk:
+              sha256: f9ce397e26bb6ee5d103a3c9ed2ecc3852112311189fe161fef82907c46aadee
   - package: dev.dimension.flare
     signature:
       - fingerprint: 18:7B:97:6A:E0:67:51:EA:CD:30:64:94:16:DC:C7:25:B8:9B:F1:2D:D4:66:CC:CE:09:7B:B4:89:AD:76:97:68
