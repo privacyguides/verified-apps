@@ -6673,6 +6673,23 @@ packages:
             issue: GH-6177
             apk:
               sha256: b464cc4b257f97748e7d8ef4a36ba1766ac30114c2bd8cf8279b358723c1dbb2
+  - package: com.github.stsaz.phiola
+    signature:
+      - fingerprint: 33:07:5A:6A:92:94:20:08:80:45:DA:50:7F:3C:75:33:CA:D1:15:45:92:21:42:10:88:45:C4:E9:7A:2F:3F:F1
+        sources:
+          - name: Direct APK Link
+            issue: GH-5197
+            apk:
+              sha256: e06d73a4364c310f883966ab0db99e2bccca391631e282363ac31973b35579e7
+              link: https://github.com/stsaz/phiola/releases/download/v2.9/phiola-2.9-android-arm64.apk
+          - name: F-Droid
+            issue: GH-5197
+            apk:
+              sha256: cc7835afead9dfab2ee93e5aeef2ece57b7be369af161a1783df901281b280f5
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5197
+            apk:
+              sha256: 8cd278b08b21ad2b9f1404e880027e18ad538ce92179e770b98ed8f74754dada
   - package: com.github.tmo1.sms_ie
     signature:
       - fingerprint: C1:05:E6:D9:67:55:42:D4:34:A9:CD:E9:DC:79:B2:49:F1:AC:0A:FC:3B:8A:AE:C7:D5:C8:20:11:36:CF:FD:BE
