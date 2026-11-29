@@ -4592,6 +4592,19 @@ packages:
             issue: GH-7097
             apk:
               sha256: 982c1d0c688a2fa87773d5751fb7aeb0c8d7320c14237211d648eed95f2154d3
+  - package: com.david.waterreminder
+    signature:
+      - fingerprint: 7D:2D:AD:7E:41:7C:9F:45:99:A5:D8:67:5C:F9:30:EB:6E:ED:AA:0B:CE:69:DB:83:F3:E3:15:C9:1F:45:D5:62
+        sources:
+          - name: Direct APK Link
+            issue: GH-5136
+            apk:
+              sha256: 20a7f7e1764af359753132cae0f5e46755fcfc045799ce1516d6265615aab258
+              link: https://codeberg.org/DavidCRicardo/FillMeUp/releases/download/v1.0.0/FillMeUp-1.0.0.apk
+          - name: F-Droid
+            issue: GH-5136
+            apk:
+              sha256: 5dda91bf1981bb79b215453a91c790128837f1ee7ee4f2eabd9b3c06e8278e85
   - package: com.davisinstruments.weatherlink
     signature:
       - fingerprint: D2:0E:84:DB:D1:46:32:98:73:40:8D:A5:3B:04:DA:E5:5F:1D:21:32:78:A6:1B:16:B4:26:78:9F:5C:27:E8:08
