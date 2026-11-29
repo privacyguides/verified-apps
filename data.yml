@@ -8433,6 +8433,19 @@ packages:
             issue: GH-6921
             apk:
               sha256: b1b5775d5734d895692f305629c3f242c2634c565c2519967ab9052ffd6bea1a
+  - package: com.isayso.fire2kodi
+    signature:
+      - fingerprint: A9:93:FC:BD:C6:7F:57:66:64:4A:95:CB:74:D0:E3:1E:05:22:E1:70:96:6F:E5:85:41:7D:28:B3:C6:64:84:FD
+        sources:
+          - name: Direct APK Link
+            issue: GH-5457
+            apk:
+              sha256: 031462e2f4c54001f0905818d33563137835ba1726b8f82b7bf0cbc98aa5814c
+              link: https://codeberg.org/Isayso/Fire2kodi/releases/download/v0.83/fire2kodi_v0.83.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5457
+            apk:
+              sha256: bf4ec3f18770692e42c63a14c16978164651eb07bb2c83747ab1ee56adb1b6d0
   - package: com.itude.mobile.bps.befrank
     signature:
       - fingerprint: 42:29:70:91:20:28:10:DA:1C:EC:FC:75:16:3D:40:68:3B:48:1B:1B:A1:23:13:6C:EF:0E:B0:52:A8:C9:0B:8D
