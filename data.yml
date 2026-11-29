@@ -30,6 +30,23 @@ packages:
             issue: GH-1898
             apk:
               sha256: a47e6f7db8154d19a87ffc98596ef7d307149fc1677ab9edc5372584c3c26ca0
+  - package: ac.mdiq.Podcini.A
+    signature:
+      - fingerprint: CD:13:28:FB:5C:2C:CF:50:CB:99:E3:FF:07:6E:B5:FE:88:29:8F:E2:83:66:98:9D:CF:9D:98:99:D5:EB:69:40
+        sources:
+          - name: Direct APK Link
+            issue: GH-4801
+            apk:
+              sha256: abca4a535d4338cd26f706ec5273b8209b9bc022ba70899feabe64cd70a3b81c
+              link: https://github.com/XilinJia/Podcini.A/releases/download/v12.8.1/Podcini.A-free-arm64-v8a-12.8.1.apk
+          - name: F-Droid
+            issue: GH-4801
+            apk:
+              sha256: d4a291a75ac6f33eb0ef1c26b9f30b247932cc4981188c2dc0a7cc5f9feee172
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4801
+            apk:
+              sha256: 9061eed86234e794a84f3560457056c93886c0092e87639f6791edd29e6efd99
   - package: ai.ai1min.application
     signature:
       - fingerprint: 9D:F8:CA:9E:3C:77:1A:B6:81:F8:2B:6F:BF:F7:FC:29:D3:2C:0E:6B:DB:38:8A:CA:AF:77:FA:74:7F:44:7E:44
