@@ -1497,6 +1497,19 @@ packages:
             issue: CB-1
             apk:
               sha256: 322ec20b57f7d9679b7b665ad725ef7de6f29380596cdf1fd7a742e7de28f5db
+  - package: ch.famoser.mensa
+    signature:
+      - fingerprint: 89:B0:66:A5:E5:EB:CE:37:AA:D9:AE:51:C4:FB:BF:3D:57:A6:B2:CD:92:3E:95:B9:7D:05:A3:38:F9:26:8C:E6
+        sources:
+          - name: Direct APK Link
+            issue: GH-6501
+            apk:
+              sha256: 7ca214b63f16fb9fb3476d579243affc31d644f365ca96ba07d14362f3e32e35
+              link: https://github.com/fflopsi/mensa-zh/releases/download/v2.2.3/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6501
+            apk:
+              sha256: 7ca214b63f16fb9fb3476d579243affc31d644f365ca96ba07d14362f3e32e35
   - package: ch.martinstoeckli.silentnotes
     signature:
       - fingerprint: C5:AE:2E:60:1E:53:70:23:C3:50:2F:76:A4:E7:56:7B:4D:B3:E5:35:F0:D3:C6:B0:15:82:5A:91:01:3A:28:DC
