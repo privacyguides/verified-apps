@@ -24218,6 +24218,19 @@ packages:
             issue: GH-1895
             apk:
               sha256: eabf6e05df9992a35fb50e6f61bbf3ee91d4e507806c023da0d9d89d36a861ac
+  - package: io.github.revocx35.npmmobile
+    signature:
+      - fingerprint: 16:99:09:9A:8E:63:DC:33:2A:26:81:F3:EB:A2:0B:CD:E1:58:40:BD:46:D1:88:26:BA:1A:ED:CB:49:3D:9C:64
+        sources:
+          - name: Direct APK Link
+            issue: GH-7742
+            apk:
+              sha256: de6ad2131a07d1c3a0aec3b2b422efca9986519529e24059d2e6b06c31ebf4a3
+              link: https://github.com/revocx35/ngnix_proxy_manager_mobile/releases/download/v1.0.3/npm-mobile-1.0.3.apk
+          - name: F-Droid
+            issue: GH-7742
+            apk:
+              sha256: de6ad2131a07d1c3a0aec3b2b422efca9986519529e24059d2e6b06c31ebf4a3
   - package: io.github.ronynn.karui
     signature:
       - fingerprint: 13:1B:38:99:E1:16:09:41:01:8C:6A:D7:17:FA:CA:2A:60:87:29:01:3E:85:AF:4A:E8:70:27:3B:DA:C1:91:9A
