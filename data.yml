@@ -6367,6 +6367,23 @@ packages:
             issue: GH-6798
             apk:
               sha256: 76b01a491bfb0618c7ea7cf88b702116aefb3b31e059bb8372d8df10dbef7c8d
+  - package: com.git.itdolan31.crystalpad
+    signature:
+      - fingerprint: 72:4C:C0:65:18:3B:73:58:91:7A:BD:EF:21:D8:06:4C:FC:F3:97:C1:27:C1:5E:77:A5:77:DD:E1:87:95:7C:6A
+        sources:
+          - name: Direct APK Link
+            issue: GH-5211
+            apk:
+              sha256: 26cfc117c8bf8c5a63d2cb63b8913ce7109dc17c916fafd3a0744f926beb6e5a
+              link: https://github.com/itdolan31/crystalpad/releases/download/v1.7.0/Crystalpad-v1.7.0-release.apk
+          - name: F-Droid
+            issue: GH-5211
+            apk:
+              sha256: ab8531fb190f9b0e77a1b7043adb18e1e40e7e0f1e09a0e202e3e1789ca8a4c6
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5211
+            apk:
+              sha256: ab8531fb190f9b0e77a1b7043adb18e1e40e7e0f1e09a0e202e3e1789ca8a4c6
   - package: com.github.android
     signature:
       - fingerprint: DF:08:C9:F2:D8:09:18:9D:9D:50:64:97:C1:57:45:A7:39:5A:41:53:6E:FB:43:3E:3A:EE:1A:ED:BE:11:B2:61
