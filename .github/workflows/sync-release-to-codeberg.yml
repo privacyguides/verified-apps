@@ -124,7 +124,7 @@ jobs:
           gh release download "$RELEASE_TAG" --repo "$GH_REPO" --dir release-assets --clobber \
             || echo "No downloadable assets on the GitHub release; nothing to upload."
 
-      - name: Upload the assets Codeberg does not have yet
+      - name: List the assets Codeberg already has
         if: steps.release.outputs.draft != 'true'
         env:
           CB_SYNC_TOKEN: ${{ secrets.CB_SYNC_TOKEN }}
@@ -139,13 +139,20 @@ jobs:
             printf '%s\n' "$response" >&2
             exit 1
           fi
-          existing_names=$(printf '%s' "$response" | sed '$d' | jq -r '.[].name')
+          printf '%s' "$response" | sed '$d' | jq -r '.[].name' > "${RUNNER_TEMP}/codeberg-assets.txt"
 
+      - name: Upload the assets Codeberg does not have yet
+        if: steps.release.outputs.draft != 'true'
+        env:
+          CB_SYNC_TOKEN: ${{ secrets.CB_SYNC_TOKEN }}
+          RELEASE_ID: ${{ steps.find.outputs.id || steps.create.outputs.id }}
+        run: |
+          set -euo pipefail
           shopt -s nullglob
           for file in release-assets/*; do
             [[ -f "$file" ]] || continue
             name=$(basename "$file")
-            if grep -Fxq -- "$name" <<< "$existing_names"; then
+            if grep -Fxq -- "$name" "${RUNNER_TEMP}/codeberg-assets.txt"; then
               echo "Skipping $name: already attached to the Codeberg release."
               continue
             fi
