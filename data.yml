@@ -249,6 +249,19 @@ packages:
               sha256: 3983db549a59e681473446be319bdcbd65b2a1f10a745a8ab4e30188b678f59a
           - name: HTTPS Verified Domain
             issue: GH-6219
+  - package: app.cbdm.qrcodedisplayer
+    signature:
+      - fingerprint: 76:0A:78:32:50:06:5A:B5:F0:68:B1:EF:46:CB:2E:5C:03:17:CA:D3:9D:A7:30:C6:E8:0A:9C:C8:7B:A6:97:A0
+        sources:
+          - name: Direct APK Link
+            issue: GH-6997
+            apk:
+              sha256: 4184c2e0361d05b8835247fa74178fc5be727605e867caaf6ad62766a949df5a
+              link: https://github.com/cbdm/QRCodeDisplayer/releases/download/v1.2.0/QRCodeDisplayer.apk
+          - name: F-Droid
+            issue: GH-6997
+            apk:
+              sha256: 1b2199efa14334797961d0c47ad34864b3d1353ec90896627798deeb87ef280b
   - package: app.clearsms
     signature:
       - fingerprint: AC:B5:ED:DB:B1:BB:C2:D3:CD:12:57:76:EE:BA:B3:45:C0:83:C9:2B:9D:B7:F4:A3:3E:55:F5:D1:39:DD:04:48
