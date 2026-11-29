@@ -18005,6 +18005,19 @@ packages:
             issue: GH-7360
             apk:
               sha256: 8f794527cb2c45bdd0a340c3d4766f5097138efb7ed6451f9561ca0d087eb0cc
+  - package: io.github.janekbt.Meditate
+    signature:
+      - fingerprint: 4B:2E:69:C3:C5:2A:2B:9D:5E:63:B2:F3:01:DF:97:73:CD:95:F7:40:86:0E:F7:DD:68:0B:98:6C:BC:A5:99:70
+        sources:
+          - name: Direct APK Link
+            issue: GH-4836
+            apk:
+              sha256: d1bcd913a300335d77a88f15476bb6bb546a308ae5f90f2d769224b6e393bf79
+              link: https://github.com/janekbt/MeditationApp/releases/download/v26.8.5/Meditate-26.8.5.apk
+          - name: F-Droid
+            issue: GH-4836
+            apk:
+              sha256: 47328d38a5a1d9a77244b195ffaba6c1a9db3933a7445869fde453e605f52c6a
   - package: io.github.jd1378.otphelper
     signature:
       - fingerprint: 83:2D:24:30:2A:EA:88:12:20:52:17:AE:A7:81:EB:5A:28:43:5D:8A:D3:BE:CE:92:B4:C6:94:0B:1E:E6:A4:DB
