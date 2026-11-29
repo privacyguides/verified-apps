@@ -28566,6 +28566,19 @@ packages:
             issue: GH-602
             apk:
               sha256: 21d156cbcff6cc6755dde7f0eba4d58163bfd80d8ef26f22bc732697c540fc80
+  - package: pt.tiago.bubblenight
+    signature:
+      - fingerprint: 11:A0:E3:D3:0E:C9:07:26:CB:D3:D0:9B:A9:9F:C4:44:D9:F5:1D:BF:76:CC:04:1C:BA:B9:81:A4:9E:09:70:6B
+        sources:
+          - name: Direct APK Link
+            issue: GH-7258
+            apk:
+              sha256: 19052a15accc50b4692cc689c6d784358a5a44178bda86fa3ed277f43f4ab9f8
+              link: https://github.com/SyscallBrain/bubble-night/releases/download/v0.14.3/bubble-night-0.14.3.apk
+          - name: F-Droid
+            issue: GH-7258
+            apk:
+              sha256: 19052a15accc50b4692cc689c6d784358a5a44178bda86fa3ed277f43f4ab9f8
   - package: razertexz.aninspector
     signature:
       - fingerprint: 10:34:29:EE:64:75:82:EB:3A:44:F9:68:50:12:E7:85:97:80:BC:F5:D4:15:1E:2F:86:4A:39:01:5F:F7:75:10
