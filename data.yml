@@ -19701,6 +19701,19 @@ packages:
             issue: GH-7855
             apk:
               sha256: f2a84fac0a1b0bffdd99b4b793ebba4e1c2e71bcac9cfa76470cd8939fa8e406
+  - package: de.thewolfwalkexperience.software.patchpilot
+    signature:
+      - fingerprint: 61:11:78:9E:95:A4:8B:4D:44:E5:88:1D:05:0E:91:F2:EC:9D:50:0E:3E:4B:C5:86:37:5F:D9:F0:56:7E:7B:07
+        sources:
+          - name: Direct APK Link
+            issue: GH-7217
+            apk:
+              sha256: 26c4889d2f9a0d32d189ce08ee4eecb8d015c6309c795928569edb7734b3a8c3
+              link: https://github.com/steinachim/patchpilot/releases/download/v2.0/patchpilot-v2.0.apk
+          - name: F-Droid
+            issue: GH-7217
+            apk:
+              sha256: 15ef63113d4909343c3e14acf2f4ecbc22563e89f27bcd50de4bf233b0904679
   - package: de.thomaskuenneth.benice
     signature:
       - fingerprint: 5C:9A:66:79:0B:37:4C:28:5C:FF:F6:C3:E6:52:B8:84:2E:3E:58:2C:55:BE:F1:41:EC:71:97:F8:0C:56:A1:98
