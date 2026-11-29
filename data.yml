@@ -26269,6 +26269,19 @@ packages:
             issue: GH-1088
             apk:
               sha256: 5d155028661c3d7090b791304a9a1db2dc1e34bda2ab0da49e580246e2d0b171
+  - package: net.nhiroki.bluelineconsole
+    signature:
+      - fingerprint: 77:42:4A:3D:EA:34:4B:B3:3B:89:33:2C:F6:D9:6D:7C:E1:11:40:74:83:B4:B8:D3:B1:6F:1F:0D:1E:A0:64:D3
+        sources:
+          - name: Direct APK Link
+            issue: GH-7685
+            apk:
+              sha256: 27a3fde695e02f3341e0847c5fab51ab40624f8522d4c79fc435764c47679955
+              link: https://github.com/nhirokinet/bluelineconsole/releases/download/v1.2.25/bluelineconsole-1.2.25.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7685
+            apk:
+              sha256: 3ce1235b9a9d6235df1a53f935a1a62fe562b327034abe531a8a0ed0220ef438
   - package: net.nymtech.nymvpn
     signature:
       - fingerprint: 3C:98:A0:16:AA:4F:14:A3:BA:18:5C:76:4E:D3:63:41:5C:F7:FF:3C:3D:32:8A:87:FF:FF:2F:F1:B1:40:FF:06
