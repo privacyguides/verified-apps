@@ -15852,6 +15852,14 @@ packages:
             issue: GH-7792
             apk:
               sha256: 3bf20ad192884df72a18b3e5f4aaa68c39a05bc6808b24884ed30a373b11b88b
+  - package: com.safeway.client.android.safeway
+    signature:
+      - fingerprint: C1:75:DF:7B:35:69:EA:53:23:9E:78:69:4D:16:88:2A:C0:F2:42:C6:53:B7:01:6A:3D:F1:46:B8:11:5A:6F:D9
+        sources:
+          - name: Google Play
+            issue: GH-8627
+            apk:
+              sha256: 6b7f84d60e966f82a8b0796cbb8a066fc4c3a9a1483d9a13e9ea1848fdea3cd0
   - package: com.sagiadinos.garlic.player
     signature:
       - fingerprint: FC:D5:B2:1B:F2:20:69:6A:49:15:52:AF:D9:34:1C:8D:4A:2D:05:2C:35:59:DF:62:DE:47:48:06:2E:26:BF:59
