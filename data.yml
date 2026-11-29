@@ -2041,6 +2041,19 @@ packages:
             issue: GH-1261
             apk:
               sha256: 1c7eb4a843cb98ac887063b836e6030ddf0dda17c26198b820040563976f0101
+  - package: com.achunt.weboslauncher
+    signature:
+      - fingerprint: B0:52:87:72:A9:6E:6F:4D:5F:3A:EC:ED:62:FA:91:E8:F8:34:8B:55:E0:E9:D8:06:0B:26:26:DD:91:6E:86:DD
+        sources:
+          - name: Direct APK Link
+            issue: GH-6373
+            apk:
+              sha256: 8a8ce135c0cfc71a16ab6d44b6fa8fb441c456533abf151c7866f01f30d483c9
+              link: https://github.com/achunt2143/W-Launcher/releases/download/release-apk-3.5.0/app-release3.5.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6373
+            apk:
+              sha256: 8a8ce135c0cfc71a16ab6d44b6fa8fb441c456533abf151c7866f01f30d483c9
   - package: com.acmeaom.android.myradar
     signature:
       - fingerprint: 0E:6D:4F:E8:56:6D:24:E5:3A:D5:BB:5A:0B:9D:3D:47:C5:D7:80:A5:99:96:70:A0:90:24:25:40:5F:04:6E:7B
