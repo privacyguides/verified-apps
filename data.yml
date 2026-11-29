@@ -19930,6 +19930,23 @@ packages:
             apk:
               sha256: 554fdf79852087503fb2b5517b94c9e7b605234e2ae188fcb56811a91352796e
               link: https://github.com/openboard-team/openboard/releases/download/v1.4.5/app-release.apk
+  - package: org.elnix.dragonlauncher
+    signature:
+      - fingerprint: 63:06:8D:94:E0:1E:EA:E5:0E:FC:B2:A0:C4:3D:FA:8A:C5:03:A4:21:CD:EA:F3:53:D4:5B:69:AB:93:3C:0A:06
+        sources:
+          - name: Direct APK Link
+            issue: GH-4621
+            apk:
+              sha256: f3da079d395fed1edb61fe256774300ee2b431d5053b2bb8a6e3ae6c20861dae
+              link: https://github.com/Elnix90/Dragon-Launcher/releases/download/4.0.1/DragonLauncher-4.0.1.apk
+          - name: F-Droid
+            issue: GH-4621
+            apk:
+              sha256: f3dbc8efdea851f749e330b8a44eecf946c07ea39a7c6ecc8cf0a2718cf53184
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4621
+            apk:
+              sha256: f66b9dbd85744afda1da3a68f8b60f0d9e2154fadb85b5ddf6a6d2a284810482
   - package: org.emunix.unipatcher
     signature:
       - fingerprint: D7:FD:90:58:EF:94:17:6C:4B:F2:21:9A:10:61:8E:AE:57:2C:B7:9B:32:69:B5:A6:DE:C2:C3:76:D0:48:1E:1B
