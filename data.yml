@@ -9320,6 +9320,17 @@ packages:
             issue: GH-589
             apk:
               sha256: 927309120c55db66b3b17d38a431691f9b92e2f32883cb7b00ce3afabcb806dd
+  - package: com.google.android.apps.tycho
+    signature:
+      - fingerprint: |-
+          4C:36:AF:4A:5B:DA:D9:7C:1F:3D:8B:28:34:16:D2:44:49:6C:2A:C5:EA:FE:82:26:07:9E:F6:F6:76:FD:18:59
+          8C:4E:8F:36:4C:B1:32:D4:16:26:F6:77:49:A6:38:56:05:F5:1D:36:50:98:C0:CB:59:76:EB:5C:15:00:A3:CE
+          B3:35:4F:D4:8C:DE:65:7C:0B:2C:E8:E9:33:18:08:EF:C3:00:E3:BC:6B:1F:93:1B:54:8A:4A:F5:81:68:54:19
+        sources:
+          - name: Google Play
+            issue: GH-8665
+            apk:
+              sha256: fe37ed7e8264e5f7b7358f50df9259ab65e4b205634e32ac2c8c8c059ab19fc8
   - package: com.google.android.apps.walletnfcrel
     signature:
       - fingerprint: |-
