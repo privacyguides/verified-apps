@@ -4135,6 +4135,19 @@ packages:
             issue: GH-7273
             apk:
               sha256: 94f7ddfe604e778c0116a75e234df2a0f8b47e3d5faf6446bab25ef782cef2ac
+  - package: com.berkersen.practicesuite
+    signature:
+      - fingerprint: 43:F9:8C:D3:38:93:21:B0:08:5B:BF:6E:A5:B9:C6:B5:87:8D:DB:1D:B8:18:45:17:3D:0D:4F:39:0A:6B:32:8C
+        sources:
+          - name: Direct APK Link
+            issue: GH-7772
+            apk:
+              sha256: 296d0a337648a90d44e45b45108f9c64a81bb4f45049cf9d9a9b1d4485047532
+              link: https://codeberg.org/Berker/practice_suite/releases/download/2.1.5/com.berkersen.practicesuite_134.apk
+          - name: F-Droid
+            issue: GH-7772
+            apk:
+              sha256: acc4c2c51d4a78eb74e0e0bca7c634e0db2cd69c74aabf5ef6bf55eac771c7a7
   - package: com.best.deskclock
     signature:
       - fingerprint: 95:8E:CB:D2:3C:F3:DC:04:3B:0A:34:37:2C:06:8E:34:27:5A:D8:C1:F2:A1:97:4D:77:91:63:A2:22:A8:99:9E
