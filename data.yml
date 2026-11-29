@@ -11608,6 +11608,12 @@ packages:
             issue: GH-720
             apk:
               sha256: 177263b1a3d1999677fe77168f31ba8da6a80ea1a3840989e6ce727ac969e95e
+      - fingerprint: E7:81:CF:FB:D6:73:7C:4E:4A:C4:71:A1:D2:47:62:62:6B:13:9A:19:AC:87:13:13:54:D2:C6:EA:9B:03:C7:2A
+        sources:
+          - name: F-Droid
+            issue: GH-3642
+            apk:
+              sha256: f8b3312f9ab09df0d882564ffc84aa39f65f4b406ae73f7f595e3debe2963f48
   - package: com.linkedin.android
     signature:
       - fingerprint: 3B:6A:40:3C:A9:1D:56:AB:85:45:17:72:02:03:17:66:40:81:6D:3F:92:3F:92:CC:A1:61:38:F5:CC:3D:07:27
