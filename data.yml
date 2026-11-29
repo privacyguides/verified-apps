@@ -28848,6 +28848,23 @@ packages:
             issue: GH-2727
             apk:
               sha256: d699ef9d7d39cd6b8cb4ebd22b7255bfea92587b72d7beee365476ae2afdf5d5
+  - package: org.kochka.android.weightlogger
+    signature:
+      - fingerprint: 4B:ED:4B:97:2F:DC:DA:BD:8B:F1:37:72:42:CA:F6:B1:07:F1:78:6E:B5:D0:F2:A8:11:60:32:9D:8F:66:98:62
+        sources:
+          - name: Direct APK Link
+            issue: GH-7814
+            apk:
+              sha256: 888d8ee26fb6c46a7f93c356491986539a0a9a35f717f395ef86d549b503797e
+              link: https://github.com/kochka/WeightLogger/releases/download/2.6.0/weightlogger-2.6.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7814
+            apk:
+              sha256: 888d8ee26fb6c46a7f93c356491986539a0a9a35f717f395ef86d549b503797e
+          - name: Google Play
+            issue: GH-7814
+            apk:
+              sha256: 33a5aefbf46de33fa95829962408d79864f141c6b03bfd542ddfbc30a11aac06
   - package: org.kustom.lockscreen
     signature:
       - fingerprint: 62:BE:AF:C9:B4:EB:12:AC:6B:24:2B:04:20:F1:1B:4B:3C:3F:7D:D3:C0:EB:73:2E:5D:79:1A:66:77:6C:C2:74
