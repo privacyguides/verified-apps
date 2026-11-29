@@ -22961,6 +22961,23 @@ packages:
             issue: GH-5561
             apk:
               sha256: 08c9b7470e9a23f0b18ec7a2a0db603725056da330cde413078d5ede4667216c
+  - package: io.github.teccheck.fastlyrics
+    signature:
+      - fingerprint: 96:96:16:FE:C2:3D:5B:88:1D:CD:91:80:28:96:19:7B:EE:B8:2B:CC:F2:DF:33:17:42:58:37:2A:94:B7:1B:0A
+        sources:
+          - name: Direct APK Link
+            issue: GH-7038
+            apk:
+              sha256: c1ea21ca153c664107d82abb4ccff07edf4ec6b62054a7ddaabcade348319047
+              link: https://github.com/teccheck/FastLyrics/releases/download/v0.6.2/FastLyrics_v0.6.2.apk
+          - name: F-Droid
+            issue: GH-7038
+            apk:
+              sha256: c1ea21ca153c664107d82abb4ccff07edf4ec6b62054a7ddaabcade348319047
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7038
+            apk:
+              sha256: c1ea21ca153c664107d82abb4ccff07edf4ec6b62054a7ddaabcade348319047
   - package: io.github.thezupzup.linthra
     signature:
       - fingerprint: 83:51:89:AE:30:DF:4D:23:58:85:80:E0:A8:6E:5E:9B:67:EA:2A:27:45:FD:A5:10:75:9F:22:A3:D0:A7:8B:6C
