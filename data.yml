@@ -27833,6 +27833,19 @@ packages:
             issue: GH-6929
             apk:
               sha256: 2f7a7daa7b3c5211f84143929e5cca7d7f77ae30bf7516a9b711e62f98f73f1d
+  - package: org.sharkdroid
+    signature:
+      - fingerprint: 72:59:0F:32:38:29:68:85:B7:D1:A2:B9:B6:00:59:43:50:E5:EA:84:77:27:7E:45:FE:42:22:98:51:96:F1:57
+        sources:
+          - name: Direct APK Link
+            issue: GH-7287
+            apk:
+              sha256: 16a012e58c0d2e3aef06eefdd7b78feebe3261e68a1206f4198ba6f9aeefc0cc
+              link: https://github.com/ziyuw-Plank/Wireshark-for-Android/releases/download/v1.1.1/SharkDroid-1.1.1.apk
+          - name: F-Droid
+            issue: GH-7287
+            apk:
+              sha256: f6dc413a96c37a3694860110cbdabd09602fd499517f2052ab8a39f6f9791a47
   - package: org.sherpr.app
     signature:
       - fingerprint: 64:47:61:39:02:C9:77:3F:0B:55:04:50:97:E1:05:F4:C1:82:39:76:45:E3:FB:50:17:84:2D:4D:FC:7B:D9:82
