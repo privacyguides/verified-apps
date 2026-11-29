@@ -45,8 +45,6 @@
 #   ICANN_ROOT_TRUST_ANCHOR  Consumed by domains.lib.sh for the domain check (set by the workflow).
 #   GITHUB_OUTPUT,
 #   GITHUB_STEP_SUMMARY      Standard GitHub Actions sinks (optional locally).
-#   SPOT_CHECK_MOCK    Optional fixtures dir for offline tests; when set, no network/tools are
-#                      used and per-store results are read from fixture files (see README below).
 #
 set -euo pipefail
 
@@ -74,7 +72,6 @@ DOMAIN_FILE="${DOMAIN_FILE:-data-verified-domains.yml}"
 PERCENT="${PERCENT:-5}"
 DRY_RUN="${DRY_RUN:-false}"
 PACKAGES="${PACKAGES:-}"
-MOCK_DIR="${SPOT_CHECK_MOCK:-}"
 WORK="${RUNNER_TEMP:-$(mktemp -d)}/spot-check"
 mkdir -p "$WORK" "$WORK/model"
 
@@ -91,8 +88,6 @@ SRC_APKPURE="Custom (APKPure)"
 SRC_DIRECT="Direct APK Link"
 
 log() { printf '%s\n' "$*" >&2; }
-
-is_mock() { [[ -n "$MOCK_DIR" ]]; }
 
 # ---------------------------------------------------------------------------
 # Reconciliation output sinks (JSONL) + result store.
@@ -194,31 +189,12 @@ _finish_apk() { # pkg apk_path
   SC_STATUS="ok"; SC_SIG="$cur"; SC_SHA="$sha"
 }
 
-# Mock store result from fixtures: <pkg>__<store>[__<fpkey>].sig / .error, else unavailable.
-mock_apk_check() { # pkg store fpkey
-  local base="${MOCK_DIR}/${1}__${2}${3:+__$3}"
-  SC_STATUS="unavailable"; SC_SIG=""; SC_SHA=""; SC_DETAIL=""
-  if [[ -f "${base}.sig" ]]; then
-    SC_SIG="$(cat "${base}.sig")"
-    SC_SHA="$(printf '%s' "$SC_SIG" | sha256sum | awk '{print $1}')"
-    SC_STATUS="ok"
-  elif [[ -f "${base}.error" ]]; then
-    SC_STATUS="error"
-  fi
-}
-
 # ---------------------------------------------------------------------------
 # AppVerifier internal-database lookup -> sets AV_FOUND, AV_ALL.
 # ---------------------------------------------------------------------------
 AV_FOUND="false"; AV_ALL=""
 appverifier_lookup() { # pkg
   AV_FOUND="false"; AV_ALL=""
-  if is_mock; then
-    if [[ -f "${MOCK_DIR}/${1}__appverifier.all" ]]; then
-      AV_FOUND="true"; AV_ALL="$(cat "${MOCK_DIR}/${1}__appverifier.all")"
-    fi
-    return 0
-  fi
   local out; out="${WORK}/av-out"
   : > "$out"
   GITHUB_OUTPUT="$out" python3 "$LOOKUP_PY" "$APPVERIFIER_DB_FILE" "$1" "" >/dev/null 2>&1 || true
@@ -247,26 +223,10 @@ appverifier_matches_fp() { # fp all
 # iff the returned block set-equals <fp>. This matches submission-time matching and avoids
 # attributing AppVerifier to a combined {A,B} block it only vouches for piecewise as {A} and {B}.
 appverifier_attests_fp() { # pkg fp
-  if is_mock; then
-    local k; k=$(fpkey "$2")
-    [[ -f "${MOCK_DIR}/${1}__appverifier__${k}.exact" ]]
-    return
-  fi
   local out blk; out="${WORK}/av-fp-out"; : > "$out"
   GITHUB_OUTPUT="$out" python3 "$LOOKUP_PY" "$APPVERIFIER_DB_FILE" "$1" "$2" >/dev/null 2>&1 || true
   blk="$(gha_out_get "$out" signature)"
   [[ -n "$blk" ]] && signatures_equal "$blk" "$2"
-}
-
-# ---------------------------------------------------------------------------
-# Domain records for a package (array JSON), or non-zero when none.
-# ---------------------------------------------------------------------------
-domain_records() { # pkg
-  if is_mock; then
-    [[ -f "${MOCK_DIR}/${1}__domain.json" ]] && cat "${MOCK_DIR}/${1}__domain.json" || return 1
-    return 0
-  fi
-  domain_find_records_for_package "$1"
 }
 
 # ---------------------------------------------------------------------------
@@ -320,8 +280,6 @@ APPVERIFIER_DB_FILE=""
 NEED_APKEEP="false"
 
 setup_tools() {
-  if is_mock; then return 0; fi
-
   if [[ -n "${GPLAY_EMAIL:-}" && -n "${GPLAY_AAS_TOKEN:-}" ]]; then
     GP_ENABLED="true"; NEED_APKEEP="true"
   else
@@ -354,12 +312,8 @@ pass_perpkg_apk() { # store source-name downloader-fn [only-if-has-source]
   local pkg apk
   for pkg in "${SELECTED[@]}"; do
     if [[ "$only_existing" == "true" ]] && ! pkg_has_source "$pkg" "$sname"; then continue; fi
-    if is_mock; then
-      mock_apk_check "$pkg" "$store" ""
-    else
-      apk="$("$fn" "$pkg")" || apk=""
-      _finish_apk "$pkg" "$apk"
-    fi
+    apk="$("$fn" "$pkg")" || apk=""
+    _finish_apk "$pkg" "$apk"
     result_set "$pkg" "$store" "" "$SC_STATUS" "$SC_SIG" "$SC_SHA" "$SC_DETAIL"
   done
 }
@@ -369,7 +323,7 @@ dl_apkpure() { apkeep_download "$APKEEP_BIN" "$1" apk-pure "${WORK}/apkpure"; }
 dl_fdroid() { fdroid_download_apk "$FDROIDCL_BIN" "$1"; }
 
 pass_gplay() {
-  if [[ "$GP_ENABLED" == "true" ]] || is_mock; then
+  if [[ "$GP_ENABLED" == "true" ]]; then
     log "Pass: Google Play (${#SELECTED[@]} packages)"
     pass_perpkg_apk gplay "$SRC_GPLAY" dl_gplay false
   else
@@ -380,18 +334,18 @@ pass_gplay() {
 
 pass_fdroid() {
   log "Pass: F-Droid (official)"
-  is_mock || fdroid_configure_single_repo "$FDROIDCL_BIN" "$FDROID_OFFICIAL_URL"
+  fdroid_configure_single_repo "$FDROIDCL_BIN" "$FDROID_OFFICIAL_URL"
   pass_perpkg_apk fdroid "$SRC_FDROID" dl_fdroid false
 }
 
 pass_izzy() {
   log "Pass: F-Droid (IzzyOnDroid)"
-  is_mock || fdroid_configure_single_repo "$FDROIDCL_BIN" "$IZZY_URL"
+  fdroid_configure_single_repo "$FDROIDCL_BIN" "$IZZY_URL"
   pass_perpkg_apk izzy "$SRC_IZZY" dl_fdroid false
 }
 
 pass_apkpure() {
-  if [[ "$NEED_APKEEP" == "true" ]] || is_mock; then
+  if [[ "$NEED_APKEEP" == "true" ]]; then
     log "Pass: APKPure (recorded sources only)"
     pass_perpkg_apk apkpure "$SRC_APKPURE" dl_apkpure true
   fi
@@ -404,25 +358,21 @@ pass_direct() {
     while IFS= read -r i; do
       [[ -z "$i" ]] && continue
       fp=$(model_fp "$pkg" "$i"); k=$(fpkey "$fp")
-      if is_mock; then
-        mock_apk_check "$pkg" direct "$k"
+      link=$(model_link "$pkg" "$i" "$SRC_DIRECT")
+      dest="${WORK}/direct.apk"
+      SC_STATUS="unavailable"; SC_SIG=""; SC_SHA=""; SC_DETAIL=""
+      # Note: the helper's stderr (HTTP status) is intentionally NOT suppressed, so download
+      # failures are diagnosable in the job log instead of vanishing behind a vague note.
+      if [[ -z "$link" ]]; then
+        SC_DETAIL="no direct link recorded"
+      elif signatures_download_direct_apk "$link" "$dest"; then
+        _finish_apk "$pkg" "$dest"
       else
-        link=$(model_link "$pkg" "$i" "$SRC_DIRECT")
-        dest="${WORK}/direct.apk"
-        SC_STATUS="unavailable"; SC_SIG=""; SC_SHA=""; SC_DETAIL=""
-        # Note: the helper's stderr (HTTP status) is intentionally NOT suppressed, so download
-        # failures are diagnosable in the job log instead of vanishing behind a vague note.
-        if [[ -z "$link" ]]; then
-          SC_DETAIL="no direct link recorded"
-        elif signatures_download_direct_apk "$link" "$dest"; then
-          _finish_apk "$pkg" "$dest"
+        rc=$?
+        if [[ "$rc" == "22" ]]; then
+          SC_DETAIL="download failed (HTTP error / rate-limited)"
         else
-          rc=$?
-          if [[ "$rc" == "22" ]]; then
-            SC_DETAIL="download failed (HTTP error / rate-limited)"
-          else
-            SC_DETAIL="downloaded file was not an APK"
-          fi
+          SC_DETAIL="downloaded file was not an APK"
         fi
       fi
       result_set "$pkg" direct "$k" "$SC_STATUS" "$SC_SIG" "$SC_SHA" "$SC_DETAIL"
@@ -450,15 +400,11 @@ pass_customfdroid() {
     local repo
     while IFS= read -r repo; do
       [[ -z "$repo" ]] && continue
-      is_mock || fdroid_configure_single_repo "$FDROIDCL_BIN" "$repo"
+      fdroid_configure_single_repo "$FDROIDCL_BIN" "$repo"
       while IFS=$'\t' read -r r p kk nm; do
         [[ "$r" == "$repo" ]] || continue
-        if is_mock; then
-          mock_apk_check "$p" customfdroid "${kk}|${nm}"
-        else
-          local apk; apk="$(dl_fdroid "$p")" || apk=""
-          _finish_apk "$p" "$apk"
-        fi
+        local apk; apk="$(dl_fdroid "$p")" || apk=""
+        _finish_apk "$p" "$apk"
         result_set "$p" customfdroid "${kk}|${nm}" "$SC_STATUS" "$SC_SIG" "$SC_SHA" "$SC_DETAIL"
       done < "$tuples"
     done < <(cut -f1 "$tuples" | sort -u)
@@ -657,7 +603,7 @@ _emit_domain_upsert() { # pkg domain method issue auth_json fps_json
 reconcile_domain() { # pkg
   local pkg="$1" recs auth amethod adsrc n i fp srcname any_vouched=0
   local domain ddfps lissue li cur_row cur_domain cur_method cur_fps cur_dnssec adnssec dnssec_drift
-  recs=$(domain_records "$pkg") || recs=""
+  recs=$(domain_find_records_for_package "$pkg") || recs=""
   if [[ -z "$recs" ]]; then
     if pkg_has_source "$pkg" "HTTPS Verified Domain" || pkg_has_source "$pkg" "DNS Verified Domain"; then
       emit_info "$pkg" "Verified Domain" "no current domain verification record found; left as-is"
