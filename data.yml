@@ -8326,6 +8326,19 @@ packages:
             issue: GH-4204
             apk:
               sha256: a0ff074ad8c8b031f8509ace1124b6803dc29c3ec7f2991bef75c9b876a1d2bd
+  - package: com.goushik.upiwallet
+    signature:
+      - fingerprint: 04:35:18:C3:EC:65:EB:37:92:93:68:FE:13:4D:7D:A8:31:0B:AF:AB:AC:5A:8B:3E:FB:13:73:D0:5B:B3:BE:C6
+        sources:
+          - name: Direct APK Link
+            issue: GH-6499
+            apk:
+              sha256: d6c8a4d440e40635a4427413220da559994130b05e219f07520f9e842c784d7d
+              link: https://github.com/xxwarwolfxx/UPI-Expense-Tracker/releases/download/v1.1.7/UPI-Expense-Tracker-1.1.7.apk
+          - name: F-Droid
+            issue: GH-6499
+            apk:
+              sha256: d6c8a4d440e40635a4427413220da559994130b05e219f07520f9e842c784d7d
   - package: com.govee.home
     signature:
       - fingerprint: 94:25:7A:44:97:87:17:E5:68:B0:0C:24:BF:CC:38:5E:C2:F1:CF:EA:F4:28:85:BB:EB:32:32:C9:49:07:EB:43
