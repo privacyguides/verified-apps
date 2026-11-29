@@ -17345,6 +17345,19 @@ packages:
             issue: GH-6919
             apk:
               sha256: b239a2a82324194bc726a1fdd68f9137628e0eb8717729601f95692790140e4a
+  - package: de.goork.mapflip
+    signature:
+      - fingerprint: 41:FF:BC:0C:AF:78:F9:8B:FA:9E:60:72:A2:D3:AF:83:AB:F0:6B:AD:02:33:10:9C:2B:FF:63:82:B3:51:F1:9B
+        sources:
+          - name: Direct APK Link
+            issue: GH-6258
+            apk:
+              sha256: 0aaab64c75f358c92719c8f4c947ba2760d9774232638e6fc15b43d5f61cb668
+              link: https://github.com/thefraggle/mapflip/releases/download/v1.3.0/MapFlip-v1.3.0-foss-release.apk
+          - name: F-Droid
+            issue: GH-6258
+            apk:
+              sha256: 3fb4429eb03414327b1338ff8de688b043323b6a8c12bfd43f394cb4339332a2
   - package: de.goraran.astroclock
     signature:
       - fingerprint: A4:66:89:74:6C:AC:63:2B:3A:11:FA:AC:C0:77:B3:9D:94:0F:8C:83:64:2D:3A:31:C0:4B:8A:F9:20:18:85:29
