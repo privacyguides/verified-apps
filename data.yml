@@ -12464,6 +12464,19 @@ packages:
             issue: GH-2508
             apk:
               sha256: 341711b0357998bf7808fc2999798000b50dfbfb3d981ae74758749c5f32dd11
+  - package: com.openappslabs.jotter
+    signature:
+      - fingerprint: B5:E3:8F:24:ED:A1:B1:FE:A8:7D:DB:90:97:62:0C:82:63:2B:C3:B2:AC:D4:A7:EE:CA:98:72:AE:32:BB:8B:B6
+        sources:
+          - name: Direct APK Link
+            issue: GH-6901
+            apk:
+              sha256: 41ee4fc0abead48ba980d16d9b9197d886f9c50be15365aab79e29069e22828d
+              link: https://github.com/OpenAppsLabs/Jotter/releases/download/v2.4.0/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6901
+            apk:
+              sha256: ad1111e75a4c068733b402c024fb2568817ad2d6f59bbb66de992f614700c46e
   - package: com.openbubbles.messaging
     signature:
       - fingerprint: 54:33:6B:2F:36:F9:ED:C8:B9:02:74:15:F7:5A:D0:7B:06:05:4D:9B:4A:C9:FE:61:67:53:2C:12:86:90:1D:A2
