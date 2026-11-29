@@ -26715,6 +26715,19 @@ packages:
             issue: GH-7780
             apk:
               sha256: ab842134564ebaeb5f08b934f3b056dff033ffee57708404ea29af80a286cdcf
+  - package: net.pgaskin.remotedesktop.rustdesk
+    signature:
+      - fingerprint: 08:D4:69:17:A8:18:AD:0C:47:97:33:B4:58:AC:B7:48:8A:4C:C3:9F:0A:5A:20:CC:C6:A3:91:81:B2:FB:8F:55
+        sources:
+          - name: Direct APK Link
+            issue: GH-7781
+            apk:
+              sha256: 14b1e96b1c36efee9b9f590ba1a0380098764bce2a40bc6e4306ecf0c0709c29
+              link: https://github.com/pgaskin/vento/releases/download/v7/vento-rustdesk.apk
+          - name: F-Droid
+            issue: GH-7781
+            apk:
+              sha256: 4a87d7a9993f7cb178f7cb29988e9def0d21b6d5c06c7edc3cbedbae21755428
   - package: net.primal.android
     signature:
       - fingerprint: FC:8B:0F:A9:D8:37:AB:BF:CE:25:A1:D6:54:9E:B3:67:6B:CA:EA:AD:E2:9E:28:53:D3:B3:FD:5F:28:A0:5C:95
