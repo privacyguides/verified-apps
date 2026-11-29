@@ -22541,6 +22541,19 @@ packages:
             issue: GH-4836
             apk:
               sha256: 47328d38a5a1d9a77244b195ffaba6c1a9db3933a7445869fde453e605f52c6a
+  - package: io.github.jayxt.resticdroid
+    signature:
+      - fingerprint: 2D:96:DF:69:CC:31:02:FB:27:A3:83:8F:1C:44:DE:E7:BB:34:12:B1:9E:42:52:90:8F:79:E9:E4:61:20:99:E4
+        sources:
+          - name: Direct APK Link
+            issue: GH-7153
+            apk:
+              sha256: eb55845a53ad7cd958cf3ee16d822e74e15f9cdad84cee4d1d02a7e42ffd6319
+              link: https://github.com/JayXT/ResticDroid/releases/download/v0.3.0/ResticDroid-v0.3.0-arm64-v8a.apk
+          - name: F-Droid
+            issue: GH-7153
+            apk:
+              sha256: e20c6802a0046211fc0ea748757a64809ddc59f30cbd9275317be12d79fd7f15
   - package: io.github.jcastell7.modernt9
     signature:
       - fingerprint: 10:53:58:63:FA:89:66:D8:02:13:75:53:65:B4:24:C4:CF:3A:8A:E9:16:2E:53:04:BB:83:C8:8A:AB:0E:9C:F8
