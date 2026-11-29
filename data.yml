@@ -17151,6 +17151,19 @@ packages:
             issue: GH-1071
             apk:
               sha256: 4a9a2eba1c0c8d477b49cab3e65e206889e94f1fae34deaf5507d0e4f4cd47a4
+  - package: eu.domob.heliodos
+    signature:
+      - fingerprint: 4E:7A:6D:A8:F6:71:75:D9:C1:D9:73:D3:4A:B8:2A:DA:A6:6A:68:F4:96:1B:25:13:35:A5:ED:91:51:2A:ED:CE
+        sources:
+          - name: Direct APK Link
+            issue: GH-5060
+            apk:
+              sha256: 8bcd45254f88a1e4fbaf8ba09e8c177399c385121f16b923e1d70775c0cf4fa1
+              link: https://github.com/domob1812/heliodos/releases/download/v1.1.0/Heliodos-1.1.0.apk
+          - name: F-Droid
+            issue: GH-5060
+            apk:
+              sha256: 8bcd45254f88a1e4fbaf8ba09e8c177399c385121f16b923e1d70775c0cf4fa1
   - package: eu.faircode.email
     signature:
       - fingerprint: B9:D0:41:58:2A:F4:6E:E3:9B:BA:0F:2F:18:29:D9:48:AE:21:EC:F7:FF:A6:BA:12:03:85:D2:45:EB:B7:88:AE
