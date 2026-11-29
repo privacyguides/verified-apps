@@ -21240,6 +21240,19 @@ packages:
             issue: GH-1641
             apk:
               sha256: 148a1af96ec47099c0ddbfbf76e9fd7288373bf3cb396d6cce06c520af22b2f1
+  - package: dev.samuelq.gpx
+    signature:
+      - fingerprint: FE:69:A4:BA:E0:E3:ED:1B:92:72:84:58:63:C6:C5:BA:B9:A4:62:1A:60:17:FE:2E:61:59:16:0E:8E:71:CF:19
+        sources:
+          - name: Direct APK Link
+            issue: GH-7561
+            apk:
+              sha256: af4b5c734bbb46debc3f034a7b1ab299b4b9319335ebb9a1ff79b554717c9680
+              link: https://github.com/Samq64/OfflineGPX/releases/download/v0.3.0/offline-gpx-0.3.0.apk
+          - name: F-Droid
+            issue: GH-7561
+            apk:
+              sha256: 813703adda84a642d3bda2851860f8ec0351ab21ddbef22e27cd0fb6c0e2be7b
   - package: dev.sanmer.pi
     signature:
       - fingerprint: AC:EA:F8:37:DA:71:F3:26:9F:9D:14:92:54:B8:DA:4D:DD:ED:45:24:49:C4:03:63:61:06:E6:11:06:F4:D0:2E
