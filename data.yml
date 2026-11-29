@@ -19842,6 +19842,19 @@ packages:
             apk:
               sha256: 45cc002843a771ed6f16de83e08a18c4a8480f32ee1382f8168999ce74f7f4be
               link: https://github.com/VentralDigital/InterProfileSharing/releases/download/v1.1/ips-1.1.apk
+  - package: dk.cocode.chess
+    signature:
+      - fingerprint: D9:05:D2:3C:91:DB:64:E2:50:7B:E7:A3:35:4A:E0:60:5D:8F:97:52:5C:E6:B9:5F:DB:07:10:9C:E6:C1:19:67
+        sources:
+          - name: Direct APK Link
+            issue: GH-6538
+            apk:
+              sha256: 1c25cd17edc7eef10c0459df507e28b3e08d7caf1dc703dad8a7f74a83eb5d8d
+              link: https://github.com/cocodedk/chess-puzzles/releases/download/v0.5.18/ChessPuzzles.apk
+          - name: F-Droid
+            issue: GH-6538
+            apk:
+              sha256: 0ac9ef74b5d8a152bf4511be71bb97c47959bf63d02e050523aa0b661e3e6cfa
   - package: dk.tacit.android.foldersync.lite
     signature:
       - fingerprint: 2D:20:10:1D:3A:40:63:16:AB:43:31:F7:5E:12:92:E6:1B:79:81:DC:36:E8:08:4B:2D:25:97:EC:40:7C:3E:05
