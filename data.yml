@@ -8931,6 +8931,19 @@ packages:
             issue: GH-4849
             apk:
               sha256: 1894de493ea5dc10becbf26d05f9a8eb74e61414d099920736ca6a0921713d6b
+  - package: com.jbgsoft.ambio
+    signature:
+      - fingerprint: 4A:F6:41:CF:F2:80:D0:C8:67:F8:58:32:8C:DD:8B:94:64:5B:45:55:F5:63:DC:AD:56:20:7C:8F:19:6E:91:B9
+        sources:
+          - name: Direct APK Link
+            issue: GH-6199
+            apk:
+              sha256: 469db12681d425e8a9102419f376e1af48eb5ea289a33864d5383d2cd240de33
+              link: https://github.com/jaimebg/Ambio/releases/download/v2.1.1/Ambio-2.1.1.apk
+          - name: F-Droid
+            issue: GH-6199
+            apk:
+              sha256: 0f9ff6cbf820140812d9ff7fa94343fe290182036e853850ddf66b0737211a1f
   - package: com.je.dejpeg
     signature:
       - fingerprint: 8F:30:C8:AC:0C:AB:1B:DA:35:6E:7F:E6:E0:75:71:14:D2:E7:09:BF:0E:94:D3:06:6C:F0:A2:48:EA:18:69:4F
