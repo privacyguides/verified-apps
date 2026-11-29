@@ -6438,6 +6438,19 @@ packages:
             issue: GH-322
             apk:
               sha256: a6f90cdd7d19692c06e047c9622778531745b97a4748408f5a054df4ad174656
+  - package: com.evb.folderplayer
+    signature:
+      - fingerprint: BE:AC:19:7D:53:B5:F3:5D:54:8F:8E:3B:40:50:A3:06:B3:0D:23:3C:D2:35:83:0E:2D:92:B1:F6:21:83:FE:EC
+        sources:
+          - name: Direct APK Link
+            issue: GH-7302
+            apk:
+              sha256: fb505fc0cd2e138f87d0577b4da716e66f225a2c604894f03f09c3d09fa3fb30
+              link: https://github.com/evb0110/evb-folder-player/releases/download/v0.3.4/EVB-Folder-Player-0.3.4-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7302
+            apk:
+              sha256: 4b1048a819ea80db92a877aefc683a8891d8af15bc0276e99cd089eb877fdc68
   - package: com.everydollar.android
     signature:
       - fingerprint: 57:3D:6C:04:CE:97:96:CE:41:19:6A:81:87:96:DF:1E:C0:46:F3:26:6B:35:46:91:E1:2D:E6:C8:32:0B:DB:9E
