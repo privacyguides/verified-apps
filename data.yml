@@ -23921,6 +23921,19 @@ packages:
             issue: GH-8076
             apk:
               sha256: d0f38f915f7a1f4786933cd00bdab73b65868d84fa3775a0794cfc52b5d97d4b
+  - package: io.github.jtrv.quickword
+    signature:
+      - fingerprint: 53:2B:66:65:53:56:62:4A:74:52:A9:8B:9C:C6:8B:3F:79:08:78:F7:8B:69:5A:74:D1:35:8C:C3:D0:E2:CC:0C
+        sources:
+          - name: Direct APK Link
+            issue: GH-7744
+            apk:
+              sha256: ba7192cb91c14ba755517be45412434efb70f5efed98df6ca53b331a75dca85b
+              link: https://github.com/jtrv/quickword/releases/download/v1.0.3/quickword-1.0.3.apk
+          - name: F-Droid
+            issue: GH-7744
+            apk:
+              sha256: ba7192cb91c14ba755517be45412434efb70f5efed98df6ca53b331a75dca85b
   - package: io.github.kennethchoinfosec.haven
     signature:
       - fingerprint: 23:27:F8:DC:CF:21:A2:1E:7D:40:C1:21:14:C9:FB:BA:92:5B:D7:E6:4D:56:F1:15:D5:44:B5:74:35:AD:DB:C1
