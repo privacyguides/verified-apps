@@ -1028,23 +1028,6 @@ signatures_fdroid_repo_host_from_url() {
   printf '%s\n' "$host"
 }
 
-signatures_fdroid_source_label() {
-  local repo_name="$1"
-
-  if [[ "$repo_name" == "F-Droid" ]]; then
-    printf 'F-Droid\n'
-  else
-    printf 'F-Droid (%s)\n' "$repo_name"
-  fi
-}
-
-signatures_is_known_fdroid_matrix_repo() {
-  case "$1" in
-    F-Droid | IzzyOnDroid) return 0 ;;
-    *) return 1 ;;
-  esac
-}
-
 append_fingerprint_tokens() {
   local line="$1"
   local token
@@ -1347,11 +1330,60 @@ _submission_assemble_entry_from_proposals() {
   rm -f "$entry_json"
 }
 
-# Build a single package entry (schema 4: fingerprint groups with sources[]) from store matches.
+# Print one JSON row per source result file in <dir> (written by the write-source-result
+# action), in the order the results table lists them. A file exists only for a source that had
+# the app. This is the one place that says how each source is named in the table, which label a
+# match adds, whether it counts as a store, and what its data.yml source is called.
+# Usage: submission_source_rows <dir> <user_sig>
+submission_source_rows() {
+  local dir="$1" user_sig="$2" file equal
+  [[ -d "$dir" ]] || return 0
+  while IFS= read -r file; do
+    equal=false
+    if signatures_equal "$(jq -r '.signature // ""' "$file")" "$user_sig"; then
+      equal=true
+    fi
+    jq -c --argjson equal "$equal" '
+      (.repoName // "") as $repo
+      | ({
+          fdroid: (
+            if $repo == "F-Droid" then
+              {order: 10, name: "F-Droid (F-Droid)", label: "Match F-Droid", store: true, sourceName: "F-Droid"}
+            elif $repo == "IzzyOnDroid" then
+              {order: 11, name: "F-Droid (IzzyOnDroid)", label: "Match IzzyOnDroid", store: true, sourceName: "F-Droid (IzzyOnDroid)"}
+            else
+              # A repo the submitter named is not a store, same as a direct APK link.
+              {order: 12, name: "F-Droid (\($repo))", label: "", store: false, sourceName: "F-Droid (\($repo))"}
+            end
+          ),
+          gplay: {order: 20, name: "Google Play", label: "Match Play", store: true, sourceName: "Google Play"},
+          apkpure: {order: 30, name: "APKPure", label: "Match APKPure", store: true, sourceName: "Custom (APKPure)"},
+          appverifier: {order: 40, name: "AppVerifier", label: "Match Appverifier", store: false, sourceName: "AppVerifier"},
+          direct: {order: 50, name: "Direct APK Link", label: "", store: false, sourceName: "Direct APK Link"}
+        }[.source]) as $kind
+      | select($kind != null)
+      | $kind + {
+          equal: $equal,
+          match: (.match // ""),
+          packageName: (.packageName // ""),
+          signature: (.signature // ""),
+          infoNote: (.infoNote // ""),
+          storeSigned: (.storeSignedMatch == true),
+          apkSha256: (.apkSha256 // ""),
+          apkLink: (.apkLink // ""),
+          apkRepo: (.apkRepo // "")
+        }
+    ' "$file"
+  done < <(find "$dir" -type f -name '*.json' | sort) | jq -sc 'sort_by(.order)[]'
+}
+
+# Build a single package entry (schema 4: fingerprint groups with sources[]) from the sources
+# that matched: the result files in SOURCE_RESULTS_DIR, plus the package's verified domain.
+# Reads PACKAGE, USER_SIG, ISSUE or SUBMISSION_ISSUE_REF, SOURCE_RESULTS_DIR, and
+# DOMAIN_VERIFIED_SIG / DOMAIN_VERIFIED_METHOD. Returns 1 when nothing matched.
 submission_build_entry_file() {
   local entry_file="$1"
-  local user_sig fp_block store_sig repo_name fdroid_source proposals_file
-  local apk_sha apk_link apk_repo submission_issue_ref
+  local user_sig proposals_file submission_issue_ref row
 
   user_sig="$(signatures_format_block "$USER_SIG")"
   proposals_file="$(mktemp)"
@@ -1362,56 +1394,20 @@ submission_build_entry_file() {
     submission_issue_ref=$(signatures_github_issue_ref "$ISSUE")
   fi
 
-  _submission_add_source() {
-    local fp="$1"
-    local name="$2"
-    local sha="${3-}"
-    local link="${4-}"
-    local repo="${5-}"
-    _submission_add_proposal "$proposals_file" "$fp" "$name" "$submission_issue_ref" "$sha" "$link" "$repo"
-  }
+  while IFS= read -r row; do
+    [[ -z "$row" ]] && continue
+    _submission_add_proposal "$proposals_file" \
+      "$(signatures_format_block "$(jq -r '.signature' <<< "$row")")" \
+      "$(jq -r '.sourceName' <<< "$row")" "$submission_issue_ref" \
+      "$(jq -r '.apkSha256' <<< "$row")" "$(jq -r '.apkLink' <<< "$row")" "$(jq -r '.apkRepo' <<< "$row")"
+  done < <(submission_source_rows "${SOURCE_RESULTS_DIR:-}" "$user_sig" | jq -c 'select(.equal)')
 
-  if [[ -n "${FDROID_RESULTS_DIR:-}" && -d "$FDROID_RESULTS_DIR" ]]; then
-    while IFS= read -r result_file; do
-      [[ -z "$result_file" ]] && continue
-      [[ "$(jq -r '.found' "$result_file")" != "true" ]] && continue
-      repo_name=$(jq -r '.repoName' "$result_file")
-      store_sig=$(jq -r '.signature' "$result_file")
-      apk_sha=$(jq -r '.apkSha256 // ""' "$result_file")
-      if signatures_equal "$store_sig" "$user_sig"; then
-        apk_link=""
-        apk_repo=""
-        fdroid_source=$(signatures_fdroid_source_label "$repo_name")
-        if ! signatures_is_known_fdroid_matrix_repo "$repo_name"; then
-          apk_repo="${CUSTOM_FDROID_REPO_URL:-}"
-          apk_sha="${apk_sha:-${CUSTOM_FDROID_APK_SHA256:-}}"
-        fi
-        fp_block="$(signatures_format_block "$store_sig")"
-        _submission_add_source "$fp_block" "$fdroid_source" "$apk_sha" "$apk_link" "$apk_repo"
-      fi
-    done < <(find "$FDROID_RESULTS_DIR" -type f -name '*.json' 2>/dev/null | sort)
-  fi
-  if [[ -n "${GPLAY_SIG:-}" ]] && signatures_equal "$GPLAY_SIG" "$user_sig"; then
-    fp_block="$(signatures_format_block "$GPLAY_SIG")"
-    _submission_add_source "$fp_block" "Google Play" "${GPLAY_APK_SHA256:-}"
-  fi
-  if [[ -n "${APKPURE_SIG:-}" ]] && signatures_equal "$APKPURE_SIG" "$user_sig"; then
-    fp_block="$(signatures_format_block "$APKPURE_SIG")"
-    _submission_add_source "$fp_block" "Custom (APKPure)" "${APKPURE_APK_SHA256:-}"
-  fi
-  if [[ -n "${APPVERIFIER_SIG:-}" ]] && signatures_equal "$APPVERIFIER_SIG" "$user_sig"; then
-    fp_block="$(signatures_format_block "$APPVERIFIER_SIG")"
-    _submission_add_source "$fp_block" "AppVerifier"
-  fi
-  if [[ -n "${DIRECT_SIG:-}" ]] && signatures_equal "$DIRECT_SIG" "$user_sig"; then
-    fp_block="$(signatures_format_block "$DIRECT_SIG")"
-    _submission_add_source "$fp_block" "Direct APK Link" "${DIRECT_APK_SHA256:-}" "${DIRECT_APK_URL:-}"
-  fi
   # A signing key vouched for by the package's own verified domain qualifies on its own,
   # even when no app store matched the submission. DOMAIN_VERIFIED_METHOD (https/dns)
   # selects the method-specific source label.
   if [[ -n "${DOMAIN_VERIFIED_SIG:-}" ]] && signatures_equal "$DOMAIN_VERIFIED_SIG" "$user_sig"; then
-    _submission_add_source "$user_sig" "$(domain_source_name "${DOMAIN_VERIFIED_METHOD:-https}")"
+    _submission_add_proposal "$proposals_file" "$user_sig" \
+      "$(domain_source_name "${DOMAIN_VERIFIED_METHOD:-https}")" "$submission_issue_ref"
   fi
 
   if [[ ! -s "$proposals_file" ]]; then

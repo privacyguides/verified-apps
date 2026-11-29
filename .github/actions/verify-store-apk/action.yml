@@ -1,5 +1,5 @@
 name: Verify store APK signature
-description: Extract APK signature, compare to user submission, and optionally write a job summary line
+description: Extract the APK signature, compare it to the submission, and save the result for the summary and commit jobs
 inputs:
   apkPath:
     description: Path to the downloaded APK
@@ -10,32 +10,25 @@ inputs:
   userSignature:
     description: Fingerprint(s) submitted in the issue
     required: true
+  source:
+    description: Which source the APK came from (fdroid, gplay, apkpure or direct)
+    required: true
+  repoName:
+    description: F-Droid repository name (F-Droid, IzzyOnDroid, or the host of a repository the submitter named)
+    required: false
+    default: ""
+  apkRepo:
+    description: URL of an F-Droid repository the submitter named
+    required: false
+    default: ""
+  apkLink:
+    description: Direct APK link the submitter gave
+    required: false
+    default: ""
   summaryPrefix:
     description: Optional prefix for the job summary (e.g. store name); omit for package name only
     required: false
     default: ""
-outputs:
-  signature:
-    description: APK certificate fingerprint(s)
-    value: ${{ steps.appSignature.outputs.signature }}
-  apkSha256:
-    description: APK file SHA-256
-    value: ${{ steps.appSignature.outputs.apkSha256 }}
-  signerKind:
-    description: Signer profile from get-signature
-    value: ${{ steps.appSignature.outputs.signerKind }}
-  status:
-    description: Match indicator emoji
-    value: ${{ steps.matches.outputs.status }}
-  matchPackageName:
-    description: Application ID from match-signature
-    value: ${{ steps.matches.outputs.packageName }}
-  infoNote:
-    description: Optional footnote from match-signature
-    value: ${{ steps.matches.outputs.infoNote }}
-  storeSignedMatch:
-    description: True when fingerprints match with store-owned signing
-    value: ${{ steps.matches.outputs.storeSignedMatch }}
 
 runs:
   using: composite
@@ -68,3 +61,20 @@ runs:
         fi
         echo "$PACKAGE_NAME" >> "$GITHUB_STEP_SUMMARY"
         echo "$SIGNATURE" >> "$GITHUB_STEP_SUMMARY"
+
+    # Runs even when a step above failed: the source had the app, so the results table still
+    # lists it, with empty cells for what could not be read.
+    - name: Save the result
+      if: always()
+      uses: ./.github/actions/write-source-result
+      with:
+        source: ${{ inputs.source }}
+        repoName: ${{ inputs.repoName }}
+        apkRepo: ${{ inputs.apkRepo }}
+        apkLink: ${{ inputs.apkLink }}
+        signature: ${{ steps.appSignature.outputs.signature }}
+        apkSha256: ${{ steps.appSignature.outputs.apkSha256 }}
+        match: ${{ steps.matches.outputs.status }}
+        packageName: ${{ steps.matches.outputs.packageName }}
+        infoNote: ${{ steps.matches.outputs.infoNote }}
+        storeSignedMatch: ${{ steps.matches.outputs.storeSignedMatch }}

@@ -1,0 +1,97 @@
+name: Write source result
+description: Save what one source found for a submission as a JSON file and upload it as a workflow artifact
+inputs:
+  source:
+    description: Which source this is (fdroid, gplay, apkpure, appverifier or direct)
+    required: true
+  repoName:
+    description: F-Droid repository name (F-Droid, IzzyOnDroid, or the host of a repository the submitter named)
+    required: false
+    default: ""
+  apkRepo:
+    description: URL of an F-Droid repository the submitter named (recorded with the source in data.yml)
+    required: false
+    default: ""
+  apkLink:
+    description: Direct APK link the submitter gave (recorded with the source in data.yml)
+    required: false
+    default: ""
+  signature:
+    description: Certificate fingerprint(s) the source has for the app
+    required: false
+    default: ""
+  apkSha256:
+    description: SHA-256 of the APK file the source served
+    required: false
+    default: ""
+  match:
+    description: Match status emoji from match-signature
+    required: false
+    default: ""
+  packageName:
+    description: Package name from match-signature
+    required: false
+    default: ""
+  infoNote:
+    description: Optional info note from match-signature
+    required: false
+    default: ""
+  storeSignedMatch:
+    description: Store-signed match flag from match-signature
+    required: false
+    default: ""
+
+runs:
+  using: composite
+  steps:
+    # A file is written only for a source that had the app, so there is no "found" field.
+    # submission_source_rows (signatures.lib.sh) reads these files back.
+    - name: Write the result file
+      id: write
+      shell: bash
+      env:
+        SOURCE: ${{ inputs.source }}
+        REPO_NAME: ${{ inputs.repoName }}
+        APK_REPO: ${{ inputs.apkRepo }}
+        APK_LINK: ${{ inputs.apkLink }}
+        SIGNATURE: ${{ inputs.signature }}
+        APK_SHA256: ${{ inputs.apkSha256 }}
+        MATCH: ${{ inputs.match }}
+        PKG: ${{ inputs.packageName }}
+        INFO_NOTE: ${{ inputs.infoNote }}
+        STORE_SIGNED: ${{ inputs.storeSignedMatch }}
+      run: |
+        set -euo pipefail
+        key="${SOURCE}${REPO_NAME:+-${REPO_NAME}}"
+        mkdir -p source-result
+        jq -n \
+          --arg source "$SOURCE" \
+          --arg repoName "$REPO_NAME" \
+          --arg apkRepo "$APK_REPO" \
+          --arg apkLink "$APK_LINK" \
+          --arg signature "$SIGNATURE" \
+          --arg apkSha256 "$APK_SHA256" \
+          --arg match "$MATCH" \
+          --arg packageName "$PKG" \
+          --arg infoNote "$INFO_NOTE" \
+          --arg storeSignedMatch "$STORE_SIGNED" \
+          '{
+            source: $source,
+            repoName: $repoName,
+            apkRepo: $apkRepo,
+            apkLink: $apkLink,
+            signature: $signature,
+            apkSha256: $apkSha256,
+            match: $match,
+            packageName: $packageName,
+            infoNote: $infoNote,
+            storeSignedMatch: ($storeSignedMatch == "true")
+          }' > "source-result/${key}.json"
+        echo "key=$key" >> "$GITHUB_OUTPUT"
+
+    - name: Upload the result file
+      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      with:
+        name: source-result-${{ steps.write.outputs.key }}
+        path: source-result/${{ steps.write.outputs.key }}.json
+        if-no-files-found: ignore

@@ -170,21 +170,9 @@ jobs:
           apkPath: ${{ steps.appDownload.outputs.apkPath }}
           packageName: ${{ env.PACKAGE_NAME }}
           userSignature: ${{ env.USER_SIGNATURE }}
-          summaryPrefix: F-Droid (${{ matrix.fDroidRepoName }})
-
-      - name: Upload F-Droid result
-        if: always()
-        uses: ./.github/actions/write-fdroid-result
-        with:
+          source: fdroid
           repoName: ${{ matrix.fDroidRepoName }}
-          artifactName: fdroid-result-${{ matrix.fDroidRepoName }}
-          found: ${{ steps.appDownload.outputs.found }}
-          signature: ${{ steps.verify.outputs.signature }}
-          apkSha256: ${{ steps.verify.outputs.apkSha256 }}
-          match: ${{ steps.verify.outputs.status }}
-          packageName: ${{ steps.verify.outputs.matchPackageName }}
-          infoNote: ${{ steps.verify.outputs.infoNote }}
-          storeSignedMatch: ${{ steps.verify.outputs.storeSignedMatch }}
+          summaryPrefix: F-Droid (${{ matrix.fDroidRepoName }})
 
   customFdroid:
     name: Custom F-Droid Repository
@@ -194,10 +182,6 @@ jobs:
     continue-on-error: true
     permissions:
       contents: read
-
-    outputs:
-      signature: ${{ steps.verify.outputs.signature }}
-      apkSha256: ${{ steps.verify.outputs.apkSha256 }}
 
     env:
       PACKAGE_NAME: ${{ needs.parse.outputs.packageName }}
@@ -236,21 +220,10 @@ jobs:
           apkPath: ${{ steps.appDownload.outputs.apkPath }}
           packageName: ${{ env.PACKAGE_NAME }}
           userSignature: ${{ env.USER_SIGNATURE }}
-          summaryPrefix: F-Droid (${{ steps.customRepo.outputs.host }})
-
-      - name: Upload F-Droid result
-        if: always()
-        uses: ./.github/actions/write-fdroid-result
-        with:
+          source: fdroid
           repoName: ${{ steps.customRepo.outputs.host }}
-          artifactName: fdroid-result-${{ steps.customRepo.outputs.host }}
-          found: ${{ steps.appDownload.outputs.found }}
-          signature: ${{ steps.verify.outputs.signature }}
-          apkSha256: ${{ steps.verify.outputs.apkSha256 }}
-          match: ${{ steps.verify.outputs.status }}
-          packageName: ${{ steps.verify.outputs.matchPackageName }}
-          infoNote: ${{ steps.verify.outputs.infoNote }}
-          storeSignedMatch: ${{ steps.verify.outputs.storeSignedMatch }}
+          apkRepo: ${{ env.FDROID_REPO_URL }}
+          summaryPrefix: F-Droid (${{ steps.customRepo.outputs.host }})
 
   gplay:
     name: Google Play
@@ -266,15 +239,6 @@ jobs:
     continue-on-error: true
     permissions:
       contents: read
-
-    outputs:
-      found: ${{ steps.appDownload.outputs.found }}
-      signature: ${{ steps.verify.outputs.signature }}
-      apkSha256: ${{ steps.verify.outputs.apkSha256 }}
-      match: ${{ steps.verify.outputs.status }}
-      packageName: ${{ steps.verify.outputs.matchPackageName }}
-      infoNote: ${{ steps.verify.outputs.infoNote }}
-      storeSignedMatch: ${{ steps.verify.outputs.storeSignedMatch }}
 
     env:
       PACKAGE_NAME: ${{ needs.parse.outputs.packageName }}
@@ -302,6 +266,7 @@ jobs:
           apkPath: ${{ steps.appDownload.outputs.apkPath }}
           packageName: ${{ env.PACKAGE_NAME }}
           userSignature: ${{ needs.parse.outputs.packageSignature }}
+          source: gplay
 
   apkpure:
     name: APKPure
@@ -317,15 +282,6 @@ jobs:
     continue-on-error: true
     permissions:
       contents: read
-
-    outputs:
-      found: ${{ steps.appDownload.outputs.found }}
-      signature: ${{ steps.verify.outputs.signature }}
-      apkSha256: ${{ steps.verify.outputs.apkSha256 }}
-      match: ${{ steps.verify.outputs.status }}
-      packageName: ${{ steps.verify.outputs.matchPackageName }}
-      infoNote: ${{ steps.verify.outputs.infoNote }}
-      storeSignedMatch: ${{ steps.verify.outputs.storeSignedMatch }}
 
     env:
       PACKAGE_NAME: ${{ needs.parse.outputs.packageName }}
@@ -351,6 +307,7 @@ jobs:
           apkPath: ${{ steps.appDownload.outputs.apkPath }}
           packageName: ${{ env.PACKAGE_NAME }}
           userSignature: ${{ needs.parse.outputs.packageSignature }}
+          source: apkpure
 
   directApk:
     name: Direct APK Link
@@ -360,14 +317,6 @@ jobs:
     continue-on-error: true
     permissions:
       contents: read
-
-    outputs:
-      signature: ${{ steps.verify.outputs.signature }}
-      apkSha256: ${{ steps.verify.outputs.apkSha256 }}
-      match: ${{ steps.verify.outputs.status }}
-      packageName: ${{ steps.verify.outputs.matchPackageName }}
-      infoNote: ${{ steps.verify.outputs.infoNote }}
-      storeSignedMatch: ${{ steps.verify.outputs.storeSignedMatch }}
 
     env:
       PACKAGE_NAME: ${{ needs.parse.outputs.packageName }}
@@ -410,6 +359,16 @@ jobs:
           apkPath: direct-apk.apk
           packageName: ${{ env.PACKAGE_NAME }}
           userSignature: ${{ needs.parse.outputs.packageSignature }}
+          source: direct
+          apkLink: ${{ env.APK_URL }}
+
+      # The results table lists the direct link whenever one was given, so a link that could
+      # not be downloaded still gets a row (with empty cells).
+      - name: Save an empty result for a link that could not be downloaded
+        if: failure() && steps.verify.conclusion == 'skipped'
+        uses: ./.github/actions/write-source-result
+        with:
+          source: direct
 
   appverifierDb:
     name: AppVerifier
@@ -419,15 +378,6 @@ jobs:
     continue-on-error: true
     permissions:
       contents: read
-
-    outputs:
-      found: ${{ steps.lookup.outputs.found }}
-      signature: ${{ steps.lookup.outputs.signature }}
-      allFingerprints: ${{ steps.lookup.outputs.allFingerprints }}
-      match: ${{ steps.matches.outputs.status }}
-      packageName: ${{ steps.matches.outputs.packageName }}
-      infoNote: ${{ steps.combinedNote.outputs.infoNote }}
-      storeSignedMatch: ${{ steps.matches.outputs.storeSignedMatch }}
 
     env:
       PACKAGE_NAME: ${{ needs.parse.outputs.packageName }}
@@ -489,6 +439,18 @@ jobs:
           echo "Sources in AppVerifier database: $SOURCES" >> $GITHUB_STEP_SUMMARY
           echo "$SIGNATURE" >> $GITHUB_STEP_SUMMARY
 
+      # Runs even when a step above failed: AppVerifier lists the app, so the table lists it too.
+      - name: Save the result
+        if: always() && steps.lookup.outputs.found == 'true'
+        uses: ./.github/actions/write-source-result
+        with:
+          source: appverifier
+          signature: ${{ steps.lookup.outputs.signature }}
+          match: ${{ steps.matches.outputs.status }}
+          packageName: ${{ steps.matches.outputs.packageName }}
+          infoNote: ${{ steps.combinedNote.outputs.infoNote }}
+          storeSignedMatch: ${{ steps.matches.outputs.storeSignedMatch }}
+
   domainCheck:
     name: Verified Domain
     runs-on: ubuntu-latest
@@ -547,71 +509,22 @@ jobs:
         with:
           persist-credentials: "false"
 
-      - name: Download F-Droid results
+      - name: Download what each source found
         uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
         with:
-          pattern: fdroid-result-*
+          pattern: source-result-*
           merge-multiple: true
-          path: fdroid-results
+          path: source-results
 
-      # One row per source, in table order. Every later step reads this file, so whether a
-      # source matched is decided in one place.
+      # One row per source that had the app, in table order. Every later step reads this file,
+      # so whether a source matched is decided in one place (submission_source_rows).
       - name: Collect what each source found
         env:
           USER_SIG: ${{ needs.parse.outputs.packageSignature }}
-          APK_URL: ${{ needs.parse.outputs.apkUrl }}
-          CHECK_APKPURE: ${{ needs.parse.outputs.checkApkpure }}
-          GPLAY: ${{ toJSON(needs.gplay.outputs) }}
-          APKPURE: ${{ toJSON(needs.apkpure.outputs) }}
-          APPVERIFIER: ${{ toJSON(needs.appverifierDb.outputs) }}
-          DIRECT: ${{ toJSON(needs.directApk.outputs) }}
         run: |
           set -euo pipefail
           source .github/actions/signature-lib/signatures.lib.sh
-          rows="${RUNNER_TEMP}/sources.jsonl"
-          : > "$rows"
-
-          # add <result json> <name in the table> <label when it matches> <is a store: true|false>
-          add() {
-            local equal=false
-            if [[ "$(jq -r '.found' <<< "$1")" == "true" ]] \
-              && signatures_equal "$(jq -r '.signature // ""' <<< "$1")" "$USER_SIG"; then
-              equal=true
-            fi
-            jq -c --arg name "$2" --arg tag "$3" --argjson store "$4" --argjson equal "$equal" '{
-              name: $name,
-              "label": $tag,
-              store: $store,
-              equal: $equal,
-              found: (.found | tostring == "true"),
-              match: (.match // ""),
-              packageName: (.packageName // ""),
-              signature: (.signature // ""),
-              infoNote: (.infoNote // ""),
-              storeSigned: (.storeSignedMatch | tostring == "true")
-            }' <<< "$1" >> "$rows"
-          }
-
-          while IFS= read -r file; do
-            repo=$(jq -r '.repoName' "$file")
-            # A repo the submitter named is not a store, same as a direct APK link.
-            if signatures_is_known_fdroid_matrix_repo "$repo"; then
-              add "$(cat "$file")" "F-Droid (${repo})" "Match ${repo}" true
-            else
-              add "$(cat "$file")" "F-Droid (${repo})" "" false
-            fi
-          done < <(find fdroid-results -type f -name '*.json' 2>/dev/null | sort)
-          add "$GPLAY" "Google Play" "Match Play" true
-          if [[ "$CHECK_APKPURE" == "true" ]]; then
-            add "$APKPURE" "APKPure" "Match APKPure" true
-          fi
-          add "$APPVERIFIER" "AppVerifier" "Match Appverifier" false
-          if [[ -n "$APK_URL" ]]; then
-            # The direct link job has no "found" flag: it is listed whenever a link was given.
-            add "$(jq -c '. + {found: "true"}' <<< "$DIRECT")" "Direct APK Link" "" false
-          fi
-
-          jq -s '.' "$rows" > "${RUNNER_TEMP}/sources.json"
+          submission_source_rows source-results "$USER_SIG" | jq -s '.' > "${RUNNER_TEMP}/sources.json"
           cat "${RUNNER_TEMP}/sources.json"
 
       - name: Write the results table
@@ -619,14 +532,15 @@ jobs:
           USER_PKG: ${{ needs.parse.outputs.packageName }}
           USER_SIG: ${{ needs.parse.outputs.packageSignature }}
           CHECK_APKPURE: ${{ needs.parse.outputs.checkApkpure }}
-          AV_FOUND: ${{ needs.appverifierDb.outputs.found }}
           APK_URL: ${{ needs.parse.outputs.apkUrl }}
           CUSTOM_FDROID_REPO_URL: ${{ needs.parse.outputs.customFdroidRepoUrl }}
           DOMAIN_TABLE_ROW: ${{ needs.domainCheck.outputs.found == 'true' && needs.domainCheck.outputs.tableRow || '' }}
         run: |
           set -euo pipefail
           intro="We attempted to check F-Droid (F-Droid and IzzyOnDroid), Google Play"
-          if [[ "$AV_FOUND" == "true" ]]; then intro+=", AppVerifier's internal database"; fi
+          if jq -e 'any(.[]; .name == "AppVerifier")' "${RUNNER_TEMP}/sources.json" > /dev/null; then
+            intro+=", AppVerifier's internal database"
+          fi
           if [[ -n "$CUSTOM_FDROID_REPO_URL" ]]; then intro+=", your custom F-Droid repository"; fi
           if [[ -n "$APK_URL" ]]; then intro+=", your direct APK link"; fi
           if [[ "$CHECK_APKPURE" == "true" ]]; then intro+=", APKPure"; fi
@@ -639,7 +553,7 @@ jobs:
             echo "| User-Provided | :arrow_down: | ${USER_PKG}<br>${USER_SIG//$'\n'/<br>} |"
             jq -r --arg domain "$DOMAIN_TABLE_ROW" '
               def row: "| \(.name) | \(.match) | \(.packageName)<br>\(.signature | gsub("\n"; "<br>")) |";
-              (.[] | select(.found and .name != "Direct APK Link") | row),
+              (.[] | select(.name != "Direct APK Link") | row),
               ($domain | select(. != "")),
               (.[] | select(.name == "Direct APK Link") | row)
             ' "${RUNNER_TEMP}/sources.json"
@@ -686,7 +600,7 @@ jobs:
         run: |
           set -euo pipefail
           jq -r '
-            "sources=\(map(select(.found)) | length)",
+            "sources=\(length)",
             "matches=\(map(select(.equal)) | length)",
             "storeMatches=\(map(select(.equal and .store)) | length)",
             "storeSigned=\(any(.[]; .equal and .storeSigned))",
@@ -719,17 +633,7 @@ jobs:
           SUBMISSION_ISSUE_REF: ${{ needs.parse.outputs.submissionIssueRef }}
           DOMAIN_VERIFIED_SIG: ${{ needs.domainCheck.outputs.status == 'allowed' && needs.parse.outputs.packageSignature || '' }}
           DOMAIN_VERIFIED_METHOD: ${{ needs.domainCheck.outputs.method }}
-          FDROID_RESULTS_DIR: fdroid-results
-          GPLAY_SIG: ${{ needs.gplay.outputs.signature }}
-          APKPURE_SIG: ${{ needs.apkpure.outputs.signature }}
-          APPVERIFIER_SIG: ${{ needs.appverifierDb.outputs.signature }}
-          DIRECT_SIG: ${{ needs.directApk.outputs.signature }}
-          DIRECT_APK_URL: ${{ needs.parse.outputs.apkUrl }}
-          DIRECT_APK_SHA256: ${{ needs.directApk.outputs.apkSha256 }}
-          CUSTOM_FDROID_REPO_URL: ${{ needs.parse.outputs.customFdroidRepoUrl }}
-          CUSTOM_FDROID_APK_SHA256: ${{ needs.customFdroid.outputs.apkSha256 }}
-          GPLAY_APK_SHA256: ${{ needs.gplay.outputs.apkSha256 }}
-          APKPURE_APK_SHA256: ${{ needs.apkpure.outputs.apkSha256 }}
+          SOURCE_RESULTS_DIR: source-results
         run: |
           set -euo pipefail
           source .github/actions/signature-lib/signatures.lib.sh
@@ -877,12 +781,12 @@ jobs:
         if: steps.bodyCheck.outputs.unchanged != 'true'
         run: exit 1
 
-      - name: Download F-Droid results
+      - name: Download what each source found
         uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
         with:
-          pattern: fdroid-result-*
+          pattern: source-result-*
           merge-multiple: true
-          path: fdroid-results
+          path: source-results
 
       - name: Resolve co-authors
         id: coauthor
@@ -904,17 +808,7 @@ jobs:
           issueNumber: ${{ github.event.issue.number }}
           issueBody: ${{ github.event.issue.body }}
           coAuthorTrailer: ${{ steps.coauthor.outputs.trailer }}
-          fdroidResultsDir: fdroid-results
-          gplaySignature: ${{ needs.gplay.outputs.signature }}
-          apkpureSignature: ${{ needs.apkpure.outputs.signature }}
-          appverifierSignature: ${{ needs.appverifierDb.outputs.signature }}
-          directApkSignature: ${{ needs.directApk.outputs.signature }}
-          directApkLink: ${{ needs.parse.outputs.apkUrl }}
-          directApkSha256: ${{ needs.directApk.outputs.apkSha256 }}
-          customFdroidRepoUrl: ${{ needs.parse.outputs.customFdroidRepoUrl }}
-          customFdroidApkSha256: ${{ needs.customFdroid.outputs.apkSha256 }}
-          gplayApkSha256: ${{ needs.gplay.outputs.apkSha256 }}
-          apkpureApkSha256: ${{ needs.apkpure.outputs.apkSha256 }}
+          sourceResultsDir: source-results
           domainVerifiedSig: ${{ needs.domainCheck.outputs.status == 'allowed' && needs.parse.outputs.packageSignature || '' }}
           domainMethod: ${{ needs.domainCheck.outputs.method }}
 

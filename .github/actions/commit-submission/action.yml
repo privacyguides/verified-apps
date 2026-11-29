@@ -17,50 +17,9 @@ inputs:
   coAuthorTrailer:
     description: Co-authored-by trailer(s) for the git commit (reviewer and GitHub Actions)
     required: true
-  fdroidResultsDir:
-    description: Directory of per-repo F-Droid result JSON files
-    required: false
-    default: ""
-  gplaySignature:
-    description: Fingerprint(s) from Google Play
-    required: false
-    default: ""
-  appverifierSignature:
-    description: Fingerprint(s) from the matched AppVerifier signing configuration
-    required: false
-    default: ""
-  directApkSignature:
-    description: Fingerprint(s) from direct APK download
-    required: false
-    default: ""
-  directApkLink:
-    description: Link to the direct APK that was downloaded (when applicable)
-    required: false
-    default: ""
-  directApkSha256:
-    description: SHA-256 of the direct APK file bytes (when applicable)
-    required: false
-    default: ""
-  customFdroidRepoUrl:
-    description: Link to the custom F-Droid repository URL (when applicable)
-    required: false
-    default: ""
-  customFdroidApkSha256:
-    description: SHA-256 of the APK from the custom F-Droid repository (when applicable)
-    required: false
-    default: ""
-  gplayApkSha256:
-    description: SHA-256 of the Google Play APK (when applicable)
-    required: false
-    default: ""
-  apkpureSignature:
-    description: Fingerprint(s) from APKPure
-    required: false
-    default: ""
-  apkpureApkSha256:
-    description: SHA-256 of the APKPure APK (when applicable)
-    required: false
-    default: ""
+  sourceResultsDir:
+    description: Directory of per-source result JSON files (written by write-source-result)
+    required: true
   domainVerifiedSig:
     description: Submitter signature when it is allowed by the package's verified domain (adds an HTTPS/DNS Verified Domain source)
     required: false
@@ -88,17 +47,7 @@ runs:
         USER_SIG: ${{ inputs.packageSignature }}
         ISSUE: ${{ inputs.issueNumber }}
         ISSUE_BODY: ${{ inputs.issueBody }}
-        FDROID_RESULTS_DIR: ${{ inputs.fdroidResultsDir }}
-        GPLAY_SIG: ${{ inputs.gplaySignature }}
-        APPVERIFIER_SIG: ${{ inputs.appverifierSignature }}
-        DIRECT_SIG: ${{ inputs.directApkSignature }}
-        DIRECT_APK_URL: ${{ inputs.directApkLink }}
-        DIRECT_APK_SHA256: ${{ inputs.directApkSha256 }}
-        CUSTOM_FDROID_REPO_URL: ${{ inputs.customFdroidRepoUrl }}
-        CUSTOM_FDROID_APK_SHA256: ${{ inputs.customFdroidApkSha256 }}
-        GPLAY_APK_SHA256: ${{ inputs.gplayApkSha256 }}
-        APKPURE_SIG: ${{ inputs.apkpureSignature }}
-        APKPURE_APK_SHA256: ${{ inputs.apkpureApkSha256 }}
+        SOURCE_RESULTS_DIR: ${{ inputs.sourceResultsDir }}
         DOMAIN_VERIFIED_SIG: ${{ inputs.domainVerifiedSig }}
         DOMAIN_VERIFIED_METHOD: ${{ inputs.domainMethod }}
       run: |
