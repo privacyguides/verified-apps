@@ -11281,6 +11281,19 @@ packages:
             issue: GH-2541
             apk:
               sha256: 939c2b450de955f00c31119ae633aaad5ed3159a8a42bdc72b93c733764c0cc3
+  - package: com.leekleak.trafficlight.lite
+    signature:
+      - fingerprint: 5D:C0:01:06:C7:7C:B2:85:C0:B2:C5:18:81:EE:E9:50:73:E5:DD:0C:5F:6D:9F:09:98:07:D7:A3:D7:AC:CF:37
+        sources:
+          - name: Direct APK Link
+            issue: GH-7982
+            apk:
+              sha256: 1682dd23410aebaee17048da921d9f57f4d9ba58b10f129901ff38c1f6b1be93
+              link: https://github.com/leekleak/traffic-light/releases/download/v3.4.3/com.leekleak.trafficlight-3.4.3-lite-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7982
+            apk:
+              sha256: d433c80adf1b0d56a7df7041770f1f78f7e3060b7c0060ff0597841d16821885
   - package: com.leftovers.app
     signature:
       - fingerprint: 69:57:E3:7E:32:68:27:14:3C:20:4A:E9:84:1B:8C:FB:16:04:D0:41:63:E3:93:D1:73:18:22:DB:CA:68:8A:D6
