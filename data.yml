@@ -6063,6 +6063,19 @@ packages:
             issue: GH-802
             apk:
               sha256: c394abbbbf65422b0b1bf062ce2c63ccbf238f32a77ba01578c4416b0d9d69ff
+  - package: com.devwithzachary.completelinuxinstaller
+    signature:
+      - fingerprint: C5:32:D7:63:FD:4E:C8:38:FA:11:80:05:D9:EB:51:EC:13:CE:72:16:7D:2B:0A:1A:84:52:CE:36:FC:49:19:9E
+        sources:
+          - name: Direct APK Link
+            issue: GH-7606
+            apk:
+              sha256: cab369871ea51011de6bb5baee413f4ed9e7483447ff80d8f999ab81bca329df
+              link: https://github.com/devwithzachary/LinuxOnAndroid/releases/download/1.7.2/LinuxOnAndroid-1.7.2-release.apk
+          - name: F-Droid
+            issue: GH-7606
+            apk:
+              sha256: 7fa128c1ef808e4b947e8b619e1c850b234b9fd59e6978feb4c8d7bbc7fdca58
   - package: com.dhangofa.networktoggle
     signature:
       - fingerprint: B5:53:09:BA:4B:15:82:03:BA:43:0E:34:AD:E4:66:18:F3:87:64:2A:BD:34:6E:F6:B4:16:D3:E7:53:B1:56:11
