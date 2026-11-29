@@ -28706,6 +28706,14 @@ packages:
               sha256: 26040542bb424b03d86c57dff5516ce6754ab79a2e94c1237bbfe19aa648d785
           - name: HTTPS Verified Domain
             issue: GH-8211
+  - package: org.c3pool.c3pool_app
+    signature:
+      - fingerprint: 7F:E9:C1:F9:88:32:32:AB:C3:63:C5:97:60:50:DD:65:E7:DE:44:6F:42:98:58:32:B3:AA:FA:FE:CE:56:4F:B5
+        sources:
+          - name: Google Play
+            issue: GH-8479
+            apk:
+              sha256: 1dfbb0509193b7f4522d31964a9d33ec2df3d9c81f533f7f268702e75e9c694c
   - package: org.calantas.mygeo
     signature:
       - fingerprint: 5A:79:22:7E:96:63:D9:A8:1D:D0:77:22:09:E1:21:22:26:47:F7:CE:19:7E:46:30:13:57:A6:64:BB:AB:B5:14
