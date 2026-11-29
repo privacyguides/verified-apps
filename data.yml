@@ -12645,6 +12645,19 @@ packages:
             issue: GH-5000
             apk:
               sha256: c3fb2023a6fafaf24b29622a4b22db0a748d194a58bc827a345e5a2cc236dc1b
+  - package: com.pebblerecorder.app
+    signature:
+      - fingerprint: 3C:7B:73:8A:4B:E7:37:B5:ED:37:6E:B6:86:F9:D5:07:D4:77:9D:71:5E:6D:73:A0:30:6E:2D:7B:72:03:85:2C
+        sources:
+          - name: Direct APK Link
+            issue: GH-6617
+            apk:
+              sha256: 775e90777b6ff1155d96fd85093a6743466ea35fe595fa597b22c164f58fb357
+              link: https://github.com/BigWebstas/PebbleRecorder/releases/download/v0.1.18/PebbleRecorder-v0.1.18-fdroid.apk
+          - name: F-Droid
+            issue: GH-6617
+            apk:
+              sha256: 89c70d1ba5089375e52067f0ce96521d2ddbd86d921feef8a8d7d8ee0a6ad046
   - package: com.peer.topeer.global_send
     signature:
       - fingerprint: FD:03:DA:E4:A8:70:E0:33:50:99:F7:F8:35:E1:FE:9B:7B:9C:03:49:73:3C:F8:27:8D:EE:69:5A:7A:ED:E7:C4
