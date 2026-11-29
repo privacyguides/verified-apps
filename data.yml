@@ -19709,6 +19709,23 @@ packages:
             issue: GH-5242
             apk:
               sha256: 5a3676cfbb6ccbb1ad2e6ae119c9da05ee89c6c295e4bf4fc0a28017229b9daf
+  - package: io.github.sms2email.sms2email
+    signature:
+      - fingerprint: AD:B9:5A:3E:8D:A2:68:00:45:93:60:D9:B2:A5:EB:26:77:55:2E:FE:90:E5:F1:15:76:D2:19:BF:91:6B:0A:48
+        sources:
+          - name: Direct APK Link
+            issue: GH-5417
+            apk:
+              sha256: ad6a425b5df654be6635c2deeb191572e337d3bfe51d93ee64a8bca5e62ee095
+              link: https://github.com/SMS2Email/SMS2Email/releases/download/v1.1.35/SMS2Email-v1.1.35-release.apk
+          - name: F-Droid
+            issue: GH-5417
+            apk:
+              sha256: ad6a425b5df654be6635c2deeb191572e337d3bfe51d93ee64a8bca5e62ee095
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5417
+            apk:
+              sha256: e555e987ca1b0725c16b13d6d4062f13cc8c4f16ddd22efa454205fbbe20801e
   - package: io.github.stardomains3.oxproxion
     signature:
       - fingerprint: 3F:3A:F0:C2:B7:24:C4:91:84:58:C2:23:50:8A:61:17:8E:27:D1:92:CA:F9:42:AA:2D:58:25:30:1B:B1:07:8E
