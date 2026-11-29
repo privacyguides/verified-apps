@@ -28672,6 +28672,19 @@ packages:
             issue: GH-3883
             apk:
               sha256: e6bd9b32327dc6a9d23283de06f4bfda4af7e05bdaf88749f8ad4830ce0e3c69
+  - package: ro.bucharest.transit
+    signature:
+      - fingerprint: 15:23:F0:B5:5C:EB:49:80:A3:9F:0C:E6:42:38:C8:C3:38:77:6D:B2:0B:67:42:2E:36:DA:92:FF:72:28:5D:CD
+        sources:
+          - name: Direct APK Link
+            issue: GH-7285
+            apk:
+              sha256: 923bca1b4eb95a9896bcc22e7d8a561e91ee5a3d590890f737053ec5aa8763b1
+              link: https://github.com/Dlex925/Bucharest-Transit/releases/download/v0.1.7/BucharestTransit-v0.1.7.apk
+          - name: F-Droid
+            issue: GH-7285
+            apk:
+              sha256: 923bca1b4eb95a9896bcc22e7d8a561e91ee5a3d590890f737053ec5aa8763b1
   - package: rocks.mucke.github
     signature:
       - fingerprint: 1C:2B:CA:1F:73:A9:31:04:3A:5E:80:43:F9:EA:18:1A:33:4A:11:6D:B2:A4:D7:BA:07:F9:0A:59:C7:87:EE:E5
