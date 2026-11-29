@@ -28748,6 +28748,19 @@ packages:
             issue: GH-3995
             apk:
               sha256: 3807ccbba68b3c6e2a2c280d3d93a6ded1a8653101d61e6e7a5862b729b429ac
+  - package: studio.coldstream.mars_lwp
+    signature:
+      - fingerprint: 33:30:AD:19:1D:6E:9D:A9:D2:E8:48:47:7A:D0:50:54:D1:4F:D6:0D:B2:73:B4:FD:36:FE:74:78:E6:48:54:E1
+        sources:
+          - name: Direct APK Link
+            issue: GH-7138
+            apk:
+              sha256: 48198581465972b4259f7a9158fd8d91c4490c5371c047d4b3f2b21b799a88a8
+              link: https://codeberg.org/mathewmolt/MarsLWP2026/releases/download/v1.2.2/MarsLWP2026-1.2.2-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7138
+            apk:
+              sha256: f5bcb5e8989013684d1b8980fc1dd5eba325ab3f188f900fe660eb8c7152a039
   - package: studio.coldstream.waste_works
     signature:
       - fingerprint: 08:86:43:E5:47:E4:A1:4F:02:0B:5F:A8:92:B7:3F:C8:5F:47:32:F2:7F:3A:65:28:7F:40:2C:5A:DC:54:F7:1F
