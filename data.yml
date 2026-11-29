@@ -20054,6 +20054,23 @@ packages:
             issue: GH-5217
             apk:
               sha256: 01fcc21d961e164eef67ab3a03a0e7a923801051784b45b23ac2bcd577b96b36
+  - package: eu.hxreborn.phdp
+    signature:
+      - fingerprint: 32:B9:8D:C7:09:A7:EE:15:FA:E0:73:49:3A:1A:EC:A5:D4:28:31:6C:C0:D8:B8:F8:78:EE:D6:4B:A3:7F:32:97
+        sources:
+          - name: Direct APK Link
+            issue: GH-6463
+            apk:
+              sha256: 3218330eb567ad75522546b408d2b44160d8cd7859cbc53b0fc2aaadaaba7665
+              link: https://github.com/hxreborn/punch-hole-download-progress/releases/download/v2.9.0/phdp-v2.9.0-release.apk
+          - name: F-Droid
+            issue: GH-6463
+            apk:
+              sha256: ec827f092a5239cba407d6817b3e40f08f623a5bb59af4525df6860a5c218291
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6463
+            apk:
+              sha256: ec827f092a5239cba407d6817b3e40f08f623a5bb59af4525df6860a5c218291
   - package: eu.hydrologis.smash
     signature:
       - fingerprint: 81:C6:24:01:81:62:20:96:18:39:DB:48:66:31:05:81:02:E7:BD:33:62:D7:57:44:3A:B2:47:7D:52:78:1D:8A
