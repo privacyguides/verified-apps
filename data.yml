@@ -19091,6 +19091,14 @@ packages:
             issue: GH-2199
             apk:
               sha256: 287c13c14da7e223f034e6e44eeaae8b100de1f6f7d26189c23cf9644fdb8504
+  - package: com.vwfndr.mbl
+    signature:
+      - fingerprint: F9:5B:F9:26:3E:65:73:FF:9F:62:3D:61:A8:3D:6A:BB:6F:EF:89:12:11:97:52:FD:3F:4D:D0:8F:A9:E7:34:37
+        sources:
+          - name: Google Play
+            issue: GH-8654
+            apk:
+              sha256: 6851b90f01dd755631853ee9e17de0b48a19267c0fc4d21f65db9988df355a27
   - package: com.vzw.hss.myverizon
     signature:
       - fingerprint: AE:23:A0:34:36:DF:07:B0:CD:70:FE:88:1C:DA:2E:C1:D2:12:15:D7:B7:B0:CC:68:E6:7B:67:F5:DF:89:52:6A
