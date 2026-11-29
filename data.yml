@@ -21981,6 +21981,19 @@ packages:
             issue: GH-7050
             apk:
               sha256: c64d0d26b724e9bedf8ea92f455778b15663b6729569b12ecb7e395d21975f25
+  - package: io.github.buerlino.apodroid
+    signature:
+      - fingerprint: B7:DD:5A:CE:7B:31:7F:91:CD:34:7D:14:7B:88:20:5D:D9:A5:2D:1C:1E:36:A4:0C:59:96:D6:70:B0:0D:C5:38
+        sources:
+          - name: Direct APK Link
+            issue: GH-6965
+            apk:
+              sha256: 6292d5df6fc2e22ef4c378e87b11cea4d13c55f46b3ff3f752723639577d5288
+              link: https://github.com/buerlino/APODroid/releases/download/v0.3.1/apodroid-v0.3.1.apk
+          - name: F-Droid
+            issue: GH-6965
+            apk:
+              sha256: ccb8e46a7960a0eeca9b9625f98db24bb9cfd5f128f7af49e10ba02803f36bd9
   - package: io.github.buildsbyben.shoppinglistcalc
     signature:
       - fingerprint: 01:D8:15:E4:F5:5F:81:F6:1A:CE:0B:29:16:4D:95:7F:EF:C5:29:3C:F8:62:C1:63:7F:2F:21:5C:75:1C:ED:D3
