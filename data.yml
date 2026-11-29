@@ -24647,6 +24647,19 @@ packages:
             issue: GH-7742
             apk:
               sha256: de6ad2131a07d1c3a0aec3b2b422efca9986519529e24059d2e6b06c31ebf4a3
+  - package: io.github.revocx35.walmobile
+    signature:
+      - fingerprint: A6:A8:45:C2:0C:C6:F4:3A:9C:90:5F:9B:DF:83:7A:19:D5:09:BB:86:F5:C9:E5:C1:36:60:92:43:5C:8F:37:19
+        sources:
+          - name: Direct APK Link
+            issue: GH-7824
+            apk:
+              sha256: 5fe4eb781d7324c704b7355c8681af20f6f330ac0ffb2328902ebfd1595a14bd
+              link: https://github.com/revocx35/wa_logger_mobile/releases/download/v0.2.0/wa_logger_mobile-0.2.0.apk
+          - name: F-Droid
+            issue: GH-7824
+            apk:
+              sha256: 515af8c9fa6548d3d08cca36acdca95fd931b9e16875b3b1f1d922b3fabf6707
   - package: io.github.ronynn.karui
     signature:
       - fingerprint: 13:1B:38:99:E1:16:09:41:01:8C:6A:D7:17:FA:CA:2A:60:87:29:01:3E:85:AF:4A:E8:70:27:3B:DA:C1:91:9A
