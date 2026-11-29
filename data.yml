@@ -22686,6 +22686,19 @@ packages:
             issue: GH-6505
             apk:
               sha256: 0672fdaa4454f881ada4c42a9e5c8cf6eaada5fef140e9758a8a14739b62e30b
+  - package: io.github.melastore.stanza
+    signature:
+      - fingerprint: C0:A8:40:76:71:17:55:1D:EF:E6:28:24:99:CF:23:A1:0C:58:6A:42:DA:67:A8:BB:4F:03:8E:F2:97:D6:A4:05
+        sources:
+          - name: Direct APK Link
+            issue: GH-7151
+            apk:
+              sha256: 56124fa536ca4846d14890f4a3338d396c7b285fbf09a14651e42b822a8b091d
+              link: https://github.com/melastore/stanza/releases/download/v0.1.2/stanza-0.1.2.apk
+          - name: F-Droid
+            issue: GH-7151
+            apk:
+              sha256: 56124fa536ca4846d14890f4a3338d396c7b285fbf09a14651e42b822a8b091d
   - package: io.github.mgdx.rouelibre
     signature:
       - fingerprint: 1D:E5:86:D6:80:F3:29:6F:2D:1A:A0:5D:D5:14:7F:D3:DE:18:7A:5D:A1:5A:1F:5D:88:7D:0A:82:A1:E6:ED:89
