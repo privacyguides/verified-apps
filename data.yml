@@ -17306,6 +17306,23 @@ packages:
             issue: GH-2495
             apk:
               sha256: 9744a4ba2af78a692f92cc1404772de5b7b107e1712f302e4808922458524fb3
+  - package: dev.fabik.bluetoothhid
+    signature:
+      - fingerprint: 4E:09:04:46:98:60:EF:78:91:CA:89:51:C9:38:0A:03:C9:4C:4C:FF:03:98:D2:00:2E:27:C9:B5:E8:0E:04:91
+        sources:
+          - name: Direct APK Link
+            issue: GH-5359
+            apk:
+              sha256: df6da014505aee0f94ecd0edf69647f9e95773cccf2d0249b3674523cc7a6aae
+              link: https://github.com/Fabi019/hid-barcode-scanner/releases/download/v2.3.1/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-5359
+            apk:
+              sha256: 295993115787483d6557478f0b99139220a3783f10598035e76684e423b53c01
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5359
+            apk:
+              sha256: 295993115787483d6557478f0b99139220a3783f10598035e76684e423b53c01
   - package: dev.fiedri.vibe
     signature:
       - fingerprint: C9:9B:CB:4E:DE:3F:6B:D2:44:AF:57:78:52:93:E0:08:92:8D:12:66:F6:22:67:5F:E8:B1:71:5A:DA:87:CF:72
