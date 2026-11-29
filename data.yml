@@ -18487,6 +18487,19 @@ packages:
             issue: GH-6194
             apk:
               sha256: d6ebf47f6493404b5013238286c8f2b403ed592cd4687c44f7f8fcc688a76759
+  - package: io.pcontacts.app
+    signature:
+      - fingerprint: 39:21:A4:4B:D8:0B:B8:F4:A2:BA:E8:0A:1C:AB:D5:85:D0:83:53:CD:EB:54:D8:07:E4:D1:AC:A8:AB:09:93:66
+        sources:
+          - name: Direct APK Link
+            issue: GH-4864
+            apk:
+              sha256: ee550266f2c8499c5828cbe6137a464d8987fb6139f1a6e6741de08b48b7612a
+              link: https://github.com/andreabenetton/pcontacts/releases/download/v1.5.0/pcontacts-release.apk
+          - name: F-Droid
+            issue: GH-4864
+            apk:
+              sha256: f6a73ad5c1027de4ed1ca29520c2a27e07800124a17651a7240e927e76add47d
   - package: io.privkey.keep
     signature:
       - fingerprint: 3E:B0:E6:F6:F4:E0:96:2E:BD:71:7F:84:EE:A4:74:28:B7:30:87:B6:86:C9:56:63:3D:6A:9F:CC:4C:85:4F:50
