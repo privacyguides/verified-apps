@@ -4593,6 +4593,19 @@ packages:
             apk:
               sha256: 5cdbb5208a62f790a8a2870b30274f74c83a5a5b2f68584fe8fdec829a3e0e55
               link: https://github.com/jameskokoska/Cashew/releases/download/5.3.4%2B396/app-release.apk
+  - package: com.buge.appmanager
+    signature:
+      - fingerprint: 4B:0E:44:46:33:05:30:80:17:56:B5:A2:68:0E:E5:52:6B:64:BA:98:2C:32:7F:56:75:8E:05:49:73:77:88:5B
+        sources:
+          - name: Direct APK Link
+            issue: GH-7601
+            apk:
+              sha256: f232cf00455ad15b566d55aa8ea9730bc016ec6160ea3db83620981b8551bbf2
+              link: https://github.com/BugeStudioTeam/Buge-App-Manager/releases/download/AppManager13.76.139/BugeAppManager-v13.76.139-release.apk
+          - name: F-Droid
+            issue: GH-7601
+            apk:
+              sha256: abcc2f92bc48e39c4341d437088216d358cd2e08b500544c9cb1576293f41c65
   - package: com.bumble.app
     signature:
       - fingerprint: E2:9E:74:1A:F1:ED:08:9E:8B:A1:89:FE:55:B3:EE:E7:68:30:82:17:50:2B:8E:CF:E3:A5:C2:16:A5:1D:C3:BF
