@@ -22604,6 +22604,19 @@ packages:
             issue: GH-2948
             apk:
               sha256: 7bc31fae5cd2e9d815414dafb437f9a9a2fd21f4dc16d9929adc5fec962c5cb7
+  - package: tk.zwander.lockscreenwidgets
+    signature:
+      - fingerprint: 2E:D2:E3:8C:D7:F5:F9:3C:2A:40:59:43:60:CF:3F:B0:8C:EC:FA:CF:1F:79:94:E5:9E:1C:E8:35:27:2C:CD:85
+        sources:
+          - name: Direct APK Link
+            issue: GH-4639
+            apk:
+              sha256: 3d7aee54116f44b46865866adba40d8b4a76cc3a866eb8addf6a1702195d6146
+              link: https://github.com/zacharee/LockscreenWidgets/releases/download/4.5.0/WidgetsAnywhere_4.5.0-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4639
+            apk:
+              sha256: 7cccb3e34a2b80107c8c41cbe76548023a821580456f442674b68d1281df4429
   - package: top.donmor.tiddloid
     signature:
       - fingerprint: 57:F7:74:24:15:A1:14:16:F1:6B:DA:89:1B:C2:E8:A7:85:0A:C9:0A:7B:27:FC:1E:EE:52:7E:78:F1:5F:30:32
