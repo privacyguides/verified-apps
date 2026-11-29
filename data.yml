@@ -5589,6 +5589,14 @@ packages:
             issue: GH-8342
             apk:
               sha256: 1c66eeab950d1c069267385ff7adb89ce8b174162c57fd282eb459a96ed5da82
+  - package: com.codergautamyt.worldguessr
+    signature:
+      - fingerprint: ED:36:D0:8F:5C:88:F1:77:9E:2E:F9:74:0F:31:7F:A2:2C:E8:0A:89:F2:36:37:28:60:51:7D:B6:6C:CE:FD:B8
+        sources:
+          - name: Google Play
+            issue: GH-8636
+            apk:
+              sha256: b91d16bf055a0b125bbb53a79db8ed028b6b824ac612d1ae636eb8de8fc57ff2
   - package: com.codesail.market_monk
     signature:
       - fingerprint: 01:1E:E1:A6:E4:E5:EC:D6:75:F6:7F:BF:3D:78:AD:82:61:4A:7A:7A:3F:24:ED:71:CC:9C:41:71:54:A0:F0:FD
