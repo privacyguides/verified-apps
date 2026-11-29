@@ -14903,6 +14903,19 @@ packages:
             issue: GH-2044
             apk:
               sha256: 048680d733159644f39938ffe526201cae3f31e511764af1f16d4abd8327161e
+  - package: com.yangdai.opennote
+    signature:
+      - fingerprint: A3:49:F3:31:54:2E:46:0C:4C:7A:15:D2:E1:91:8C:07:DB:B6:6D:57:45:B7:7D:72:82:B3:FB:64:85:5B:F0:66
+        sources:
+          - name: Direct APK Link
+            issue: GH-5104
+            apk:
+              sha256: 0ede1f5169633f4afae8abdc6b01c192fdba57bd5ca767a73a0969c101b290e5
+              link: https://github.com/YangDai2003/OpenNote-Compose/releases/download/v1.6.7/app-arm64-v8a-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5104
+            apk:
+              sha256: 7423c0d7d05e769aafbfab93d6a62157c0d640ef1f7cbd4e4d54a352625090f8
   - package: com.yarratrams.tramtracker
     signature:
       - fingerprint: CB:1C:96:33:38:A8:EC:6F:48:B2:C5:9D:3A:A6:92:E1:4D:8D:89:08:1C:BC:16:5F:F1:EA:89:AF:21:40:11:16
