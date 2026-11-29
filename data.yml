@@ -9477,6 +9477,19 @@ packages:
             issue: GH-3605
             apk:
               sha256: 20ece359ad187cd62fb46df1bfd69f89a13b13f402b5f10cfaa861f2ce9dda27
+  - package: com.leadaxe.lxbox
+    signature:
+      - fingerprint: 79:87:AE:C4:1D:65:21:B5:6B:DE:EC:20:2E:38:3E:DC:FF:27:96:39:18:B1:09:B6:97:91:BF:1F:66:36:C1:C4
+        sources:
+          - name: Direct APK Link
+            issue: GH-5800
+            apk:
+              sha256: b6800fa1bc8d6c1689e2a489702abaf810de852b9bb8f769701306a88c168423
+              link: https://github.com/Leadaxe/LxBox/releases/download/v2.23.1/LxBox-v2.23.1-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-5800
+            apk:
+              sha256: ed0ef26873c14bac17386abb4fc538bf2643ea9f61e8ab26a9362bb801d5f211
   - package: com.leanbitlab.leantype
     signature:
       - fingerprint: AC:73:60:AE:31:1A:36:F2:CC:1C:AF:1D:AD:48:48:E1:8E:19:1C:55:AA:F1:28:83:8F:C3:4C:92:C6:83:80:16
