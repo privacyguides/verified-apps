@@ -12862,6 +12862,14 @@ packages:
             issue: GH-667
             apk:
               sha256: 96a236fdc427d9ec7e5d3c7324c4c95fdbbcfc7114f90d12ee7328423015b1f4
+  - package: com.msf.angelmobile
+    signature:
+      - fingerprint: 74:7E:13:EC:28:37:47:CF:EF:06:71:E8:15:97:EB:AA:AE:47:41:07:0E:F5:BA:18:41:44:43:23:E5:57:AD:89
+        sources:
+          - name: Google Play
+            issue: GH-8448
+            apk:
+              sha256: 9ffe2d898d1d5f9ca5d15d9d707dda0cc651995d395092122817557fc35359e1
   - package: com.mskd.flux
     signature:
       - fingerprint: 8E:5F:CB:64:3E:81:37:D5:FF:41:3B:0B:33:28:6F:17:F8:46:D2:BF:6B:24:A4:E5:E3:92:67:2C:3F:EC:81:95
