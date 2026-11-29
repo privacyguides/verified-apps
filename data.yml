@@ -1762,6 +1762,19 @@ packages:
             apk:
               sha256: 000db515b62787e0205544773f26f26643daa041cd3c0ac88c146d796b9c5b74
               link: https://github.com/Vali-98/ChatterUI/releases/download/v0.9.0/ChatterUI_v0.9.0.apk
+  - package: com.a10miaomiao.bilimiao
+    signature:
+      - fingerprint: D3:0B:A3:8D:50:A8:D2:DC:9A:0A:B2:C5:A6:DF:84:09:16:3C:C4:79:D3:00:CC:64:BA:0E:38:57:F0:AB:0D:DF
+        sources:
+          - name: Direct APK Link
+            issue: GH-4863
+            apk:
+              sha256: cb43c430e2aba34c0924907061844cf7b7cb0e2c623fef3981e6a1cc37e615be
+              link: https://github.com/10miaomiao/bilimiao2/releases/download/2.4.8.1/bilimiao-github-2.4.8.1.apk
+          - name: F-Droid
+            issue: GH-4863
+            apk:
+              sha256: 79b100d9bb16817c3e0d3f962842f3457d72bc5845bc67bd4e37d9afbdc8d287
   - package: com.aa.android
     signature:
       - fingerprint: 33:20:91:B2:22:D7:08:6E:0F:8B:19:3E:8F:A1:37:FB:58:2B:CE:0C:E6:E6:0D:69:6A:59:83:BC:39:37:1F:22
