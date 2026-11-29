@@ -12122,6 +12122,19 @@ packages:
             issue: GH-2830
             apk:
               sha256: db159043b49b0c87a6ccd69323e8016d9ec0fbcdb5f3460ab52d98f536c60583
+  - package: com.quantum_prof.vtscansuite
+    signature:
+      - fingerprint: A1:5A:53:19:48:0A:98:DA:0E:3A:B7:1D:3D:8D:68:4A:A3:A2:8E:16:8D:2D:15:63:7A:80:3C:BA:61:39:2D:F8
+        sources:
+          - name: Direct APK Link
+            issue: GH-5640
+            apk:
+              sha256: 034e2e2209562fb625a236dd4149f2c6ff23548514c4896edd272a5db9ae5724
+              link: https://github.com/ProfessorQuantumUniverse/Veto/releases/download/2.3/veto_all-platforms.apk
+          - name: F-Droid
+            issue: GH-5640
+            apk:
+              sha256: d0644efb85e027b074eed24c9568a48ab9d0b289be727c323f51475ee919dfff
   - package: com.queue.queuebee
     signature:
       - fingerprint: 84:81:D6:D5:5E:EA:B3:05:E2:3A:D1:CF:F5:47:44:04:CD:D1:EB:3C:16:19:7E:D5:30:6A:37:14:82:E8:C1:0F
