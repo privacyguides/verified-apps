@@ -20364,6 +20364,19 @@ packages:
             issue: GH-2105
             apk:
               sha256: dc9a63c2791b840c268dadeaf68855e30de4125d81eb446e99eb5d23bd4f46f0
+  - package: dev.calyptra.pappus
+    signature:
+      - fingerprint: 5B:B5:D7:91:92:CC:A9:0B:84:7D:80:92:4E:85:97:62:FC:26:9F:7E:1E:9F:D3:5D:5F:71:C3:98:EC:35:5F:CB
+        sources:
+          - name: Direct APK Link
+            issue: GH-7440
+            apk:
+              sha256: af075e72734bc3ea6dba55d8fbaae6ed76a5eb37f9f128093ee3d4b64358210d
+              link: https://github.com/Calyptra-Software/PappusTravelPlanner/releases/download/v1.14.0/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-7440
+            apk:
+              sha256: bcba19a58e3e0af9c38dee53beff6f7c48cce7fc0aa7a958d7eef51f45d68223
   - package: dev.casraf.pantry
     signature:
       - fingerprint: F0:1B:67:75:77:5E:44:25:8A:8F:4A:C5:0D:12:B5:EA:26:74:56:FF:FD:27:66:49:94:DC:A9:F4:D4:19:42:B9
