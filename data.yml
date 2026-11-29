@@ -14218,6 +14218,19 @@ packages:
             issue: GH-5481
             apk:
               sha256: b9469d9e8e3601b3eab8bb4d78c9b761e6a4df4204fbb3d427f692179d491bf6
+  - package: com.streamatico.polymarketviewer
+    signature:
+      - fingerprint: F7:C7:BB:57:A3:B8:61:7B:B2:92:07:1D:2A:D5:05:C5:D9:5C:08:5E:9C:AA:19:F3:6B:4B:12:D0:20:37:FB:EE
+        sources:
+          - name: Direct APK Link
+            issue: GH-6167
+            apk:
+              sha256: 6e695f083f24adabdb36eba6c9a926fe7a8e31fc5d83f10ae36e8522d95a8201
+              link: https://github.com/Streamatico/PolymarketViewer/releases/download/v1.44/polymarket-viewer-1.44-signed.apk
+          - name: F-Droid
+            issue: GH-6167
+            apk:
+              sha256: 6e695f083f24adabdb36eba6c9a926fe7a8e31fc5d83f10ae36e8522d95a8201
   - package: com.streetwriters.notesnook
     signature:
       - fingerprint: 23:AF:C1:F8:ED:5F:BB:D0:85:2A:37:22:2D:DC:E0:6F:92:92:71:02:F0:12:6F:99:6A:56:23:F5:27:74:C6:90
