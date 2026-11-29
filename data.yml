@@ -873,6 +873,19 @@ packages:
             issue: GH-8079
             apk:
               sha256: d20cab3a08c91581813f9923509597644106fea85e6fc09982bc6fc0d51aabf7
+  - package: app.tally.expenses
+    signature:
+      - fingerprint: 9D:B8:C8:9C:59:48:0E:D9:C6:73:D9:B9:6E:C3:F0:82:B2:83:6B:1C:ED:0E:07:A7:DD:41:8B:D1:8D:2F:AC:88
+        sources:
+          - name: Direct APK Link
+            issue: GH-7123
+            apk:
+              sha256: 4969d2604aa056c969142090ee22aab2e8cc8e3875078ca14269343eadf0adad
+              link: https://github.com/IamAndelib/Tally-android/releases/download/v1.3.1/Tally-v1.3.1.apk
+          - name: F-Droid
+            issue: GH-7123
+            apk:
+              sha256: 78f436a26745228546e604b6eda6b57c5bf937ccd2ed20d7842247889a620b72
   - package: app.tryst
     signature:
       - fingerprint: FC:7E:30:AB:1F:F1:29:F4:20:DA:D3:8C:07:DE:EE:65:8C:06:67:00:E2:3E:84:FB:2C:C0:62:BA:BD:85:6C:53
