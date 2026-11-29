@@ -15891,6 +15891,19 @@ packages:
             issue: GH-3609
             apk:
               sha256: 73aab8692097161b68f62b5fe8b5bac7a582e484f1f1cfdffa90ae3b7be9bd14
+  - package: com.supernova.launcher
+    signature:
+      - fingerprint: C9:2C:ED:45:BD:5C:CB:7D:7D:7B:A4:BD:75:EF:F0:59:73:0D:F2:38:BE:9A:77:C8:BD:ED:F9:1E:D9:27:BA:9C
+        sources:
+          - name: Direct APK Link
+            issue: GH-7444
+            apk:
+              sha256: 4016764160f0e116b5a922feb15c40fa9af9b693342b0daac025ce19f788d7d3
+              link: https://github.com/tanujnotes/Supernova/releases/download/v0.1.5/Supernova-v0.1.5.apk
+          - name: F-Droid
+            issue: GH-7444
+            apk:
+              sha256: bd4e3122e3214a9f516d5185117dfd1c4e2e772abf8869d77159179ec72e8a70
   - package: com.supernova.networkswitch
     signature:
       - fingerprint: 0A:7D:D8:E3:0F:F8:B9:18:4E:8B:5D:F3:F4:3F:DC:50:55:B4:DC:36:54:4F:10:01:34:E7:10:2D:4D:82:5F:3A
