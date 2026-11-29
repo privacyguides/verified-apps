@@ -19386,6 +19386,23 @@ packages:
             issue: GH-4763
             apk:
               sha256: ad1b67887b532c79ce0ddc2b9dba3b2e2120ca4bb56ad30390067d291a010755
+  - package: io.github.dorumrr.happytaxes
+    signature:
+      - fingerprint: 68:03:C3:7A:6C:8E:FC:3C:A4:74:73:05:A1:53:77:D2:E3:68:05:69:B4:10:1E:FB:D0:1E:9C:50:16:32:0B:42
+        sources:
+          - name: Direct APK Link
+            issue: GH-5497
+            apk:
+              sha256: b3608a275fe58985b5eebdecde40f23f13178625c083f317af32c22fd987addc
+              link: https://github.com/dorumrr/happytaxes/releases/download/v1.0.9/happytaxes-v1.0.9.apk
+          - name: F-Droid
+            issue: GH-5497
+            apk:
+              sha256: b3608a275fe58985b5eebdecde40f23f13178625c083f317af32c22fd987addc
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5497
+            apk:
+              sha256: b3608a275fe58985b5eebdecde40f23f13178625c083f317af32c22fd987addc
   - package: io.github.dorumrr.privacyflip
     signature:
       - fingerprint: 67:BD:90:CA:F5:7E:BC:3C:94:7F:03:7C:B2:62:EB:F6:BD:18:82:93:DB:C9:07:C9:2D:51:92:4F:CF:2B:99:75
