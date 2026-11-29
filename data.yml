@@ -3906,6 +3906,19 @@ packages:
             issue: GH-5026
             apk:
               sha256: fd0cc79315e75b8dd3f755664cc0070b9e03c8079ded54009af80f4926bef897
+  - package: com.castle.sefirah
+    signature:
+      - fingerprint: 03:AB:AA:AD:6C:5B:9F:BD:DF:15:6C:EF:E8:C3:42:F7:FE:3A:FD:9D:C7:E9:AE:74:D7:B0:05:3B:20:87:24:84
+        sources:
+          - name: Direct APK Link
+            issue: GH-5198
+            apk:
+              sha256: e13e84c9c15802b60ec8e7cc6e454c17b8eb589c87fc8b4ea5166dde5d86e470
+              link: https://github.com/shrimqy/Sefirah-Android/releases/download/v3.1.0/sefirah-3.1.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5198
+            apk:
+              sha256: 25804491960a9ac3d56d75808df1ae892498cb2d7f1a5eb2f2806e5319af2d7f
   - package: com.catpuppyapp.hahanote
     signature:
       - fingerprint: 48:A2:3E:C0:89:CB:F1:A5:0A:42:78:9D:D0:CC:44:E1:13:99:B3:C1:3B:50:6C:09:55:1B:CE:BF:00:BE:DB:E9
