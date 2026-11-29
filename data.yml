@@ -30932,6 +30932,12 @@ packages:
             issue: GH-2540
             apk:
               sha256: ff978a7ef07c4242bc637677c773ceb8648aec3816ba403604a91c3ff62a1891
+      - fingerprint: 7F:24:3D:A1:29:3C:36:80:6E:8C:D3:7D:1F:61:A0:E3:17:32:2D:55:DC:49:55:4A:38:B9:7E:B2:CC:AE:C8:DC
+        sources:
+          - name: F-Droid
+            issue: GH-8428
+            apk:
+              sha256: 569b2b701722485b88ac798e05ea9c27512f439a29ca96a98f273280567e92c6
   - package: org.yrovas.linklater
     signature:
       - fingerprint: 51:26:BB:0A:02:DD:A4:83:A1:71:B6:FC:22:57:8B:39:02:42:7F:73:21:3D:76:22:5A:99:B5:63:48:62:AF:CA
