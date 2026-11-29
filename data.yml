@@ -23382,6 +23382,19 @@ packages:
             issue: GH-7360
             apk:
               sha256: 8f794527cb2c45bdd0a340c3d4766f5097138efb7ed6451f9561ca0d087eb0cc
+  - package: io.github.intelognatanael.qetara
+    signature:
+      - fingerprint: 5F:5C:DB:FB:03:C1:F6:2F:7D:C4:2A:EE:12:A5:EA:4A:34:7B:76:7C:CF:C2:68:EB:45:0C:A6:9C:98:BA:7A:3B
+        sources:
+          - name: Direct APK Link
+            issue: GH-7556
+            apk:
+              sha256: 644a303f72b1311802153566ad8fa0f6c9a3598c1a6ff8ccd12ebb14d8add518
+              link: https://github.com/IntelogNatanael/Qetara/releases/download/v1.4.4/Qetara-1.4.4.apk
+          - name: F-Droid
+            issue: GH-7556
+            apk:
+              sha256: 18c686472420e45f384b1a74d7b5c540abacd5d6b2f2609d38cb1de5fb767e8f
   - package: io.github.janekbt.Meditate
     signature:
       - fingerprint: 4B:2E:69:C3:C5:2A:2B:9D:5E:63:B2:F3:01:DF:97:73:CD:95:F7:40:86:0E:F7:DD:68:0B:98:6C:BC:A5:99:70
