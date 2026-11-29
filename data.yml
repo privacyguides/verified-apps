@@ -14306,6 +14306,27 @@ packages:
             issue: GH-4332
             apk:
               sha256: ddb79bf520136d00be5f5cef9ba5858fa58899c39f04d4e2774fb608dad23645
+  - package: com.rosan.dhizuku
+    signature:
+      - fingerprint: 89:34:DF:3B:40:2D:65:0E:0E:C7:B5:D1:E3:A8:CF:CC:11:81:B4:37:8E:1B:8D:F2:57:EA:12:6D:47:4C:68:5A
+        sources:
+          - name: Direct APK Link
+            issue: CB-407
+            apk:
+              sha256: 243ce26a2dad20e660452072e8891303870b85f7e9bd18c5db65f71dbe12027c
+              link: https://github.com/iamr0s/Dhizuku/releases/download/v2.12.0/Dhizuku_v2.12.0.apk
+          - name: F-Droid
+            issue: CB-407
+            apk:
+              sha256: 18e4250660f8a7fdcb658404b3e7ff5da43a0777ebf938b0998de62aa2e22226
+          - name: F-Droid (IzzyOnDroid)
+            issue: CB-407
+            apk:
+              sha256: e7195be62a1ff3de26ed61acf448c7ab62c9718da2f9c6a065294ad2537cc3eb
+          - name: Google Play
+            issue: CB-407
+            apk:
+              sha256: 1a4bd06ca3ae60e1a744cb8f20859681053eac4d2447b017f7c14d1393214896
   - package: com.rouf.saht
     signature:
       - fingerprint: 12:03:52:93:DA:AB:C9:5B:BA:14:2E:0D:EE:BA:B9:EC:36:DF:CB:85:E3:0A:0F:1F:83:BD:70:05:CD:EA:41:F6
