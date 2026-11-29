@@ -18341,6 +18341,19 @@ packages:
             issue: GH-1451
             apk:
               sha256: cd0a4e1a51e47425351e747c658503f257fa1b484a491be3ed1491fe3b428889
+  - package: in.basulabs.shakealarmclock
+    signature:
+      - fingerprint: 60:CF:39:72:9F:62:30:FD:0D:F6:84:9D:11:D7:5B:78:84:27:9E:D8:9C:1C:08:2A:CD:BB:72:38:BC:D6:E5:B4
+        sources:
+          - name: Direct APK Link
+            issue: GH-5251
+            apk:
+              sha256: a9e4ce5bedcce176a0c89ebd3cb043c2389ae0a8ef3dc02eb0dedcfb26652f7d
+              link: https://github.com/WrichikBasu/ShakeAlarmClock/releases/download/v5.0.0/ShakeAlarmClock_v5.0.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5251
+            apk:
+              sha256: a9e4ce5bedcce176a0c89ebd3cb043c2389ae0a8ef3dc02eb0dedcfb26652f7d
   - package: in.hridayan.ashell
     signature:
       - fingerprint: DC:42:17:20:3A:72:84:BD:15:9D:7B:86:3B:79:90:62:00:69:C7:92:9D:6F:5A:51:F5:9A:32:1E:77:F1:8D:4C
