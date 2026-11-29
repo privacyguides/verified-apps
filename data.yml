@@ -9501,6 +9501,19 @@ packages:
             issue: GH-687
             apk:
               sha256: 22cbdfb79c3734abd3018ac4ff815550ec65d990c9d945f847e5ca8b815adfd2
+  - package: com.micoyc.speakthat
+    signature:
+      - fingerprint: 42:E2:E0:FB:7B:79:1C:E6:44:0F:72:E0:CD:B1:C7:1A:37:D0:74:39:99:6A:F2:3F:8F:32:91:2B:46:63:F4:B5
+        sources:
+          - name: Direct APK Link
+            issue: GH-4919
+            apk:
+              sha256: 6323c189d17d5baad19a0d2710528ff5c45a88a4d74cafcb84fcd60ab65a86df
+              link: https://github.com/mitchib1440/SpeakThat/releases/download/v1.9.0/SpeakThat-NoUpdater-v1.9.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4919
+            apk:
+              sha256: e14d489a5ffa851c2146aaf73c80901ea430c9015ce4e6f62e56741fb420c030
   - package: com.microblink.photomath
     signature:
       - fingerprint: 60:64:BC:C9:5B:B6:ED:52:01:C3:4E:96:AF:45:4A:6C:36:52:56:89:89:18:F5:40:BE:4B:D1:7E:7D:24:A5:F1
