@@ -22058,6 +22058,19 @@ packages:
             issue: GH-545
             apk:
               sha256: 3f9f260dc3e32a1281cb8803eea6f926eef897579f68a5d35f922523974b84b9
+  - package: net.helcel.beans
+    signature:
+      - fingerprint: 62:53:15:7E:24:C9:6C:4B:EB:03:06:69:12:4F:92:7C:4A:17:E5:45:88:28:E6:B7:8F:8E:29:C4:E0:22:AF:5B
+        sources:
+          - name: Direct APK Link
+            issue: GH-5851
+            apk:
+              sha256: 9962b9cbe8d4f5055ba4309a19025797f75d0530d6a597ec3240cd1f3ed7f91e
+              link: https://github.com/helcel-net/beans/releases/download/1.6/app-signedRelease.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5851
+            apk:
+              sha256: a9b4194a6c9e7e8f4a94590df1b917aea9b58d99fc751231efcab923c50eaa82
   - package: net.helcel.cowspent
     signature:
       - fingerprint: D3:EE:68:A8:5A:7F:35:A1:14:D2:74:B4:50:AA:CE:8C:ED:68:EA:C8:1A:A2:22:E2:7F:F5:0E:98:4C:C6:29:72
