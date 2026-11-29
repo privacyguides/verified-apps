@@ -21904,6 +21904,23 @@ packages:
             issue: GH-3910
             apk:
               sha256: c5245ef0c81e7eb2070d35160565edd46df490329e0a71d17875209b4ce68724
+  - package: io.github.tiefseetauchner.tiefprompt
+    signature:
+      - fingerprint: 9B:F3:D3:78:43:E2:26:FE:21:78:C3:4B:15:B5:36:03:64:84:C4:A7:D0:D7:F7:13:52:97:87:2A:CC:AD:57:4B
+        sources:
+          - name: Direct APK Link
+            issue: GH-6469
+            apk:
+              sha256: 721b85235e65213371d8fb7f66df493ac5ea5534913b4601055125eeb15d462c
+              link: https://github.com/Tiefseetauchner/tiefprompt/releases/download/v1.0.3/foss_app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-6469
+            apk:
+              sha256: d87db090b8854688bf762df9effbad3019c44e5190d0ad906fc8bd24eb9cd066
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6469
+            apk:
+              sha256: c739fc08551e924db2baa7ce2c07874a004c976507b3894a5ed4448aa1ca3c60
   - package: io.github.tommygeenexus.usbdonglecontrol
     signature:
       - fingerprint: E9:3B:0B:2E:AF:EE:95:0D:EF:8B:E0:48:98:D3:45:25:22:13:41:57:B0:35:ED:EC:7E:84:F4:2E:F5:F9:38:E6
