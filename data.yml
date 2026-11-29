@@ -22054,6 +22054,23 @@ packages:
             issue: GH-7762
             apk:
               sha256: d9bdac8a8120209a21e0c4a126cb554d8d8ec470cd56954fbdf7c41094012cc6
+  - package: dk.rpix.noter
+    signature:
+      - fingerprint: A4:8A:93:B3:DC:B2:52:DB:AA:3B:A8:A9:C6:78:C3:EC:CA:D7:BB:FF:36:93:7C:8A:64:D5:95:EB:5B:2D:D4:FC
+        sources:
+          - name: Direct APK Link
+            issue: GH-7789
+            apk:
+              sha256: 655d6b33ff2c68f6133121a1c4e68884b917de456c15451db5702fb407309ad0
+              link: https://github.com/lianergoist/noter/releases/download/v1.2/davnotes-1.2.apk
+          - name: F-Droid
+            issue: GH-7789
+            apk:
+              sha256: 9fd5e2a07a66a2f6a3c2e47fefb5cd8ccc4b50fd885323dc7b70dab4794fcd19
+          - name: Google Play
+            issue: GH-7789
+            apk:
+              sha256: e8f272ac3b17c393959b2a121e35be58ef6f9932e6e1bffede60c633c2b63657
   - package: dk.tacit.android.foldersync.lite
     signature:
       - fingerprint: 2D:20:10:1D:3A:40:63:16:AB:43:31:F7:5E:12:92:E6:1B:79:81:DC:36:E8:08:4B:2D:25:97:EC:40:7C:3E:05
