@@ -17406,6 +17406,19 @@ packages:
             issue: GH-2710
             apk:
               sha256: 4c19092ff9c427ea85b174c66913a2d95fc2ef9c35f55d489e6a3609540c5629
+  - package: com.zazen
+    signature:
+      - fingerprint: B4:79:45:50:87:F1:36:AA:66:C2:D2:1A:BD:70:E0:9F:98:B2:95:74:34:D3:CC:96:21:6F:C5:E5:50:A8:CE:68
+        sources:
+          - name: Direct APK Link
+            issue: GH-6716
+            apk:
+              sha256: 0e0d14d1e27593679d0d87fa9da68533cba5508c32ef749fb89e1c006bd9eaec
+              link: https://github.com/tupini07/zazen/releases/download/v1.6.1/app-release.apk
+          - name: F-Droid
+            issue: GH-6716
+            apk:
+              sha256: 0e0d14d1e27593679d0d87fa9da68533cba5508c32ef749fb89e1c006bd9eaec
   - package: com.zdf.android.mediathek
     signature:
       - fingerprint: E6:F9:48:D0:24:B5:88:6C:77:CE:D9:FA:AD:33:B8:BC:C8:79:E8:B3:CF:DC:53:F5:6D:0F:A0:48:E4:80:23:E1
