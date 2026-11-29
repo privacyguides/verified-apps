@@ -19879,6 +19879,19 @@ packages:
             issue: GH-4790
             apk:
               sha256: b991de3c440e6eccd111c26fa86255b1a2417d01500c8dec4cfd80bfb10336dc
+  - package: moe.chensi.volume
+    signature:
+      - fingerprint: 74:CD:D6:42:25:95:D8:4F:04:6E:AB:3E:96:BF:29:40:1B:23:46:53:23:00:C6:15:5D:50:12:2D:58:92:35:DC
+        sources:
+          - name: Direct APK Link
+            issue: GH-5094
+            apk:
+              sha256: c1f1480166e486d16ec2db8f2a47a0bb6336c13c454c4290c93eb14b4027f02c
+              link: https://github.com/yume-chan/VolumeManager/releases/download/v0.2/volume-manager.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5094
+            apk:
+              sha256: 8bd10f5a826d405fe784690166045c8a1a3618bcc42c30c8f4f044792fb14ad4
   - package: moe.nb4a
     signature:
       - fingerprint: 35:76:27:58:CE:86:A6:EC:29:7D:9C:CA:C6:89:46:9B:C4:3B:9F:ED:8A:E1:B2:7F:10:0A:86:BB:AC:00:A0:55
