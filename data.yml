@@ -16152,6 +16152,19 @@ packages:
             issue: GH-3454
             apk:
               sha256: 13661479f984ab5ac48f06932e7d77b7fb0799afa3d60889dd37bc130e760fcf
+  - package: dev.msbs.cyclauncher
+    signature:
+      - fingerprint: 06:33:15:F2:F9:35:4A:EB:1D:0C:51:20:72:03:78:27:72:D1:1D:F7:3A:6C:29:B2:15:13:CC:C5:E2:95:B7:A4
+        sources:
+          - name: Direct APK Link
+            issue: GH-4703
+            apk:
+              sha256: 53e8e74ec806eff8822a38c2e6c3db4ca7acb663286eadc1037b547eb614b6cb
+              link: https://github.com/msbluesnow/Cyclauncher/releases/download/v0.7.2-alpha/Cyclauncher-11.apk
+          - name: F-Droid
+            issue: GH-4703
+            apk:
+              sha256: cd775a02e5cb717fc0d36e09ef24e875aa4eb09a5886293238ed9c2585e12553
   - package: dev.octoshrimpy.quik
     signature:
       - fingerprint: 52:8B:89:A6:7E:25:86:35:BE:21:29:A7:4E:27:44:F9:02:0B:0B:12:27:08:F8:09:1B:5F:D3:CA:0C:1D:2D:DF
