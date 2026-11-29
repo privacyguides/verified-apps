@@ -17196,6 +17196,19 @@ packages:
             issue: GH-1057
             apk:
               sha256: 857886974a556c7759816b68b585766b0e24564f124d2aa9ec8dc11e1840710a
+  - package: com.trikset.gamepad2
+    signature:
+      - fingerprint: 72:FE:BA:E4:8A:BF:51:62:C1:B8:2B:F1:7D:02:AE:6F:0A:37:30:FA:E3:F3:75:E9:54:6E:EE:E7:C4:04:7F:A3
+        sources:
+          - name: Direct APK Link
+            issue: GH-7749
+            apk:
+              sha256: 07bcddfbdc974c6b985a1954c0147285d61f4389f47a416564527bb209bd0b49
+              link: https://github.com/trikset/trik-gamepad/releases/download/v2.48/TRIKGamepad-210248-release.apk
+          - name: F-Droid
+            issue: GH-7749
+            apk:
+              sha256: 07bcddfbdc974c6b985a1954c0147285d61f4389f47a416564527bb209bd0b49
   - package: com.triodos.bankingnl
     signature:
       - fingerprint: 6F:21:8F:4E:BB:4D:CC:21:95:6A:10:84:24:F1:C4:98:D2:D4:06:56:B2:BF:A8:C6:FB:71:3E:41:18:AC:F7:6B
