@@ -5256,6 +5256,19 @@ packages:
             issue: GH-1210
             apk:
               sha256: 842de04407732a3b2fed24f5fc43a64487e868b1c37bd9d88a1f376795b007c6
+  - package: com.corphish.quicktools
+    signature:
+      - fingerprint: C3:8C:54:BA:54:FA:67:18:A5:6A:8E:E3:19:CF:82:91:32:98:60:BA:09:22:90:74:3B:7D:EF:D8:13:FA:9D:E7
+        sources:
+          - name: Direct APK Link
+            issue: GH-7409
+            apk:
+              sha256: d9cee60469c1646f801801d73c9ecd8e0c577ab9c37b06e58778ab899b519c15
+              link: https://github.com/corphish/TextTools/releases/download/v2.2.6/TextTools-New-UI-v2.2.6.apk
+          - name: F-Droid
+            issue: GH-7409
+            apk:
+              sha256: c1aab4b6731d5b7aab35b5034e70c070066648b0ffeb8fe62467c0831c6161bc
   - package: com.costarastrology
     signature:
       - fingerprint: 0C:0E:48:9D:97:07:8D:4B:09:38:F7:3D:49:8A:3A:CF:1A:7F:7D:57:8E:85:DF:38:E8:1E:F5:F0:AC:E4:D4:F3
