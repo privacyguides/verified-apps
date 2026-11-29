@@ -23408,6 +23408,19 @@ packages:
             issue: GH-4587
             apk:
               sha256: 100c4faf75e817a8d3eb78fec88fdd2de519926ac656512c4da63c1bd3d60a3d
+  - package: io.github.udonnko.cliprecorder
+    signature:
+      - fingerprint: 82:5E:2F:79:F1:E0:78:8F:C7:60:E4:70:0D:32:79:6F:C9:92:61:2C:29:EF:9D:5A:CE:E8:8D:7C:CA:FF:47:EF
+        sources:
+          - name: Direct APK Link
+            issue: GH-7190
+            apk:
+              sha256: b7b5f3840727b8adcb7586974782eb80fae51b1ea9e0c5f6e2881f3191c62524
+              link: https://github.com/udonnko/ClipRecorder/releases/download/v1.0/app-fdroid-release.apk
+          - name: F-Droid
+            issue: GH-7190
+            apk:
+              sha256: b7b5f3840727b8adcb7586974782eb80fae51b1ea9e0c5f6e2881f3191c62524
   - package: io.github.ulysseszh.displaytoggle
     signature:
       - fingerprint: 2E:25:E9:43:F5:52:5F:6F:26:33:5D:9B:7B:D8:B7:1E:E4:E7:07:F0:A3:22:6D:A6:BF:7B:CE:03:94:90:F4:FD
