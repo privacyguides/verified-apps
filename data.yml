@@ -10014,6 +10014,19 @@ packages:
             issue: GH-6014
             apk:
               sha256: c7fdfe4f9a169f90ada7ae0a237d27f397cdfdcbf1f6a737d3bd740e922d3dc7
+  - package: com.megamaced.crate
+    signature:
+      - fingerprint: 69:9F:63:58:4A:83:A9:AE:AC:E2:7B:19:04:4C:F0:09:DC:7C:EC:BF:48:2F:D6:BE:8D:E7:47:FF:CD:15:48:CC
+        sources:
+          - name: Direct APK Link
+            issue: GH-5641
+            apk:
+              sha256: 8610f431b5e0e490ed76235e1a349c0135c61bf88e71b491360ae9b50393c804
+              link: https://github.com/megamaced/crate-android/releases/download/v1.18.0/app-release.apk
+          - name: F-Droid
+            issue: GH-5641
+            apk:
+              sha256: 6a7887ac34482abfdf51d6bb7b23df0a590a01f8f0645342e96a313c191f77c6
   - package: com.megogo.application
     signature:
       - fingerprint: 81:47:20:70:12:94:71:D6:9F:75:24:24:51:78:21:9D:FE:E8:04:41:FB:52:A2:B6:7B:19:39:2D:A3:4D:9E:20
