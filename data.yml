@@ -6903,6 +6903,19 @@ packages:
             apk:
               sha256: 27f05933185f0944817a148dc1dbab1e0748ddf8a10155a25bf0f862884dd53f
               link: https://github.com/gotify/android/releases/download/v2.10.0/Gotify.apk
+  - package: com.github.helltar.anpaside
+    signature:
+      - fingerprint: FD:A2:53:BF:09:18:E2:34:0C:9D:15:5C:80:5D:5E:52:F3:B0:56:DB:A8:AA:C3:D8:57:AA:9C:95:D3:D3:05:5D
+        sources:
+          - name: Direct APK Link
+            issue: GH-6045
+            apk:
+              sha256: 21aa0b46870173577e4d3b66b0a19e009ed94b129cc423ad19bb368e83a9c6f5
+              link: https://github.com/Helltar/ANPASIDE/releases/download/2.3.6/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6045
+            apk:
+              sha256: f819cf8aa2b412bf1c35b74e75c5dea0339e23ccbf87744d5e0228d47887e817
   - package: com.github.jamesgay.fitnotes
     signature:
       - fingerprint: 8D:2E:64:B8:FC:5B:2A:EF:AA:A3:28:5F:27:41:00:FE:04:0D:9D:1F:E0:3B:8B:1B:CD:45:4E:63:7D:FC:91:68
