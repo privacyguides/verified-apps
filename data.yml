@@ -4361,6 +4361,14 @@ packages:
             issue: GH-1792
             apk:
               sha256: 527cee469d0730bd37e65b7fccabbb619ef736a2ee0b0378497ca56ffdb03090
+  - package: com.bilibili.app.in
+    signature:
+      - fingerprint: 93:BA:27:0F:55:21:13:9E:CA:FE:4B:B6:38:AC:5B:11:98:BC:54:8F:62:D9:FD:8F:85:80:A0:79:FA:F5:91:0E
+        sources:
+          - name: Google Play
+            issue: GH-8599
+            apk:
+              sha256: 60c2a751195bdc1a1187392cfa688a20a5a47d73ef821368f5e716520ed38606
   - package: com.bilingify.readest
     signature:
       - fingerprint: E0:E7:60:55:80:8D:3A:DE:A0:D1:CF:7C:20:85:40:A3:DD:4B:E6:4D:17:5C:0F:DE:26:57:7D:9C:5B:29:5F:51
