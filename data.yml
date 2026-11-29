@@ -24181,6 +24181,19 @@ packages:
             issue: GH-7919
             apk:
               sha256: 9f23832b5983f81cb100214c38b371aaac74029d63abc795dfa9549294029cdc
+  - package: io.github.artcraftandroid.lightcraft
+    signature:
+      - fingerprint: 73:56:D5:8A:E3:44:6B:3E:6C:C4:57:D0:B9:90:17:00:37:6C:78:73:10:C9:DB:A1:4E:9C:11:86:65:88:EE:B5
+        sources:
+          - name: Direct APK Link
+            issue: GH-8616
+            apk:
+              sha256: 536dfa4a0755605584d87736b59ecc2a144f5f5a08346a49543b911e101bb746
+              link: https://github.com/artcraft-android/lightcraft-android/releases/download/v0.0.6-beta/lightcraft-android-0.0.6-beta.apk
+          - name: F-Droid
+            issue: GH-8616
+            apk:
+              sha256: 536dfa4a0755605584d87736b59ecc2a144f5f5a08346a49543b911e101bb746
   - package: io.github.artcraftandroid.pdfcraft
     signature:
       - fingerprint: 73:56:D5:8A:E3:44:6B:3E:6C:C4:57:D0:B9:90:17:00:37:6C:78:73:10:C9:DB:A1:4E:9C:11:86:65:88:EE:B5
