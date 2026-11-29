@@ -5456,6 +5456,19 @@ packages:
             issue: GH-747
             apk:
               sha256: 8a1163a0e4219ee9df4adb075c233592753b01465c7f85245b879e09f1ae45fa
+  - package: com.daycalculator.dynamic.app
+    signature:
+      - fingerprint: F9:74:DF:A2:78:7F:38:30:05:86:30:7B:11:44:34:9F:AB:86:2A:D1:F7:3B:FA:0C:3B:2C:AF:B0:7C:F6:48:09
+        sources:
+          - name: Direct APK Link
+            issue: GH-7162
+            apk:
+              sha256: 41bcd6e47c02bd40eddbb2382c519aacfdabf2ddec42a7166c409d12b9bd23cc
+              link: https://github.com/Veevek1/DayCalcy/releases/download/v3.43.5/app-release.apk
+          - name: F-Droid
+            issue: GH-7162
+            apk:
+              sha256: f76528013bdae7939ed780a7a12216f03e5fa8c16aeffaf0840dfd716f334155
   - package: com.dc.bm6_ancel
     signature:
       - fingerprint: B3:88:6B:F5:D0:E0:5E:EA:CA:0D:CC:11:17:81:D5:6A:EC:4C:D1:4B:6E:75:35:B2:37:CF:39:E5:5B:7D:2E:4C
