@@ -30825,6 +30825,19 @@ packages:
             issue: GH-7418
             apk:
               sha256: b1c5a7ab1ec10e2292c3c8e37568718a1877267507c9352801a7750c7772d4b3
+  - package: space.subread.app
+    signature:
+      - fingerprint: E4:6F:72:EF:28:C7:94:89:CA:D0:F1:EE:E6:0C:BF:7F:D3:F2:9B:5B:FF:1B:B1:D8:2B:AB:1E:30:42:7F:F4:4F
+        sources:
+          - name: Direct APK Link
+            issue: GH-7777
+            apk:
+              sha256: bc0771de524d1acbf023c0e73cc512b46448f3a7eeea834d10fdd7bc620e1286
+              link: https://github.com/equwal/subread-android/releases/download/v0.9.4/SubRead-0.9.4.apk
+          - name: F-Droid
+            issue: GH-7777
+            apk:
+              sha256: bc0771de524d1acbf023c0e73cc512b46448f3a7eeea834d10fdd7bc620e1286
   - package: space.subread.dictionary
     signature:
       - fingerprint: E4:6F:72:EF:28:C7:94:89:CA:D0:F1:EE:E6:0C:BF:7F:D3:F2:9B:5B:FF:1B:B1:D8:2B:AB:1E:30:42:7F:F4:4F
