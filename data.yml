@@ -4927,6 +4927,19 @@ packages:
             issue: GH-3164
             apk:
               sha256: 83952916beb5792c588bb89eddcd06ded1d52920c5ff5c0007f9d44ca6d215a2
+  - package: com.dash1971.maia_chess
+    signature:
+      - fingerprint: CD:6C:07:C4:EF:AC:F5:2B:CC:CB:83:00:9B:52:2C:1D:CA:D4:A1:71:19:75:05:A4:86:F0:A5:8E:DB:6F:17:2E
+        sources:
+          - name: Direct APK Link
+            issue: GH-6251
+            apk:
+              sha256: c1ab7fbf12fb0154ea01035ff2e8471f3839103960a6b5f1c585fe73c059603b
+              link: https://github.com/Dash1971/maia-chess-android/releases/download/v2.1.2/Mobile-Maia-v2.1.2.apk
+          - name: F-Droid
+            issue: GH-6251
+            apk:
+              sha256: 59f730e806b6ead163714c46bf93f163309f8e6fb50295fe943112367be25f80
   - package: com.dasp.worldcup2026
     signature:
       - fingerprint: BC:B5:58:12:4D:78:E9:8E:85:BF:BA:A6:D3:05:9B:FF:FE:40:97:69:46:D9:51:8F:77:65:54:C7:8B:20:17:92
