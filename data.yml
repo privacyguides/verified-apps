@@ -19608,6 +19608,19 @@ packages:
             issue: GH-5326
             apk:
               sha256: a44807d076fe025f0f38c978f0849e062b30fae714c99f9fcf9ac457232d75a0
+  - package: dev.halim.shelfdroid
+    signature:
+      - fingerprint: 04:30:BE:D0:1A:BB:1C:65:3F:C5:68:83:31:4A:1C:14:F4:92:23:14:F5:AF:16:AF:68:88:5C:73:2D:D2:9B:BD
+        sources:
+          - name: Direct APK Link
+            issue: GH-6653
+            apk:
+              sha256: 2cff054033e77531ecc94c22ad71a97b4a2e3b534008f8257a5b26d03aaa872f
+              link: https://github.com/100nandoo/shelfdroid/releases/download/0.6.1/shelfdroid-0.6.1.apk
+          - name: F-Droid
+            issue: GH-6653
+            apk:
+              sha256: f19b2c933f9d5582d4816cf304aa9fc838c64dff24fa1c8df268846b9efa9e8a
   - package: dev.henriquecouto.calsync
     signature:
       - fingerprint: 1B:55:B0:FA:FA:17:44:45:BC:91:A0:7A:12:9E:35:82:D9:36:5E:16:88:2B:A7:4A:70:23:4D:B7:B0:FC:A8:E5
