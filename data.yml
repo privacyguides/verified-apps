@@ -1121,6 +1121,14 @@ packages:
             issue: GH-4460
             apk:
               sha256: 4297596ff296e263b3f0f05add5626a1abb5eb72a27e9715357bfb92460ae19f
+  - package: bitscoper.bitscoper_cyberkit
+    signature:
+      - fingerprint: 11:7B:F0:21:DF:EF:47:FD:61:8B:14:2E:4C:11:6B:00:8E:C4:41:D7:84:6D:EF:D2:3F:B3:07:36:36:70:A9:A0
+        sources:
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4900
+            apk:
+              sha256: 7d32ec2ad23777f352d2d1463b616d368ba12e99cc1097ce0f2f43e0ad6f7a22
   - package: biz.binarysolutions.healthybatterycharging
     signature:
       - fingerprint: EA:F4:52:66:86:4C:7F:DB:07:EB:33:BB:8C:4A:1C:87:25:9F:7E:E2:8F:7D:30:89:10:03:36:AD:26:52:93:C6
