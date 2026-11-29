@@ -27357,6 +27357,19 @@ packages:
             issue: GH-6930
             apk:
               sha256: b21f2341594c01fc935e938e8d7f1e00d91e8897deef1fd3783521489fcca6ba
+  - package: top.yztz.msggo
+    signature:
+      - fingerprint: A8:60:BA:37:87:CA:4C:4C:1A:21:6C:E5:EA:DD:94:87:E2:C5:3F:21:27:2B:4A:C4:CB:45:F8:D0:BB:E1:67:EC
+        sources:
+          - name: Direct APK Link
+            issue: GH-6381
+            apk:
+              sha256: 64a6fcd9face083a2f8507387c4a4243759c4a404d93e44f75fb19c60787a0c3
+              link: https://github.com/yztz/MsgGo/releases/download/3.9/MsgGo-3.9-universal.apk
+          - name: F-Droid
+            issue: GH-6381
+            apk:
+              sha256: cf962c509cd24df327c46fe11972e8d4c54ba7c899dd259d6444a43f0972211e
   - package: trailence.org
     signature:
       - fingerprint: E4:41:B1:56:BC:74:53:5C:82:EB:1A:85:52:12:75:B4:70:B7:38:55:E7:92:A7:BD:E7:E9:CD:45:4F:5D:BB:C5
