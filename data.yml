@@ -5069,6 +5069,19 @@ packages:
             issue: GH-3863
             apk:
               sha256: 2f996e8c82e57ab3d06fa6e268d5d0ac09107a1f11b5a608ac0a3b6f1b13729a
+  - package: com.crome.forecastpoint
+    signature:
+      - fingerprint: 65:1F:70:44:11:D1:54:F8:E6:BD:56:D3:39:C1:C6:0E:3D:FA:24:06:54:99:D9:EF:50:33:61:40:B7:3F:75:33
+        sources:
+          - name: Direct APK Link
+            issue: GH-6872
+            apk:
+              sha256: 476f00fc2300f3268301321ad3b3db20fa78d25c49abf373b465c3647b955eab
+              link: https://github.com/crome1394/point-forecast/releases/download/v1.1.11/app-release-signed.apk
+          - name: F-Droid
+            issue: GH-6872
+            apk:
+              sha256: 843b7efb2a0394d5ed8f632a1ab3aa58b326976da1d406df10f7163f2bc008b1
   - package: com.csc.cpmobile
     signature:
       - fingerprint: 06:13:34:93:07:36:46:75:D2:A8:AA:3E:6A:93:69:BF:9F:1B:1A:99:EF:FC:F3:F8:B4:E0:B7:FC:D6:3B:C2:CA
