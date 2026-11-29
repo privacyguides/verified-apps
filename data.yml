@@ -20272,6 +20272,19 @@ packages:
             issue: GH-3779
             apk:
               sha256: c10172411e7070bf193a6dd5cff522098022e1cf2c13fee42917c8b40ef35b3d
+  - package: io.github.acidefluorhydrique.geminiassist
+    signature:
+      - fingerprint: 52:C6:57:52:11:09:CC:F8:72:79:E4:C1:AA:E4:56:4A:DA:EB:84:D7:E1:70:D6:2B:05:35:9A:AF:79:2C:47:71
+        sources:
+          - name: Direct APK Link
+            issue: GH-6133
+            apk:
+              sha256: ad28a1bd236f1a5d46eb7439f1da2ba482846a232db53087103d681345d9ad00
+              link: https://github.com/AcideFluorhydrique/geminiAssist/releases/download/v1.3/io.github.acidefluorhydrique.geminiassist_4.apk
+          - name: F-Droid
+            issue: GH-6133
+            apk:
+              sha256: 0a6f92a325c36eeb85a476f70081a66fcf114834156dea51fcc4509281bfa6c2
   - package: io.github.akarimarisa.tumblrdownloader
     signature:
       - fingerprint: B8:51:97:50:DE:10:B9:C6:55:19:C0:BB:FA:77:3E:DA:01:70:0A:EB:7E:46:5F:66:09:B4:00:6D:87:D6:E6:F4
