@@ -6314,6 +6314,19 @@ packages:
             issue: GH-1033
             apk:
               sha256: 80878a8fc2aa22ec9383f5176b0f5376116d04911bb72cbf606c0d8ee2a4c947
+  - package: com.github.livingwithhippos.unchained
+    signature:
+      - fingerprint: E6:1E:B9:C3:C9:4D:58:EE:FA:D8:FA:75:C9:E5:31:4C:85:B8:F3:82:8E:A5:F5:FC:DA:5E:26:9F:69:41:18:BA
+        sources:
+          - name: Direct APK Link
+            issue: GH-4810
+            apk:
+              sha256: f3de43be4dedd8463eb2816c04dde2314388c30faf4fef99661b0bf9f40adbe2
+              link: https://github.com/LivingWithHippos/unchained-android/releases/download/v1.8.0/unchained-release-v1.8.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4810
+            apk:
+              sha256: c973409a056426b398b1f0ed60fec04ff567baddd2ac85d7e91019c18f2f44a3
   - package: com.github.metacubex.clash.meta
     signature:
       - fingerprint: B3:91:08:43:CF:3C:45:14:71:5D:8E:86:73:7C:3B:B6:4B:ED:D1:32:E0:D4:D0:51:18:62:3E:7B:DC:54:1A:51
