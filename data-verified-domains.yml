@@ -822,6 +822,17 @@ domains:
           - 2A:38:F9:5D:4E:92:AE:FC:AD:08:0F:B5:DB:02:57:0C:15:26:D2:FD:16:3D:52:F8:23:C9:5E:8D:49:D9:3F:44
           - C2:9F:44:0D:6B:32:FF:86:4D:27:4F:D3:A2:CC:AE:F8:38:53:48:4B:E9:A1:05:A5:57:3B:99:4A:F4:6D:D0:E5
           - FA:C6:17:45:DC:09:03:78:6F:B9:ED:E6:2A:96:2B:39:9F:73:48:F0:BB:6F:89:9B:83:32:66:75:91:03:3B:9C
+  - domain: howwefeel.org
+    method: https
+    issue:
+      - GH-8668
+    checked: "2026-11-29T09:05:15Z"
+    packages:
+      - package: org.howwefeel.moodmeter
+        fingerprints:
+          - 2B:B1:89:EF:FF:CA:86:ED:CE:B1:1E:8E:7F:8B:9D:91:0E:F1:DA:75:17:17:F4:8D:D8:74:5A:59:C4:0A:F1:15
+          - 30:50:4C:68:DE:9C:70:53:E5:0D:62:F9:50:C6:08:68:CD:B8:2B:6F:6B:F6:3C:DC:7B:FF:72:32:83:FF:95:79
+          - AA:5D:E3:E7:C4:41:09:C4:88:24:9E:96:9B:3F:62:3E:91:8E:CB:EE:89:71:93:60:FB:AA:A3:11:59:D8:74:7B
   - domain: innersloth.com
     method: https
     issue:

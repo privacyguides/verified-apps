@@ -29825,6 +29825,16 @@ packages:
             issue: GH-1014
             apk:
               sha256: cb5b7e3bca2a25ca0328ca9bb313060a359ace437044a4278c08d203b80e68d9
+  - package: org.howwefeel.moodmeter
+    signature:
+      - fingerprint: AA:5D:E3:E7:C4:41:09:C4:88:24:9E:96:9B:3F:62:3E:91:8E:CB:EE:89:71:93:60:FB:AA:A3:11:59:D8:74:7B
+        sources:
+          - name: Google Play
+            issue: GH-8668
+            apk:
+              sha256: 55dd0997e452db8fd4dffb9caa4599507044b08d0a785a041e04a358f3c3c976
+          - name: HTTPS Verified Domain
+            issue: GH-8668
   - package: org.hyperstarit.keepitapp
     signature:
       - fingerprint: 2A:51:9C:47:27:95:B0:6B:CC:8E:CA:D1:40:CC:DD:16:CD:36:B5:1B:1A:9C:BA:A8:F6:FE:D3:63:5E:69:3C:3A
