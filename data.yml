@@ -7621,6 +7621,19 @@ packages:
             issue: GH-235
             apk:
               sha256: 313a4b1f7a0245875d4bebdd17b7aa26773e09d348a7eeb336e2ed7f8d8beb66
+  - package: com.glosdalen.app
+    signature:
+      - fingerprint: 02:90:7B:D6:CC:40:41:89:FE:4C:17:D4:29:8A:BF:28:7F:02:05:7D:2E:B9:4E:A5:41:C2:76:3F:A3:D3:83:6A
+        sources:
+          - name: Direct APK Link
+            issue: GH-6597
+            apk:
+              sha256: e979cfcb46a222f72b700a7fc4889424e569a3509a410a470ebf08e7d7b2f1d9
+              link: https://github.com/daniel-freiermuth/glosdalen/releases/download/v2.5.1/release.apk
+          - name: F-Droid
+            issue: GH-6597
+            apk:
+              sha256: e979cfcb46a222f72b700a7fc4889424e569a3509a410a470ebf08e7d7b2f1d9
   - package: com.glovo
     signature:
       - fingerprint: ED:16:9A:0F:CD:88:CD:25:73:45:05:FC:2B:B5:8E:37:DD:EE:43:BD:6A:2E:81:8B:18:7D:E2:A8:09:3E:58:28
