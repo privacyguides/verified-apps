@@ -31188,6 +31188,23 @@ packages:
             issue: GH-5414
             apk:
               sha256: 728c8b436b225890bc1bc06daa82b653c0a61da50868dd09a65427da857a9370
+  - package: ru.netstatus.app
+    signature:
+      - fingerprint: 58:44:D6:44:B8:93:D2:99:A5:9C:F2:CC:DC:97:93:7E:DD:CA:DC:B6:35:C4:AF:EB:D8:D2:B3:C0:F7:E9:09:33
+        sources:
+          - name: Direct APK Link
+            issue: GH-8306
+            apk:
+              sha256: 6506ee35227f0c24757d99dcf652e302d10333b99201cd5e203020cf810c1ab4
+              link: https://github.com/dmitrystarosta/WhiteListCheck/releases/download/v0.6.1/WhiteListCheck_v0.6.1.apk
+          - name: F-Droid
+            issue: GH-8306
+            apk:
+              sha256: 6506ee35227f0c24757d99dcf652e302d10333b99201cd5e203020cf810c1ab4
+          - name: Google Play
+            issue: GH-8306
+            apk:
+              sha256: b89bc08f12399dfc38c98fd8b403a58d39194169c5611e4d4bc4d57b6c922845
   - package: ru.ozon.app.android
     signature:
       - fingerprint: C8:FE:81:75:2C:60:F8:67:F7:80:1E:40:59:A9:98:9C:66:03:51:D4:59:32:3F:22:D9:BC:94:91:82:FD:6D:61
