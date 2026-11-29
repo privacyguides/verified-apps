@@ -27056,6 +27056,19 @@ packages:
             issue: GH-602
             apk:
               sha256: 21d156cbcff6cc6755dde7f0eba4d58163bfd80d8ef26f22bc732697c540fc80
+  - package: razertexz.aninspector
+    signature:
+      - fingerprint: 10:34:29:EE:64:75:82:EB:3A:44:F9:68:50:12:E7:85:97:80:BC:F5:D4:15:1E:2F:86:4A:39:01:5F:F7:75:10
+        sources:
+          - name: Direct APK Link
+            issue: GH-6549
+            apk:
+              sha256: 0dd704af1d7837f0f785a3019f900865db760a4ba3339a84cb3591efe579635b
+              link: https://github.com/RazerTexz/aninspector/releases/download/v1.1.1/AnInspector-1.1.1.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6549
+            apk:
+              sha256: e2de5bcd9e0382b5a418053eec16cf23f2313e6473151538792bbb34a6f7f728
   - package: ridewithvia.rgrtarochester
     signature:
       - fingerprint: 44:29:8F:DF:D9:CD:9D:AF:6E:4C:59:0D:55:B3:02:41:BF:BA:D3:A0:29:CB:1B:2A:33:76:C6:4E:CD:E8:5A:D1
