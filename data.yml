@@ -18813,6 +18813,19 @@ packages:
             issue: GH-4587
             apk:
               sha256: 100c4faf75e817a8d3eb78fec88fdd2de519926ac656512c4da63c1bd3d60a3d
+  - package: io.github.ulysseszh.displaytoggle
+    signature:
+      - fingerprint: 2E:25:E9:43:F5:52:5F:6F:26:33:5D:9B:7B:D8:B7:1E:E4:E7:07:F0:A3:22:6D:A6:BF:7B:CE:03:94:90:F4:FD
+        sources:
+          - name: Direct APK Link
+            issue: GH-5092
+            apk:
+              sha256: 2d1bdb54e87d714b8a5e1c6668a06b5cd4a79f5866240b1f2f2ea86d062f25bb
+              link: https://github.com/UlyssesZh/DisplayToggle/releases/download/v0.1.0/app-release.apk
+          - name: F-Droid
+            issue: GH-5092
+            apk:
+              sha256: 2d1bdb54e87d714b8a5e1c6668a06b5cd4a79f5866240b1f2f2ea86d062f25bb
   - package: io.github.wifi_password_manager
     signature:
       - fingerprint: 34:FF:A2:EE:65:8F:E0:36:B6:C5:D2:92:AE:B2:51:45:DE:69:57:ED:52:ED:D9:9F:4B:EB:8D:6B:36:31:C1:FF
