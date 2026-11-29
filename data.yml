@@ -23646,6 +23646,19 @@ packages:
             issue: GH-2467
             apk:
               sha256: 3634dfc04ec89bb03be2a1ec3a33956f3c51834405aea392e3657c67336761bc
+  - package: net.pgaskin.cmus.android
+    signature:
+      - fingerprint: 08:D4:69:17:A8:18:AD:0C:47:97:33:B4:58:AC:B7:48:8A:4C:C3:9F:0A:5A:20:CC:C6:A3:91:81:B2:FB:8F:55
+        sources:
+          - name: Direct APK Link
+            issue: GH-6472
+            apk:
+              sha256: 54a2c7894120a45933408011c80bb74da1ab3861f2e3cacc8e9e366ad4f226cf
+              link: https://github.com/pgaskin/cmus-android/releases/download/v6/cmus.apk
+          - name: F-Droid
+            issue: GH-6472
+            apk:
+              sha256: 472cf2fddb648607d076a96b25758b62c026a5ef68362906362e730ffc64097b
   - package: net.pgaskin.remotedesktop
     signature:
       - fingerprint: 08:D4:69:17:A8:18:AD:0C:47:97:33:B4:58:AC:B7:48:8A:4C:C3:9F:0A:5A:20:CC:C6:A3:91:81:B2:FB:8F:55
