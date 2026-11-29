@@ -20885,6 +20885,19 @@ packages:
             issue: GH-4247
             apk:
               sha256: 500679e99f0ad15e754100793c81b6a31df883bbd2f32b1360a3a672aee39d61
+  - package: org.jumascola.filmflip
+    signature:
+      - fingerprint: DB:FC:7B:D3:03:41:A6:56:29:7A:C9:75:50:BB:0D:6E:A6:BB:01:51:1F:6F:D3:35:97:39:B7:AB:BA:11:80:A6
+        sources:
+          - name: Direct APK Link
+            issue: GH-4711
+            apk:
+              sha256: 2684e04138e8896d75638c6e024830fbc388450ccd2f586c52af197328df8869
+              link: https://github.com/Jumas-Cola/FilmFlip/releases/download/v1.04/FilmFlip-v1.04.apk
+          - name: F-Droid
+            issue: GH-4711
+            apk:
+              sha256: 45f09be2d5e3ab63d3e1815fcc726efd51bb9bd5df8fc6d343edda6cf5544b4f
   - package: org.jw.jwlibrary.mobile
     signature:
       - fingerprint: 7E:A7:4C:8E:1E:69:F2:35:D6:0A:23:F2:91:7A:4E:C1:9A:0D:1C:BC:73:EB:E4:67:0C:2C:E1:BA:E1:01:4E:5D
