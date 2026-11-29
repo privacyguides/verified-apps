@@ -19740,6 +19740,19 @@ packages:
             issue: GH-1412
             apk:
               sha256: cca674ba96e065d3ed9290c0b9478c8e2b7e57d1685610cee19e6272d8c26148
+  - package: io.atticusc.atmosweather
+    signature:
+      - fingerprint: 30:08:EE:87:7A:1F:FA:5A:45:6C:C9:53:FE:E1:DC:14:DA:D2:76:9C:15:10:81:5E:BB:D2:B2:33:0B:6C:1A:6A
+        sources:
+          - name: Direct APK Link
+            issue: GH-5850
+            apk:
+              sha256: 71fefaa48ddf284af3108a17c7d4e1f641a3c190a2bb8e7cc20f3535e427160f
+              link: https://github.com/atticuscornett/AtmosWeather/releases/download/v3.1.1/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5850
+            apk:
+              sha256: 71fefaa48ddf284af3108a17c7d4e1f641a3c190a2bb8e7cc20f3535e427160f
   - package: io.bloco.snowflake
     signature:
       - fingerprint: 85:36:5A:AF:13:60:C8:8E:7C:81:A2:B8:73:82:E4:C9:2E:AA:41:4E:D3:61:17:F6:5E:D3:0E:A7:FF:6E:48:98
