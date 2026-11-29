@@ -17673,6 +17673,23 @@ packages:
             issue: GH-1078
             apk:
               sha256: 34616ae0f6b13987b097b7f92fe3dcfe5ab630c2000d832449f72426a19499a4
+  - package: io.github.dorumrr.de1984
+    signature:
+      - fingerprint: BA:B2:1C:BE:F4:A2:FF:53:7F:07:9A:50:CE:D1:23:DA:03:35:75:92:55:D9:45:B3:D7:02:F3:B9:7B:FD:57:5A
+        sources:
+          - name: Direct APK Link
+            issue: GH-4763
+            apk:
+              sha256: ac064a48dee902c33fdf9bc5ba517e5bbed7e9c936aff81afa5e6bb7c1807ff6
+              link: https://github.com/dorumrr/de1984/releases/download/v2.6.2/de1984-v2.6.2.apk
+          - name: F-Droid
+            issue: GH-4763
+            apk:
+              sha256: ad1b67887b532c79ce0ddc2b9dba3b2e2120ca4bb56ad30390067d291a010755
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4763
+            apk:
+              sha256: ad1b67887b532c79ce0ddc2b9dba3b2e2120ca4bb56ad30390067d291a010755
   - package: io.github.dorumrr.privacyflip
     signature:
       - fingerprint: 67:BD:90:CA:F5:7E:BC:3C:94:7F:03:7C:B2:62:EB:F6:BD:18:82:93:DB:C9:07:C9:2D:51:92:4F:CF:2B:99:75
