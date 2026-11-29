@@ -16107,6 +16107,19 @@ packages:
             issue: GH-6275
             apk:
               sha256: 76a2a3392c09cf20a73f5287a8f8a5255253e9505753ff49e151753555e74f59
+  - package: com.siddarthkay.nullpointer
+    signature:
+      - fingerprint: 3A:56:E6:54:73:FB:61:56:BC:6C:D0:45:80:63:F5:47:8D:7A:94:A0:22:CD:8A:71:83:16:ED:24:5C:30:54:58
+        sources:
+          - name: Direct APK Link
+            issue: GH-8047
+            apk:
+              sha256: 8acabba51042548acf96d0e24a928752ee5ef6b35052d532333ab780c3b84a9c
+              link: https://github.com/sidtech-solutions/null-pointer/releases/download/v1.1.2/null-pointer-v1.1.2-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-8047
+            apk:
+              sha256: 279eb2d0f3948289b29c59e8d39ec519e5b98f07c2e505115e2570fe91552f36
   - package: com.siddharthagolu.fastlog
     signature:
       - fingerprint: 87:43:8F:24:D4:42:B1:8B:CB:F6:12:F0:12:6A:3C:BD:7A:BE:28:F7:EF:5A:CF:A8:53:FC:18:96:0C:68:F1:E2
