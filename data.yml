@@ -19900,6 +19900,19 @@ packages:
             issue: GH-6108
             apk:
               sha256: d01e76feeb05e4701f3ae382cb71c0a3ebb77039005e5893f8817e1051f8ac28
+  - package: moe.reimu.catshare
+    signature:
+      - fingerprint: FE:BB:51:BA:2F:D1:7A:AB:10:E9:41:5C:31:F2:AA:01:5C:A6:C6:7D:55:43:53:44:55:56:A7:41:92:93:35:79
+        sources:
+          - name: Direct APK Link
+            issue: GH-5095
+            apk:
+              sha256: 0ab2540a8826484ba2fa8c188ffa21771c43fb21fb20f8df6bf8e97e477a56fb
+              link: https://github.com/kmod-midori/CatShare/releases/download/v1.6/app-release.apk
+          - name: F-Droid
+            issue: GH-5095
+            apk:
+              sha256: 0ab2540a8826484ba2fa8c188ffa21771c43fb21fb20f8df6bf8e97e477a56fb
   - package: moe.shizuku.privileged.api
     signature:
       - fingerprint: 26:8B:55:90:E8:68:FB:08:BA:E7:E0:AC:41:35:64:CD:1F:F8:8F:5C:CF:F7:4A:F9:DB:D0:DC:91:8E:30:DB:30
