@@ -12974,6 +12974,19 @@ packages:
             issue: GH-2154
             apk:
               sha256: 4422d0ccbf1c7fd017e289c863d0b7a20938eab73530ecc88433b4d18d56312b
+  - package: com.nitulshah.nudge
+    signature:
+      - fingerprint: EA:38:60:56:C0:1F:66:C3:FF:6C:77:E2:88:E1:9B:99:72:E7:6E:25:D3:66:2C:43:F2:6A:91:B8:4F:EA:6E:DF
+        sources:
+          - name: Direct APK Link
+            issue: GH-7828
+            apk:
+              sha256: 76658240535dfd675a4fad48869ad79567c2567bd067f4ee1b55551db89b23ea
+              link: https://github.com/nituls265/Nudge/releases/download/v1.13/app-foss-release.apk
+          - name: F-Droid
+            issue: GH-7828
+            apk:
+              sha256: 3d1b87e5238ad6687eb5d90e3a594289fcacd2b29519c1718b6ffb1ee29aa48f
   - package: com.nkls.nekovideo
     signature:
       - fingerprint: 94:B5:D6:7B:BC:31:D8:CA:40:3D:C3:1D:CA:C0:0D:85:D1:75:8B:38:CD:C8:A2:5C:DA:A2:22:89:3D:78:BB:24
