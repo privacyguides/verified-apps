@@ -2768,6 +2768,19 @@ packages:
             issue: GH-2185
             apk:
               sha256: 2cda66c742a0a2bbea7d0bddfd931cba210231b33f0368dc94cabe432850dc44
+  - package: com.anysoftkeyboard.janus
+    signature:
+      - fingerprint: 7F:85:11:A4:ED:71:5D:0E:4C:7A:DA:A5:B6:6A:AD:46:34:55:63:7A:60:30:38:83:75:5A:03:DB:7C:F9:53:93
+        sources:
+          - name: Direct APK Link
+            issue: GH-5698
+            apk:
+              sha256: b4b2b51e6cfc27b0a7726e9f4230f95f3542900bb7536333c89bbff83e9f0a5f
+              link: https://github.com/AnySoftKeyboard/janus/releases/download/v0.1.8/app-foss-release.apk
+          - name: F-Droid
+            issue: GH-5698
+            apk:
+              sha256: b4b2b51e6cfc27b0a7726e9f4230f95f3542900bb7536333c89bbff83e9f0a5f
   - package: com.anysoftkeyboard.languagepack.german
     signature:
       - fingerprint: B1:1A:56:5E:AC:7D:5E:B2:32:1B:04:16:B5:2A:84:2B:BC:F9:DB:60:64:10:75:73:46:DC:AA:45:99:95:88:90
