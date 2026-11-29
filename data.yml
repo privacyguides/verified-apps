@@ -18947,6 +18947,23 @@ packages:
             issue: GH-1112
             apk:
               sha256: 22a4d7e5e16f7128093f62fe2b76754e6c760e872cbfa83e37b052a7d0db928c
+  - package: dev.bg.bikebridge
+    signature:
+      - fingerprint: 39:56:53:3C:54:22:18:34:9B:5F:3F:7F:3D:3A:69:26:06:0C:1A:0C:DF:32:D6:E5:8E:A1:DE:3A:36:C2:12:13
+        sources:
+          - name: Direct APK Link
+            issue: GH-6478
+            apk:
+              sha256: af8ac9f384a9c745f05d3c5be900012cf524cb14a61295fd0da2c8ce4cd7c7e1
+              link: https://codeberg.org/bg443/BikeBridge/releases/download/v0.2.0/BikeBridge-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-6478
+            apk:
+              sha256: bf7e57da2a6d7f90f826c9129b5e4e9bfb03c284350c36e80347dbcb2639f448
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6478
+            apk:
+              sha256: bf7e57da2a6d7f90f826c9129b5e4e9bfb03c284350c36e80347dbcb2639f448
   - package: dev.bg.jetbird
     signature:
       - fingerprint: 39:56:53:3C:54:22:18:34:9B:5F:3F:7F:3D:3A:69:26:06:0C:1A:0C:DF:32:D6:E5:8E:A1:DE:3A:36:C2:12:13
