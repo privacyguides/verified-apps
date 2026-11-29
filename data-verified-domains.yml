@@ -1251,6 +1251,17 @@ domains:
           - 2B:EB:D1:89:E8:D3:10:64:01:34:70:56:C9:3D:04:5B:61:E2:0E:22:D0:C3:CB:ED:85:47:4A:EB:00:A3:D1:2A
           - 44:93:2E:A3:5A:17:A2:67:37:2D:71:B5:4D:1A:0C:B3:DA:0D:CA:51:13:E9:44:06:AE:2F:E1:80:90:BA:14:77
           - 7B:04:82:FB:61:2B:D9:C8:70:84:D6:FA:48:F1:C7:BA:A7:F1:A2:2F:47:12:20:CB:A7:F6:42:8D:FB:75:46:2E
+  - domain: rotundtapir.github.io
+    method: https
+    issue:
+      - GH-4933
+    checked: "2026-11-29T00:39:05Z"
+    packages:
+      - package: io.github.rotundtapir.fivehundred
+        fingerprints:
+          - 13:78:C0:29:31:95:31:5C:AB:D1:97:36:C2:C1:07:1C:35:26:95:B7:C8:52:0D:CC:E3:E6:96:F6:5D:01:67:D9
+          - 66:17:29:35:A4:6E:66:28:76:97:29:57:2B:3B:E1:6B:37:4B:F0:21:06:64:DA:C7:21:26:19:CB:38:8A:FD:A2
+          - 86:C4:86:10:5E:D5:06:2B:90:81:5F:EC:97:31:10:29:AB:55:69:73:59:26:C3:23:C7:89:6C:8D:64:B7:8D:65
   - domain: shopify.com
     method: https
     issue:

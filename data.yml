@@ -18392,6 +18392,21 @@ packages:
             issue: GH-1895
             apk:
               sha256: eabf6e05df9992a35fb50e6f61bbf3ee91d4e507806c023da0d9d89d36a861ac
+  - package: io.github.rotundtapir.fivehundred
+    signature:
+      - fingerprint: 86:C4:86:10:5E:D5:06:2B:90:81:5F:EC:97:31:10:29:AB:55:69:73:59:26:C3:23:C7:89:6C:8D:64:B7:8D:65
+        sources:
+          - name: Direct APK Link
+            issue: GH-4933
+            apk:
+              sha256: 80d4f5bf297bf50be4ae4584ef0c5e51a871487969163bd6d069db77cde11bca
+              link: https://github.com/rotundtapir/500/releases/download/v0.6.0/app-foss-release.apk
+          - name: F-Droid
+            issue: GH-4933
+            apk:
+              sha256: db215475793097c05098ef541939274d789be75ee41924477381e75637dc99ee
+          - name: HTTPS Verified Domain
+            issue: GH-4933
   - package: io.github.rumcajs.offlinewebsearch
     signature:
       - fingerprint: 42:EC:CC:9B:71:7A:05:01:3F:3B:E1:22:2D:C5:76:F6:0F:25:5D:69:9D:EE:79:A8:BF:24:5F:86:4E:AE:A2:FC
