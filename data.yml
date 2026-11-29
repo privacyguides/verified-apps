@@ -12728,6 +12728,19 @@ packages:
               sha256: 0c5c2348edadbb76d57822ea8d47d21cf0f6172597f46ae78736323a00b9ec55
           - name: HTTPS Verified Domain
             issue: GH-6689
+  - package: com.stopptanz.app
+    signature:
+      - fingerprint: 56:2D:C0:44:16:C5:4A:34:E2:7C:53:DF:7F:18:10:36:8D:BA:B9:A9:94:36:7F:C0:18:B4:7C:95:B3:3C:D9:03
+        sources:
+          - name: Direct APK Link
+            issue: GH-4928
+            apk:
+              sha256: fb4c28a1ffb6c23c7f97840d4f4daec0009be383ed71ecbad5d4fcb52427712d
+              link: https://github.com/Dehalion/stopptanz/releases/download/v1.2.3/stopptanz-v1.2.3-build6.apk
+          - name: F-Droid
+            issue: GH-4928
+            apk:
+              sha256: fb4c28a1ffb6c23c7f97840d4f4daec0009be383ed71ecbad5d4fcb52427712d
   - package: com.stoutner.privacybrowser.standard
     signature:
       - fingerprint: F9:76:14:DC:96:96:4B:EA:2E:4F:A6:6B:24:60:8A:51:0A:87:B3:B1:E0:1B:A6:8E:07:53:C0:99:13:3A:87:68
