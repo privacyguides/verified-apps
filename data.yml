@@ -5128,6 +5128,19 @@ packages:
             issue: GH-3285
             apk:
               sha256: 60ced4454d13dbc837955cd95ccbf0614c9fbd1f42b33fb08be1f8956d116fa6
+  - package: com.emanuelef.remote_capture
+    signature:
+      - fingerprint: CA:59:62:2B:E5:FE:D9:9A:07:2A:4B:03:E9:A1:AA:05:AC:26:35:4D:3F:FB:1A:2C:72:08:CD:D7:55:46:34:56
+        sources:
+          - name: Direct APK Link
+            issue: GH-4762
+            apk:
+              sha256: eb85cdaad99481d368b5f2810fec41e0ec8f05838103bf7a974243a8e2e8e3e0
+              link: https://github.com/emanuele-f/PCAPdroid/releases/download/v2.0.0/PCAPdroid_v2.0.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4762
+            apk:
+              sha256: 3568ed4b172269e23f0e22930ef49f15bb98816c1411cceddfae5765a1b383b7
   - package: com.emirates.ek.android
     signature:
       - fingerprint: 04:E4:8B:97:C2:75:7E:BE:EE:D9:4D:8A:1C:5E:F3:F0:05:E5:43:7E:1E:76:5C:5F:7B:61:11:4E:D4:60:11:BE
