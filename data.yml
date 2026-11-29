@@ -15345,6 +15345,12 @@ packages:
               sha256: b05dfc2182b42ed4afd166a5360c2aeecb748bdd0be9e44da3c6ecc96db3b866
   - package: com.sadellie.unitto
     signature:
+      - fingerprint: 37:50:D8:F7:67:C4:DE:B8:CE:10:94:44:C6:73:91:9C:C0:D2:8B:A1:06:9C:97:42:D1:D9:5F:2A:21:19:BF:19
+        sources:
+          - name: F-Droid
+            issue: GH-7947
+            apk:
+              sha256: 84867d992141704758dd24f6a89e1b9642aa4655c82ada5613ed562426fa936c
       - fingerprint: B2:D9:93:8C:97:FA:77:DF:78:14:2C:31:1D:23:4A:AE:9E:70:6F:10:CC:BA:16:7F:2A:2A:3E:33:52:8C:1D:CF
         sources:
           - name: Direct APK Link
