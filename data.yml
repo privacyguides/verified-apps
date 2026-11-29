@@ -22595,6 +22595,19 @@ packages:
             issue: GH-7132
             apk:
               sha256: 8fb3c8b7b11c85803a807d5c730d8b05abbc2925c1cade5922c96d9fc438a93d
+  - package: io.github.an_dr_eas_k.ncphotowidget
+    signature:
+      - fingerprint: D6:2E:3D:3A:C4:B6:A6:19:23:26:38:D5:CC:E4:A1:2A:6E:B5:A2:45:EF:B7:FB:D2:79:5E:C6:A8:FC:F1:6A:7D
+        sources:
+          - name: Direct APK Link
+            issue: GH-7436
+            apk:
+              sha256: e4edcc90bcefee8c3c58003e9dd252f68c0264563447579ec83a4c61ad619cdb
+              link: https://github.com/an-dr-eas-k/nc-photo-widget/releases/download/v1.1/nc-photo-widget-1.1.apk
+          - name: F-Droid
+            issue: GH-7436
+            apk:
+              sha256: 7fd73633c311c88edaf32829157bc08b975c4f84656cb09db6d2de0439647dcd
   - package: io.github.anka1981.weckmich
     signature:
       - fingerprint: C8:86:86:4A:57:7B:34:47:7B:BF:C7:C2:8F:81:F7:DF:B9:72:AC:8A:5C:9C:C9:04:5C:84:BA:AC:E3:FE:C6:D8
