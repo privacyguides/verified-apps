@@ -16606,6 +16606,19 @@ packages:
             issue: GH-7362
             apk:
               sha256: c9e23095cacc502e9f65011b9e148018c9d495389be56194f0f4a350590d5501
+  - package: de.ericz.worldclockv2
+    signature:
+      - fingerprint: 9A:E8:7F:0C:E8:6C:9E:E8:31:8B:56:D5:63:6D:9D:29:11:01:00:E2:E7:38:7D:A5:F2:E5:7D:68:57:09:0B:CC
+        sources:
+          - name: Direct APK Link
+            issue: GH-5690
+            apk:
+              sha256: 67b08d3bcd7587e2cac5e0af179f06cc1b6299d213c3010eb1a982ce2ebcccec
+              link: https://github.com/EricZeller/flutter-world-clock-v2/releases/download/v1.7.4/worldclockv2_v1.7.4_android_arm64.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5690
+            apk:
+              sha256: 23a77aec596b4a6528933168629646710e4ff60da2fb550071c02a145f2530d2
   - package: de.fampopprol.dhbwhorb
     signature:
       - fingerprint: 79:3E:F7:80:12:18:84:36:3F:90:CF:84:10:C9:86:A5:3C:82:FF:84:08:F8:ED:C9:EF:95:0C:B5:24:CB:5F:62
