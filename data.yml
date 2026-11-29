@@ -27709,6 +27709,14 @@ packages:
             issue: GH-2933
             apk:
               sha256: 37780e9511bb5e70f83b875fe4f83cd858a58691dd4462b2b9098943aa16094f
+  - package: net.one97.paytm
+    signature:
+      - fingerprint: 6C:C2:6C:FC:E7:EF:3E:83:91:02:D1:9D:A8:3B:E4:CA:A8:55:12:0B:35:1D:94:92:87:D0:5A:06:A2:EA:65:CA
+        sources:
+          - name: Google Play
+            issue: GH-8466
+            apk:
+              sha256: 469831f02ebc39bd940eedcdfc709e40334a6b13687411d12db250d7645425ec
   - package: net.oneplus.forums
     signature:
       - fingerprint: |-
