@@ -17134,6 +17134,19 @@ packages:
             issue: GH-1225
             apk:
               sha256: b801504d9629ced0c9609e51c76655aee5e0f0135e78c00a421c15e6430c9103
+  - package: de.kewl.boatspeedy
+    signature:
+      - fingerprint: 29:A1:75:5E:6B:EF:88:FE:A9:19:42:63:A3:9F:AE:BA:71:49:6A:16:24:8B:B5:2B:49:D3:C4:10:77:42:57:6D
+        sources:
+          - name: Direct APK Link
+            issue: GH-6035
+            apk:
+              sha256: 5834c11b3bb17e13fc3ad5f6884f0f2139644bbe311b74a4025d0f91b9973392
+              link: https://github.com/Glenn-Dandy/BoatSpeedy/releases/download/v1.4.1/BoatSpeedy-v1.4.1-release.apk
+          - name: F-Droid
+            issue: GH-6035
+            apk:
+              sha256: 3f1c3d6955a295547710429ab095a27c6a8db766287b427a8e61d9d33ce44b54
   - package: de.komoot.android
     signature:
       - fingerprint: FD:AE:45:0B:98:A6:FF:14:22:9C:44:F2:FC:B2:2A:B4:A2:E9:DF:EF:63:4D:3B:FC:4A:D1:B7:96:0D:01:1A:A8
