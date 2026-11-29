@@ -20874,6 +20874,19 @@ packages:
             issue: GH-4751
             apk:
               sha256: da5d1c458dd2ae9652101a34ebe07d82f84c2caa45a31fa8b422c5d5fd6fcb4d
+  - package: me.rosuh.easywatermark
+    signature:
+      - fingerprint: B3:BF:50:59:57:D1:F1:C6:FE:2B:C5:7D:4D:28:FE:06:74:AA:16:C4:AB:BB:2A:82:4A:98:8D:AA:DF:F4:D9:71
+        sources:
+          - name: Direct APK Link
+            issue: GH-5504
+            apk:
+              sha256: 2c8dd6d43e19b44771d45009832c4c3526fe25f3a5b8aae2d94db66483f2b7f8
+              link: https://github.com/rosuH/EasyWatermark/releases/download/3.0.0/EasyWatermark-3.0.0-30000-signed.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5504
+            apk:
+              sha256: ad9d1cf6da2e201957b065c692b4c4e148208e082a82c29ec7d7a9b1e6e8ecc0
   - package: me.sankethbk.dairyapp
     signature:
       - fingerprint: 54:20:DC:09:66:39:61:B3:64:F8:21:53:2C:A1:14:54:4F:F6:F9:59:D6:BA:80:E6:05:CC:6D:E7:F3:AB:7B:B0
