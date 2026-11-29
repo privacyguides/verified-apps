@@ -27553,6 +27553,23 @@ packages:
             issue: GH-307
             apk:
               sha256: eff8c24e315f0d54a2545bba8e3dc10121e18d173cdca4a89f3f69e7be0c4922
+  - package: org.evsyukov.shareding
+    signature:
+      - fingerprint: 36:93:CA:80:CB:FC:0D:7B:30:A4:03:F4:9C:25:63:7D:78:B1:2D:1A:19:6B:DE:C3:98:F4:13:FB:56:A8:65:7E
+        sources:
+          - name: Direct APK Link
+            issue: GH-7739
+            apk:
+              sha256: 5fa30e7cd229ec4014c1c7cf994150ed282c7506fe5866b0dc1bc7b16aa23c0f
+              link: https://github.com/juev/shareding/releases/download/v0.3.0/ShareDing-v0.3.0.apk
+          - name: F-Droid
+            issue: GH-7739
+            apk:
+              sha256: 231a8d8b84a99dfef27e36fe82fcf3d3fecde5cabc2db2fb91c513d766575c26
+          - name: Google Play
+            issue: GH-7739
+            apk:
+              sha256: 1a96032395ba5f52032af9de80412da0233c52708ee4edf567ce14df86d874ec
   - package: org.exbin.bined.editor.android
     signature:
       - fingerprint: 82:CF:99:8B:AE:CB:F6:BA:C9:2C:47:62:7B:06:C3:52:A7:26:1C:C0:84:0F:DC:BD:E1:39:49:44:E9:4B:A9:46
