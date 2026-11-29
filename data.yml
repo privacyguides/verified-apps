@@ -19604,6 +19604,14 @@ packages:
             issue: GH-2307
             apk:
               sha256: 4fa9c352a5dfc3a2161e9797b225bbbb9b20c5fbd897fd5dcf95064a3a19e4f1
+  - package: com.youmusic.magictiles
+    signature:
+      - fingerprint: 3A:A9:A5:C7:FC:34:C7:C3:0A:A4:A8:A0:8C:7C:0F:61:6E:06:83:20:43:AD:D4:07:E9:64:71:51:67:2A:B8:79
+        sources:
+          - name: Google Play
+            issue: GH-8485
+            apk:
+              sha256: 0e97e1067b4b63867de653cb7ab483ecb3692e5cb48478bc62831ba3e29b2ae0
   - package: com.youneedabudget.evergreen.app
     signature:
       - fingerprint: 1A:9D:B5:68:EE:A7:A3:C7:AD:C6:46:21:11:FE:1A:51:8A:AC:C5:DF:8A:47:A6:C3:EB:BC:4F:63:8A:5C:CB:1C
