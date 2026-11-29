@@ -21411,6 +21411,19 @@ packages:
             issue: GH-6548
             apk:
               sha256: 151e02b669d018f5623b9a7995599ce535654378fb8d07894377eaffcc0b882d
+  - package: dev.astraedus.nudge
+    signature:
+      - fingerprint: 16:42:98:10:9C:7B:19:5A:0D:EA:96:D0:17:69:4A:C5:B1:36:B5:2F:6E:16:5B:A4:17:D3:F3:F1:CD:92:C0:66
+        sources:
+          - name: Direct APK Link
+            issue: GH-8214
+            apk:
+              sha256: 514b624a2b844975713928371759896c88b1b65f5623524adcf0d49bd9553a3d
+              link: https://github.com/astraedus/nudge/releases/download/v1.30.1/nudge-v1.30.1.apk
+          - name: F-Droid
+            issue: GH-8214
+            apk:
+              sha256: bbad77906271cff93b35d6ae3d616e9878ef57f3ec712f4cfaf95e27556278e9
   - package: dev.atajan.lingva_android
     signature:
       - fingerprint: C2:0D:C5:ED:06:3B:D7:91:B4:6D:07:A7:35:ED:E1:67:C8:BB:52:4A:8C:9C:5B:D1:90:F6:E0:69:08:75:DF:F8
