@@ -9633,6 +9633,19 @@ packages:
             issue: GH-1444
             apk:
               sha256: e2da6978c346e7a7805d52186eefecc25d93d9fb8dec3054bdf509e2e596d6e5
+  - package: com.ivarna.fluxlinux
+    signature:
+      - fingerprint: 34:F0:11:66:0E:5B:B7:14:0D:E5:45:2E:16:9E:13:99:FD:0E:65:86:74:6D:AA:54:31:D2:9D:63:7F:6D:1A:3C
+        sources:
+          - name: Direct APK Link
+            issue: GH-7371
+            apk:
+              sha256: 7e2648aa6039d5bf31776120180ed2a46b7e861b9a91883f4736d1c90a270d81
+              link: https://github.com/zenithblue-oss/fluxlinux/releases/download/v2.0.1/app-release.apk
+          - name: F-Droid
+            issue: GH-7371
+            apk:
+              sha256: 7e2648aa6039d5bf31776120180ed2a46b7e861b9a91883f4736d1c90a270d81
   - package: com.iwadjp.pixeltagdrawer
     signature:
       - fingerprint: 3C:AE:2B:8C:34:11:74:C9:2A:91:93:4B:46:89:52:7F:2A:C6:80:15:06:44:D2:D7:9B:C3:12:C7:1E:18:94:DF
