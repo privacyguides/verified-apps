@@ -13119,6 +13119,19 @@ packages:
             issue: GH-1624
             apk:
               sha256: 77d64f300534f9068fb8441fc62d8baa97698d2cf5e7b04e5133f0736399fc59
+  - package: com.nothingsecure
+    signature:
+      - fingerprint: 91:96:48:0B:D9:B6:5C:A5:B8:F2:54:60:AD:9F:41:11:03:C6:63:EF:C7:97:87:BC:A9:B1:CA:03:A1:B8:46:72
+        sources:
+          - name: Direct APK Link
+            issue: GH-7803
+            apk:
+              sha256: 9ae5c24e66019ecc6a4af3c8ffc5fc4a9fb2e02d87c34adce4acac584a593253
+              link: https://github.com/cuadratico/NowiVault/releases/download/V1.4.23-Castlevania/NowiVault.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-7803
+            apk:
+              sha256: 9ae5c24e66019ecc6a4af3c8ffc5fc4a9fb2e02d87c34adce4acac584a593253
   - package: com.noty.app
     signature:
       - fingerprint: C1:12:91:80:4C:FF:F1:C4:DF:08:BD:52:37:92:F6:4C:84:E0:3C:27:6A:B4:77:32:D9:FC:3E:3F:62:F7:8D:92
