@@ -18570,6 +18570,19 @@ packages:
             issue: GH-1615
             apk:
               sha256: 2d2d1fb4c9e8b998bc0003211bf024a068e71aa486377d292d51fdd2223955f0
+  - package: io.github.wiiznokes.gitnote
+    signature:
+      - fingerprint: 02:B7:5E:94:35:70:9E:A9:03:52:23:74:BD:CB:EC:52:8C:F1:CD:12:77:14:74:F1:D5:8E:61:EA:F0:56:5F:BB
+        sources:
+          - name: Direct APK Link
+            issue: GH-4980
+            apk:
+              sha256: 44302b500cfc55476448c2cebec7906d95d14fefe84c625f534507b58f66ce57
+              link: https://github.com/wiiznokes/gitnote/releases/download/26.08.1/gitnote-release-26.08.1.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4980
+            apk:
+              sha256: a7af732f2a389bc621c1e694fda0bcce1b19b0c859d4752449bb12a311d603de
   - package: io.github.yamin8000.dooz
     signature:
       - fingerprint: C5:FC:36:A2:D1:80:57:15:5A:47:1F:45:62:16:F0:B1:F0:77:55:F3:31:47:F9:38:C9:2E:A6:27:5D:CE:D4:D2
