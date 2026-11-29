@@ -12134,6 +12134,19 @@ packages:
               sha256: a2e831a276acb24c1c8b7c92cd7a184f78a760c1ce2754f92324fee31ce84e24
           - name: HTTPS Verified Domain
             issue: GH-2584
+  - package: com.openapps.fintrack
+    signature:
+      - fingerprint: 68:EB:C8:89:43:C4:A7:35:29:E7:D0:1E:C8:02:F9:FF:3A:96:5B:05:3C:8A:40:70:23:7B:6D:A7:A4:ED:F5:90
+        sources:
+          - name: Direct APK Link
+            issue: GH-6497
+            apk:
+              sha256: b7b94f9dfa5b7d74b5779622bb49b12b3c5217f349cd7cc961eab63ad929be32
+              link: https://github.com/Dozzeyy/FinTrack/releases/download/v1.0.22/app-release.apk
+          - name: F-Droid
+            issue: GH-6497
+            apk:
+              sha256: 64f9f4f46bb0dc1ad8b271f52e81d9fb9d17eead8c676bea2d0c6b2d57759f7b
   - package: com.openappslabs.coffee
     signature:
       - fingerprint: D7:53:F0:B3:16:7E:CB:F2:AD:DF:BC:4F:D5:D1:52:C1:20:4C:9C:63:6B:BD:8D:CF:90:EC:89:40:6A:A6:BB:1C
