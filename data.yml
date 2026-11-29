@@ -13245,6 +13245,19 @@ packages:
             issue: GH-6172
             apk:
               sha256: 14498d597c892317603446f97bfb32cbe47f8126ac081647d1dbd12244048f41
+  - package: com.pyu.koremd
+    signature:
+      - fingerprint: 3F:30:3C:4A:CE:C7:4C:A8:23:CB:E6:E0:CE:5D:7C:4C:B7:00:A8:B6:CE:38:98:CB:E9:49:20:BD:3D:BB:41:B0
+        sources:
+          - name: Direct APK Link
+            issue: GH-6723
+            apk:
+              sha256: db2a28bf74b64cff5f49bdbf87cc727dc5028c2329966c2fe792e57a47761688
+              link: https://github.com/PYU224/koremd/releases/download/v1.1.11/koremd-v1.1.11.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6723
+            apk:
+              sha256: db2a28bf74b64cff5f49bdbf87cc727dc5028c2329966c2fe792e57a47761688
   - package: com.q2e.pawtucket5040android.pcumobile.uwnmobile
     signature:
       - fingerprint: 2C:0A:A9:4C:64:24:91:D7:D3:A9:F8:57:F9:9E:D4:1C:00:8B:B4:28:F0:D0:E8:5B:4F:08:9A:E1:3E:E6:AD:41
