@@ -27308,6 +27308,19 @@ packages:
             issue: GH-3378
             apk:
               sha256: 4ef33956dd116bd417047f65bc5edf9b36d37582045b5b9c0e6f97d6a9de3e62
+  - package: org.mlm.renamite
+    signature:
+      - fingerprint: 4A:ED:2F:69:1D:F6:4A:7B:0F:EA:25:A6:B8:C8:01:83:C6:DC:52:0E:04:9D:AC:01:78:DE:FA:1D:64:72:22:8F
+        sources:
+          - name: Direct APK Link
+            issue: GH-7187
+            apk:
+              sha256: c94fa9354355813447bdae70160d31de961bc56cb051ee3e261f22b08529c141
+              link: https://github.com/mlm-games/renamite/releases/download/v0.3.16/renamite-0.3.16-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-7187
+            apk:
+              sha256: dc86c54bf4e160738cbbb80e0fa737f257320dcbec857473b35804f9f3dcd44f
   - package: org.mlm.yadaw
     signature:
       - fingerprint: 4A:ED:2F:69:1D:F6:4A:7B:0F:EA:25:A6:B8:C8:01:83:C6:DC:52:0E:04:9D:AC:01:78:DE:FA:1D:64:72:22:8F
