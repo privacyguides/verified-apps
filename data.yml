@@ -13796,6 +13796,14 @@ packages:
             issue: GH-8329
             apk:
               sha256: cad2a3fc0320402883024841194d238e3ccfb6b8e6a82dfc61c927e7ac0fc4aa
+  - package: com.openbubbles.openpigeon
+    signature:
+      - fingerprint: CB:77:DB:97:3F:D8:CE:CD:55:75:B0:85:92:F4:4C:F5:4C:25:DE:21:B7:95:3F:ED:45:7C:BD:F4:36:D4:01:1D
+        sources:
+          - name: Google Play
+            issue: GH-8416
+            apk:
+              sha256: 0500eccff59cee2c5e312c316c5fbaec37a085e67e6b42d8de7d41c9cbe9510c
   - package: com.opengps.altlocationservices
     signature:
       - fingerprint: 17:6F:CB:25:25:57:3E:5B:E8:E1:CB:3A:49:6D:D9:7B:13:7E:81:CA:5B:88:7A:1D:32:CB:89:4B:4E:57:17:B4
