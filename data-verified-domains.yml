@@ -1099,7 +1099,7 @@ domains:
     method: https
     issue:
       - GH-7721
-    checked: "2026-11-02T20:43:07Z"
+    checked: "2026-11-30T16:02:05Z"
     packages:
       - package: com.monero.app
         fingerprints:
