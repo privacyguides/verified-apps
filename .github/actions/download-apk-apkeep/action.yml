@@ -24,7 +24,7 @@ runs:
   using: composite
   steps:
     - name: Install Rust toolchain
-      uses: actions-rust-lang/setup-rust-toolchain@166cdcfd11aee3cb47222f9ddb555ce30ddb9659 # v1.17.0
+      uses: actions-rust-lang/setup-rust-toolchain@a188e68d0fd2bd36ad51dccb2b07ba6e75105f30 # v2.0.1
       with:
         rustflags: ''
         cache-shared-key: apkeep-${{ inputs.apkeepVersion }}
@@ -41,7 +41,7 @@ runs:
 
     - name: Restore APK cache
       id: apkCache
-      uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       with:
         path: ${{ runner.temp }}/apkeep-${{ inputs.source }}-apk-cache
         key: apkeep-${{ inputs.source }}-${{ inputs.packageName }}
