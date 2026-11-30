@@ -689,6 +689,7 @@ jobs:
           NUMBER: ${{ github.event.issue.number }}
           STORE_MATCHES: ${{ steps.count.outputs.storeMatches }}
           STORE_SIGNED: ${{ steps.count.outputs.storeSigned }}
+          DOMAIN_STATUS: ${{ needs.domainCheck.outputs.status }}
         run: |
           set -euo pipefail
           label_args=()
@@ -697,6 +698,7 @@ jobs:
           done < <(jq -r '.[] | select(.equal and .label != "") | .label' "${RUNNER_TEMP}/sources.json")
           if [[ "$STORE_MATCHES" == "0" ]]; then label_args+=(--add-label "No Store Match"); fi
           if [[ "$STORE_SIGNED" == "true" ]]; then label_args+=(--add-label "Store Signed"); fi
+          if [[ "$DOMAIN_STATUS" == "allowed" ]]; then label_args+=(--add-label "Domain Verified"); fi
           if [[ ${#label_args[@]} -gt 0 ]]; then
             gh issue edit "$NUMBER" --repo "$GH_REPO" "${label_args[@]}"
           fi
