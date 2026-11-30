@@ -1,0 +1,94 @@
+name: Debug certificate in the wild
+description: "[For advanced users] Report apps using debug certificates"
+title: "[Debug Cert]: "
+labels:
+  - Debug Certificate
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is for reporting apps which appear to be using debug certificates in the wild.
+        You have probably found this form because our companion app brought you to this page.
+        
+        We are using this form to survey the prevalence of apps using the default signing certificates in
+        Android Studio, and to assess whether developers should be informed about potential security issues.
+ 
+  - type: markdown
+    attributes:
+      value: |
+        ## Submission
+
+        This form is for reporting apps you have **personally** checked in [Verified Apps](https://github.com/privacyguides/verified-apps-android).
+        You will need Verified Apps (or AppVerifier) to copy certain information from and paste in the fields below.
+
+  - type: textarea
+    id: verificationInfo
+    attributes:
+      label: Verification info
+      description: |
+        In AppVerifier, open the app you're submitting, click "Copy Verification Info" and then paste the resultant string exactly here.
+      placeholder: |
+        com.example.appname
+        3A:04:A8:0B:2A:88:33:4C:...
+      render: text
+    validations:
+      required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        ## Survey
+
+        Please share where you obtained this app so that we can assess this submission.
+
+  - type: dropdown
+    id: appSource
+    attributes:
+      label: Submitted app source
+      description: Where did you download the app you're submitting a hash for?
+      options:
+        - Google Play / Aurora Store
+        - F-Droid
+        - Accrescent
+        - GitHub
+        - GitLab
+        - Codeberg
+        - Developer's Website
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: appSourceOther
+    attributes:
+      label: Other app source
+      description: |
+        If you obtained this app from the developer's website, git repo, custom F-Droid repo, or
+        another source, please share exactly where you obtained this app.
+      placeholder: https://example.com/fdroid/repo
+
+  - type: dropdown
+    id: verifier
+    attributes:
+      label: Verifying app
+      description: Where did you find the signature for this app?
+      options:
+        - Verified Apps (@privacyguides)
+        - AppVerifier (@soupslurpr)
+        - AppVerifierBG (@roundsalmon4)
+        - apksigner CLI
+        - Other
+
+  - type: dropdown
+    id: verifierSource
+    attributes:
+      label: Verifying app source
+      description: Where did you download that verifying app?
+      options:
+        - Privacy Guides F-Droid Repo
+        - Official F-Droid Repo
+        - IzzyOnDroid F-Droid Repo
+        - GitHub Releases
+        - Accrescent
+        - GrapheneOS App Store
+        - Other download source
