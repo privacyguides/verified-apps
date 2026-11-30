@@ -362,7 +362,7 @@ jobs:
 
           first_line="Verify ${#results[@]} domains via domain verification"
           if [[ ${#results[@]} -eq 1 ]]; then
-            first_line="Verify domain $(jq -r '.domain' "${results[0]}") from $(jq -r '.issueRef' "${results[0]}")"
+            first_line="$(jq -r '.issueRef' "${results[0]}"): Verify domain $(jq -r '.domain' "${results[0]}")"
           fi
           {
             printf '%s\n\n' "$first_line"
