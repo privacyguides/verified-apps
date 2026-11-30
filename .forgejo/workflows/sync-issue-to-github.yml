@@ -41,7 +41,9 @@ jobs:
           fi
 
       # The body ends with a "Submission Source" section naming the Codeberg issue. The GitHub
-      # workflows read it to mirror comments, labels and state back.
+      # workflows read it to mirror comments, labels and state back. Codeberg has no Debug
+      # Certificate label, so a report is known by the title its form sets; GitHub's duplicate
+      # check skips issues with that label.
       - name: Build the GitHub issue
         if: steps.event.outputs.path != ''
         env:
@@ -54,7 +56,10 @@ jobs:
               (if (.issue.body // "") != "" then .issue.body + "\n\n" else "" end)
               + "### Submission Source\n\nExternal: CB-\(.issue.number)\n"
             ),
-            labels: ["Import Codeberg"]
+            labels: (
+              ["Import Codeberg"]
+              + (if (.issue.title | startswith("[Debug Cert]:")) then ["Debug Certificate"] else [] end)
+            )
           }' "$EVENT_PATH" > "${RUNNER_TEMP}/github-issue.json"
 
       - name: Create the issue on GitHub

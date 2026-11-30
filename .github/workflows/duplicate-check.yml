@@ -15,7 +15,13 @@ jobs:
     runs-on: ubuntu-latest
     # The issue form adds Run Checks, and new-submission.yml then runs this same check. Running
     # it here as well closed each duplicate twice, with two comments.
-    if: ${{ !contains(github.event.issue.labels.*.name, 'Run Checks') }}
+    # A debug certificate report is not a submission. An app that is already in data.yml is the
+    # case it reports, so it is never a duplicate of that entry.
+    if: >-
+      ${{
+        !contains(github.event.issue.labels.*.name, 'Run Checks') &&
+        !contains(github.event.issue.labels.*.name, 'Debug Certificate')
+      }}
     outputs:
       packageName: ${{ steps.parsed.outputs.packageName }}
       packageSignature: ${{ steps.parsed.outputs.packageSignature }}
