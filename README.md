@@ -4,6 +4,16 @@ Privacy Guides is building a database of Android app signing certificate hashes 
 
 **Discussions:** Please discuss anything related to this project [on the Privacy Guides forum](https://discuss.privacyguides.net/t/submit-android-apps-to-our-appverifier-database/38125).
 
+## Companion App
+
+<a href="https://privacyguides.github.io/fdroid/repo/" target="_blank">
+<img height="80" alt="Get it on F-Droid" src="https://github.com/user-attachments/assets/a32cb526-6158-4045-b686-9e03979e07d7" /></a>
+
+We have **Verified Apps** [companion app](https://github.com/privacyguides/verified-apps-android) you can install to check your apps against this database, and to easily submit new apps (see below). There are multiple download sources listed on the app's [GitHub Releases](https://github.com/privacyguides/verified-apps-android/releases) page.
+
+> [!TIP]
+> We recommend adding [our F-Droid repo](https://privacyguides.github.io/fdroid/repo) to F-Droid to install this app. This enables updates from multiple officially-run mirrors, including ones which work without DNS, and ones that work on the Tor network.
+
 ## Submissions
 
 We need you to submit any apps you have installed on your phone [in a new GitHub issue here](https://github.com/privacyguides/verified-apps/issues/new?template=app-submission.yml).
