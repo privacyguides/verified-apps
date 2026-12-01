@@ -5570,10 +5570,15 @@ packages:
     signature:
       - fingerprint: B2:50:64:99:BE:A1:C5:A6:E6:58:F0:7B:E6:77:3F:E4:86:99:9D:C1:24:20:4C:65:22:AF:74:07:50:3A:C9:F9
         sources:
-          - name: F-Droid
-            issue: GH-7192
+          - name: Direct APK Link
+            issue: GH-3735
             apk:
-              sha256: d4711e9141215633de367af4d375788b3a21a0fdfc57a0b96bba956c503d3f60
+              sha256: 526be2613d83c51d08b0de4b8ce42c0239e955c33014709714809c62a7046363
+              link: https://github.com/chenxiaolong/RSAF/releases/download/v4.7/RSAF-4.7-arm64-v8a-release.apk
+          - name: F-Droid
+            issue: GH-3735
+            apk:
+              sha256: 861068bca353ed30dd8e97af104210ee752dca4fcfbe7e99d5522e60c9317c54
   - package: com.chilllive.chillwallpaperproject
     signature:
       - fingerprint: B3:79:89:49:8C:9E:28:30:F3:EF:B6:F5:02:10:2D:66:2A:CC:A8:85:1E:2C:CE:04:15:9C:29:94:D7:BE:45:56
