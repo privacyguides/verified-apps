@@ -31054,10 +31054,15 @@ packages:
     signature:
       - fingerprint: AF:FD:B1:24:D3:F4:72:0C:2F:98:DB:CA:9E:AC:BA:05:14:FB:A4:30:6E:20:A2:78:6C:86:1C:3C:0D:6F:F2:92
         sources:
-          - name: F-Droid
-            issue: GH-8064
+          - name: Direct APK Link
+            issue: GH-5259
             apk:
-              sha256: ef50f14a68b6b63a263cb9681b0da9a56bbd5df1258087d0e20a841b5502b514
+              sha256: 5ebd41a295b028467d4e3486938496fefa401f0b74c4f580fd89b98feda022ea
+              link: https://github.com/FossifyOrg/Documents/releases/download/1.0.1/documents-6-foss-release.apk
+          - name: F-Droid
+            issue: GH-5259
+            apk:
+              sha256: 448b5a6fb5a7b5814519174844b1c054d48ce200e9c3e4ae2dc3294ab0eabe5c
           - name: F-Droid (IzzyOnDroid)
             issue: GH-8064
             apk:
