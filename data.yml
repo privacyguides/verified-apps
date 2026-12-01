@@ -19944,6 +19944,14 @@ packages:
             apk:
               sha256: 7ae8d6c5358410bf96c2b14d46eb7f210f9c173a8f1f8f82b5e3ccef1cdc46e5
               link: https://github.com/Windscribe/Android-App/releases/download/v4.0/mobile.apk
+  - package: com.windyty.android
+    signature:
+      - fingerprint: 48:7E:86:1A:84:06:4F:74:74:20:69:E3:06:27:59:F2:73:F3:90:9E:D7:FF:24:2D:37:E8:20:6A:A3:08:26:63
+        sources:
+          - name: Google Play
+            issue: GH-8788
+            apk:
+              sha256: c2b79bd40f8191fc8b210daf9e68a209c71f065f7ea9d802d457466401fa1640
   - package: com.wire
     signature:
       - fingerprint: 15:97:EE:68:B7:B4:F7:4E:47:EE:6F:AB:1F:BD:D3:15:5C:36:5E:48:BA:81:97:E0:45:C4:9A:C4:ED:A3:E6:3B
