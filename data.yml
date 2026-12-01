@@ -27824,6 +27824,19 @@ packages:
             issue: CB-187
             apk:
               sha256: c60a321fddd3a245e52a3eadc111ac4497f6de77bf064f48c4bacb6f77ab8d48
+  - package: la.daube.photochiotte
+    signature:
+      - fingerprint: 06:BB:A7:DE:DE:94:71:D7:64:B3:07:DD:06:49:CF:68:E1:9B:40:85:3B:BA:E8:A2:6D:5F:C6:C7:93:8D:AC:B8
+        sources:
+          - name: Direct APK Link
+            issue: GH-6427
+            apk:
+              sha256: c68a1d1cce56b5dfe6a662a0faf7bb83ca38b9a9087da7de669370e380e616fe
+              link: https://codeberg.org/LaDaube/PhotoChiotte/releases/download/v1.74/la.daube.photochiotte_75.apk
+          - name: F-Droid
+            issue: GH-6427
+            apk:
+              sha256: c8896d0f5a4c1424c6770ed5e5d0ef601bc4959ab221bb4864fc1a15c03cf3ff
   - package: life.andre.message487
     signature:
       - fingerprint: 8A:01:4A:2A:55:8A:75:B5:F9:00:EE:0C:33:CD:50:F2:4B:74:32:73:49:12:40:66:99:FC:08:86:67:47:F8:22
