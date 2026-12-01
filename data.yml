@@ -31976,6 +31976,23 @@ packages:
             issue: GH-1800
             apk:
               sha256: 13f66412384dcd7b6da9d085fc3288ea6298ebfbaa22bd79d7e7e7b3e041bc08
+  - package: org.osservatorionessuno.bugbane.beta
+    signature:
+      - fingerprint: 8D:30:1B:7E:49:10:6B:30:01:1F:E3:6D:86:9F:FD:31:3C:E8:11:5A:44:F4:C4:AB:DF:D4:8F:85:07:B4:2C:50
+        sources:
+          - name: Direct APK Link
+            issue: GH-5241
+            apk:
+              sha256: a5012464d1193a21dab9f9167e5f0f52e6ba6e53e9a3516d276b58118e5a44a5
+              link: https://github.com/osservatorionessuno/bugbane/releases/download/0.2.3-beta/bugbane-0.2.3-beta.apk
+          - name: F-Droid
+            issue: GH-5241
+            apk:
+              sha256: a5012464d1193a21dab9f9167e5f0f52e6ba6e53e9a3516d276b58118e5a44a5
+          - name: Google Play
+            issue: GH-5241
+            apk:
+              sha256: fab698537b4973eb7d06be64e34691c9f0acfa85f6983a8d9de6f209c3f0cfaa
   - package: org.outline.android.client
     signature:
       - fingerprint: F7:86:8B:84:26:94:A7:93:D2:AF:E4:71:CE:10:79:77:3C:9C:7C:52:8A:51:85:CB:41:5C:8D:CC:BF:1B:78:4D
