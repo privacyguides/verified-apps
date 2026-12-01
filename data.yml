@@ -6040,14 +6040,19 @@ packages:
     signature:
       - fingerprint: AB:F5:AD:29:11:FE:31:91:6F:4E:25:5C:17:33:A3:F6:BC:2C:AB:2F:28:16:C9:58:7D:E1:1A:41:58:71:AF:07
         sources:
+          - name: Direct APK Link
+            issue: CB-192
+            apk:
+              sha256: a9b236688970ad066a3ac3838a8ad4996e66c788646ec7dff1efc869a3bc79a7
+              link: https://github.com/christianrowlands/android-network-survey/releases/download/v1.56/networksurvey-1.56-cdr-universal-release.apk
           - name: F-Droid
-            issue: GH-7632
+            issue: CB-192
             apk:
-              sha256: df38aeb4575052831f0c77d7920a7acd25428b9a4fa607690782d074effe906e
+              sha256: 940e676f0e834f27f75cc4a7067227037b6d8618b148101b41154545ea1dca0c
           - name: F-Droid (IzzyOnDroid)
-            issue: GH-7632
+            issue: CB-192
             apk:
-              sha256: 2c4218eef1bfb7258578d01d2e76c1fd84373bdf7c581b6a20d6e31d9a343340
+              sha256: 77c3f4054f7ea5b50a8e5ffcc6acbc5711bfa3e5dc8482ac0b18a58817c2edd8
   - package: com.credly.android
     signature:
       - fingerprint: 32:0C:26:77:50:FB:C9:87:CD:63:0F:4E:E7:C2:14:DB:ED:2B:AF:D2:5D:68:DB:C2:26:8A:86:05:3D:01:76:1B
