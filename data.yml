@@ -20007,6 +20007,14 @@ packages:
             issue: GH-6832
             apk:
               sha256: 72a14ebb210a141c4a6f3db8d8c0a8205dbbdefd7106c8502e0b0d4cdbb587ec
+  - package: com.wnep.localtv
+    signature:
+      - fingerprint: B7:F4:61:85:9A:DC:5A:AF:FB:3B:55:4B:7C:28:C5:DE:C1:1A:B1:51:DC:E0:73:04:FC:33:B3:45:1E:CB:C9:70
+        sources:
+          - name: Google Play
+            issue: GH-8775
+            apk:
+              sha256: 054a75d2c52874759717ecf38cfc12dc2917c0a897808aa5ea46aacf46427e48
   - package: com.wolt.android
     signature:
       - fingerprint: 16:E0:AA:B4:BD:52:D9:99:8E:59:87:CA:20:7F:71:6B:CE:82:07:B7:47:4D:44:DE:51:F0:6D:FD:3D:C9:54:B7
