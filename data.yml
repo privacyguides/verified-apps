@@ -13665,6 +13665,12 @@ packages:
             apk:
               sha256: 2c901e9c697d3e52a6ae2b8f87d9edb0a34c74ea91f3b90c9b33d4447e89bf5c
               link: https://github.com/aleksey-saenko/MusicRecognizer/releases/download/v1.16.0/Audile_v1.16.0_github.apk
+      - fingerprint: F4:66:CA:A1:DF:0D:C2:CB:11:A7:AC:78:F5:E0:86:7A:E3:0A:A8:A4:60:F2:22:BE:96:CC:D8:EA:41:25:47:11
+        sources:
+          - name: F-Droid
+            issue: GH-1176
+            apk:
+              sha256: 7a7079a029e373693b23dab734531a581285b913be27aab837e77ac2c1b42667
   - package: com.ms.office365admin
     signature:
       - fingerprint: B9:25:13:6F:3E:A7:C0:A1:95:16:90:A1:AB:31:39:10:DA:81:F4:09:94:A8:53:42:EC:62:28:88:F1:28:70:51
