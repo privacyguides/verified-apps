@@ -28692,6 +28692,19 @@ packages:
             issue: GH-3607
             apk:
               sha256: a37f56c0b387074a5f6e5894e7fa923644ea7a51a44e414818e4aa1e9a572369
+  - package: micro.repl.ma7moud3ly
+    signature:
+      - fingerprint: E6:32:30:3F:5C:22:A8:AE:C2:16:5F:8C:A7:5C:F1:1D:13:76:EB:45:6B:BA:92:DC:62:1E:44:64:C6:81:84:89
+        sources:
+          - name: Direct APK Link
+            issue: GH-5647
+            apk:
+              sha256: 604d9c731eee10a28b27f426fbb7a5fe57335efbe6c31edf56bb656af3a7078e
+              link: https://github.com/Ma7moud3ly/micro-repl/releases/download/v3.1/micro-repl-v3.1.apk
+          - name: F-Droid
+            issue: GH-5647
+            apk:
+              sha256: c6e2a1db204160ba7fd289eeaadc3f0dd4341756552789802455b34379a98da7
   - package: ml.docilealligator.infinityforreddit.patreon
     signature:
       - fingerprint: C7:32:45:6D:26:23:0C:D9:86:F3:08:27:37:E7:B9:19:07:C7:88:8A:CB:02:2B:9B:19:15:C5:2F:04:55:C9:D2
