@@ -18460,6 +18460,14 @@ packages:
             issue: GH-1057
             apk:
               sha256: 857886974a556c7759816b68b585766b0e24564f124d2aa9ec8dc11e1840710a
+  - package: com.tribtv.wtic
+    signature:
+      - fingerprint: 6D:80:94:24:12:FF:8E:42:47:FE:9D:5B:7B:38:00:C4:4B:40:B5:C8:0D:1A:A1:89:67:F3:AC:F8:24:A8:A4:A3
+        sources:
+          - name: Google Play
+            issue: GH-8745
+            apk:
+              sha256: 37d644b13b4ba33511ed08ecf526c9996f5e12464a7f333da0d310d412a8ac2d
   - package: com.trikset.gamepad2
     signature:
       - fingerprint: 72:FE:BA:E4:8A:BF:51:62:C1:B8:2B:F1:7D:02:AE:6F:0A:37:30:FA:E3:F3:75:E9:54:6E:EE:E7:C4:04:7F:A3
