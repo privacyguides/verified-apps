@@ -23952,6 +23952,12 @@ packages:
             issue: GH-1808
             apk:
               sha256: e19896b4e74642b8de05f91231466a16758dc12d1d0ba12f8d1cd109684971a7
+      - fingerprint: D4:9B:85:6E:CE:6B:40:02:F8:24:BD:3F:50:03:72:2A:8B:76:FA:AC:14:E3:73:69:6A:15:DE:30:97:DC:74:73
+        sources:
+          - name: Google Play
+            issue: GH-8818
+            apk:
+              sha256: f36d50ca034a28727d0c5262f70fe3ab02da26b6f7fd54ff7bb93c03abb1b782
   - package: eu.darken.myperm
     signature:
       - fingerprint: A9:AD:5C:88:55:01:4D:4B:CA:1C:3D:4E:60:A0:83:AE:36:2D:19:77:89:7B:9A:C3:BE:20:82:FD:DF:0D:9C:7F
