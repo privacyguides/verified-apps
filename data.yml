@@ -20070,6 +20070,14 @@ packages:
             issue: GH-8761
             apk:
               sha256: 5a1805c355409cc91b5be73b006e48550a10ba726e9d2ea9741967a90a31166d
+  - package: com.wtol.android.weather
+    signature:
+      - fingerprint: CC:FF:A5:B8:C8:8E:28:FC:B8:85:0F:BA:84:D7:08:04:63:26:CD:0C:C3:17:98:6D:A0:C5:62:FB:49:91:AC:A6
+        sources:
+          - name: Google Play
+            issue: GH-8777
+            apk:
+              sha256: 66a0a54dd0ac6489b0e756426673f87d463c6c2a1e809f38147309623f0631fa
   - package: com.x8bit.bitwarden
     signature:
       - fingerprint: 24:E0:6C:04:C2:08:04:8F:19:F1:C9:93:B4:DD:A4:43:0E:A8:B0:6D:B8:37:5E:A0:E3:7B:83:46:96:B9:AC:3A
