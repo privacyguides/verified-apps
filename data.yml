@@ -7310,6 +7310,12 @@ packages:
               sha256: 60ced4454d13dbc837955cd95ccbf0614c9fbd1f42b33fb08be1f8956d116fa6
   - package: com.emanuelef.remote_capture
     signature:
+      - fingerprint: 9F:DD:93:B6:2B:CC:95:E8:6F:F6:81:A4:01:F8:16:53:E3:76:26:E8:33:69:A3:E1:92:E0:60:F2:A3:CA:14:7D
+        sources:
+          - name: F-Droid
+            issue: GH-8870
+            apk:
+              sha256: df09eb93051cdefd461adddfb2fd6966c5ff1f27a707097b3ca8147e2a199baf
       - fingerprint: CA:59:62:2B:E5:FE:D9:9A:07:2A:4B:03:E9:A1:AA:05:AC:26:35:4D:3F:FB:1A:2C:72:08:CD:D7:55:46:34:56
         sources:
           - name: Direct APK Link
