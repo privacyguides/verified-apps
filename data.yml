@@ -21014,6 +21014,12 @@ packages:
               sha256: 3b5fb3924d6061a38c16cb6b0e1c591580e07a968110555fba2bba0946bbf29f
   - package: de.benibela.videlibri
     signature:
+      - fingerprint: 2C:71:B4:A7:96:C4:72:3D:31:97:6A:76:27:03:94:F0:68:5F:CC:7F:96:90:2C:0D:12:E8:09:12:D9:AB:BA:D0
+        sources:
+          - name: F-Droid
+            issue: GH-8845
+            apk:
+              sha256: e101fc8256997a55875dc8dd62ac3fab3cbc0e1d32822da5ef73a78beaa9e735
       - fingerprint: 38:89:88:E3:A5:3B:6F:91:D1:AE:39:78:4E:A4:B5:F1:A1:2B:22:D3:4F:8E:33:63:E5:C7:F7:0A:1C:57:A6:F4
         sources:
           - name: Direct APK Link
