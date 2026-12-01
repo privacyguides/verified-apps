@@ -4292,6 +4292,14 @@ packages:
             issue: GH-7991
             apk:
               sha256: d11096c38e9b2d1a20537075b1575b44d3149cf29d2f6caded958476dbdc8bf5
+  - package: com.belo.id3197
+    signature:
+      - fingerprint: 36:B5:93:CE:E0:EF:E9:5F:C2:E1:58:7A:25:EF:F6:E1:14:C6:2F:1F:9A:9F:00:CB:3B:9B:4A:51:3E:27:86:41
+        sources:
+          - name: Google Play
+            issue: GH-8747
+            apk:
+              sha256: d0948c15a7d7f1f6b01f1a4b11d87223133d955a1f59d8d3f5f99dae86b836b5
   - package: com.bendigobank.aussie
     signature:
       - fingerprint: D6:0D:16:FA:01:73:6D:C5:A9:B4:94:D6:48:74:3A:CE:AC:49:22:30:4F:00:0B:6A:CB:12:F7:5B:00:31:37:C0
