@@ -27870,6 +27870,12 @@ packages:
             apk:
               sha256: 646eb4564c71b0817ace6474e92c169da16630d58826c43e0fe648896311ec94
               link: https://github.com/rafaelvcaetano/melonDS-android/releases/download/2.0.1/app-gitHub-prod-release.apk
+      - fingerprint: B9:6C:FB:4C:86:11:A6:E7:A1:0D:D4:08:F2:42:02:58:C9:BB:B3:0C:E3:80:06:21:6C:E6:63:35:8A:AB:15:23
+        sources:
+          - name: Google Play
+            issue: GH-8814
+            apk:
+              sha256: 6f74db8d43fce7f531e05528fa5f7d97a079ee93747720fd34af7a52b3891977
   - package: me.magnum.melonds.nightly
     signature:
       - fingerprint: 04:93:BB:87:49:28:9F:03:04:CC:86:84:89:DD:68:B9:30:C1:9C:CC:4D:CE:2D:A8:76:BF:E6:B9:BD:BA:BE:BC
