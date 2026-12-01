@@ -33646,6 +33646,14 @@ packages:
             issue: GH-7776
             apk:
               sha256: 7332c61b21abeec06e078490dd90f3dc9d8d34d743b197164ec024e0a6c0faf4
+  - package: wni.WeathernewsTouch.jp
+    signature:
+      - fingerprint: 6C:CB:0E:E3:A9:83:9B:5A:7C:2B:0E:1E:B8:A7:44:B7:3C:73:0A:46:95:86:34:07:EF:DA:6F:92:DD:17:98:D9
+        sources:
+          - name: Google Play
+            issue: GH-8786
+            apk:
+              sha256: ed5274ef26bdab9ccb766539f2b867ee15ac72aec4c81d933c8fdf45bf489404
   - package: works.bru
     signature:
       - fingerprint: 09:CC:90:C8:D6:56:1D:EE:F6:14:CF:37:E4:D3:95:8F:47:62:A8:AF:76:70:63:C1:6C:17:71:06:BA:61:63:10
