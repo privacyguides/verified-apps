@@ -1002,10 +1002,15 @@ packages:
     signature:
       - fingerprint: 4A:3F:71:11:42:25:08:05:C7:BB:5C:0A:5A:32:87:63:1B:DB:94:88:16:E6:F4:AF:C9:52:4D:0E:B4:6B:6B:1B
         sources:
-          - name: F-Droid
-            issue: GH-6105
+          - name: Direct APK Link
+            issue: GH-5580
             apk:
-              sha256: 952253d8ed2d13f4865bf144a8b6d77bd5afa5e27580db54bb7b55bf3bd4ad6b
+              sha256: f617f77975d79e4827de015179e844eb81b6891b704a2f2b7b77a7bb2395ebea
+              link: https://github.com/Hamza417/Inure/releases/download/build107.2.2/app-github-release.apk
+          - name: F-Droid
+            issue: GH-5580
+            apk:
+              sha256: a268b5e68ebb80651a6eef4e93ee05dd486f56300a1b91d292c30702874b4f07
           - name: F-Droid (IzzyOnDroid)
             issue: GH-6105
             apk:
