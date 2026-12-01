@@ -1970,6 +1970,12 @@ packages:
               sha256: 89976c70f8dbbc7bdd15551386e551f735a989167a9287f37b08104f742c2ab2
   - package: ch.rmy.android.http_shortcuts
     signature:
+      - fingerprint: 26:00:69:20:71:48:47:E0:06:A2:3B:CB:87:6F:93:94:12:7E:D4:7D:37:5E:09:71:CF:90:9C:4E:A3:F4:86:06
+        sources:
+          - name: Google Play
+            issue: GH-8694
+            apk:
+              sha256: 89a0ba0409f0627ce9737c79a6351117f8250017b87d0d7d55fa31e91ccc4f2a
       - fingerprint: B6:DE:3C:05:4F:09:81:3F:D6:C0:33:BC:CF:D6:4A:AB:FB:C6:36:80:A7:EB:BC:AC:64:E9:AE:14:E5:54:7A:5F
         sources:
           - name: F-Droid
