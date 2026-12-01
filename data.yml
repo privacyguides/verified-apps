@@ -12917,6 +12917,16 @@ packages:
             issue: GH-2198
             apk:
               sha256: 19f09d0494e5a3a1d8e84d92237b1c9d92c2bb1240ce16730ce5789e35722a4b
+  - package: com.mobi2go.edojapan
+    signature:
+      - fingerprint: |-
+          7F:98:5A:65:6B:BE:D0:FA:4C:82:17:C4:CF:76:ED:9A:DE:3A:6E:25:E9:2B:66:DE:9F:9C:37:D7:CF:A2:0C:EC
+          B8:EB:EB:64:58:AD:32:D7:0F:B0:F1:2F:D9:5F:A1:FF:E7:EA:03:48:B6:28:EC:61:36:63:23:F4:30:62:6B:C7
+        sources:
+          - name: Google Play
+            issue: GH-8711
+            apk:
+              sha256: 59d6e053e7b9e39c4b7d3855cfafd0574cdb7e60f78480238eb9320e8ed4e9b9
   - package: com.mobile.balanz.droid
     signature:
       - fingerprint: 0C:63:83:6B:16:04:45:BF:35:70:0D:0C:F3:91:C8:28:65:B8:D1:CB:DF:5D:2B:C7:3F:24:AB:C2:58:3E:FC:BB
