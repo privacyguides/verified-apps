@@ -10574,6 +10574,11 @@ packages:
     signature:
       - fingerprint: 4E:D2:01:42:CD:62:20:59:8A:57:3D:2D:F2:92:7B:5F:23:9D:B2:62:CE:2D:6C:84:CD:AC:50:7A:A5:B3:2C:5F
         sources:
+          - name: Direct APK Link
+            issue: GH-2748
+            apk:
+              sha256: 26afe2242ad52911ea82514a603c03cebbb9caaea81dd9c9f4989c6047f6e0d9
+              link: https://github.com/gwitko/Conduit/releases/download/v1.4.8/app-arm64-v8a-release.apk
           - name: F-Droid
             issue: GH-6681
             apk:
