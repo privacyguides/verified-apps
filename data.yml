@@ -8149,6 +8149,11 @@ packages:
     signature:
       - fingerprint: B2:D8:A4:70:8B:05:94:73:D9:04:D0:F8:27:07:D7:1E:3E:72:58:6F:50:BA:2D:11:83:CC:FA:B1:DF:D8:45:C4
         sources:
+          - name: Direct APK Link
+            issue: GH-4355
+            apk:
+              sha256: 2ce6716cc2d9362e68d216c2fa1b7b2617b20a71155713594b0da532c537269b
+              link: https://github.com/flashsphere/private-dns-qs/releases/download/v2.4/PrivateDnsQS-v2.4-nolauncher-release.apk
           - name: F-Droid (IzzyOnDroid)
             issue: GH-7704
             apk:
