@@ -13093,6 +13093,14 @@ packages:
             issue: GH-8749
             apk:
               sha256: 1368ce7ce0990dd3864fdce8bfaf5fcd3a94ac6dec38564bff66b596b9924ddb
+  - package: com.mobdub.channel.KIII
+    signature:
+      - fingerprint: 77:3F:96:5B:29:9B:77:3F:88:20:25:6E:72:1D:7C:C8:4B:50:80:21:44:A9:08:9A:54:A0:E3:B8:0A:09:C6:D0
+        sources:
+          - name: Google Play
+            issue: GH-8753
+            apk:
+              sha256: a722bbbb70957d3961d42450510881763f1e6a34b209ab95f1125c886c7c8e88
   - package: com.mobdub.channel.KYTX
     signature:
       - fingerprint: 77:3F:96:5B:29:9B:77:3F:88:20:25:6E:72:1D:7C:C8:4B:50:80:21:44:A9:08:9A:54:A0:E3:B8:0A:09:C6:D0
