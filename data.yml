@@ -25638,14 +25638,19 @@ packages:
     signature:
       - fingerprint: DC:42:17:20:3A:72:84:BD:15:9D:7B:86:3B:79:90:62:00:69:C7:92:9D:6F:5A:51:F5:9A:32:1E:77:F1:8D:4C
         sources:
+          - name: Direct APK Link
+            issue: GH-5084
+            apk:
+              sha256: 0ff9a694fcdb2dafd5661cac285a49b4541c7b33bc38e8e1aebaffa5a48e34b2
+              link: https://github.com/DP-Hridayan/aShellYou/releases/download/v7.4.0/aShellYou-v7.4.0-fdroid-release.apk
           - name: F-Droid
             issue: GH-6107
             apk:
               sha256: 3dbf1e7b25d9f1c99b98eb8c36c6850344fe56b9c742366020f421293b254e21
           - name: F-Droid (IzzyOnDroid)
-            issue: GH-6107
+            issue: GH-5084
             apk:
-              sha256: 3dbf1e7b25d9f1c99b98eb8c36c6850344fe56b9c742366020f421293b254e21
+              sha256: b6e56566eeb16cc5e7cc606ce76cbd6f0b380b1401132907f74785dcad1d92c9
   - package: in.kawaiis.journal
     signature:
       - fingerprint: 1B:B6:00:3D:99:5C:D1:27:F4:1F:2F:A7:36:01:A0:85:5F:6A:9D:CF:1E:A3:DD:EC:91:CD:05:1C:0B:65:CC:50
