@@ -6582,6 +6582,14 @@ packages:
             issue: GH-8482
             apk:
               sha256: 93853c1b1a30650bbc6ffbc80141fd031e704fb22e6bbe3105b91a54f0bc3235
+  - package: com.dispatch.droid.wbns10tv
+    signature:
+      - fingerprint: FD:06:55:1E:C8:1F:21:4A:64:3F:FF:D0:46:1E:F2:BA:8B:1F:F2:2C:3D:FB:DD:4A:AB:2D:25:9F:76:69:16:93
+        sources:
+          - name: Google Play
+            issue: GH-8726
+            apk:
+              sha256: 86b4773171c923371645dd39b1f262da98db766a6794496c20a2645e5e2614ee
   - package: com.dkbcodefactory.banking
     signature:
       - fingerprint: 5D:05:DB:A0:59:56:18:C0:39:D9:60:BA:75:DA:3E:10:78:51:DC:3D:2F:AE:E4:C8:C0:C6:20:94:17:51:E5:F7
