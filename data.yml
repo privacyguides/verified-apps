@@ -25817,6 +25817,11 @@ packages:
     signature:
       - fingerprint: A9:FB:AC:6C:49:8F:7A:D8:E7:C5:68:49:AF:E4:38:81:96:6B:ED:2E:D2:BC:1D:D1:C7:3D:0F:FE:0B:9E:BE:BA
         sources:
+          - name: Direct APK Link
+            issue: GH-5712
+            apk:
+              sha256: f6b37b6f92439af405b44ddfb6dea8a9f67d9c0be5ab24217e9f42470957afdd
+              link: https://github.com/andrewpozdnakov7-jpg/Dashchan_2/releases/download/3.2.42/Slooop-3.2.42-11220-ffmpeg8-all-abi-signed.apk
           - name: F-Droid
             issue: GH-6788
             apk:
