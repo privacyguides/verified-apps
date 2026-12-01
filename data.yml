@@ -4429,6 +4429,19 @@ packages:
             issue: GH-7772
             apk:
               sha256: acc4c2c51d4a78eb74e0e0bca7c634e0db2cd69c74aabf5ef6bf55eac771c7a7
+  - package: com.bernaferrari.changedetection
+    signature:
+      - fingerprint: 63:8F:43:BD:68:6D:D7:C8:56:AC:4E:63:54:49:A1:2E:D8:58:3A:D2:EF:A2:23:5B:BF:23:40:36:47:6F:7B:82
+        sources:
+          - name: Direct APK Link
+            issue: GH-2549
+            apk:
+              sha256: 2e9b9425dacb87a02f28343540ad586daa01f238beb9b61debb4fb63c0d6a6db
+              link: https://f-droid.org/repo/com.bernaferrari.changedetection_32.apk
+          - name: F-Droid
+            issue: GH-2549
+            apk:
+              sha256: 09b63e5c6091b2d2f0f0be440ba8ff9667045061ba568d993c5299ef142df9f2
   - package: com.best.deskclock
     signature:
       - fingerprint: 91:AE:C6:48:08:91:8F:21:CF:EC:27:33:9C:C5:BD:3F:52:97:59:FC:79:AC:32:BA:43:79:53:15:95:BD:37:5C
