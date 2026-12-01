@@ -7212,6 +7212,14 @@ packages:
             issue: GH-5976
             apk:
               sha256: 1df5eb50e199ee789c3520cb1b85f24ca4c83b8f6825562f068b80d71b41f4b2
+  - package: com.etips.tokyo.travel.guide
+    signature:
+      - fingerprint: 03:B7:AE:BD:F0:B1:3D:F5:AB:59:BD:78:5D:48:0D:26:17:C7:BF:3E:A2:1B:C0:34:10:D9:AC:77:26:50:CE:DB
+        sources:
+          - name: Google Play
+            issue: GH-8717
+            apk:
+              sha256: ebb4523482cc2150e86f979b3a1ed834d755632816fb98f250174cec24a13874
   - package: com.etoro.openbook
     signature:
       - fingerprint: 8B:5F:4A:8F:51:CB:26:F2:C1:78:10:D1:B5:C9:3C:1E:13:15:6D:C3:E5:EE:69:55:69:E9:16:D3:F6:BE:5D:E8
