@@ -21030,6 +21030,19 @@ packages:
             issue: GH-8423
             apk:
               sha256: f3e1863916eead54284fcf0bfabe65de63c1491dcb139b739e67dddb23fab4d4
+  - package: com.zygisk_enc.RecorderX
+    signature:
+      - fingerprint: E3:A4:8D:62:65:8A:10:46:71:08:12:6D:D5:F8:88:98:D1:CA:5B:9F:94:BB:EE:CF:F7:08:F8:0D:BD:1C:BC:A1
+        sources:
+          - name: Direct APK Link
+            issue: GH-4076
+            apk:
+              sha256: 0fc6acfbfe17b944ebd2733fc63d286168a4aa8a5c8df0f52e9029afff9bf49a
+              link: https://github.com/snap24/RecorderX/releases/download/v3.0.1/RecorderX-signed-v3.0.1.apk
+          - name: F-Droid
+            issue: GH-4076
+            apk:
+              sha256: ac88a556c080d8421d56c9de3c1f76895d227aab65afdc99f22eb76987a5e9d5
   - package: com.zygisk_enc.notivault
     signature:
       - fingerprint: E3:A4:8D:62:65:8A:10:46:71:08:12:6D:D5:F8:88:98:D1:CA:5B:9F:94:BB:EE:CF:F7:08:F8:0D:BD:1C:BC:A1
