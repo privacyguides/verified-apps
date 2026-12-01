@@ -20104,6 +20104,14 @@ packages:
             issue: GH-8777
             apk:
               sha256: 66a0a54dd0ac6489b0e756426673f87d463c6c2a1e809f38147309623f0631fa
+  - package: com.wunderground.android.weather
+    signature:
+      - fingerprint: BA:EA:21:6A:BC:DB:F0:16:25:D1:0A:85:84:53:C1:C8:79:E4:51:BA:5C:4D:DA:3E:CA:77:C0:8C:6E:20:C8:CD
+        sources:
+          - name: Google Play
+            issue: GH-8787
+            apk:
+              sha256: 28a5f9ae7d69bd49b209e0148d3cbcad6b823a746497e852e3944fe96b3d4cfd
   - package: com.wzzm.android.weather
     signature:
       - fingerprint: CC:FF:A5:B8:C8:8E:28:FC:B8:85:0F:BA:84:D7:08:04:63:26:CD:0C:C3:17:98:6D:A0:C5:62:FB:49:91:AC:A6
