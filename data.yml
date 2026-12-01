@@ -29445,6 +29445,23 @@ packages:
             issue: GH-5420
             apk:
               sha256: 04d3f7a566ba522932b4caf4a4c4ab257a319d8898eb9af68bcf92e37dd04167
+  - package: neth.iecal.curbox
+    signature:
+      - fingerprint: C3:56:01:75:57:56:EC:D8:87:CF:3F:15:4D:45:A5:B8:7C:8D:D1:9B:6A:04:4D:41:1A:77:39:E2:B8:8C:2D:E9
+        sources:
+          - name: Direct APK Link
+            issue: GH-2440
+            apk:
+              sha256: 9646ae1a2853b47b2b27ebdff1c0911091fb3a37d412f01c0a018784593d5603
+              link: https://github.com/nethical6/curbox/releases/download/1/curbox-1-fdroid.apk
+          - name: F-Droid
+            issue: GH-2440
+            apk:
+              sha256: 9691fae66c64df616f855933250c605d89dbc152502f5cedcb1b590310b51b34
+          - name: Google Play
+            issue: GH-2440
+            apk:
+              sha256: f1c4c8cd595177bea8c1f1eab2bacf6674d20aefabe9b87e5000f037b835cfe8
   - package: network.loki.messenger.fdroid
     signature:
       - fingerprint: 99:1C:37:C7:C7:62:F6:D4:4B:99:94:C4:AE:06:6A:51:84:91:95:61:B8:3C:8A:FD:7A:35:13:DA:A6:93:A8:9A
