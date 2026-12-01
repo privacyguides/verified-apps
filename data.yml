@@ -6624,6 +6624,14 @@ packages:
             issue: GH-6487
             apk:
               sha256: bb6a30e27ed10d2d41d689ea2c568706f1c86cb0f54d2efc7896cdf0baa74042
+  - package: com.doapps.android.mln.MLN_02c81d50e7a767c8153677647dbfd406
+    signature:
+      - fingerprint: 8C:D0:14:BE:B4:1A:59:45:00:6C:03:43:78:49:16:DF:3D:A7:3A:41:B0:13:FF:78:D9:F5:35:A6:0C:37:D9:EA
+        sources:
+          - name: Google Play
+            issue: GH-8732
+            apk:
+              sha256: 34c00909fa1861eda8ed42feb2f3ff706d13f26ec3552bee745d6e9da1826e98
   - package: com.doapps.android.mln.MLN_61930f86521c97f776f54356358d2dc2
     signature:
       - fingerprint: 8C:D0:14:BE:B4:1A:59:45:00:6C:03:43:78:49:16:DF:3D:A7:3A:41:B0:13:FF:78:D9:F5:35:A6:0C:37:D9:EA
