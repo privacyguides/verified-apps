@@ -25797,6 +25797,19 @@ packages:
             issue: GH-1984
             apk:
               sha256: 28fc2639f7816278313dab245c18eb6df7697bd024e5324560e51f472e10ce3f
+  - package: io.github.Prestgg.oxu
+    signature:
+      - fingerprint: 87:8D:A0:D9:5A:3B:68:20:E2:6F:96:1D:15:0C:32:00:13:FF:18:65:9C:D4:18:3C:54:8D:C8:49:A4:C8:FF:0B
+        sources:
+          - name: Direct APK Link
+            issue: GH-7745
+            apk:
+              sha256: 1cd2d9331c7ca6e76e71253a650403e31699609c414a869e7bec64bfc6990281
+              link: https://github.com/Prestgg1/oxu/releases/download/v1.0.1/app-release.apk
+          - name: F-Droid
+            issue: GH-7745
+            apk:
+              sha256: 16d254f8c79ba7d110fd1ee13d6324fb0f8703c24d3280eb06a1018a65feaad1
   - package: io.github.RealEarthling.epoch
     signature:
       - fingerprint: 72:63:C0:BF:CE:95:B6:25:83:95:98:B0:1F:DC:C6:95:C0:4C:DB:E6:DD:4F:A3:4A:02:A2:D3:AD:25:22:C2:46
