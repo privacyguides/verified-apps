@@ -20935,6 +20935,12 @@ packages:
             issue: GH-1928
             apk:
               sha256: 1aa109ab1d3946886a4197f38a8956a396d484db893c280156e34a7047e6eb7c
+      - fingerprint: C5:2B:B5:36:AD:CF:EA:92:53:B4:57:F7:10:BF:27:E8:BB:12:C0:CD:9D:A6:3F:D9:BE:25:31:3E:EA:CE:66:31
+        sources:
+          - name: Google Play
+            issue: GH-8891
+            apk:
+              sha256: 7583e1e43e0b24de00de934ed87dc811ceab9c6b4be8f2ada9d33fde1b4c2cc2
   - package: cx.vmx.sdcontacts
     signature:
       - fingerprint: CF:06:CA:33:EB:51:26:62:8D:67:E9:82:DC:96:C1:72:98:09:83:B4:73:D2:7B:33:E8:F6:9B:59:05:D0:93:BC
