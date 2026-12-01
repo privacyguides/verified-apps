@@ -31487,10 +31487,15 @@ packages:
     signature:
       - fingerprint: D8:81:79:6E:D2:A6:7F:F6:EF:9F:67:68:28:72:3C:6B:1F:A1:8E:09:38:89:62:CB:A4:AB:C4:A5:94:A6:91:31
         sources:
-          - name: F-Droid
-            issue: GH-5585
+          - name: Direct APK Link
+            issue: GH-4623
             apk:
-              sha256: dfcc665195bed4ea087dca63df6f77497acc1185c4b15776b336d80eeaeb7fa6
+              sha256: 8510a517c99927076082917f41bf306dd7a2546c59d492dd11bde18d6e2e4628
+              link: https://github.com/jellyfin/jellyfin-androidtv/releases/download/v0.19.10/jellyfin-androidtv-v0.19.10-release.apk
+          - name: F-Droid
+            issue: GH-4623
+            apk:
+              sha256: 5a9ec1d489b542eafc6fe628278f6aa2c077fd1b15f8f9b7da1924b52566111c
   - package: org.jellyfin.mobile
     signature:
       - fingerprint: B4:5C:1F:EC:A9:B0:18:07:97:2A:EE:30:41:B7:0F:3D:47:67:E6:99:09:EA:EC:75:3E:CF:B9:38:DE:B3:0A:63
