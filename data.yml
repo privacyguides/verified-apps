@@ -15776,6 +15776,18 @@ packages:
             issue: GH-2503
             apk:
               sha256: 1f1309eafc65fb5498a707e62c9e5c9e96832086a0f2fedead8eaf631c0c4b12
+  - package: com.quran.labs.androidquran
+    signature:
+      - fingerprint: 80:77:37:43:B5:EE:06:DA:DD:54:D6:4D:66:0A:B6:F9:78:12:F8:18:46:E7:55:25:06:9E:68:9C:D9:C3:E9:9D
+        sources:
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-8865
+            apk:
+              sha256: a6b468dc84a0f73581ff839348bfb5ed62d11e59c563e54bc06814b8ec74e08b
+          - name: Google Play
+            issue: GH-8865
+            apk:
+              sha256: c81609ded3e535eac90bec03e6da67650bda996d2b84480ca61e183b502af4cc
   - package: com.quran.labs.androidquran.warsh
     signature:
       - fingerprint: 80:77:37:43:B5:EE:06:DA:DD:54:D6:4D:66:0A:B6:F9:78:12:F8:18:46:E7:55:25:06:9E:68:9C:D9:C3:E9:9D
