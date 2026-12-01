@@ -5862,6 +5862,11 @@ packages:
               sha256: d9a4cc160a329dc007fc88c3120fc7bf8b82296831a3e1a74c9d62976a50160f
       - fingerprint: D7:B6:2E:97:1F:CE:13:67:8E:83:AE:54:83:37:42:7A:2B:8A:77:96:85:34:50:6F:F0:23:BA:C3:D7:3B:2D:B0
         sources:
+          - name: Direct APK Link
+            issue: GH-6731
+            apk:
+              sha256: 76b840d409bd6b29ac745da9ae2d208cc7ea44411c6bde50c67f297ecdaa2eb3
+              link: https://github.com/CodeDead/DeadHash-android/releases/download/v1.8.4/app-release.apk
           - name: F-Droid (IzzyOnDroid)
             issue: GH-8342
             apk:
