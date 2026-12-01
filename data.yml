@@ -120,6 +120,14 @@ packages:
             issue: GH-6256
             apk:
               sha256: 70b305cc3cc37d81136d01484f47e276be85c3e57f1718eb753382d27fa03d37
+  - package: aero.sita.lab.resmobileweb.android.mh
+    signature:
+      - fingerprint: E5:AA:54:57:6A:48:61:6B:46:C3:90:C4:49:98:CC:06:01:11:4A:76:FB:BF:D8:D8:78:80:41:73:BD:4F:88:45
+        sources:
+          - name: Google Play
+            issue: GH-8804
+            apk:
+              sha256: cf6e68e6634eb2965be261ff7611cddd50b51a34dfe47d740e2503e55e9ff883
   - package: ai.ai1min.application
     signature:
       - fingerprint: 9D:F8:CA:9E:3C:77:1A:B6:81:F8:2B:6F:BF:F7:FC:29:D3:2C:0E:6B:DB:38:8A:CA:AF:77:FA:74:7F:44:7E:44
