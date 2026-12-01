@@ -736,6 +736,19 @@ packages:
             issue: CB-109
             apk:
               sha256: af0f9133178872bfaa459758d2e42686a6047c91ad36cb5b4f28e5be964ec1d5
+  - package: app.myzel394.alibi
+    signature:
+      - fingerprint: 85:E4:B5:DB:23:82:B2:B0:AC:F0:C2:C6:B2:F6:71:D6:DF:57:DA:42:86:BD:56:CB:D0:4F:8C:5B:29:62:65:54
+        sources:
+          - name: Direct APK Link
+            issue: GH-5875
+            apk:
+              sha256: b494126a78742f41f14a110176534498a7a279b223cdfe038f1c3f86163c7ca8
+              link: https://github.com/Myzel394/Alibi/releases/download/v0.5.3/app-arm64-v8a-release.apk
+          - name: F-Droid
+            issue: GH-5875
+            apk:
+              sha256: f50b1a642361849599dc300126c87145989d46cde77428139361697e2b62612c
   - package: app.nerv
     signature:
       - fingerprint: C7:83:57:4C:30:0B:F2:4E:4A:DE:FC:60:42:8D:27:49:8D:27:2F:5D:A5:53:2A:F5:5A:83:58:1C:DB:50:CD:A0
