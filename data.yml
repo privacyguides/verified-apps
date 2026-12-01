@@ -11220,6 +11220,14 @@ packages:
             issue: CB-247
             apk:
               sha256: 11fe75e4eec1a178c6ff6b5a7c94eb2fd2557fca0c6747691c8a3c890cf2a297
+  - package: com.jetblue.JetBlueAndroid
+    signature:
+      - fingerprint: AB:2D:3A:AA:8B:3D:F7:1A:F2:E4:CE:73:D8:BA:19:61:DE:3D:67:6C:18:9D:9D:1A:31:93:3C:FF:21:63:EB:06
+        sources:
+          - name: Google Play
+            issue: GH-8801
+            apk:
+              sha256: 377be8ee06cc40ff4c328aca006c25e90b610e64fbbe4b3df093dc206fb0593f
   - package: com.jetpaclabs.jetpac
     signature:
       - fingerprint: 69:C5:C8:46:27:9C:E8:DB:3F:6F:B4:9E:7C:67:9B:0D:4C:9A:7F:80:0A:E3:76:F8:44:9A:55:73:5B:E1:94:57
