@@ -19975,6 +19975,14 @@ packages:
             issue: GH-339
             apk:
               sha256: fab294097217c323584dcc32631991c4b5d2b0c9185bccab377504c1e49b3621
+  - package: com.wkyc.android.weather
+    signature:
+      - fingerprint: CC:FF:A5:B8:C8:8E:28:FC:B8:85:0F:BA:84:D7:08:04:63:26:CD:0C:C3:17:98:6D:A0:C5:62:FB:49:91:AC:A6
+        sources:
+          - name: Google Play
+            issue: GH-8772
+            apk:
+              sha256: 847ea02ef512cf9517dc761fd82ecb23d343062f4c31b1910435b1bee81a177c
   - package: com.wmata.metropulse
     signature:
       - fingerprint: C7:48:50:C9:55:56:85:F2:C9:A8:FE:C6:CA:1C:A2:AC:34:76:28:3B:A4:E2:D4:12:4D:58:CF:FD:8C:69:44:B9
