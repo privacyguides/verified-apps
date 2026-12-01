@@ -29151,6 +29151,14 @@ packages:
             issue: GH-5031
             apk:
               sha256: 1cca2b489ac99484f370def944ccdb23b6f8b96bb83ff80d39d6b1f9f0aded51
+  - package: net.waterfox.android.release
+    signature:
+      - fingerprint: 29:39:99:7A:2D:8F:07:30:3C:EB:37:AD:68:10:AF:EF:0B:DA:71:0B:E2:11:64:76:E3:52:5A:73:79:EC:2E:1A
+        sources:
+          - name: Google Play
+            issue: GH-8856
+            apk:
+              sha256: cf996f8298c16779ca7e92067a2e3fc88e87a2ceef3340d3655abd0131fdcee8
   - package: net.wigle.wigleandroid
     signature:
       - fingerprint: 69:9D:BE:E5:94:79:7D:7E:FB:68:1F:62:56:20:EC:1E:41:E4:1E:6A:57:AF:DC:D8:53:3F:8D:22:00:35:29:E8
