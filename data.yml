@@ -3954,6 +3954,19 @@ packages:
             issue: GH-1473
             apk:
               sha256: 29dca0029a6b2790c170ba6cb16d9968f1b1bc92c8d78c7dda166e3800f36728
+  - package: com.audiosoftware.jaliscope
+    signature:
+      - fingerprint: 90:83:79:6D:0D:EC:FA:52:3F:44:6B:9D:6F:2C:88:DD:8D:98:D5:8A:28:A4:D1:67:97:79:21:70:DF:20:6E:BB
+        sources:
+          - name: Direct APK Link
+            issue: GH-6974
+            apk:
+              sha256: ddc219124db4a804693d673273d7b08682af87fbaa12396c83d3e23e4098732b
+              link: https://codeberg.org/CalibratedMind/Jaliscope/releases/download/release-1.0.6v/Jaliscope.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6974
+            apk:
+              sha256: ddc219124db4a804693d673273d7b08682af87fbaa12396c83d3e23e4098732b
   - package: com.aurora.authenticator
     signature:
       - fingerprint: 4C:62:61:57:AD:02:BD:A3:40:1A:72:63:55:5F:68:A7:96:63:FC:3E:13:A4:D4:36:9A:12:57:09:41:AA:28:0F
