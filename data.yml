@@ -11812,6 +11812,19 @@ packages:
             issue: GH-4789
             apk:
               sha256: 45c51e0c46f34e8f1ae7cf50f9023051f110ccfd0b214c95355884df5cba15ca
+  - package: com.kepat.unscopemydata
+    signature:
+      - fingerprint: 60:80:1D:9F:92:61:8B:30:0B:8A:E0:B4:EF:94:7B:EB:A7:C8:78:85:BF:C2:7D:5E:01:98:CA:D2:19:9B:9A:E6
+        sources:
+          - name: Direct APK Link
+            issue: GH-5801
+            apk:
+              sha256: d363f6ae8ff04c38940e95425dfcca91058a12344f88599a9a52466a54abf364
+              link: https://github.com/kepatotorica/UnscopeMyData/releases/download/v0.14.0/UnscopeMyData-v0.14.0.apk
+          - name: F-Droid
+            issue: GH-5801
+            apk:
+              sha256: d363f6ae8ff04c38940e95425dfcca91058a12344f88599a9a52466a54abf364
   - package: com.keshav.capturesposed
     signature:
       - fingerprint: 72:40:69:45:4A:F6:6F:5B:11:D1:61:ED:A2:2F:C4:7D:A9:9C:5A:44:9B:A6:3D:F0:6D:2C:4A:33:68:56:93:0B
