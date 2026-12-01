@@ -17469,6 +17469,19 @@ packages:
             issue: GH-8047
             apk:
               sha256: 279eb2d0f3948289b29c59e8d39ec519e5b98f07c2e505115e2570fe91552f36
+  - package: com.siddarthkay.syncup
+    signature:
+      - fingerprint: 81:3F:E1:AD:E9:C8:04:18:14:AD:15:1F:8B:F7:76:74:21:D0:F4:B9:62:66:88:12:08:31:17:D9:D8:1D:5D:AE
+        sources:
+          - name: Direct APK Link
+            issue: GH-4736
+            apk:
+              sha256: a627881b7b44e640d623d9c1cadf5578947b3e910b70d109ccca708dd92e0a7e
+              link: https://github.com/siddarthkay/syncup/releases/download/v1.1.15/syncup-1.1.15-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-4736
+            apk:
+              sha256: b1fdd750713b4efc4a37c903518f3c88389b8ab5a64065a213e67b2a726fc2b2
   - package: com.siddharthagolu.fastlog
     signature:
       - fingerprint: 87:43:8F:24:D4:42:B1:8B:CB:F6:12:F0:12:6A:3C:BD:7A:BE:28:F7:EF:5A:CF:A8:53:FC:18:96:0C:68:F1:E2
