@@ -31200,6 +31200,19 @@ packages:
             issue: GH-470
             apk:
               sha256: ebd4ee1bdd954e81b59113e68009e9ae3cb5f0cb666f1e4b1862e6936f0adfbb
+  - package: org.jimvixx.smsecure
+    signature:
+      - fingerprint: FA:3A:00:75:00:6D:56:DD:5E:7B:F9:FA:5F:83:55:63:BF:7D:71:6A:82:19:7A:28:96:17:14:D0:6F:72:AE:01
+        sources:
+          - name: Direct APK Link
+            issue: GH-4588
+            apk:
+              sha256: b1bc67cb33c4a7808c328287a64704c85d8554853d90367772de2b0d62ca5bba
+              link: https://github.com/jimvixx/ShortMessageSecure/releases/download/v1.0.1/SMSecure-v1.0.1.apk
+          - name: F-Droid
+            issue: GH-4588
+            apk:
+              sha256: a505962092051429ae36e5caf6627666bba6ae3ca166529017bf70421e3895e7
   - package: org.jitsi.meet
     signature:
       - fingerprint: 41:60:53:93:B4:A0:87:FE:B2:5D:13:E9:1F:42:1C:7D:1A:1A:91:46:25:1F:C2:BE:99:2F:C1:B3:0B:31:81:F6
