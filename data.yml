@@ -10968,6 +10968,19 @@ packages:
             issue: GH-677
             apk:
               sha256: 8cc65dcaf4c1b82bfb9afd3e29194ec27563bdcc9533787381e70d9710d1f945
+  - package: com.inspiredandroid.braincup
+    signature:
+      - fingerprint: 51:DB:6C:AA:95:4A:13:51:2F:74:40:5A:63:1D:7C:51:F4:BF:AD:7D:81:07:1A:2D:9F:B2:C8:90:49:51:D9:89
+        sources:
+          - name: Direct APK Link
+            issue: GH-7875
+            apk:
+              sha256: 5c0c41776ea52f2db3c73afecc65c982fccde8481c2c88df32a80c78ec8ce9d2
+              link: https://github.com/SimonSchubert/Braincup/releases/download/v3.8.1/Braincup-3.8.1-android.apk
+          - name: F-Droid
+            issue: GH-7875
+            apk:
+              sha256: 6558b91ed381c332b7ae4db3dc5ad88cf7000afb64c5ebb6b5dc0291b28054af
   - package: com.inspiredandroid.kai
     signature:
       - fingerprint: 99:63:A2:72:DC:38:28:E2:3C:CD:DD:F2:12:1A:32:AD:42:8C:66:33:F1:88:C5:C2:63:B7:44:14:DC:20:A3:3F
