@@ -563,6 +563,21 @@ packages:
             issue: GH-5792
             apk:
               sha256: 6e665db655a69f1dfa8ad4788771bc862a9eea7ffcbcd36a753dd47af9e6bdcf
+  - package: app.keyholm
+    signature:
+      - fingerprint: 91:85:C9:57:79:4A:7F:F4:43:F5:BD:45:3B:1C:91:3D:80:BA:D0:D0:9D:14:88:2E:1D:F2:81:C6:81:F0:A9:2E
+        sources:
+          - name: Direct APK Link
+            issue: GH-7221
+            apk:
+              sha256: 34376ab1a083054b3f613894a000fdf5ba61f13c1710db4f5437e155aa3f165c
+              link: https://github.com/keyholm/keyholm/releases/download/v0.0.4/keyholm.apk
+          - name: F-Droid
+            issue: GH-7221
+            apk:
+              sha256: 8112aea60e0ec63d576926c4271dffe40a234336a94d95feaf7774bee2c11e98
+          - name: HTTPS Verified Domain
+            issue: GH-7221
   - package: app.kryfo
     signature:
       - fingerprint: 10:92:8A:61:64:2C:5C:C4:71:A9:98:69:E2:EA:4E:2D:4D:70:02:6E:79:7D:FB:A4:8C:0F:30:6B:5B:34:73:DB

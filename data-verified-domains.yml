@@ -886,7 +886,8 @@ domains:
     method: https
     issue:
       - GH-6226
-    checked: "2026-09-21T16:25:44Z"
+      - GH-7221
+    checked: "2026-12-01T03:28:30Z"
     packages:
       - package: app.keyholm
         fingerprints:
