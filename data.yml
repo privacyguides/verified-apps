@@ -20091,6 +20091,11 @@ packages:
     signature:
       - fingerprint: 00:47:2F:56:42:FD:F6:CC:01:F8:4D:C3:43:38:37:F6:E4:D6:83:98:C0:74:1E:2F:6C:FC:3F:45:3C:73:F1:86
         sources:
+          - name: Direct APK Link
+            issue: GH-5056
+            apk:
+              sha256: ff18e5a3c04a1a190cbdee848aa5afbdfb45b8eda2dc5400d9b7fd708f9a1173
+              link: https://github.com/vishaltelangre/NerdCalci/releases/download/v4.9.7/NerdCalci-v4.9.7.apk
           - name: F-Droid
             issue: GH-6755
             apk:
