@@ -320,10 +320,15 @@ packages:
     signature:
       - fingerprint: AC:B5:ED:DB:B1:BB:C2:D3:CD:12:57:76:EE:BA:B3:45:C0:83:C9:2B:9D:B7:F4:A3:3E:55:F5:D1:39:DD:04:48
         sources:
-          - name: F-Droid
-            issue: GH-8230
+          - name: Direct APK Link
+            issue: GH-5256
             apk:
-              sha256: d142f30a3d4b00ca8539e4dfb7be89874d5c99ddeae92aff013b1850edbb05eb
+              sha256: 6b03ab2f2d88022be6358a8d0735a95ce7a9f8f6a82d599469193a07eaf30150
+              link: https://github.com/itsluminous/ClearSMS/releases/download/v0.15.0/ClearSMS.apk
+          - name: F-Droid
+            issue: GH-5256
+            apk:
+              sha256: 385a936b500a20a9af4450eea6b4c34eba6fb2a089b04cc7ba36f70e6c8e8c76
   - package: app.cliphistory
     signature:
       - fingerprint: EF:13:47:2A:27:1F:18:7F:BC:FB:3F:EC:C1:86:A5:AF:A0:41:BF:1A:25:67:CA:A1:66:C8:2F:8E:B5:45:9C:82
