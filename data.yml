@@ -3579,6 +3579,11 @@ packages:
     signature:
       - fingerprint: DE:DA:86:75:D6:37:93:CB:0C:F7:BC:2D:EC:B6:A2:50:6B:16:B3:30:40:A1:FC:B1:D3:08:07:A5:11:E2:70:AC
         sources:
+          - name: Direct APK Link
+            issue: GH-5261
+            apk:
+              sha256: 2eede9f198a8bae4040dda304ca79a56c1b569be39729c2b5984f09427eb0c16
+              link: https://github.com/Anthonyy232/Paperize/releases/download/v4.1.0/paperize-v4.1.0.apk
           - name: F-Droid
             issue: GH-7396
             apk:
