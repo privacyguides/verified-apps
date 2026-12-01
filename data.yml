@@ -15852,10 +15852,15 @@ packages:
     signature:
       - fingerprint: 01:1E:E1:A6:E4:E5:EC:D6:75:F6:7F:BF:3D:78:AD:82:61:4A:7A:7A:3F:24:ED:71:CC:9C:41:71:54:A0:F0:FD
         sources:
-          - name: F-Droid
-            issue: GH-2272
+          - name: Direct APK Link
+            issue: GH-1541
             apk:
-              sha256: 66bb05b29e388e1b4f6ae8112c6c9d01ab3639506b044aab51487bc609210a64
+              sha256: eed80e15d8a6b7dc634c57ad4b2604b2664158193fe5a14108c9dc0c0462fd2c
+              link: https://github.com/brandonp2412/FitBook/releases/download/2.0.47/app-arm64-v8a-release.apk
+          - name: F-Droid
+            issue: GH-1541
+            apk:
+              sha256: 36a6cb590ca847468f450cc1fbfdeb9d76ea7a387e00427f5cee125d4430d297
   - package: com.presley.flexify
     signature:
       - fingerprint: 01:1E:E1:A6:E4:E5:EC:D6:75:F6:7F:BF:3D:78:AD:82:61:4A:7A:7A:3F:24:ED:71:CC:9C:41:71:54:A0:F0:FD
