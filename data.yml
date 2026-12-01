@@ -29918,6 +29918,12 @@ packages:
             issue: GH-541
   - package: org.dolphinemu.dolphinemu
     signature:
+      - fingerprint: 13:D4:5E:C4:E7:F0:FD:FA:87:29:7B:AD:A6:10:D2:BF:C8:58:5C:4C:BD:CE:28:B3:63:D6:3C:23:3A:B3:27:7E
+        sources:
+          - name: Google Play
+            issue: GH-8813
+            apk:
+              sha256: 3853c78b9a6dceac35dd6a49fd703dccfe6395f996c035a7a12d88ed6a116555
       - fingerprint: 40:14:F9:16:9E:3F:F0:8C:D8:FD:F8:AC:33:41:9D:46:03:ED:95:58:27:16:49:4A:03:92:85:3C:91:14:88:35
         sources:
           - name: F-Droid
