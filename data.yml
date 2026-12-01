@@ -19527,6 +19527,14 @@ packages:
             issue: GH-393
             apk:
               sha256: f84bd3e2df1ecfb398203eb7a88e87a721bf460f35204b03275690705edfdb9a
+  - package: com.vgleadsheets
+    signature:
+      - fingerprint: 81:2C:E2:6D:DA:A3:13:85:18:E6:A5:1F:44:23:CE:BC:0D:3C:5B:64:E7:29:57:45:1B:07:6D:0E:FE:BF:F5:CB
+        sources:
+          - name: Google Play
+            issue: GH-8857
+            apk:
+              sha256: 8643fe3896f074cb1f0d1d8834b9a0234e2ec2ca7a007661749a818c5b64a866
   - package: com.viber.voip
     signature:
       - fingerprint: 6E:98:57:86:5C:0D:45:68:E0:2E:F7:6D:C8:38:ED:28:2A:3D:24:B1:2C:70:27:B3:92:61:90:D9:9B:42:FE:09
