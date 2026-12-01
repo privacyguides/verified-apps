@@ -24996,6 +24996,19 @@ packages:
             issue: GH-5707
             apk:
               sha256: 744abf03fa94f3210e68f5bd04681df4e764158e2f6ecaeef7d11db969f62d61
+  - package: fr.hellpc.mirror
+    signature:
+      - fingerprint: C5:46:A6:56:33:F6:8F:17:3B:37:B1:88:9A:5D:2C:D1:23:09:85:22:86:52:CE:F8:24:E4:00:0C:6D:40:4F:5C
+        sources:
+          - name: Direct APK Link
+            issue: GH-4731
+            apk:
+              sha256: 7187c07ccea3d08e272f63acd5443db82d0df39052d2109399ae9f0cb51603eb
+              link: https://github.com/He11PC/android-mirror/releases/download/v26.07.12/Mirror_v26.07.12.apk
+          - name: F-Droid
+            issue: GH-4731
+            apk:
+              sha256: c8d7f3fb4adec776d1d63cc58e654ecea97ad8471918e0ee44fbe462482ef4fa
   - package: fr.kooksession.app
     signature:
       - fingerprint: C8:35:68:CF:12:E6:DD:03:81:FA:97:CD:64:17:27:44:FD:44:7B:50:76:76:E3:FD:60:4E:60:E1:26:D4:F3:0E
