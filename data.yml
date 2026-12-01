@@ -5913,6 +5913,16 @@ packages:
             issue: CB-319
             apk:
               sha256: 84d3931010d0ea660ac5a816198ca918e927385719d7d17443d40ab39bee1f59
+  - package: com.cube.arc.hzd
+    signature:
+      - fingerprint: |-
+          0D:54:4C:E9:08:7E:18:3E:A4:E1:03:6C:30:F6:41:FB:48:A7:CA:BA:66:76:42:BA:27:F8:86:3E:A4:8A:B8:D0
+          97:17:51:0C:60:97:FB:8E:72:3F:98:11:E1:2D:64:F1:6E:F6:A7:C8:19:18:AD:39:40:B0:DD:84:B2:C6:0B:55
+        sources:
+          - name: Google Play
+            issue: GH-8791
+            apk:
+              sha256: 803552732d9eec7595259352d3f314e9ca4582de6bfaa32bdd21c6bde7e58e8d
   - package: com.cube.gdpc.fa
     signature:
       - fingerprint: 0D:54:4C:E9:08:7E:18:3E:A4:E1:03:6C:30:F6:41:FB:48:A7:CA:BA:66:76:42:BA:27:F8:86:3E:A4:8A:B8:D0
