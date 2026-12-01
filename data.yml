@@ -15689,6 +15689,19 @@ packages:
             issue: GH-4503
             apk:
               sha256: 09de8b26649cb3465f3abf7c00e333f311b42f445c91a0d562de397b439a1e52
+  - package: com.popovicialinc.gama
+    signature:
+      - fingerprint: E3:58:46:13:07:52:1C:24:E3:27:06:CB:CA:96:EB:79:57:EB:0D:2D:F7:B7:AF:C9:D4:83:D1:8E:FD:D0:47:04
+        sources:
+          - name: Direct APK Link
+            issue: GH-5073
+            apk:
+              sha256: a1da2ae374ba4b1d96c5f977a2c5124a4041a5820d60e44886fc4f89c36c7923
+              link: https://github.com/palincat/gama/releases/download/v1.3/gama_v1.3.apk
+          - name: F-Droid
+            issue: GH-5073
+            apk:
+              sha256: 825a6f0ae5ff11ba4dde9730ffe56f3b27096b8627440a836029dcf4f5bb9c89
   - package: com.poppingmoon.aria
     signature:
       - fingerprint: B4:7F:49:78:1B:7D:CD:4D:F6:9C:6E:43:79:99:D0:7D:EF:E2:74:21:F0:06:B9:FB:6A:13:75:68:80:92:8E:E2
