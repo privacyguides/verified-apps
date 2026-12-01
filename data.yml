@@ -32823,6 +32823,16 @@ packages:
               sha256: cffaf239d6d63d85b047fbe21d3447601ea3f81086a9a7a4b0d0ec72fee32382
           - name: HTTPS Verified Domain
             issue: GH-5769
+  - package: ru.yandex.telemost
+    signature:
+      - fingerprint: AC:A4:05:DE:D8:B2:5C:B2:E8:C6:DA:69:42:5D:2B:43:07:D0:87:C1:27:6F:C0:6A:D5:94:27:31:CC:C5:1D:BA
+        sources:
+          - name: Google Play
+            issue: GH-8823
+            apk:
+              sha256: 1e7e625e254afdca3b32d5acc468da8b622f0a04332fd6d921393a3408879201
+          - name: HTTPS Verified Domain
+            issue: GH-8823
   - package: ru.yandex.translate
     signature:
       - fingerprint: AC:A4:05:DE:D8:B2:5C:B2:E8:C6:DA:69:42:5D:2B:43:07:D0:87:C1:27:6F:C0:6A:D5:94:27:31:CC:C5:1D:BA
