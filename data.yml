@@ -22916,6 +22916,14 @@ packages:
             issue: GH-2550
             apk:
               sha256: e203b682f743fd4fb587fb6247f05b8c59759068784253e43a19a1f4a625d690
+  - package: dev.corruptedark.diditakemymeds
+    signature:
+      - fingerprint: 07:20:77:A8:0C:16:EB:84:AC:A1:C5:94:1A:FC:2C:57:A2:F6:F6:45:9E:C3:8A:2D:97:64:A2:C0:6C:D8:B8:F3
+        sources:
+          - name: F-Droid
+            issue: GH-8838
+            apk:
+              sha256: c2634a7f5040dfc44ae7cac3131242a62f689a83d97589b747fe467316e1c25c
   - package: dev.cosmoslab.boxbreathing
     signature:
       - fingerprint: 3B:7E:ED:3C:52:73:15:A5:81:99:59:2D:78:A0:FF:0F:CA:24:1F:3F:4A:5F:C9:7D:48:58:F3:3F:57:39:53:5C
