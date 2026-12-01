@@ -6462,6 +6462,14 @@ packages:
             issue: GH-2357
             apk:
               sha256: ec259dae03336bd93b97c52198a4a6ab3ac8de8f76fa50b36522b569eb00dd3b
+  - package: com.desicsl.globalsu.globalapp
+    signature:
+      - fingerprint: 74:AA:F2:4F:EE:BC:F1:A6:32:A1:A4:0D:81:4D:C7:84:3B:F0:A1:E1:78:FC:10:FE:9F:AB:3C:75:98:75:5E:E2
+        sources:
+          - name: Google Play
+            issue: GH-8842
+            apk:
+              sha256: 5cee39d71c084c3b21bad89a5ce20e1e73ae96534c0252efc83f362b70289d25
   - package: com.desicsl.milinea
     signature:
       - fingerprint: 73:4B:E1:24:93:5E:22:CF:76:67:F8:FD:FC:F2:2F:66:E7:0C:57:6D:46:F7:73:FA:14:68:7C:E9:35:5E:85:5C
