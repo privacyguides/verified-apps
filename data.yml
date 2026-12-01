@@ -11225,6 +11225,19 @@ packages:
             issue: GH-7371
             apk:
               sha256: 7e2648aa6039d5bf31776120180ed2a46b7e861b9a91883f4736d1c90a270d81
+  - package: com.ivarna.mkm
+    signature:
+      - fingerprint: 75:C5:02:9D:1D:74:2B:48:0B:B6:EC:F4:45:C2:68:12:4D:C3:06:99:A7:36:51:4C:C6:4A:3D:58:03:8F:8D:67
+        sources:
+          - name: Direct APK Link
+            issue: GH-5082
+            apk:
+              sha256: ce354899850c83f11f7062d184072e47037d3ac9091c1b4ef3fc1411173284b5
+              link: https://github.com/abhay-byte/mkm/releases/download/v1.7/app-release.apk
+          - name: F-Droid
+            issue: GH-5082
+            apk:
+              sha256: c0e58fb02fe7929275b2d846454d9cce52e9a482ebd1e017266bfe03f02012d3
   - package: com.iwadjp.pixeltagdrawer
     signature:
       - fingerprint: 3C:AE:2B:8C:34:11:74:C9:2A:91:93:4B:46:89:52:7F:2A:C6:80:15:06:44:D2:D7:9B:C3:12:C7:1E:18:94:DF
