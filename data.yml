@@ -15234,6 +15234,14 @@ packages:
             issue: GH-5390
             apk:
               sha256: 4ff217647dde7d0ebb1278bb8f3199bb241e7cb334b89eea578b1e20ea708ad8
+  - package: com.pinkfroot.planefinderfree
+    signature:
+      - fingerprint: AC:94:25:CC:B3:F1:53:C0:19:22:27:C7:81:65:C7:48:56:BF:CD:4E:E4:82:41:AD:53:08:35:31:52:14:DA:18
+        sources:
+          - name: Google Play
+            issue: GH-8822
+            apk:
+              sha256: 7e6ce53f6cf442636fc0aea14265c0761899dcbdba9b7890050dd94d5cb9b72a
   - package: com.pinterest
     signature:
       - fingerprint: 34:1D:68:81:B1:EC:F3:83:61:FB:F8:C8:FB:AE:0A:A5:16:B4:53:75:C3:9E:F5:E7:8B:16:18:69:AC:C1:BC:FA
