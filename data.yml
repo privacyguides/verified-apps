@@ -27113,18 +27113,23 @@ packages:
     signature:
       - fingerprint: 0A:26:40:31:7C:43:27:21:88:C3:E1:31:94:C1:54:60:69:1F:12:C3:9E:A1:9B:BA:72:7D:D6:7F:B5:62:89:D4
         sources:
+          - name: Direct APK Link
+            issue: GH-1380
+            apk:
+              sha256: 5a646d366905c0be2033aa270b008b3ef79fda99fbc95988445b0f430283a1ed
+              link: https://github.com/samolego/Canta/releases/download/v3.2.2/app-release.apk
           - name: F-Droid
             issue: GH-2585
             apk:
               sha256: 5a646d366905c0be2033aa270b008b3ef79fda99fbc95988445b0f430283a1ed
           - name: F-Droid (IzzyOnDroid)
-            issue: GH-2585
+            issue: GH-1380
             apk:
-              sha256: 5a646d366905c0be2033aa270b008b3ef79fda99fbc95988445b0f430283a1ed
+              sha256: a115c2e1f069d1bf5cf451fdf05d4eeaeba66bfdf32eed9776ae4e1ff492e7ab
           - name: Google Play
-            issue: GH-2585
+            issue: GH-1380
             apk:
-              sha256: 0936f8836307dc1ae33f1851b3ec67b5c2b6df49104f3f59953e168ac14acc8a
+              sha256: dfc3e9a38f751c4e43ba824eea58b077e5a98599fb4783ea0bfbb76930b8e6b0
   - package: io.github.scovillo.playondlna
     signature:
       - fingerprint: 71:25:2A:30:BD:DB:0E:B5:32:F3:5A:FB:07:86:60:83:DE:D0:C1:A1:88:01:22:33:1D:DD:A4:2A:88:67:CE:B9
