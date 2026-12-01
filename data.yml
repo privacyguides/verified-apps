@@ -33647,6 +33647,14 @@ packages:
             issue: GH-2330
             apk:
               sha256: d7755f0bc904a81572be9f7c2883aeadc8f45e7fef1e02133bf86aa8f4943a96
+  - package: tv.standard.nebula
+    signature:
+      - fingerprint: 60:83:84:D3:60:98:E4:73:F7:0C:93:B4:D6:99:4B:36:D5:21:5C:87:48:92:A6:B2:48:41:44:2D:FF:27:A8:D7
+        sources:
+          - name: Google Play
+            issue: GH-8851
+            apk:
+              sha256: 9f7cca45a8a7632bfca3604784da08c59e1147ed82693ed3117dc6583a68b84a
   - package: tv.trakt.trakt
     signature:
       - fingerprint: 2A:FF:40:C6:A3:68:82:31:0C:6B:D1:B3:9F:F1:0D:A0:4A:DD:FB:D2:D1:00:1B:8C:29:3C:9B:CF:5C:40:F5:8B
