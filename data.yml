@@ -19958,6 +19958,14 @@ packages:
             issue: GH-7564
             apk:
               sha256: 08ae9deed9cbbcec509656fe6638c47acd7e2012d325e334be1ec5a1af288282
+  - package: com.wqad.localtv
+    signature:
+      - fingerprint: B7:F4:61:85:9A:DC:5A:AF:FB:3B:55:4B:7C:28:C5:DE:C1:1A:B1:51:DC:E0:73:04:FC:33:B3:45:1E:CB:C9:70
+        sources:
+          - name: Google Play
+            issue: GH-8761
+            apk:
+              sha256: 5a1805c355409cc91b5be73b006e48550a10ba726e9d2ea9741967a90a31166d
   - package: com.x8bit.bitwarden
     signature:
       - fingerprint: 24:E0:6C:04:C2:08:04:8F:19:F1:C9:93:B4:DD:A4:43:0E:A8:B0:6D:B8:37:5E:A0:E3:7B:83:46:96:B9:AC:3A
