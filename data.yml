@@ -7963,6 +7963,14 @@ packages:
             issue: GH-6620
             apk:
               sha256: af8b59586d97dce92888ba65bb364dc68882b07904d66d3e04cbb14bbe9cc668
+  - package: com.flybreeze.booking
+    signature:
+      - fingerprint: BC:4D:3E:74:34:8B:F8:0C:53:DC:95:15:60:68:5B:BE:1E:75:70:2C:C5:40:3A:2F:A0:36:D2:6A:7D:94:5D:08
+        sources:
+          - name: Google Play
+            issue: GH-8797
+            apk:
+              sha256: f9c88048df66396cfb5cb202c3e4f3f50f028ede4e08b02537b4aa5b7a369b3e
   - package: com.flyerschool.app
     signature:
       - fingerprint: 2E:F8:61:3C:85:7B:2E:CB:16:78:4C:04:DE:E0:2E:4C:AB:78:ED:AB:2F:17:4F:31:0D:42:65:87:98:10:18:D6
