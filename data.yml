@@ -33344,6 +33344,19 @@ packages:
             issue: GH-8042
             apk:
               sha256: 70fb53fab0a5ba96b9d6163ee88e2fff119aaf8228881f753663cced8c3effc2
+  - package: sithakuru.sinhala.keyboard
+    signature:
+      - fingerprint: 25:B1:DE:FA:98:0D:51:B5:EA:C0:AE:2C:B9:CD:9A:AA:6C:71:E4:85:51:9E:1E:CA:81:E5:DB:E1:67:69:08:63
+        sources:
+          - name: Direct APK Link
+            issue: GH-5719
+            apk:
+              sha256: 82da076fccabf8fa5808d5255db3ec5ed2be77d4ca2215c6a4f44e23c25814f7
+              link: https://codeberg.org/sinhala/sithakuru/releases/download/2.0.0/Sithakuru_2.0.0.apk
+          - name: F-Droid
+            issue: GH-5719
+            apk:
+              sha256: 82da076fccabf8fa5808d5255db3ec5ed2be77d4ca2215c6a4f44e23c25814f7
   - package: sk.styk.martin.apkanalyzer
     signature:
       - fingerprint: 4F:BD:F1:4A:FD:9C:5F:C8:37:ED:BE:61:BC:C4:5F:63:47:99:4F:F3:8E:4E:F3:26:29:F0:8F:13:FA:54:FC:BC
