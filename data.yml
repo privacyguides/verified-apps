@@ -1806,6 +1806,12 @@ packages:
             issue: GH-4853
             apk:
               sha256: e80bd747a96f8b5ae1535bb9d1e5c1458d67ea9771d7160c029faf8d251ff8f2
+      - fingerprint: EC:84:FD:C8:0C:BD:36:41:EA:47:C1:54:BA:1B:ED:60:0A:3E:81:1F:92:C3:E5:85:D4:D6:7E:E9:05:2F:32:40
+        sources:
+          - name: F-Droid
+            issue: GH-8868
+            apk:
+              sha256: 06df3286615769dc3611147203c65b5422ef53f851cb0a4121d1e21d6557a6d1
   - package: cat.naval.atalaya
     signature:
       - fingerprint: 22:2A:9B:48:CD:6F:71:F7:CB:39:AA:05:55:BF:A0:C2:D8:B2:48:3D:A3:C0:12:AF:05:89:1F:D4:11:DE:35:2C
