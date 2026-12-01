@@ -11501,6 +11501,11 @@ packages:
     signature:
       - fingerprint: EA:71:95:CF:CE:63:8A:E6:B1:A8:00:2D:DC:0D:48:63:36:60:95:EA:5B:8D:95:C1:CD:5E:25:DB:0F:E2:E7:C3
         sources:
+          - name: Direct APK Link
+            issue: GH-1556
+            apk:
+              sha256: 5db34098c5eae65225b2f9c3723da546b636b7c97b6b9d5a0141b54b752b6c17
+              link: https://github.com/LemmyNet/jerboa/releases/download/0.0.87/jerboa-fdroid-0.0.87.apk
           - name: F-Droid (IzzyOnDroid)
             issue: GH-4604
             apk:
