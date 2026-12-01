@@ -198,6 +198,14 @@ packages:
             issue: GH-2945
             apk:
               sha256: 066ee0406d8ee9daaea521290777fc4dcfa42845eed8bbfcdb7feaffdaabe965
+  - package: aplicacion.tiempo
+    signature:
+      - fingerprint: FE:BF:B8:06:45:00:0B:56:79:E2:FC:C9:0B:FB:63:40:7B:31:F0:F3:82:0C:A8:32:CA:F4:2B:4E:90:30:06:56
+        sources:
+          - name: Google Play
+            issue: GH-8789
+            apk:
+              sha256: 5c82f921bb1841e66eb10e95d90aa43bd7a641ebad2ffbc99eb60c1fc9c0fad6
   - package: app.aawireless
     signature:
       - fingerprint: 47:A3:74:83:9C:2A:EF:FC:3E:EB:F1:17:2B:8F:F7:D9:90:A9:84:E3:7B:FE:48:E6:8B:49:92:F8:65:B8:DF:DF
