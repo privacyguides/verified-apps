@@ -32832,6 +32832,12 @@ packages:
             issue: GH-6810
             apk:
               sha256: 0d15ce3c30e88501edeb45c41c998b8034b927deb6ed68c45fa287c37dbe4175
+      - fingerprint: 5A:C7:98:C1:0B:CA:99:D3:9F:0F:2B:EA:87:E7:E3:36:8E:8E:B4:3A:EA:52:A9:B7:A8:98:BD:67:DE:1D:E1:B8
+        sources:
+          - name: F-Droid
+            issue: GH-8886
+            apk:
+              sha256: bca82f57b22476357d6b405ea562937ee14a9a80034e6fd883fb68410895a947
   - package: rs.in.dbase.downloader
     signature:
       - fingerprint: DF:48:1A:26:A9:D4:A9:AA:CF:3C:1A:5E:19:57:69:7F:B4:53:2B:BB:CD:F3:B8:40:6C:4B:E9:4F:E7:CC:93:76
