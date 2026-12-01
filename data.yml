@@ -6648,6 +6648,14 @@ packages:
             issue: GH-8464
             apk:
               sha256: a31114c3ba1b8d41010d45c800cb051a7b995fda7746f58dc9fec8f47b8c0058
+  - package: com.doapps.android.mln.wthr
+    signature:
+      - fingerprint: 9D:BC:41:B7:3F:3A:46:F7:15:7D:DB:2B:D4:25:E1:E0:9B:0A:A3:71:B0:58:BD:6C:46:E3:BE:15:D8:DD:82:FF
+        sources:
+          - name: Google Play
+            issue: GH-8733
+            apk:
+              sha256: 72556517d47e3788a7c6c5f4fcf4a0bbb4eb4f645f1071f390ba08b463b30f96
   - package: com.dobby.vpn
     signature:
       - fingerprint: C3:F0:41:4A:74:01:20:60:D7:C6:AA:3A:3D:9D:AC:0A:A1:3C:1B:D2:3B:75:12:EE:FD:86:0F:B8:65:E6:79:33
