@@ -34974,6 +34974,11 @@ packages:
     signature:
       - fingerprint: D5:34:FA:17:3D:BC:64:0E:44:86:CF:C0:56:65:EE:82:39:59:08:54:2B:45:E2:5D:5C:C0:56:2E:4C:CA:55:3B
         sources:
+          - name: Direct APK Link
+            issue: GH-2442
+            apk:
+              sha256: 53d513a1b917a13a1059aba16dea71d153362419c0fa5d6d817a5cdd755b292a
+              link: https://github.com/Esdex/Arcanum/releases/download/v1.0.0/Arcanum-v1.0.0-fdroid.apk
           - name: F-Droid
             issue: GH-8072
             apk:
