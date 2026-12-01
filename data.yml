@@ -13477,6 +13477,11 @@ packages:
     signature:
       - fingerprint: 3E:02:DF:D7:16:10:F3:39:3E:0C:83:8A:03:5C:1D:9E:BC:A3:38:AD:03:78:7B:04:96:57:B9:ED:40:51:84:A9
         sources:
+          - name: Direct APK Link
+            issue: GH-1524
+            apk:
+              sha256: 67f64f013861e86b8b148bd5ae26effa418dbb3d6286c741d352226218ae8eb6
+              link: https://github.com/m-i-n-a-r/birday/releases/download/v4.7.2/Birday-472.apk
           - name: F-Droid (IzzyOnDroid)
             issue: GH-5970
             apk:
