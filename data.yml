@@ -13077,6 +13077,14 @@ packages:
             issue: GH-8731
             apk:
               sha256: 2c703f91541edeb1419be3bcc10fb1e71eb9b28b4f8b2cdc1c9d613e946f8d74
+  - package: com.mobdub.channel.KCEN
+    signature:
+      - fingerprint: 77:3F:96:5B:29:9B:77:3F:88:20:25:6E:72:1D:7C:C8:4B:50:80:21:44:A9:08:9A:54:A0:E3:B8:0A:09:C6:D0
+        sources:
+          - name: Google Play
+            issue: GH-8749
+            apk:
+              sha256: 1368ce7ce0990dd3864fdce8bfaf5fcd3a94ac6dec38564bff66b596b9924ddb
   - package: com.mobdub.channel.KYTX
     signature:
       - fingerprint: 77:3F:96:5B:29:9B:77:3F:88:20:25:6E:72:1D:7C:C8:4B:50:80:21:44:A9:08:9A:54:A0:E3:B8:0A:09:C6:D0
