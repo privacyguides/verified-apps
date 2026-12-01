@@ -18098,6 +18098,17 @@ packages:
             issue: GH-2463
             apk:
               sha256: 5afc3dd3cf1c5eab8078dcf384242ecc3aa091785ef0a45bea113de2d5adee75
+      - fingerprint: F4:6E:0E:BC:9D:C0:71:10:8A:17:EB:A1:16:FB:32:9B:F1:5C:EA:2C:9C:F1:E3:48:4B:94:70:AA:F4:EA:5F:C4
+        sources:
+          - name: Direct APK Link
+            issue: GH-2464
+            apk:
+              sha256: 92fc672d1d9986833aa74afb3bb383bc5e389d9bc558817166a4894f43ef4eeb
+              link: https://f-droid.org/repo/com.sunilpaulmathew.debloater_32.apk
+          - name: F-Droid
+            issue: GH-2464
+            apk:
+              sha256: 92fc672d1d9986833aa74afb3bb383bc5e389d9bc558817166a4894f43ef4eeb
   - package: com.sunlife.ca.mysunlife
     signature:
       - fingerprint: 18:82:79:D2:3D:BB:85:E5:65:B0:92:7F:19:02:F6:6A:5C:9F:CB:05:64:2E:F7:F7:BD:31:8E:17:A3:EF:67:B2
