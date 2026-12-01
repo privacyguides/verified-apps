@@ -13699,6 +13699,14 @@ packages:
             issue: GH-6100
             apk:
               sha256: c26c54f317d423659f260750ac5de6050ae531705bf70e38facf12f9a71196d9
+  - package: com.newssynergy.abc5woi
+    signature:
+      - fingerprint: 6D:46:D0:10:39:A3:AF:94:24:60:14:BE:65:7C:C4:C5:8F:2E:B5:E7:54:7E:A3:8D:C8:A2:53:1D:2C:65:B9:2B
+        sources:
+          - name: Google Play
+            issue: GH-8766
+            apk:
+              sha256: dd4b7467445d6398414d094b6116ccd58f8885b1b9e4623095f456e9225f593f
   - package: com.newssynergy.rocketcitynow
     signature:
       - fingerprint: 4C:A1:EB:68:6E:16:AF:6A:3E:C0:93:0E:E0:46:67:2C:BB:60:89:1D:9B:E6:A4:AC:AF:B2:51:49:E1:14:45:FC
