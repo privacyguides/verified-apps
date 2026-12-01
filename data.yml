@@ -6189,6 +6189,23 @@ packages:
             issue: GH-6032
             apk:
               sha256: 5b8f5b35eda6cd0a1968f42878021ffebc07e0bd1af8b5ef5e5e8dc0e388899b
+  - package: com.danemadsen.maid
+    signature:
+      - fingerprint: 83:5E:D2:2E:D8:95:C4:C2:72:D6:98:AA:6E:4E:48:DB:0B:4E:36:DC:CF:70:10:D5:DE:15:03:4A:C9:E1:B9:6F
+        sources:
+          - name: Direct APK Link
+            issue: GH-4591
+            apk:
+              sha256: bde2d0220ba7f22daf86e67aa0ad5b60f51c1a32cc098959602bad0ae4bca48a
+              link: https://github.com/Mobile-Artificial-Intelligence/maid/releases/download/v3.0.0/maid-android-arm64-v8a-no-hexagon.apk
+          - name: F-Droid
+            issue: GH-4591
+            apk:
+              sha256: 1cc983971a0cee998a4c8fa2b3fcbf38d08dd594002f17e2e3723b5fd4840755
+          - name: Google Play
+            issue: GH-4591
+            apk:
+              sha256: d7001590d8abdef4acd5446c967278a1d526990968fd4dee06a2384bd1102718
   - package: com.daniebeler.pfpixelix
     signature:
       - fingerprint: 6A:23:D7:A3:47:02:AD:D1:C0:69:FA:F3:81:B6:0F:20:49:E2:38:53:7C:E7:6C:6D:CC:89:B7:C6:36:F5:92:28
