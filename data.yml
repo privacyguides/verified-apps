@@ -1879,6 +1879,19 @@ packages:
             issue: GH-729
             apk:
               sha256: 9a1cf2516c0f63118008258e6dcfd1de814fc597636c939b7547e9f1b5b4ffb8
+  - package: cc.polysfaer.stochapop
+    signature:
+      - fingerprint: 9D:79:38:9F:7E:C3:96:31:3C:D9:49:BD:B2:3D:30:66:CF:11:73:4D:21:0E:F6:8E:39:16:F3:6A:4A:04:2A:D5
+        sources:
+          - name: Direct APK Link
+            issue: GH-4443
+            apk:
+              sha256: 0b1c5c3a2c481217cfa1c5ba563233c6213a4a722120bd4bd8418527611130e0
+              link: https://github.com/tcoppex/stochastic-reminder/releases/download/v1.4.0/Stochapop-release-v1.4.0.apk
+          - name: F-Droid
+            issue: GH-4443
+            apk:
+              sha256: 0b1c5c3a2c481217cfa1c5ba563233c6213a4a722120bd4bd8418527611130e0
   - package: cgeo.geocaching
     signature:
       - fingerprint: 3D:B1:DD:84:43:B9:6F:E9:F7:68:0E:EA:4F:7F:9D:02:34:F8:40:72:83:FF:E3:E6:A4:3A:D6:8A:DC:FD:C5:E4
