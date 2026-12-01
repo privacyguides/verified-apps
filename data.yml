@@ -21001,6 +21001,19 @@ packages:
             issue: CB-88
             apk:
               sha256: b5320fb923002ebcb8ef9efcbbecf8bcb37cb442190ccc6d962bcfd1d2b5d471
+  - package: com.zs.android.apps.photos
+    signature:
+      - fingerprint: FD:AC:44:20:79:42:C3:0B:06:92:45:3B:56:66:AA:73:D1:41:31:40:A8:F0:5C:C2:79:EA:AF:45:DF:9D:C2:45
+        sources:
+          - name: Direct APK Link
+            issue: GH-3417
+            apk:
+              sha256: df757f5c72f2a8222ab40a0eada7dbecf0dc4a6ddb801b8375e1fb949fc2a620
+              link: https://github.com/iZakirSheikh/Gallery/releases/download/v1.0.7/app-community-release-unsigned-signed.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3417
+            apk:
+              sha256: 7348a1c3879c016fb4519ad6ad55e4af1e1814e6eec1c61763e83713f79b3028
   - package: com.zulipmobile
     signature:
       - fingerprint: 2B:95:90:05:93:91:7E:AF:FC:11:02:DC:8D:5D:34:65:5A:A2:0B:11:01:48:20:CA:B7:EB:3B:A9:4A:21:3E:4D
