@@ -27246,6 +27246,11 @@ packages:
     signature:
       - fingerprint: ED:3F:4D:85:AF:06:E1:FE:0A:B4:87:DF:5A:12:CE:9B:C9:DF:0B:DC:75:22:9C:B9:2C:F5:C0:EC:C8:20:CF:E1
         sources:
+          - name: Direct APK Link
+            issue: GH-5501
+            apk:
+              sha256: ab894da1b28ad0153a6c1b0ec2ca478e697758a6ca37e53cc1707df5e3bb4497
+              link: https://github.com/sak96/read_later/releases/download/v0.1.85-beta.1/app-arm64-release.apk
           - name: F-Droid
             issue: GH-7859
             apk:
