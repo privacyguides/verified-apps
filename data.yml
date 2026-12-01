@@ -6057,6 +6057,12 @@ packages:
               sha256: e164a87881cbe470f883ad5507dfd3e29fbde8ff1838f3d825aa377aa61ebc62
   - package: com.cyb3rko.flashdim
     signature:
+      - fingerprint: 09:BD:74:5E:8F:B3:FA:44:58:8C:7D:09:20:06:A0:6D:DA:88:01:5A:73:DC:62:65:0F:4E:82:0A:A1:93:8A:76
+        sources:
+          - name: F-Droid
+            issue: GH-1503
+            apk:
+              sha256: d83d8e5fb29b09edb45a657a0abcdd9630ad1e048f29be439958f86236569b33
       - fingerprint: 4B:05:58:FA:9D:2E:32:B0:1C:D0:00:7B:13:66:35:B5:AC:67:B5:CA:63:FF:C2:EF:E2:58:9A:80:20:E8:CA:4F
         sources:
           - name: Google Play
