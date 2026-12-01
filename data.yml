@@ -14133,6 +14133,11 @@ packages:
     signature:
       - fingerprint: CF:89:91:3C:18:DC:8E:F3:0C:88:F0:95:7C:C4:92:EA:EA:04:20:20:44:FD:D4:26:0D:9C:CB:CA:97:9E:0F:FA
         sources:
+          - name: Direct APK Link
+            issue: GH-2700
+            apk:
+              sha256: 00902d0822db5e0d8ed5f7eb642055898f917289cbdfc9c032109b0f1aead7b7
+              link: https://github.com/usamaiqb/network-scanner/releases/download/v1.1.5/network-scanner-v1.1.5.apk
           - name: F-Droid
             issue: GH-8226
             apk:
