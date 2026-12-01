@@ -4081,6 +4081,14 @@ packages:
             issue: GH-8074
             apk:
               sha256: 2a40d3407820184663f76adbe9948213caa6ed4356bd49a8bbfd34a58ebc6933
+  - package: com.ba.mobile
+    signature:
+      - fingerprint: A6:89:C4:47:4B:95:8E:C6:65:87:C1:E7:83:E7:52:FA:67:D9:10:62:D4:56:E0:67:19:47:8C:D8:83:01:3A:65
+        sources:
+          - name: Google Play
+            issue: GH-8798
+            apk:
+              sha256: 1b065c4a39a4feb2b03971e3b24055dc832a31f90ee346b1a6558038eb0db4e2
   - package: com.babbel.mobile.android.en
     signature:
       - fingerprint: 1E:8F:BA:55:02:36:24:64:20:1D:B8:05:FB:CD:4A:A5:4D:F3:92:63:B0:0D:EC:93:56:B0:EC:2A:51:27:68:41
