@@ -13818,6 +13818,14 @@ packages:
             issue: GH-8226
             apk:
               sha256: 2f7984cb8052bfa583c5604ccd60e158d21b1d2d8da76c703f0b3758fac1872f
+  - package: com.neulion.smartphone.ufc.android
+    signature:
+      - fingerprint: 23:09:20:93:40:87:5F:6F:8A:00:8E:A2:5D:BD:98:D8:A0:3E:48:27:04:D4:32:11:93:3D:2B:9A:91:92:3A:FF
+        sources:
+          - name: Google Play
+            issue: GH-8846
+            apk:
+              sha256: 8770184f7f229dc9e12e4ee38bcc3194a7cff98cc5c81a505b51acc42a241965
   - package: com.neutroncode.nconf
     signature:
       - fingerprint: FA:D9:C5:A5:47:86:70:CE:64:8F:26:F7:22:5E:BE:52:F9:DD:52:5D:7F:7C:B1:5A:E9:48:7A:62:94:22:FE:DD
