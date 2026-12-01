@@ -28854,10 +28854,15 @@ packages:
     signature:
       - fingerprint: E7:62:FF:C1:5D:2F:8D:E8:AB:19:1D:F5:3E:A5:A5:25:F9:0D:3F:F3:79:56:FC:D4:E3:04:E0:34:0B:AF:BA:BA
         sources:
-          - name: F-Droid
-            issue: GH-7635
+          - name: Direct APK Link
+            issue: GH-6236
             apk:
-              sha256: 182593076b8bc3390dd5ffdf1021bccba88bdc63e7adac5b190eef04287f3852
+              sha256: e8bbde38d010891b4a342da425974c5d2cae283af5d89fe0306cd81c422d648e
+              link: https://github.com/timschneeb/ShizuStore/releases/download/1.2.0/ShizuStore-1.2.0.apk
+          - name: F-Droid
+            issue: GH-6236
+            apk:
+              sha256: 8e3a170b473cfa8022cc2635a7cb32b38683a16ebbd9cbd5d0a3d0a564faa9ed
   - package: me.trion.whispertype
     signature:
       - fingerprint: FF:CE:34:4A:E2:AD:9B:43:F3:3D:22:88:96:28:52:0C:B2:0E:9A:6C:EF:6B:72:E6:65:B3:A9:BA:F7:79:D4:CC
