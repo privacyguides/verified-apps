@@ -7086,6 +7086,11 @@ packages:
     signature:
       - fingerprint: 4A:F4:FF:A1:2C:E9:08:15:A1:77:5C:46:04:EA:16:C1:9F:5B:ED:2A:6E:09:AE:7C:3C:92:81:59:82:AF:05:2E
         sources:
+          - name: Direct APK Link
+            issue: GH-1654
+            apk:
+              sha256: c8902de58417fd27d77e72a4987bf41f6ea54e9580c41fab30d6fa329e035242
+              link: https://github.com/Mahmud0808/ColorBlendr/releases/download/v2.1.1/ColorBlendr.v2.1.1.apk
           - name: F-Droid
             issue: GH-6669
             apk:
