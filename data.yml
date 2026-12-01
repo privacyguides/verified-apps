@@ -4399,6 +4399,14 @@ packages:
               sha256: dfd0432527f6c5d9cfa525e246209f7869b5d9b908d711a6fbcf7bea909d236b
           - name: HTTPS Verified Domain
             issue: GH-2310
+  - package: com.betterment
+    signature:
+      - fingerprint: 6A:BB:1F:E3:B0:8B:47:61:F9:69:23:E0:61:5B:36:AB:4B:71:71:34:AC:98:FE:F0:90:87:E1:A3:56:0E:BE:FF
+        sources:
+          - name: Google Play
+            issue: GH-8848
+            apk:
+              sha256: 82cf419cbdc0681c6c5e14e1e7b7446c54337a1ac1db4c5f1eb56652d359a524
   - package: com.bibliocommons.sonoma
     signature:
       - fingerprint: FC:78:6A:C8:44:1B:A8:C7:9C:EF:CE:6C:9A:B3:3F:28:0B:21:A7:46:43:61:67:EF:EF:92:CF:0A:6B:2B:BC:CD
