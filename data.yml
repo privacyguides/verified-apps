@@ -11416,6 +11416,14 @@ packages:
               sha256: 2732b960f86df985b2a99d6cc1a03fdb71cf58e153f5774af48937c96f665cf8
           - name: HTTPS Verified Domain
             issue: GH-8216
+  - package: com.kgw.android.weather
+    signature:
+      - fingerprint: CC:FF:A5:B8:C8:8E:28:FC:B8:85:0F:BA:84:D7:08:04:63:26:CD:0C:C3:17:98:6D:A0:C5:62:FB:49:91:AC:A6
+        sources:
+          - name: Google Play
+            issue: GH-8752
+            apk:
+              sha256: 63607c9a64e8a0131d369cdc9e4633446742d8c02486dd1a1c5fb9bc1ed39284
   - package: com.ki_bun.pioneer
     signature:
       - fingerprint: 72:92:C7:3B:8F:A8:67:A6:87:B2:C4:74:C0:F7:B7:BE:77:17:2A:AC:CE:FA:2E:6F:EE:92:56:41:EB:94:0E:36
