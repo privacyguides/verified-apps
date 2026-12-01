@@ -8116,6 +8116,14 @@ packages:
             issue: GH-1434
             apk:
               sha256: 043d7cbcc85c6828e6c8ce26d58c838c9c5b7364bb6f3b40e2ac053ca6548707
+  - package: com.fp.cheapoair
+    signature:
+      - fingerprint: C1:C9:92:9E:15:5F:67:A9:0A:E1:6D:5D:73:5C:50:CD:86:1D:39:B3:9B:A0:E6:79:EA:1E:2B:3F:7C:0C:9A:82
+        sources:
+          - name: Google Play
+            issue: GH-8799
+            apk:
+              sha256: 27bbeedc6b1374d6be766f1bbc60eed2896fb5ae66872d75aa46bb7581225492
   - package: com.fpf.smartscan
     signature:
       - fingerprint: 56:D6:CB:A6:15:6A:A0:1E:26:85:2C:E4:E3:C6:C6:FC:43:9D:AE:35:C5:8C:C2:0B:40:F2:1A:37:9E:10:E9:28
