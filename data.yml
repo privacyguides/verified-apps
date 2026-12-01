@@ -438,6 +438,14 @@ packages:
             issue: GH-1948
             apk:
               sha256: 8fd4469f2486fc5f65825f4748ed9e47f8015d8f0b52fd2bcc401686f3c8820e
+  - package: app.getjrpass.android
+    signature:
+      - fingerprint: 8F:46:03:AB:36:5B:9E:F2:EE:17:64:EB:6C:F4:94:8C:0C:14:F6:BA:C6:01:34:08:F4:5D:C6:1B:46:DD:DF:62
+        sources:
+          - name: Google Play
+            issue: GH-8712
+            apk:
+              sha256: 58ae378edeb89c2fcd0281f5ea6f42c895355a0756ea1aa442aef5b89ea85ce1
   - package: app.getknit.knit
     signature:
       - fingerprint: B1:8A:28:3D:11:79:7C:2A:84:A0:08:C1:FC:B9:E1:B8:64:E7:B4:C3:B3:01:40:8F:7A:4A:80:62:4B:0E:63:1C
