@@ -30007,6 +30007,19 @@ packages:
             issue: GH-2059
             apk:
               sha256: cf77b706a59a56113c0ed0f92b35f9a720e5d074d39b25f4c6c559c3145c67ae
+  - package: org.anonomi.android
+    signature:
+      - fingerprint: 0C:42:C2:A2:E9:BE:88:9E:EF:2E:7D:A1:0E:8C:D9:CC:71:E6:E6:BC:0E:67:6F:C9:94:A8:06:6D:17:66:CB:8D
+        sources:
+          - name: Direct APK Link
+            issue: GH-4709
+            apk:
+              sha256: 9af0db45ce3ac6055fe760a4dc1e836445b1a80e0458bba7c58977d029469642
+              link: https://github.com/anonomi-org/anonomi-android/releases/download/v1.5.0/anonomi-fdroid-release.apk
+          - name: F-Droid
+            issue: GH-4709
+            apk:
+              sha256: 9af0db45ce3ac6055fe760a4dc1e836445b1a80e0458bba7c58977d029469642
   - package: org.anonomi.postbox
     signature:
       - fingerprint: 0C:42:C2:A2:E9:BE:88:9E:EF:2E:7D:A1:0E:8C:D9:CC:71:E6:E6:BC:0E:67:6F:C9:94:A8:06:6D:17:66:CB:8D
