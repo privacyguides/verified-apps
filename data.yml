@@ -32099,6 +32099,14 @@ packages:
             issue: GH-7051
             apk:
               sha256: 0bed413d2a7a45c5c37c5cbd19efe3e49ab33725740aaf143324cf796ffcfaa9
+  - package: org.woheller69.browser
+    signature:
+      - fingerprint: B2:4E:B3:BF:C0:F4:55:76:04:53:35:7C:97:A5:7E:09:05:45:A8:98:28:76:57:7E:10:B3:1F:EB:E8:E9:87:79
+        sources:
+          - name: F-Droid
+            issue: GH-8827
+            apk:
+              sha256: 6c5925e9922bb2feddf44145f47e6494ea9eabedae6bd166e72aee31ff3e62e0
   - package: org.woheller69.exifedit
     signature:
       - fingerprint: ED:93:4E:C7:1B:86:A3:72:BC:2E:5D:9F:9E:FD:FB:B5:2A:11:B8:97:C0:00:BA:E6:A3:3A:C5:9F:79:88:C6:B5
