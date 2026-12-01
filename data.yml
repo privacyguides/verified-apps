@@ -8376,6 +8376,19 @@ packages:
             issue: GH-5141
             apk:
               sha256: 278e30abe686fac5d216883637a0aca3e710dd061aa750922a98be892317dc98
+  - package: com.fr.laboussole.track
+    signature:
+      - fingerprint: 71:1A:6F:90:2B:FC:95:EB:3B:C6:C5:28:18:F5:79:81:BE:C3:AA:0D:9C:CC:23:E8:3D:28:15:F2:7D:C3:7B:2D
+        sources:
+          - name: Direct APK Link
+            issue: GH-7538
+            apk:
+              sha256: 0c3ac41295751b6af023bb157094af9debfcca73331746b0e46934f1feab349b
+              link: https://f-droid.org/repo/com.fr.laboussole.track_50020.apk
+          - name: F-Droid
+            issue: GH-7538
+            apk:
+              sha256: 0c3ac41295751b6af023bb157094af9debfcca73331746b0e46934f1feab349b
   - package: com.fr3ts0n.ecu.gui.androbd
     signature:
       - fingerprint: 60:D7:57:5F:56:E8:FE:0E:26:83:65:D0:F9:0A:84:30:72:1A:02:88:F3:0F:19:14:35:B1:23:98:EC:1A:39:90
