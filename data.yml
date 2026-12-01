@@ -29318,6 +29318,23 @@ packages:
             apk:
               sha256: 629a7ca09a11a156040fd2f9cb2a062baecd13c35e052595d86c4c1b085c950a
               repo: https://fdroid.typeblog.net/repo
+  - package: net.vantulder.tessel
+    signature:
+      - fingerprint: E5:05:79:9C:9B:EE:C3:1B:95:A9:FF:1C:3D:65:0B:08:12:26:0C:C1:40:1C:7B:26:0A:C5:F3:7C:D8:A9:AB:E4
+        sources:
+          - name: Direct APK Link
+            issue: GH-8710
+            apk:
+              sha256: 72799d4dbfb344022ec8b02c09dd03b6c4fec36e5f0bd3b691f25ed69a01d18c
+              link: https://github.com/gvtulder/tessel/releases/download/v1.0.24/tessel-v1.0.24.apk
+          - name: F-Droid
+            issue: GH-8710
+            apk:
+              sha256: 72799d4dbfb344022ec8b02c09dd03b6c4fec36e5f0bd3b691f25ed69a01d18c
+          - name: Google Play
+            issue: GH-8710
+            apk:
+              sha256: cea209b985be554c1f2f0385194adc8ec7119659ca627c42e6304e3bb5b3138f
   - package: net.vonforst.evmap
     signature:
       - fingerprint: 27:82:35:9A:8A:19:61:4F:FE:C1:E8:9F:4C:83:41:79:C5:83:16:B5:CB:E7:94:5D:D2:76:7C:F6:D9:6E:62:60
