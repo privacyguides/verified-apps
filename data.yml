@@ -6656,6 +6656,14 @@ packages:
             issue: GH-8751
             apk:
               sha256: fcc7b93178ce6d3f9687856407bfebd286fc4c8d7c833f0295702c37df6b759a
+  - package: com.doapps.android.mln.MLN_a72e630ce5853b2999df15430211b144
+    signature:
+      - fingerprint: 8C:D0:14:BE:B4:1A:59:45:00:6C:03:43:78:49:16:DF:3D:A7:3A:41:B0:13:FF:78:D9:F5:35:A6:0C:37:D9:EA
+        sources:
+          - name: Google Play
+            issue: GH-8755
+            apk:
+              sha256: 5dd627d5283a2243b43c6af13e996aebe80b663db40044a8c3f9d7e49a670c0f
   - package: com.doapps.android.mln.MLN_c0fddd289b98a85ca53e9a912581ad71
     signature:
       - fingerprint: 8C:D0:14:BE:B4:1A:59:45:00:6C:03:43:78:49:16:DF:3D:A7:3A:41:B0:13:FF:78:D9:F5:35:A6:0C:37:D9:EA
