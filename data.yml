@@ -6688,6 +6688,14 @@ packages:
             issue: GH-8464
             apk:
               sha256: a31114c3ba1b8d41010d45c800cb051a7b995fda7746f58dc9fec8f47b8c0058
+  - package: com.doapps.android.mln.MLN_fe2e3fed98c6cc5a521f2d6764a1046e
+    signature:
+      - fingerprint: 8C:D0:14:BE:B4:1A:59:45:00:6C:03:43:78:49:16:DF:3D:A7:3A:41:B0:13:FF:78:D9:F5:35:A6:0C:37:D9:EA
+        sources:
+          - name: Google Play
+            issue: GH-8758
+            apk:
+              sha256: 3085f8ff28224ee3b682aeb61ef1ae043dc3ce9e1c8d082199aeff0863cc1ee3
   - package: com.doapps.android.mln.wthr
     signature:
       - fingerprint: 9D:BC:41:B7:3F:3A:46:F7:15:7D:DB:2B:D4:25:E1:E0:9B:0A:A3:71:B0:58:BD:6C:46:E3:BE:15:D8:DD:82:FF
