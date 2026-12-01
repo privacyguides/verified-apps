@@ -33729,6 +33729,11 @@ packages:
     signature:
       - fingerprint: 48:14:1B:F3:AF:68:FE:42:73:79:5E:E9:28:69:35:33:0A:3A:31:5C:76:9C:E3:90:8E:2F:77:EF:22:86:EA:94
         sources:
+          - name: Direct APK Link
+            issue: GH-3872
+            apk:
+              sha256: 98944fb8ea6b34abe6d5a00c7d8d8d8313b51684b737f463d1f14800fb83c381
+              link: https://codeberg.org/s1m/savertuner/releases/download/1.1.6/savertuner.apk
           - name: F-Droid
             issue: GH-8337
             apk:
