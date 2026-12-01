@@ -27337,6 +27337,14 @@ packages:
             issue: GH-300
             apk:
               sha256: 9f5b4e7e6733e67b6a69f484fe7656035db19b99ae37a48f51203deb4d47f000
+  - package: jp.co.japantimes.www
+    signature:
+      - fingerprint: E5:3E:60:90:82:3D:D4:C4:6A:3E:FC:0E:15:74:B0:32:B4:DF:19:7D:26:3A:ED:26:A7:6A:E8:C0:C0:FA:CB:6B
+        sources:
+          - name: Google Play
+            issue: GH-8783
+            apk:
+              sha256: caf47ff6ef80898ad262bccc54b3acc3b100f26a3c39b267e1d9ef5fd1dad21e
   - package: jp.co.jorudan.nrkj
     signature:
       - fingerprint: CA:0E:E9:DA:DC:D9:5E:D3:BD:30:4C:34:1B:C4:B4:B4:32:E4:B9:8E:C3:FD:D9:1C:A5:05:9C:CD:C9:BA:D6:10
