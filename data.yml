@@ -34296,6 +34296,23 @@ packages:
             issue: GH-6470
             apk:
               sha256: 5e785e28a79e2193ca8a4d96a6638f1e27cee172c4d640dd340d07b14ce99232
+  - package: xyz.sommd.automute
+    signature:
+      - fingerprint: 52:39:A0:71:F0:35:14:CB:14:6B:D1:EF:11:16:8D:C8:14:20:5B:AB:6E:08:8A:79:5F:F1:C1:2C:7C:07:1F:A6
+        sources:
+          - name: Direct APK Link
+            issue: GH-6581
+            apk:
+              sha256: 4a833313a6b5742c271dac3f585bfec8b4805c44e6785fb620eda4b885388079
+              link: https://github.com/sommd/auto-mute/releases/download/v1.6.0/Auto_Mute_v1.6.0.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-6581
+            apk:
+              sha256: 4a833313a6b5742c271dac3f585bfec8b4805c44e6785fb620eda4b885388079
+          - name: Google Play
+            issue: GH-6581
+            apk:
+              sha256: 69fe7c3059e406c4708e45b878a3b0af61c762aa50fc6dec377a27cee51c5a01
   - package: xyz.waozi.pass
     signature:
       - fingerprint: 1A:C8:2D:B5:BC:8F:74:2B:81:61:FD:D7:08:3C:EF:C1:6B:39:52:4D:CE:7D:10:3A:7E:B7:F1:EE:19:58:9C:2D
