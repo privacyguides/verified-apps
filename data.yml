@@ -19745,6 +19745,14 @@ packages:
             issue: GH-693
             apk:
               sha256: e9ee15d7cd4b0190d81021e0f0576dc27adacbac3c2434f37e1f2e77423095ee
+  - package: com.wgrz.android.weather
+    signature:
+      - fingerprint: CC:FF:A5:B8:C8:8E:28:FC:B8:85:0F:BA:84:D7:08:04:63:26:CD:0C:C3:17:98:6D:A0:C5:62:FB:49:91:AC:A6
+        sources:
+          - name: Google Play
+            issue: GH-8763
+            apk:
+              sha256: 20c19a114cff2595d557ce66ea3156552f59d22b5afb517f5d7aa013746dfd4a
   - package: com.what3words.android
     signature:
       - fingerprint: 5A:18:DC:1E:9D:C2:D3:F3:C7:52:55:5F:E5:EC:84:0E:E1:1D:7A:C2:36:CF:E2:B4:C8:B2:46:69:CA:A6:34:12
