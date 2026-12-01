@@ -24701,6 +24701,14 @@ packages:
             issue: GH-684
             apk:
               sha256: c6d5862877bcb43f1990bcd58ce77c872665e50239fecdbf0ac2acc34563b47d
+  - package: gov.dhs.cbp.pspd.ttmobile
+    signature:
+      - fingerprint: B4:EA:6B:23:30:AF:9C:3E:CD:3F:7D:8D:4A:40:47:FC:C5:D9:B9:C0:16:9A:34:BF:7E:BF:30:A5:52:17:BF:7E
+        sources:
+          - name: Google Play
+            issue: GH-8792
+            apk:
+              sha256: e335b054adbdc474687600f59c3f255438b8b4575c4ca7d6fd6b506cda71d75b
   - package: gov.irs
     signature:
       - fingerprint: EF:FE:46:4F:33:B1:5C:5B:B1:0A:DC:EA:75:9B:1A:32:6C:37:D7:4F:1C:4C:56:78:F8:E6:1D:81:3F:85:8C:8A
