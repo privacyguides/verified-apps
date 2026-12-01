@@ -12587,14 +12587,19 @@ packages:
     signature:
       - fingerprint: 94:73:22:96:44:5C:A0:C2:51:1F:AC:8A:6F:74:4B:87:FE:D6:7C:ED:37:D1:64:28:EF:88:98:5E:0B:A8:67:6A
         sources:
+          - name: Direct APK Link
+            issue: GH-4501
+            apk:
+              sha256: 09ba85b374a07e39d65968e59db072d5f9e6ce339e64de5ea82f10a9799959b6
+              link: https://github.com/likhithpraveenk/storii/releases/download/v0.6.0/storii-v0.6.0-armeabi.apk
           - name: F-Droid
             issue: GH-6262
             apk:
               sha256: f90a2686ca93764cdc48b55dd095d0e7ba5df6b6e93bbc9358f66a385513abad
           - name: F-Droid (IzzyOnDroid)
-            issue: GH-6262
+            issue: GH-4501
             apk:
-              sha256: 90e85892e9065890acddf405503093c4b6ece6c2ebd4193eea53c60de1017bf1
+              sha256: f2180a42e4dc117e37f1083afb469fd585e51eef85bea2703b448c6380d5b6c2
   - package: com.limbo.emu.main
     signature:
       - fingerprint: F7:8B:31:E0:F5:B8:2F:06:0B:44:17:E7:E2:7A:E5:1B:CE:DE:42:77:B6:F2:7A:7F:42:43:EB:74:2C:C5:4A:A2
