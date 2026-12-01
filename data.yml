@@ -14375,6 +14375,16 @@ packages:
             issue: GH-592
             apk:
               sha256: e453ac17dbdc93ee23dd2056bf721b62d41d1ffc7886cca36bc16771e2b0af64
+  - package: com.pandaexpress.app
+    signature:
+      - fingerprint: 00:1F:07:60:80:3B:4A:A3:69:05:84:D1:6D:84:68:68:14:64:D2:0E:AB:CE:76:2D:DC:92:DA:25:77:B1:BC:CD
+        sources:
+          - name: Google Play
+            issue: GH-8716
+            apk:
+              sha256: e2d9f145ddda53be648dafad24b096163adb67bede044be6f3ec0c26df680f69
+          - name: HTTPS Verified Domain
+            issue: GH-8716
   - package: com.pandora.android
     signature:
       - fingerprint: E6:22:71:55:59:94:B1:14:34:E4:E3:DF:FF:F8:ED:B3:1C:8B:50:80:C8:3C:06:05:46:C3:8B:1C:C7:24:0C:49

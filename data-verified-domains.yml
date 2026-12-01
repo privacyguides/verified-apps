@@ -1188,6 +1188,15 @@ domains:
       - package: com.securew2.paladin
         fingerprints:
           - EA:56:8B:0F:AC:B5:51:BB:B0:6F:09:12:9C:9F:82:A3:3D:B3:AE:3D:28:A9:05:E7:77:27:DA:FF:1B:4C:BB:40
+  - domain: pandaexpress.com
+    method: https
+    issue:
+      - GH-8716
+    checked: "2026-12-01T02:17:45Z"
+    packages:
+      - package: com.pandaexpress.app
+        fingerprints:
+          - 00:1F:07:60:80:3B:4A:A3:69:05:84:D1:6D:84:68:68:14:64:D2:0E:AB:CE:76:2D:DC:92:DA:25:77:B1:BC:CD
   - domain: pandora.com
     method: https
     issue:
