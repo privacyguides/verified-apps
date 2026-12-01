@@ -26713,6 +26713,12 @@ packages:
               sha256: 126fc1aec4388009f788b790469802251ffa63e6181dc0231b00c9e96d38dc8e
   - package: io.github.sds100.keymapper
     signature:
+      - fingerprint: C6:BD:C6:CF:72:1C:4D:5D:72:C9:8A:C9:C4:A0:C1:A1:44:D5:2D:A2:E1:CD:88:93:5C:D1:0A:7E:A0:CA:2F:A4
+        sources:
+          - name: Google Play
+            issue: GH-8871
+            apk:
+              sha256: 762a144d80ac26e6dd55120418fc8e24896ad4aa9b1b7223030fc8e838dea9c3
       - fingerprint: F4:D7:53:30:27:10:C9:A7:A4:08:85:C8:91:AE:BD:B1:A0:F2:75:12:2F:DC:DB:7C:2F:45:A2:02:B2:13:F3:73
         sources:
           - name: F-Droid
