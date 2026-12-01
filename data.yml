@@ -7938,6 +7938,14 @@ packages:
             issue: GH-1028
             apk:
               sha256: 05fd25be2d75ec05aadf46abb88e565a432040de144c4005abcdb093745f900e
+  - package: com.flightaware.android.liveFlightTracker
+    signature:
+      - fingerprint: B7:E7:41:38:84:0A:12:0C:05:BD:2B:2A:FE:55:00:38:01:D2:7A:FB:79:65:61:22:EA:36:58:5A:D2:9E:16:63
+        sources:
+          - name: Google Play
+            issue: GH-8821
+            apk:
+              sha256: 39a1d0eca475a9d0d89939b78067a7c4e6a2328a00dc5dc3383a3634c8406728
   - package: com.floatplane.floatplane
     signature:
       - fingerprint: 33:43:3E:E6:A8:96:1C:D6:A1:22:6C:FB:B7:C8:C2:2C:90:F8:2D:69:F6:5D:5D:1E:99:3E:92:5C:A9:C8:28:44
