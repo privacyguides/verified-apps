@@ -2458,10 +2458,15 @@ packages:
     signature:
       - fingerprint: 70:72:34:A8:AB:DA:C2:51:09:1C:A3:AA:71:DB:B8:62:10:75:DE:2E:05:4B:9F:7B:80:04:69:E5:9B:7F:DA:D2
         sources:
-          - name: F-Droid
-            issue: GH-8186
+          - name: Direct APK Link
+            issue: GH-2732
             apk:
-              sha256: eb5d370187c3699a9d4d74d1890e8226a165ed65f66a16e6a968aa5baf19aec7
+              sha256: ca1e470b53e9326d5d78a09c49b4592e9c782adf22aadfe5e356db988cfb904f
+              link: https://github.com/tswistak/Battery-Monitor/releases/download/1.0.4/battery-monitor-1.0.4.apk
+          - name: F-Droid
+            issue: GH-2732
+            apk:
+              sha256: e3721bf8764e7d41b760173048f1485e9492be9c252fffa46c8f8383e65f9373
   - package: com.FDGEntertainment.redball4.gp
     signature:
       - fingerprint: 46:5E:93:D5:C0:8C:1C:BD:5F:28:DE:82:7F:98:BB:D7:85:E5:17:6F:D2:75:96:CC:BB:02:98:7F:3E:B5:36:31
