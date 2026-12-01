@@ -30752,14 +30752,19 @@ packages:
               sha256: 7758d2c3189b2c7deb1c3e3d76941ce21c1a1f2c3e95b94673c81514632c017b
       - fingerprint: C9:A4:06:BD:8E:61:4C:72:BB:DD:24:2D:56:79:5F:7A:5C:E1:3C:0C:F1:4B:AC:22:AE:C9:80:30:A7:1B:E4:86
         sources:
-          - name: F-Droid (IzzyOnDroid)
-            issue: GH-2721
+          - name: Direct APK Link
+            issue: GH-1656
             apk:
               sha256: 3fc2119af9119a187e298e9f6bc2099feae1f83e51dc18d78d5f21a9be0d8ecb
-          - name: Google Play
-            issue: GH-2721
+              link: https://github.com/Exodus-Privacy/exodus-android-app/releases/download/release-v3.3.2/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1656
             apk:
-              sha256: e022e273a4c52fa0e5da842d351f8468d3ddaecfb653b45d7f783fdadf4fa7d6
+              sha256: bf9effe07b53cd2c02446543106b503601e5835f6d038d94655f331dfc93f55a
+          - name: Google Play
+            issue: GH-1656
+            apk:
+              sha256: f9306c958b796545b81dace8e32bdc96f6d22cc96d23edf906d0e8c5a27b8d3b
   - package: org.eu.mumulhl.ciyue
     signature:
       - fingerprint: CD:22:B5:C4:7A:C2:F1:B6:74:22:FA:BE:ED:25:AC:89:F1:53:ED:3D:37:BF:63:1B:01:AE:E4:7A:8B:B6:AA:6A
