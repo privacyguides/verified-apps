@@ -32812,6 +32812,19 @@ packages:
             issue: GH-2054
             apk:
               sha256: cd309af4a915b5f94c80b243da897c2b38db20068f4c7e92f8d133a985673fc7
+  - package: org.woheller69.whisper
+    signature:
+      - fingerprint: 61:90:B7:B0:96:08:8D:22:AB:19:41:81:62:2F:64:24:A2:B7:11:C9:F5:F1:F8:D3:45:C0:9F:29:BB:16:01:71
+        sources:
+          - name: Direct APK Link
+            issue: GH-6282
+            apk:
+              sha256: b7efb1f4377c7ecf870688b1f7d74ad201bff2bd8991a387316db3ab71353824
+              link: https://f-droid.org/repo/org.woheller69.whisper_37.apk
+          - name: F-Droid
+            issue: GH-6282
+            apk:
+              sha256: 8d87dcd55e47c525505e73c3fbe8eb72be248fb8c43cbefb442b03bea9a3271f
   - package: org.woheller69.whisperplus
     signature:
       - fingerprint: 22:E3:8A:D0:5E:16:BE:41:E3:5F:F6:86:EC:CE:26:32:F4:1A:C6:98:60:5F:58:35:CD:81:6B:07:43:FB:7B:FE
