@@ -24065,6 +24065,12 @@ packages:
               sha256: 281ade294d8ff89bd6f58906be6399d113930cf2e5b5920e655228e43c40cc10
   - package: eu.darken.sdmse
     signature:
+      - fingerprint: AF:E3:7F:E1:EF:44:C1:7D:66:1E:2A:B0:4C:77:EE:72:84:FF:95:40:D5:68:BA:9A:1D:F5:6F:5F:59:CE:AE:12
+        sources:
+          - name: Google Play
+            issue: GH-8849
+            apk:
+              sha256: 6f5e9b329ee9004c93f47b31e03631cef97cdf540f72206b0e1a7588c59dfb27
       - fingerprint: F4:90:03:2B:E5:38:3F:55:90:04:95:FA:7F:C2:07:EC:E2:E7:86:A5:C2:C6:CC:52:02:7B:99:54:8A:9C:E9:38
         sources:
           - name: F-Droid
