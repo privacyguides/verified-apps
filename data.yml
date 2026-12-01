@@ -7358,6 +7358,14 @@ packages:
             issue: GH-5976
             apk:
               sha256: 1df5eb50e199ee789c3520cb1b85f24ca4c83b8f6825562f068b80d71b41f4b2
+  - package: com.ethiopianairlines.ethiopianairlines
+    signature:
+      - fingerprint: AB:44:C2:9A:9E:68:91:8F:9C:B0:BD:38:7E:BE:5C:26:0D:4C:9B:3A:45:17:AE:42:BD:4A:09:58:6C:61:04:3D
+        sources:
+          - name: Google Play
+            issue: GH-8800
+            apk:
+              sha256: 22a4f3b2f62075395d7db88617a15be9ef3d9f68e6aef7ac92bd6f581eec23f1
   - package: com.etips.tokyo.travel.guide
     signature:
       - fingerprint: 03:B7:AE:BD:F0:B1:3D:F5:AB:59:BD:78:5D:48:0D:26:17:C7:BF:3E:A2:1B:C0:34:10:D9:AC:77:26:50:CE:DB
