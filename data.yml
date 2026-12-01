@@ -27468,6 +27468,19 @@ packages:
             issue: GH-7916
             apk:
               sha256: 73aac7fa4baa66d312183d7f364a273953e82dfcab1688c432c6469dd9bd51bc
+  - package: io.github.zk_haunt.twistcubee
+    signature:
+      - fingerprint: 63:4C:05:E6:00:F2:1B:FC:25:87:01:CA:C9:07:A5:58:F3:52:27:A0:1F:9E:C1:2E:A6:80:AE:B1:4B:68:DD:90
+        sources:
+          - name: Direct APK Link
+            issue: GH-7553
+            apk:
+              sha256: 4976b82e60ddbbd4d0ba8b7b0cdbdcd95434f1653f504466dfd02a91cdd22b4a
+              link: https://github.com/zk-haunt/Twist-cubee/releases/download/v1.0.1/twist-cubee-v1.0.1.apk
+          - name: F-Droid
+            issue: GH-7553
+            apk:
+              sha256: c27eec8e6e63171f57dc33af75d2b1d57f5419e6ba4005426f9a71c5e57f831a
   - package: io.gitlab.libre_librivox_listener
     signature:
       - fingerprint: 5A:23:99:44:CC:A0:F2:45:13:03:BD:03:15:88:DD:0D:D0:BC:63:F1:17:83:E6:2F:39:B7:9A:A3:7B:D5:F0:7C
