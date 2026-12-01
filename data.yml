@@ -13547,6 +13547,14 @@ packages:
             issue: GH-6100
             apk:
               sha256: c26c54f317d423659f260750ac5de6050ae531705bf70e38facf12f9a71196d9
+  - package: com.newssynergy.wpty
+    signature:
+      - fingerprint: 98:F6:28:94:13:AF:38:05:17:A5:5E:4A:D6:6D:CC:42:FD:CA:A5:B0:63:8D:7A:78:C5:12:DC:6E:00:77:35:92
+        sources:
+          - name: Google Play
+            issue: GH-8739
+            apk:
+              sha256: 9558e3c02fc2bdf804ed97f75201e4a50a798ec5044f043b466a20dd83cc56be
   - package: com.nexowallet
     signature:
       - fingerprint: 4C:59:7D:8B:39:5C:20:6A:3D:68:4B:9B:D5:F7:A4:A7:2E:06:6A:CA:FE:CB:FB:FD:00:6C:99:C0:48:D0:F3:A8
