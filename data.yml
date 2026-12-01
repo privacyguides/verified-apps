@@ -9017,6 +9017,14 @@ packages:
             apk:
               sha256: 27f05933185f0944817a148dc1dbab1e0748ddf8a10155a25bf0f862884dd53f
               link: https://github.com/gotify/android/releases/download/v2.10.0/Gotify.apk
+  - package: com.github.heartratemonitor_compose
+    signature:
+      - fingerprint: A7:51:8B:D7:A3:AE:60:BB:1C:B8:32:91:60:33:7F:51:F2:71:EA:B3:AB:94:09:81:8A:7A:4B:BA:07:4A:A9:06
+        sources:
+          - name: F-Droid
+            issue: GH-4301
+            apk:
+              sha256: e4c8faa490d777ae8437d7ac2abe8364a1030b4c7140b4afcbd232b8841eb810
   - package: com.github.helltar.anpaside
     signature:
       - fingerprint: FD:A2:53:BF:09:18:E2:34:0C:9D:15:5C:80:5D:5E:52:F3:B0:56:DB:A8:AA:C3:D8:57:AA:9C:95:D3:D3:05:5D
