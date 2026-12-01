@@ -8274,6 +8274,14 @@ packages:
             issue: GH-3382
             apk:
               sha256: cb082e7c6213b081438ba00bcd886e01482e11ac1f5e1f4230e65acbea46bc7c
+  - package: com.gannett.local.library.news.kare
+    signature:
+      - fingerprint: C9:05:0F:07:74:09:39:FC:99:9F:03:01:63:56:46:BE:93:72:F3:F8:4B:69:14:B8:E7:55:7D:19:F5:69:A7:10
+        sources:
+          - name: Google Play
+            issue: GH-8748
+            apk:
+              sha256: c4518243663aa733a4b44425e82459915937abe44f7319e07e393af937cf3d71
   - package: com.gannett.local.library.news.kpnx
     signature:
       - fingerprint: C9:05:0F:07:74:09:39:FC:99:9F:03:01:63:56:46:BE:93:72:F3:F8:4B:69:14:B8:E7:55:7D:19:F5:69:A7:10
