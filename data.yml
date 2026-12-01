@@ -15707,6 +15707,14 @@ packages:
             issue: GH-5151
             apk:
               sha256: fc6d14fa42c49b8e07df9f36ff1f9a59a095dc82903787a61203607c13d40fc3
+  - package: com.raycom.wtol
+    signature:
+      - fingerprint: 2A:40:E0:87:AB:00:C7:DE:42:24:23:96:62:7A:FE:0A:CD:20:A2:61:6E:AA:7C:B4:CE:2C:B4:9E:56:F6:8B:D3
+        sources:
+          - name: Google Play
+            issue: GH-8776
+            apk:
+              sha256: ee5410d5b1bdd1d1d3daf0acf8f8bda2199055e2d9b259bfe7243f7dbf8a2475
   - package: com.razeeman.util.simpletimetracker
     signature:
       - fingerprint: 9F:22:41:EA:F7:8B:E6:B8:41:5F:2D:B4:24:EF:99:C9:74:55:76:FE:07:B0:E5:8B:08:C9:22:28:9A:36:33:E4
