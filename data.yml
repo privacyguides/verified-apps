@@ -4374,6 +4374,11 @@ packages:
     signature:
       - fingerprint: 7A:83:68:D1:8A:D6:42:94:F9:AA:DF:4B:73:6A:DC:D1:5C:B0:CB:88:C6:B9:DC:2E:0B:D5:F1:E4:61:B8:3E:52
         sources:
+          - name: Direct APK Link
+            issue: GH-2555
+            apk:
+              sha256: 2c68b084812cb8d9461b894e25a43b7cbdc9eb338c572cbf281c53d0dd599030
+              link: https://github.com/bearinmindcat/Equalizer314/releases/download/Equalizer314-v0.0.12-beta/Equalizer314-v0.0.12-beta.apk
           - name: F-Droid
             issue: GH-5865
             apk:
