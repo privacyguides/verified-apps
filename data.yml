@@ -4947,6 +4947,14 @@ packages:
             issue: GH-8673
             apk:
               sha256: 058039df9767befc8a68cc4548634fb74e92635371658d25d493a2f9dbddf8e4
+  - package: com.brusselsairlines.bmobile
+    signature:
+      - fingerprint: D3:96:B7:E5:AD:5C:BD:3A:57:BC:7E:01:E9:80:F2:9D:34:44:3A:C3:CA:9B:27:C6:DD:66:13:DA:BD:B6:FC:57
+        sources:
+          - name: Google Play
+            issue: GH-8807
+            apk:
+              sha256: 955dd54b34e695169deb50ddd68d9fef5daefbc7e185f619f792705fa1983260
   - package: com.budget.tracker_app
     signature:
       - fingerprint: DA:FB:B7:B4:4D:19:6D:98:0C:B1:49:F8:6C:7B:38:B4:D0:5D:E4:96:0E:1A:37:3D:89:27:AE:56:3A:77:9A:B6
