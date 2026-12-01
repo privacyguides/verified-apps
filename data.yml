@@ -17493,6 +17493,14 @@ packages:
               sha256: 4ca959b8c7ac9d792bf73293a8bc4ca60cf39d229ee59368bca64768ebb2ab69
           - name: HTTPS Verified Domain
             issue: GH-5773
+  - package: com.southwestairlines.mobile
+    signature:
+      - fingerprint: 52:95:6F:59:94:0C:58:9F:96:C8:E4:C0:7A:D5:C6:3F:6A:80:10:B5:1B:28:9E:0E:05:F8:7C:1E:E3:12:DB:23
+        sources:
+          - name: Google Play
+            issue: GH-8802
+            apk:
+              sha256: 12a24cd63d3884b90519531eb3649f5bd1671168c3ba123b6f6fdbc4d3de6708
   - package: com.spothero.spothero
     signature:
       - fingerprint: DE:77:C8:BD:A6:69:30:48:D5:AF:BE:1A:1E:9B:97:D7:B4:14:D8:67:FA:11:0D:19:A3:0A:72:74:89:DA:34:AB
