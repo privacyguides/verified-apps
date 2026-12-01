@@ -27432,6 +27432,14 @@ packages:
             issue: GH-84
             apk:
               sha256: a05e2daba998bf115ed5db566e724fb0e5934713d2f567d36ea99a8b83b24290
+  - package: is.xyz.vcmi
+    signature:
+      - fingerprint: 26:20:79:25:96:2C:CD:73:F5:3B:E4:C4:99:9C:F2:53:32:85:31:41:9F:25:86:AE:25:10:4A:31:89:86:70:44
+        sources:
+          - name: Google Play
+            issue: GH-8873
+            apk:
+              sha256: 8e45bb9935705591ac0f17931b86b36c394edcfc4a9ea852bd589f10edd5e836
   - package: it.bancareale.app
     signature:
       - fingerprint: 49:F9:AB:CD:73:E7:7D:CF:2E:3B:C2:7B:52:B4:49:FF:1A:5F:E3:5A:74:1A:0F:87:20:46:DC:AB:18:CF:BF:89
