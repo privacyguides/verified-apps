@@ -267,6 +267,15 @@ domains:
       - package: com.roundsalmon4.appverifier
         fingerprints:
           - 1E:76:F1:A1:5C:BE:20:1F:0F:E2:6A:F2:7A:12:D9:1D:0D:34:81:FE:7D:CC:7D:89:E9:D2:05:69:30:F6:D5:A9
+  - domain: asia.nikkei.com
+    method: https
+    issue:
+      - GH-8784
+    checked: "2026-12-01T02:48:08Z"
+    packages:
+      - package: com.nikkei.asia
+        fingerprints:
+          - 9B:9C:52:BF:05:4D:11:37:16:F2:74:40:C3:68:D6:0D:82:20:13:E1:F3:29:FE:1C:15:5F:5B:7A:74:CA:10:F7
   - domain: asksakis.com
     method: https
     issue:

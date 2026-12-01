@@ -13885,6 +13885,16 @@ packages:
             issue: GH-7595
             apk:
               sha256: 7bf434e19007603f61dd48ce5e3eb853942fb1607e6f115d753449cfc6650af5
+  - package: com.nikkei.asia
+    signature:
+      - fingerprint: 9B:9C:52:BF:05:4D:11:37:16:F2:74:40:C3:68:D6:0D:82:20:13:E1:F3:29:FE:1C:15:5F:5B:7A:74:CA:10:F7
+        sources:
+          - name: Google Play
+            issue: GH-8784
+            apk:
+              sha256: 29fd6e29576d8eb3ea281ef5b80a68c7bb9aa78504bd2075ef97536b98c9e202
+          - name: HTTPS Verified Domain
+            issue: GH-8784
   - package: com.niksoftware.snapseed
     signature:
       - fingerprint: 3D:12:CC:11:F4:C4:BE:82:23:5F:70:F9:04:69:BE:0B:9C:96:29:AE:C5:FC:B9:49:CB:32:B1:FA:37:5B:FC:3E
