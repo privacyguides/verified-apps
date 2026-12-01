@@ -2831,10 +2831,15 @@ packages:
     signature:
       - fingerprint: 0B:DE:9D:3B:0E:E3:F5:66:17:D0:26:32:C8:43:B1:62:9B:F0:B2:FA:A4:56:0D:FF:5D:26:F6:51:DC:32:5F:19
         sources:
-          - name: F-Droid
-            issue: GH-7500
+          - name: Direct APK Link
+            issue: GH-4565
             apk:
-              sha256: d79bf6709afdedbce1a08750681d997cf834fb4119020f542ff626be02c85817
+              sha256: 84cfd2115ffcba481398802da14dee2c98a7a2588e68af76ca9e052eee48ddd3
+              link: https://github.com/R0b0To/VaultExplorer/releases/download/v1.7.1/VaultExplorer-v1.7.1-arm64.apk
+          - name: F-Droid
+            issue: GH-4565
+            apk:
+              sha256: 87df6098ee8b0741161e9c770a39b4e4efa0b8bc6f4a7e289b1a4fadab82429b
   - package: com.aeroshark333.artofearthify
     signature:
       - fingerprint: D9:61:D7:16:56:26:D4:B9:46:D6:FB:0D:CB:38:11:E8:27:AD:F2:C4:BE:32:12:D2:71:DB:82:01:75:E0:55:F2
