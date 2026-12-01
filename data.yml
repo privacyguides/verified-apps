@@ -2507,6 +2507,19 @@ packages:
             issue: GH-4163
             apk:
               sha256: f757c4bf47df56e02e111926b0297d19d3d703a597bb2e6c23214d337f0f85e6
+  - package: com.StudyDesk.app
+    signature:
+      - fingerprint: 27:E1:7D:1F:BA:15:7D:A6:EA:CD:E5:84:85:AA:B5:60:66:20:0C:C4:5A:D0:0B:D5:18:D8:28:36:7E:C1:55:E4
+        sources:
+          - name: Direct APK Link
+            issue: GH-4304
+            apk:
+              sha256: 73952b50ec77b3029971af52cc321ed42dc5a53a4a3159c0d2d2e1bfde7e1808
+              link: https://github.com/Limekana/StudyDesk/releases/download/v1.9.0/StudyDesk-1.9.0.apk
+          - name: F-Droid
+            issue: GH-4304
+            apk:
+              sha256: ec04680742010f647744d59270ed7b11a4b9d7d30514994b9715571ba2d7ec70
   - package: com.TrainHeroic.TrainHeroic
     signature:
       - fingerprint: EB:94:E7:8E:50:A7:B2:16:27:1E:EA:55:2C:25:25:41:03:A0:5B:CE:AA:77:6F:EF:32:0F:5F:98:24:B3:8D:92
