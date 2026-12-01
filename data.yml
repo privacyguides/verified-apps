@@ -2227,10 +2227,15 @@ packages:
     signature:
       - fingerprint: CB:90:45:12:4F:6F:70:66:C7:0F:3B:85:C2:BC:FB:75:CC:22:93:BB:1B:4B:A1:C3:EC:40:E2:23:A5:CC:6A:35
         sources:
-          - name: F-Droid
-            issue: GH-7014
+          - name: Direct APK Link
+            issue: GH-2577
             apk:
-              sha256: 860e8adedf833b2719a9ad65b1bc1586a644380f8e0b41e47b7604337ee5af69
+              sha256: f28909032c12e415614ba479a17d29a2c9efd7ef493fa43b96fe3c0170d59b6e
+              link: https://github.com/cromaguy/Rhythm/releases/download/v5.1.414.1086-stable/Rhythm-5.1.414.1086-githubRelease-arm64-v8a.apk
+          - name: F-Droid
+            issue: GH-2577
+            apk:
+              sha256: fee8ff6a2ae45497a3d837998cd9b72779f56c2d9a27a58696050ac5901de98f
           - name: F-Droid (IzzyOnDroid)
             issue: GH-7014
             apk:
