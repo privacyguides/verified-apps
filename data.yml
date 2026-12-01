@@ -8402,6 +8402,14 @@ packages:
             issue: GH-8768
             apk:
               sha256: fe2bba1a69a39c99509287f54bb660ef275f97b811405bfb781fe69459c96979
+  - package: com.gannett.local.library.news.wgrz
+    signature:
+      - fingerprint: C9:05:0F:07:74:09:39:FC:99:9F:03:01:63:56:46:BE:93:72:F3:F8:4B:69:14:B8:E7:55:7D:19:F5:69:A7:10
+        sources:
+          - name: Google Play
+            issue: GH-8769
+            apk:
+              sha256: b3b55811e0c0dca58b7c1995d86faa7818f0ffe917641f7e2a1ffdca39af5bec
   - package: com.gannett.local.library.news.wmaz
     signature:
       - fingerprint: C9:05:0F:07:74:09:39:FC:99:9F:03:01:63:56:46:BE:93:72:F3:F8:4B:69:14:B8:E7:55:7D:19:F5:69:A7:10
