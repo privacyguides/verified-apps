@@ -15633,6 +15633,19 @@ packages:
             issue: GH-5556
             apk:
               sha256: b6e4b5eed644d1cc0034d6c1fc7b1f4d6a4a8c93c96031b33c8af73f583fea2a
+  - package: com.polonio.duwave
+    signature:
+      - fingerprint: 99:08:55:8B:3A:5A:9A:71:F2:C1:D8:D6:28:12:CE:CA:A1:BC:A9:5A:86:97:2F:47:BF:2A:51:A3:39:80:31:A5
+        sources:
+          - name: Direct APK Link
+            issue: GH-4503
+            apk:
+              sha256: 9e5286a03c8ada9703a8e47c6106e4cfeccfc023caeffd38703bc995c55875eb
+              link: https://github.com/POL0i/DuWave/releases/download/v2.0.1/app-release-2.0.1.apk
+          - name: F-Droid
+            issue: GH-4503
+            apk:
+              sha256: 09de8b26649cb3465f3abf7c00e333f311b42f445c91a0d562de397b439a1e52
   - package: com.poppingmoon.aria
     signature:
       - fingerprint: B4:7F:49:78:1B:7D:CD:4D:F6:9C:6E:43:79:99:D0:7D:EF:E2:74:21:F0:06:B9:FB:6A:13:75:68:80:92:8E:E2
