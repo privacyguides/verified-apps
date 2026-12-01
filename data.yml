@@ -26887,6 +26887,14 @@ packages:
             issue: GH-8714
             apk:
               sha256: 8d72d0945e62e3790a090c3fa3de04e1f6913b89075b0864b3b5c517a20d6049
+  - package: jp.co.mcdonalds.android
+    signature:
+      - fingerprint: 78:66:9E:F1:80:72:96:02:43:BC:53:3D:7A:19:84:31:DF:18:56:A3:19:9C:4C:20:99:70:71:05:E4:B7:E0:09
+        sources:
+          - name: Google Play
+            issue: GH-8715
+            apk:
+              sha256: 1a577e8268e6599159fd9ce6777d635a28c36879704682752eae9b908cbe6d5b
   - package: jp.co.shueisha.mangaplus
     signature:
       - fingerprint: 24:BE:3D:84:AD:FC:D6:3C:FF:2F:C7:EA:BE:3C:AB:F1:3D:8F:9C:57:85:08:A4:C9:6A:64:5D:E7:81:80:C1:E4
