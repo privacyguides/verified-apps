@@ -20829,6 +20829,14 @@ packages:
             issue: CB-88
             apk:
               sha256: b5320fb923002ebcb8ef9efcbbecf8bcb37cb442190ccc6d962bcfd1d2b5d471
+  - package: com.zulipmobile
+    signature:
+      - fingerprint: 2B:95:90:05:93:91:7E:AF:FC:11:02:DC:8D:5D:34:65:5A:A2:0B:11:01:48:20:CA:B7:EB:3B:A9:4A:21:3E:4D
+        sources:
+          - name: Google Play
+            issue: GH-8862
+            apk:
+              sha256: 8d43fa8e37bf613321bd9b29e36adafa86270ab02702379eee58d64b069f4254
   - package: com.zumobi.msnbc
     signature:
       - fingerprint: 42:CC:36:09:92:C1:61:B4:6A:E9:47:47:13:F0:05:52:2C:FF:86:0C:CC:5F:DA:FB:DF:D7:47:1E:91:1E:ED:B2
