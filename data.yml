@@ -3802,10 +3802,15 @@ packages:
     signature:
       - fingerprint: 6D:ED:BD:D9:03:C5:43:AB:3A:00:BB:49:3B:4C:06:4D:10:CC:1E:5B:90:9E:48:D7:5C:E3:22:C3:ED:B7:0D:C9
         sources:
-          - name: F-Droid
-            issue: GH-7129
+          - name: Direct APK Link
+            issue: GH-3469
             apk:
-              sha256: 8eb5f059ea2d10ef96c44923248de5d308065a9ff529bf09dab6dc98c9396e03
+              sha256: e677c425de8f7bb5c8539e153f4e721977437583e43635fa9c3d4f005048e0bd
+              link: https://github.com/AhmetCanArslan/ShizuWall/releases/download/v4.5.4/ShizuWall-4.5.4.apk
+          - name: F-Droid
+            issue: GH-3469
+            apk:
+              sha256: 64fa4d55c4776e62bd05ab3bea23cc76f1073c6ecc34dd7dd9b2d55afc4dcac9
   - package: com.artermobilize.alertable
     signature:
       - fingerprint: 26:58:BC:41:AA:B1:23:7E:84:3D:83:53:3D:5A:8C:88:57:F4:DF:03:CE:1F:6B:7E:F3:FA:8F:BF:16:1A:5D:B0
