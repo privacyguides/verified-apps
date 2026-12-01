@@ -25866,6 +25866,19 @@ packages:
             issue: GH-7433
             apk:
               sha256: 66a47bf766add92527b1a9c606fb135f264c9bbe1c9f17fee3db5f0561c1b2b3
+  - package: io.github.benji377.timety
+    signature:
+      - fingerprint: A1:2E:4C:F8:3C:BB:DF:2C:4A:33:ED:F5:8C:48:66:BA:37:63:D7:D4:E8:3A:40:F3:51:26:E5:BE:A4:1A:55:26
+        sources:
+          - name: Direct APK Link
+            issue: GH-4462
+            apk:
+              sha256: f3238a061c9dd152ce83eaa2ecc05ddd20749dcff3a9efdb1bd0fc32ca327eac
+              link: https://github.com/Benji377/Timety/releases/download/v2.2.0/timety-v2.2.0.apk
+          - name: F-Droid
+            issue: GH-4462
+            apk:
+              sha256: e2249a604b2d763f680968199e9c29737360479ddd4ed131d473a3451ee05150
   - package: io.github.benoitduffez.cupsprint
     signature:
       - fingerprint: 86:CA:30:07:16:94:6F:72:47:C5:92:CB:E7:65:03:64:36:85:61:89:EC:94:85:83:3F:63:71:F1:E3:01:02:68
