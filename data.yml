@@ -13643,6 +13643,19 @@ packages:
             issue: GH-1645
             apk:
               sha256: 5aa20e85d679476eb8b806309b3a0721d4d9f4793a3ab7f858536989fc048994
+  - package: com.monstera.harbor
+    signature:
+      - fingerprint: 1F:68:EF:BE:FD:07:EA:0C:1A:A7:D7:9D:9F:D7:20:C3:DD:A7:4A:C5:52:4D:CF:39:8E:FE:A0:D3:79:B3:49:4D
+        sources:
+          - name: Direct APK Link
+            issue: GH-4427
+            apk:
+              sha256: aa514a8dec5b77b9eecc4c3f0d96ea3374482bcb7ae69f59f6aecc5e54094f03
+              link: https://github.com/Stem0794/harbor/releases/download/v0.2.0-alpha05/app-release-signed.apk
+          - name: F-Droid
+            issue: GH-4427
+            apk:
+              sha256: 30f26e8af7cee8e36039bbea519fb6c21a295faca4591369ef0819e99a714e5e
   - package: com.monuk7735.nope.remote
     signature:
       - fingerprint: 10:99:81:81:77:F5:4A:49:01:B9:C4:48:84:EC:C0:DC:D1:35:E6:31:A7:CD:EA:00:94:E8:05:9F:1B:0D:01:6E
