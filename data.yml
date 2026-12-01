@@ -12533,6 +12533,19 @@ packages:
             apk:
               sha256: ae22305b5f79815f738b752a6cfa0b00e6bdd80334ff3df8fb986ed4c1d1442b
               link: https://github.com/limboemu/limbo/releases/download/v6.0.1-LimboEmulator/limbo-android-arm-6.0.1-qemu-5.1.0.apk
+  - package: com.limecore.nexus
+    signature:
+      - fingerprint: 27:E1:7D:1F:BA:15:7D:A6:EA:CD:E5:84:85:AA:B5:60:66:20:0C:C4:5A:D0:0B:D5:18:D8:28:36:7E:C1:55:E4
+        sources:
+          - name: Direct APK Link
+            issue: GH-6011
+            apk:
+              sha256: 7a2fcf8f506eda466969d435b57e14f3eba6c81a4960e8580185e7ca91d5c299
+              link: https://github.com/Limekana/nexus-command-center/releases/download/v1.13.0/NexusCommandCenter-1.13.0.apk
+          - name: F-Droid
+            issue: GH-6011
+            apk:
+              sha256: 8b64ef9fcb4b21de05ed9ba2e815f54b07e9c357af6c36feedd9c50d8e8a14ef
   - package: com.limelight
     signature:
       - fingerprint: D6:CE:3A:4D:F1:50:60:FE:48:8F:E5:24:41:A5:49:DE:E4:BA:19:9B:36:E2:CB:1E:D9:08:5C:CA:8B:FA:1A:CA
