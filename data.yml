@@ -1141,6 +1141,19 @@ packages:
             issue: CB-87
             apk:
               sha256: 03cd6c64c5cb33653c6d250ba98ce3c84c0fa7eea96c9df6f214c131d14c7523
+  - package: app.wispar.wispar
+    signature:
+      - fingerprint: 13:6F:15:F8:E7:39:AF:A0:3C:2E:5C:BC:4A:51:98:3E:87:F3:8F:48:E9:56:B4:2C:FF:2B:D4:DC:76:9A:F2:AB
+        sources:
+          - name: Direct APK Link
+            issue: GH-4590
+            apk:
+              sha256: 685c27f29f8e916d0310a4b83eadcfb91bd16c8adc5905a41225fa8bffe8bc62
+              link: https://github.com/Scriptbash/Wispar/releases/download/v0.10.5%2B41/app-release.apk
+          - name: F-Droid
+            issue: GH-4590
+            apk:
+              sha256: 685c27f29f8e916d0310a4b83eadcfb91bd16c8adc5905a41225fa8bffe8bc62
   - package: app.xcy7e.contextium
     signature:
       - fingerprint: 27:03:59:EC:A3:D0:B5:44:C6:DF:E7:45:EA:FE:DA:26:D0:0B:19:3D:D0:9A:95:DD:A6:40:DE:56:1D:6F:2A:3E
