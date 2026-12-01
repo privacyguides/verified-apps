@@ -8234,6 +8234,11 @@ packages:
     signature:
       - fingerprint: BD:CC:CA:30:AE:93:30:2C:46:46:DB:9C:F2:3F:4E:47:59:C1:D5:B6:0A:D5:72:8B:35:AE:0F:C0:FE:B7:94:02
         sources:
+          - name: Direct APK Link
+            issue: GH-3969
+            apk:
+              sha256: bf198e63e0c481269981e8e8415011692c74ffe191251c45a621df282cd5637a
+              link: https://github.com/chindaronit/Flux/releases/download/v3.2.0/Flux.apk
           - name: F-Droid
             issue: GH-6764
             apk:
