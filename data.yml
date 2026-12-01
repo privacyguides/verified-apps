@@ -28159,6 +28159,12 @@ packages:
               sha256: da5d1c458dd2ae9652101a34ebe07d82f84c2caa45a31fa8b422c5d5fd6fcb4d
   - package: me.rosuh.easywatermark
     signature:
+      - fingerprint: 15:C8:AC:45:D5:AF:69:27:31:C7:0B:97:7B:A7:EC:AF:42:1A:4C:BD:98:24:D1:62:79:3A:98:A6:7C:44:AC:2E
+        sources:
+          - name: F-Droid
+            issue: GH-8872
+            apk:
+              sha256: e9380555c7a744f5b93c3d30d96d40c2888952991169210f7d3a2df4fa30c9e0
       - fingerprint: B3:BF:50:59:57:D1:F1:C6:FE:2B:C5:7D:4D:28:FE:06:74:AA:16:C4:AB:BB:2A:82:4A:98:8D:AA:DF:F4:D9:71
         sources:
           - name: Direct APK Link
