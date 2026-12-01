@@ -26587,6 +26587,19 @@ packages:
             issue: GH-6356
             apk:
               sha256: 8eae8db04163e8c65d299a10ff4678edcc0fb35a8956adb3d79c2aa7bf6acb73
+  - package: io.github.patrickric.connectfourstudio
+    signature:
+      - fingerprint: 02:90:AA:BC:06:07:B5:BA:98:D1:FB:F6:7E:8F:03:B1:66:D0:4F:2D:65:45:63:4F:99:03:02:78:C6:05:46:A1
+        sources:
+          - name: Direct APK Link
+            issue: GH-7895
+            apk:
+              sha256: 988b136573a7d0376ed79d379f962b1c0971a5fc1f81023c3a1f5d7895057a95
+              link: https://github.com/Patrick-Ric/connectfour-studio-android/releases/download/v1.0.1/ConnectFourStudio-1.0.1.apk
+          - name: F-Droid
+            issue: GH-7895
+            apk:
+              sha256: 988b136573a7d0376ed79d379f962b1c0971a5fc1f81023c3a1f5d7895057a95
   - package: io.github.pintofi.beanbook.expert
     signature:
       - fingerprint: D7:03:9D:79:B2:AF:A3:FF:C8:1A:EB:A7:BC:8D:BF:45:A7:3B:07:B9:4F:98:2C:A9:13:D6:50:28:B9:B2:FF:55
