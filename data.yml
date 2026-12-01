@@ -15118,6 +15118,14 @@ packages:
             issue: GH-6617
             apk:
               sha256: 89c70d1ba5089375e52067f0ce96521d2ddbd86d921feef8a8d7d8ee0a6ad046
+  - package: com.pedronveloso.a11ybutton
+    signature:
+      - fingerprint: 18:5F:58:C7:1F:14:64:41:99:9D:AC:F0:E3:61:B9:37:93:D1:60:69:B9:83:F2:B5:6D:93:BF:B7:62:16:1A:A3
+        sources:
+          - name: F-Droid
+            issue: GH-8880
+            apk:
+              sha256: 6380a328e2a7c3f453bb7fe3d2fd2e090b8c5fdf7d21d02f2f99766e8c21413a
   - package: com.peer.topeer.global_send
     signature:
       - fingerprint: FD:03:DA:E4:A8:70:E0:33:50:99:F7:F8:35:E1:FE:9B:7B:9C:03:49:73:3C:F8:27:8D:EE:69:5A:7A:ED:E7:C4
