@@ -7147,6 +7147,19 @@ packages:
             issue: GH-8631
             apk:
               sha256: 080ebf9c0fb1732755bae0d50ae662739e248f60683bf0f1d4b4f6c1e0b98e40
+  - package: com.dtsykunov.pause
+    signature:
+      - fingerprint: 8B:1E:B4:32:E3:46:5D:1E:CE:5D:FA:68:F5:A8:C5:AC:3F:E4:C9:E6:34:42:DD:28:DB:A5:14:9E:EF:FE:42:B8
+        sources:
+          - name: Direct APK Link
+            issue: GH-4575
+            apk:
+              sha256: 3119f5e67edce202d30794f8659d2b2ac9c4795d8cd8b4e8333eb62dbce9fff9
+              link: https://github.com/dtsykunov/pause-app/releases/download/v0.3.9/pause-v0.3.9.apk
+          - name: F-Droid
+            issue: GH-4575
+            apk:
+              sha256: 9164175e762a1a7c3d15eda1034b53c5176ec8c7e53a173117f82074e12041f5
   - package: com.duckduckgo.mobile.android
     signature:
       - fingerprint: BB:7B:B3:1C:57:3C:46:A1:DA:7F:C5:C5:28:A6:AC:F4:32:10:84:56:FE:EC:50:81:0C:7F:33:69:4E:B3:D2:D4
