@@ -26047,6 +26047,19 @@ packages:
             issue: GH-7130
             apk:
               sha256: 19488050c72cbe569c7b19649860b7d342994567117918229bc96ae52076095a
+  - package: io.github.chayanforyou.quickball
+    signature:
+      - fingerprint: 1A:7B:20:6D:F2:CC:B1:87:37:46:B1:0C:2D:20:88:F1:5B:7E:33:0C:6F:49:9B:17:4C:CC:44:39:36:9E:81:E3
+        sources:
+          - name: Direct APK Link
+            issue: GH-5472
+            apk:
+              sha256: 6738b92f4ed96f75a35002ca24b43ec27c4d7e4da1771ac4eaa56ffbef005a97
+              link: https://github.com/chayanforyou/QuickBall/releases/download/v5.2.0/quick-ball-5.2.0-release.apk
+          - name: F-Droid
+            issue: GH-5472
+            apk:
+              sha256: 53c24332369940b68b6d51d03f52e2d0588cd27cffc933b1eb19a1ce853308e5
   - package: io.github.cheesymoon.drausible
     signature:
       - fingerprint: 33:19:22:EE:CC:7C:66:67:9C:2D:8B:C2:37:82:2B:2B:2A:53:1D:4B:D2:9E:3F:DF:F7:08:3D:34:F4:CF:32:65
