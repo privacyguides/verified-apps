@@ -9598,6 +9598,16 @@ packages:
             issue: GH-603
             apk:
               sha256: 3ce68ac93006a640685641a69c5ba9ba1b28311c8660fc78145fcddb76836e51
+  - package: com.google.android.apps.nbu.files
+    signature:
+      - fingerprint: |-
+          1C:81:7C:AE:36:28:ED:57:26:F8:02:0B:71:48:35:11:03:62:13:69:1F:7C:61:5C:6F:97:4A:70:A1:56:74:F3
+          20:7A:F9:A1:33:A6:30:C4:24:6A:06:C7:9C:09:94:6A:70:84:0F:47:02:EE:5B:AA:53:F3:79:1B:53:7B:0F:14
+        sources:
+          - name: Google Play
+            issue: CB-478
+            apk:
+              sha256: 5c6df0227dcdcd19f3e85a8440c9d55861f2511f28380703c971f95ece9fb662
   - package: com.google.android.apps.photos
     signature:
       - fingerprint: 35:7C:24:3C:84:DA:6B:10:B6:B3:4F:CD:CC:AB:B6:C9:F8:39:D8:CF:0F:7D:93:D4:F4:5F:02:13:FE:D6:BC:5E
