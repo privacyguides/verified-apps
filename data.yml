@@ -24083,6 +24083,11 @@ packages:
     signature:
       - fingerprint: E0:4B:94:11:C5:F1:20:1B:3C:07:81:EE:23:D1:A8:E4:C5:F0:AA:74:CE:B6:43:B1:F7:4C:C5:B4:02:11:CD:DD
         sources:
+          - name: Direct APK Link
+            issue: GH-5195
+            apk:
+              sha256: 007b897ff993270a0deeaa0e22e0db0bf8536353c1fbf30b22e39099efdf991a
+              link: https://github.com/msasikanth/twine/releases/download/v3.8.0/androidApp-foss-release.apk
           - name: F-Droid (IzzyOnDroid)
             issue: GH-7700
             apk:
