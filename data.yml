@@ -1891,6 +1891,19 @@ packages:
             issue: GH-3775
             apk:
               sha256: 403331cc78ac6c940579a3efc7c0dae47cdd44bf0d5e7dfe6d5dd6f0079b244c
+  - package: ch.blinkenlights.android.vanilla
+    signature:
+      - fingerprint: F7:4B:12:54:BC:D5:F9:74:4E:24:C8:AE:97:17:DD:7A:E2:91:7A:55:7A:8F:77:CB:1F:7A:D1:29:12:94:05:87
+        sources:
+          - name: Direct APK Link
+            issue: GH-1400
+            apk:
+              sha256: 0150f08387032ed3d5a5952dbe13646bff2878f01c2c9267e6dc32ecb8747003
+              link: https://f-droid.org/repo/ch.blinkenlights.android.vanilla_13200.apk
+          - name: F-Droid
+            issue: GH-1400
+            apk:
+              sha256: 0150f08387032ed3d5a5952dbe13646bff2878f01c2c9267e6dc32ecb8747003
   - package: ch.coredump.watertemp.zh
     signature:
       - fingerprint: B9:A5:BC:C0:8A:FA:69:20:0A:A6:AA:84:B4:A0:3B:AC:8F:3A:63:C9:8C:86:A2:D4:CB:C8:26:A0:F7:3D:19:71
