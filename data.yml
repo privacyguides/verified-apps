@@ -13279,6 +13279,14 @@ packages:
             issue: GH-6833
             apk:
               sha256: 28c68b713982be55e4e9ea718a11e293963f6404c388a07e7d22b157b88f7213
+  - package: com.ncr.vivachicken
+    signature:
+      - fingerprint: 75:5B:0E:29:CA:EA:80:E5:C9:70:56:47:17:06:59:C6:EC:32:B3:6F:21:1A:B8:A6:91:40:99:26:4F:A2:D7:B7
+        sources:
+          - name: Google Play
+            issue: GH-8718
+            apk:
+              sha256: 6733a7f0b34f07a39f0d44ef76d3ab5998072110aab9ef18aa9a2a0e84e16d7f
   - package: com.ndev.moodyroutine
     signature:
       - fingerprint: E1:22:92:3E:45:9F:D6:ED:0A:DD:A5:1A:53:0B:BE:61:DF:8D:66:F8:E8:28:AA:B8:7A:82:07:AD:B6:61:E9:CB
