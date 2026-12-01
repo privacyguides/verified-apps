@@ -15291,6 +15291,14 @@ packages:
             issue: CB-67
             apk:
               sha256: a170fde0b4afef1fd34bbc771b1087b191bf52bb09d52f279f892c5ac5d82017
+      - fingerprint: |-
+          1B:4B:51:67:E1:6F:D0:29:47:4B:C2:B2:94:79:02:AC:F9:EE:1E:20:E4:7C:F8:5A:B4:38:B6:2C:DE:A8:16:4A
+          DD:FD:C8:63:A7:B0:A2:C9:01:6F:50:4C:7B:D3:1C:DE:DF:A5:91:15:A6:C3:6A:A1:7F:D9:85:05:71:B3:AA:CC
+        sources:
+          - name: Google Play
+            issue: GH-8884
+            apk:
+              sha256: 72e011d80d6e48029de0fb8eb3cf9ea13e9bfff3bb62780f91fc8b51f2d7f1b1
   - package: com.philkes.notallyx
     signature:
       - fingerprint: D2:14:B6:05:7B:79:F8:25:09:DD:CD:1E:35:19:65:B3:C6:EC:C4:B2:A3:89:6E:5C:DF:88:5A:70:A0:B6:1D:FD
