@@ -7616,6 +7616,11 @@ packages:
     signature:
       - fingerprint: 0B:82:77:C4:3F:AB:0E:D3:15:18:23:4A:33:43:58:83:FA:EC:5C:A1:9C:A7:6C:00:28:78:1C:5B:F8:06:52:37
         sources:
+          - name: Direct APK Link
+            issue: GH-2582
+            apk:
+              sha256: 9172c9e31d1068824b709bba1c36eee623df04ac3ba971cab65f5392007b0603
+              link: https://github.com/1372Slash/Zenith/releases/download/v1.5.6/Zenith-full-1.5.6.apk
           - name: F-Droid (IzzyOnDroid)
             issue: GH-7698
             apk:
