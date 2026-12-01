@@ -34704,6 +34704,25 @@ packages:
             issue: GH-6581
             apk:
               sha256: 69fe7c3059e406c4708e45b878a3b0af61c762aa50fc6dec377a27cee51c5a01
+  - package: xyz.waozi.inbe
+    signature:
+      - fingerprint: 47:64:8D:C7:66:5D:B1:2A:97:C3:07:7A:48:92:CE:29:07:2C:75:6B:B3:1B:5C:33:1B:89:24:49:3C:88:84:75
+        sources:
+          - name: Direct APK Link
+            issue: GH-5240
+            apk:
+              sha256: 2ca21d68df804dc1f9b44b287e49dac47b05a77fcd16c924cfc9936ecb226667
+              link: https://github.com/waozixyz/inbe/releases/download/v1.9.17/inbe-1.9.17.apk
+          - name: F-Droid
+            issue: GH-5240
+            apk:
+              sha256: a321b69aeb34039109a36abaf6ccad142262cf7ecf8d1db27032f254f8f53ae5
+          - name: Google Play
+            issue: GH-5240
+            apk:
+              sha256: c26323953fa8458c7684a3300c3890fca9a83c8fc7a60c3a12c55943f5071d6e
+          - name: HTTPS Verified Domain
+            issue: GH-5240
   - package: xyz.waozi.pass
     signature:
       - fingerprint: 1A:C8:2D:B5:BC:8F:74:2B:81:61:FD:D7:08:3C:EF:C1:6B:39:52:4D:CE:7D:10:3A:7E:B7:F1:EE:19:58:9C:2D

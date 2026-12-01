@@ -1724,6 +1724,15 @@ domains:
         fingerprints:
           - 21:E1:56:78:30:77:33:7D:F5:13:65:75:31:6C:3A:D7:FA:E3:4F:19:7F:61:DD:C0:25:87:0F:B6:F7:0F:C2:99
           - E4:09:A5:7E:B2:17:44:1E:2E:39:0C:A1:C7:DE:22:7F:06:0B:8B:DF:84:F3:F2:1D:8A:B8:FB:80:85:D3:E2:AA
+  - domain: waozi.xyz
+    method: https
+    issue:
+      - GH-5240
+    checked: "2026-12-01T06:12:12Z"
+    packages:
+      - package: xyz.waozi.inbe
+        fingerprints:
+          - 47:64:8D:C7:66:5D:B1:2A:97:C3:07:7A:48:92:CE:29:07:2C:75:6B:B3:1B:5C:33:1B:89:24:49:3C:88:84:75
   - domain: waze.com
     method: https
     issue:
