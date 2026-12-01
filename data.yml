@@ -3614,6 +3614,14 @@ packages:
             issue: CB-265
             apk:
               sha256: efee3111af75af23454206ab8b2e9b80a51a03720e376d5d4aa4f6e5ddbabc55
+  - package: com.application.zomato
+    signature:
+      - fingerprint: 37:72:2D:88:CC:9F:04:F8:3F:F7:BE:CA:29:18:58:E5:B0:CE:A8:D3:92:50:D1:29:32:B3:89:FF:A6:31:38:45
+        sources:
+          - name: Google Play
+            issue: GH-8831
+            apk:
+              sha256: 123b439b982d936838f4149bc3d5c5271fb5f3e413ffbca8948fd524a2433430
   - package: com.appmindlab.nano
     signature:
       - fingerprint: 46:F0:5E:C2:09:B7:D5:17:91:56:71:61:96:DF:BB:F3:24:2D:0F:3F:73:A7:A7:7A:A9:BF:36:9B:FA:D6:D9:DA
