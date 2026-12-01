@@ -13307,6 +13307,14 @@ packages:
             issue: GH-319
             apk:
               sha256: a3c73e651a2cf670cb64339ab3b2894b341ad1bc399425a39f0a669e5ec5b3dd
+  - package: com.mylocaltv.kfmb
+    signature:
+      - fingerprint: AD:27:DF:28:82:6A:96:B2:50:E1:5F:96:60:50:D8:02:C4:9B:08:C0:F9:26:59:B3:EF:79:AC:93:1B:25:7A:78
+        sources:
+          - name: Google Play
+            issue: GH-8740
+            apk:
+              sha256: 1fbf084337b7a72a7d5107298f8199aacac75fab74e896a94e76a465777296d7
   - package: com.myunidays
     signature:
       - fingerprint: 1C:72:59:D5:37:0F:64:18:86:44:86:C7:4C:4A:0C:FF:A1:3D:7D:C9:FA:BE:2C:9C:EA:7F:42:BB:98:C1:A2:F0
