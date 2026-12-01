@@ -11807,6 +11807,14 @@ packages:
             apk:
               sha256: c5d9021641a3546423223e4f926b7bb35c514786a6e43d99de911cb6fa914350
               link: https://github.com/kylecorry31/Trail-Sense/releases/download/8.0.1/Trail-Sense-8.0.1-release.apk
+  - package: com.kytx.android.weather
+    signature:
+      - fingerprint: CC:FF:A5:B8:C8:8E:28:FC:B8:85:0F:BA:84:D7:08:04:63:26:CD:0C:C3:17:98:6D:A0:C5:62:FB:49:91:AC:A6
+        sources:
+          - name: Google Play
+            issue: GH-8759
+            apk:
+              sha256: b51ca53d250311c0ddcae38391742b309c9ba6aca74f2e6c92a67541cec272a4
   - package: com.labs.merlinbirdid.app
     signature:
       - fingerprint: 4B:F4:7C:FE:28:13:74:26:54:31:AA:CC:08:FD:BF:5B:E4:FB:CE:CA:D4:86:8F:35:2B:E6:46:8B:86:52:98:8D
