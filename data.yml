@@ -1506,6 +1506,14 @@ packages:
             issue: GH-8422
             apk:
               sha256: b296b0f5b389dc79a847af1b8c2d7728ff2085a54ae6f78ee28837c85a33a325
+  - package: be.Nextel.EmergencyApp112
+    signature:
+      - fingerprint: A2:D5:E3:65:D7:83:47:7F:D9:38:DF:1B:E8:B1:D2:E3:DB:B9:32:62:7C:2A:B4:2C:5A:6A:FC:16:83:52:24:02
+        sources:
+          - name: Google Play
+            issue: CB-479
+            apk:
+              sha256: b2303d75a2ef40e5f3c84c44d2a758c64c0cb794a742dd7c34fa2c5b982e7a19
   - package: be.chvp.nanoledger
     signature:
       - fingerprint: 54:1F:AD:2A:B1:6C:1F:D8:D4:64:B2:8E:E7:03:18:49:EA:13:33:A8:E8:E3:01:6C:D4:60:FE:22:CB:DE:2B:61
