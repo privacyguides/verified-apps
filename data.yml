@@ -6680,6 +6680,14 @@ packages:
             issue: GH-8750
             apk:
               sha256: 7290d50617e5c48d958ac5997637c5b9297dc910b9fcf44010bab66480a4a597
+  - package: com.doapps.android.mln.MLN_dcef0f44a0df1e66efd449f37cf9fe01
+    signature:
+      - fingerprint: 8C:D0:14:BE:B4:1A:59:45:00:6C:03:43:78:49:16:DF:3D:A7:3A:41:B0:13:FF:78:D9:F5:35:A6:0C:37:D9:EA
+        sources:
+          - name: Google Play
+            issue: GH-8757
+            apk:
+              sha256: 5c9305d8889540bfb46d3f638d618390f2650dcb76082e247970852f3c872c5c
   - package: com.doapps.android.mln.MLN_e4ef527c9470156af7f6cfd0f64b9097
     signature:
       - fingerprint: 8C:D0:14:BE:B4:1A:59:45:00:6C:03:43:78:49:16:DF:3D:A7:3A:41:B0:13:FF:78:D9:F5:35:A6:0C:37:D9:EA
