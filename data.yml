@@ -4815,6 +4815,14 @@ packages:
             issue: GH-7978
             apk:
               sha256: 655562ee772152d4b925c741b8046c2a035a3ffb10faaa80130e78fe82cac42f
+  - package: com.bol.shop
+    signature:
+      - fingerprint: D3:37:83:D8:B8:27:BA:6D:59:F8:93:7A:9F:40:81:E1:9B:AB:A7:69:EF:FD:FB:5B:EE:F7:2B:70:16:6A:2A:E3
+        sources:
+          - name: Google Play
+            issue: GH-9091
+            apk:
+              sha256: a03b9f135628bca464c297d9e298339aec5c7d141fc3f16c79022c4d6eb52cfe
   - package: com.bolindadigital.BorrowBoxLibrary
     signature:
       - fingerprint: A6:7D:FE:44:7C:B3:49:B7:7A:57:BF:A9:35:AD:42:F5:1E:2C:69:56:A0:CE:4C:9F:65:F2:06:FC:B6:11:81:D5
