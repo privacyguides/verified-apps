@@ -30035,6 +30035,14 @@ packages:
             issue: GH-8078
             apk:
               sha256: 4eaf31af16c3b97af8307aae50c8a59829c6456dda1ee082cb2d04b3024fa55b
+  - package: nl.dirk.app
+    signature:
+      - fingerprint: 8A:F3:5E:10:AB:0C:11:9B:76:23:F7:AC:13:31:06:50:C9:C0:64:32:AC:7B:3D:3A:32:B5:14:A4:47:FD:B5:F2
+        sources:
+          - name: Google Play
+            issue: GH-9085
+            apk:
+              sha256: f161bebf4d83577cf75f3a972142803fd0fc2eabd0ff642669f6c201388312e2
   - package: nl.ftm.ftmpulse
     signature:
       - fingerprint: 2C:43:FC:30:71:5B:10:05:23:C7:9A:62:88:92:C2:57:BB:4F:34:79:10:E3:4C:DC:68:6B:7F:EC:97:FB:D9:0B
