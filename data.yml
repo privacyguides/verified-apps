@@ -24600,6 +24600,14 @@ packages:
             issue: GH-1193
             apk:
               sha256: b594bc1ac098c9ceb8b01afd4c68d3a7960d539bdc74f52c99fbeab49f0acf26
+  - package: eu.coolblue.shop
+    signature:
+      - fingerprint: DA:67:E6:12:CA:21:53:3F:55:B8:9E:83:CA:5D:EE:71:BF:0B:90:D0:37:C0:6E:A5:EC:49:A5:6F:1B:35:13:5D
+        sources:
+          - name: Google Play
+            issue: GH-9088
+            apk:
+              sha256: c5644d774f7899427f1a31298ed0e69f20dec35459856ac4ce98117a8bef005f
   - package: eu.darken.apl
     signature:
       - fingerprint: 63:86:6B:8A:A6:9D:26:93:83:2A:2F:49:71:90:23:13:09:79:FE:30:1A:7F:53:11:F4:A1:29:CC:76:30:8A:9A
