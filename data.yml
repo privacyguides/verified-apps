@@ -11012,6 +11012,17 @@ packages:
             issue: GH-311
             apk:
               sha256: 8a2f81942f2d72745e29095bdeab5395e0b968ce0e73097eddc6e6dd8cf610ba
+  - package: com.icemobile.albertheijn
+    signature:
+      - fingerprint: |-
+          28:46:DA:5A:3A:B1:B1:A6:AF:27:63:18:C8:FF:1F:55:07:3E:6B:FC:96:73:B9:5D:FA:A0:C5:6C:F2:1F:3C:D3
+          86:35:E5:CD:6E:4E:61:BF:18:44:6D:3C:A7:8E:25:C1:15:B3:5A:D9:91:6C:2B:6F:87:E8:A8:BE:7A:82:89:1C
+          C6:24:B8:B1:77:1B:1B:72:0E:CB:CA:E0:24:63:A9:76:8F:F3:33:FA:A2:E4:E7:FB:5C:21:05:35:6E:B4:C7:45
+        sources:
+          - name: Google Play
+            issue: GH-9090
+            apk:
+              sha256: 813f5adec2c82b12296538b66c3674a4c2f5787abda6642c9a2bf0e9d6133587
   - package: com.ichi2.anki
     signature:
       - fingerprint: 20:71:53:4F:0F:4B:5E:54:AE:95:2D:D2:75:D7:0D:A6:E3:45:9E:E6:99:09:D2:AB:1B:48:43:C4:C5:B2:1A:45
