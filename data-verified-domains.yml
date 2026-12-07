@@ -717,6 +717,16 @@ domains:
         fingerprints:
           - 4A:7D:08:F0:D2:54:5E:07:C8:D6:39:34:A3:B4:4D:91:CD:F2:81:DE:B4:FC:BA:A2:BF:15:83:38:70:20:F4:CD
           - 52:8F:37:4B:52:6C:08:97:79:D5:A2:CE:DE:A4:F0:54:F1:71:13:36:21:88:41:7A:84:7C:E0:58:F0:83:54:82
+  - domain: freighter.jonaharagon.dev
+    method: dns
+    issue:
+      - GH-9353
+    checked: "2026-12-07T10:10:48Z"
+    packages:
+      - package: dev.jonaharagon.freighter
+        fingerprints:
+          - 33:71:84:DC:BA:CD:1B:90:EB:C3:A7:7C:51:12:39:CD:42:3D:9C:6C:88:DC:EF:51:B1:20:89:C2:03:C3:82:D6
+    dnssec: false
   - domain: fresha.com
     method: https
     issue:

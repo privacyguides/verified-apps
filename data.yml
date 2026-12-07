@@ -23842,6 +23842,21 @@ packages:
             issue: GH-698
             apk:
               sha256: 49f863a01cd412ec1faf46e278847d7bee42dd477b07dbf08048c145a97c5e54
+  - package: dev.jonaharagon.freighter
+    signature:
+      - fingerprint: 33:71:84:DC:BA:CD:1B:90:EB:C3:A7:7C:51:12:39:CD:42:3D:9C:6C:88:DC:EF:51:B1:20:89:C2:03:C3:82:D6
+        sources:
+          - name: DNS Verified Domain
+            issue: GH-9353
+          - name: Direct APK Link
+            issue: GH-9353
+            apk:
+              sha256: 4ad02a7ee9520b3659fce2ab2b88b5a197a2cbc86c3e5cc6685b8e922ca5ab10
+              link: https://github.com/jonaharagon/freighter/releases/download/0.1.0/Freighter-0.1.0.apk
+          - name: Triplebit Apps
+            issue: GH-9353
+            apk:
+              sha256: 4ad02a7ee9520b3659fce2ab2b88b5a197a2cbc86c3e5cc6685b8e922ca5ab10
   - package: dev.kaleve.nonius
     signature:
       - fingerprint: 79:02:76:A3:14:37:CB:97:9F:14:24:63:29:7F:69:E6:DB:EB:CE:26:65:02:51:A6:05:4D:9D:DF:4D:E9:00:7B
