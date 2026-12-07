@@ -32494,6 +32494,10 @@ packages:
             apk:
               sha256: 61f01b08224c8bed18ba53dbe87734a1e1357071901ca25e6483f51be7472d2b
               repo: https://privacyguides.github.io/fdroid/repo/
+          - name: Triplebit Apps
+            issue: GH-9355
+            apk:
+              sha256: f6b60060771a8b1bd7744f0d2f7178decf386356834fd40b6f9a6b0b9f5aaa3b
   - package: org.privacyguides.verifiedapps.play
     signature:
       - fingerprint: E8:58:37:5B:7C:45:CF:C1:D4:E4:F5:1B:4A:D6:59:73:5B:38:2C:82:4F:E2:24:48:36:A8:14:AD:7A:F3:00:61
