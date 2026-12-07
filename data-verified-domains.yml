@@ -258,6 +258,16 @@ domains:
         fingerprints:
           - 43:77:86:E8:2E:B2:97:0B:8A:6C:BF:64:71:02:3F:D8:57:A1:64:81:50:53:AB:75:C1:A5:50:63:56:DF:E8:36
           - 9F:6F:3F:65:08:0D:E1:EC:EF:3E:39:61:AD:46:8F:F3:20:4B:D9:97:6D:6C:88:CF:95:D9:A3:46:22:65:3C:F5
+  - domain: apps.triplebit.org
+    method: dns
+    issue:
+      - GH-9351
+    checked: "2026-12-07T10:10:24Z"
+    packages:
+      - package: org.triplebit.apps
+        fingerprints:
+          - EC:F1:BF:73:9F:EA:96:43:38:D6:DA:76:86:52:26:5E:A5:A7:BB:38:21:13:09:B9:4C:C1:FA:77:33:22:05:82
+    dnssec: true
   - domain: appverifier.roundsalmon4.com
     method: dns
     issue:

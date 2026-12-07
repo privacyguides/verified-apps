@@ -32858,6 +32858,21 @@ packages:
             issue: GH-704
             apk:
               sha256: fa573c1903ad9a09dccd07be7f311e4585639aa1f5832ec377f4407814391ac4
+  - package: org.triplebit.apps
+    signature:
+      - fingerprint: EC:F1:BF:73:9F:EA:96:43:38:D6:DA:76:86:52:26:5E:A5:A7:BB:38:21:13:09:B9:4C:C1:FA:77:33:22:05:82
+        sources:
+          - name: DNS Verified Domain
+            issue: GH-9351
+          - name: Direct APK Link
+            issue: GH-9351
+            apk:
+              sha256: a5a8f6a5e706cd5f9c92c0936e91083ac94eb5a1a30cf55dd9d5aba079bc3602
+              link: https://github.com/triplebit/AppStore/releases/download/v38/TriplebitApps-v38.apk
+          - name: Triplebit Apps
+            issue: GH-9351
+            apk:
+              sha256: a5a8f6a5e706cd5f9c92c0936e91083ac94eb5a1a30cf55dd9d5aba079bc3602
   - package: org.ttrssreader
     signature:
       - fingerprint: EC:C7:6F:AC:21:FB:A9:1E:7E:03:70:A9:5C:29:73:62:A4:DF:0E:AF:CD:5A:01:B7:BE:2F:F6:82:2E:08:F7:00
