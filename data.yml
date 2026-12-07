@@ -8063,6 +8063,14 @@ packages:
             issue: GH-6908
             apk:
               sha256: 5138488c5db0eb98f0bc75281e384769712c34054ebaff64787c0ec57f90f911
+  - package: com.finazzi.distquake
+    signature:
+      - fingerprint: D3:18:43:09:2B:31:8A:79:46:58:14:DC:99:09:DD:3E:6B:C9:33:BE:14:AE:0C:16:67:AB:98:93:60:21:02:97
+        sources:
+          - name: Google Play
+            issue: GH-9339
+            apk:
+              sha256: dc191222d3cba19667854ee8158b85eb8f1fd7b026fc10a8f149e0bda0123aa6
   - package: com.finch.finch
     signature:
       - fingerprint: 58:1D:B9:64:C6:1C:25:36:9A:50:14:2A:3E:96:F1:C8:25:C3:7A:70:C2:DD:F3:33:21:4B:4B:E3:1C:95:5B:C7
