@@ -73,6 +73,8 @@ body:
         - Google Play / Aurora Store
         - F-Droid
         - Accrescent
+        - Triplebit Apps
+        - Obtainium
         - GitHub
         - GitLab
         - Codeberg
@@ -103,4 +105,5 @@ body:
         - GitHub Releases
         - Accrescent
         - GrapheneOS App Store
+        - Triplebit Apps
         - Other download source

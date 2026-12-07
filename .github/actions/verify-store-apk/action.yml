@@ -11,7 +11,7 @@ inputs:
     description: Fingerprint(s) submitted in the issue
     required: true
   source:
-    description: Which source the APK came from (fdroid, gplay, apkpure or direct)
+    description: Which source the APK came from (fdroid, gplay, triplebit, apkpure or direct)
     required: true
   repoName:
     description: F-Droid repository name (F-Droid, IzzyOnDroid, or the host of a repository the submitter named)

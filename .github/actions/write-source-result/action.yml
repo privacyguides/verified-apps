@@ -2,7 +2,7 @@ name: Write source result
 description: Save what one source found for a submission as a JSON file and upload it as a workflow artifact
 inputs:
   source:
-    description: Which source this is (fdroid, gplay, apkpure, appverifier or direct)
+    description: Which source this is (fdroid, gplay, triplebit, apkpure, appverifier or direct)
     required: true
   repoName:
     description: F-Droid repository name (F-Droid, IzzyOnDroid, or the host of a repository the submitter named)

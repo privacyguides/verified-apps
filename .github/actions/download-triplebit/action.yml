@@ -1,0 +1,66 @@
+name: Download app from Triplebit Apps
+description: Download an app from the Triplebit Apps repository, checked against the repository's signed metadata
+inputs:
+  packageName:
+    description: Android application ID
+    required: true
+outputs:
+  found:
+    description: Whether the package exists in Triplebit Apps
+    value: ${{ steps.find.outputs.found }}
+  apkPath:
+    description: Path the APK is saved at when the package was found
+    value: triplebit.apk
+
+runs:
+  using: composite
+  steps:
+    # Ubuntu's package named signify is an unrelated tool.
+    - name: Install signify and brotli
+      shell: bash
+      run: sudo apt-get update && sudo apt-get install -y --no-install-recommends signify-openbsd brotli
+
+    - name: Download the repository metadata
+      shell: bash
+      run: curl -fsSL --retry 3 -o triplebit-metadata.sjson https://apps.triplebit.org/metadata.1.0.sjson
+
+    # The file is the JSON, a newline and a 100-character signature line: 102 bytes after the JSON.
+    - name: Split the metadata from its signature
+      shell: bash
+      run: |
+        head -c -102 triplebit-metadata.sjson > triplebit-metadata.json
+        printf 'untrusted comment: signature\n%s\n' "$(tail -n 1 triplebit-metadata.sjson)" > triplebit-metadata.sig
+
+    # apps.0.pub is a copy of the key in github.com/triplebit/apps.triplebit.org.
+    - name: Verify the metadata signature
+      shell: bash
+      run: signify-openbsd -V -p "${GITHUB_ACTION_PATH}/apps.0.pub" -m triplebit-metadata.json -x triplebit-metadata.sig
+
+    # Writes nothing for a package the repository does not have, which leaves found empty.
+    - name: Find the app's newest version
+      id: find
+      shell: bash
+      env:
+        PACKAGE_NAME: ${{ inputs.packageName }}
+      run: |
+        jq -r --arg package "$PACKAGE_NAME" '
+          [.packages[$package].variants // {} | .[]] | max_by(.versionCode) // empty
+          | "found=true", "versionCode=\(.versionCode)", "apkSha256=\(.apkHashes[.apks | index("base.apk")])"
+        ' triplebit-metadata.json >> "$GITHUB_OUTPUT"
+
+    - name: Download the APK
+      if: steps.find.outputs.found == 'true'
+      shell: bash
+      env:
+        PACKAGE_NAME: ${{ inputs.packageName }}
+        VERSION_CODE: ${{ steps.find.outputs.versionCode }}
+      run: |
+        curl -fsSL --retry 3 -o triplebit.apk.br "https://apps.triplebit.org/packages/${PACKAGE_NAME}/${VERSION_CODE}/base.apk.br"
+        brotli -d triplebit.apk.br
+
+    - name: Check the APK against the signed metadata
+      if: steps.find.outputs.found == 'true'
+      shell: bash
+      env:
+        APK_SHA256: ${{ steps.find.outputs.apkSha256 }}
+      run: echo "${APK_SHA256}  triplebit.apk" | sha256sum --check

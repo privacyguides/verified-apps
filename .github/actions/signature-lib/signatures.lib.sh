@@ -1383,6 +1383,7 @@ submission_source_rows() {
             end
           ),
           gplay: {order: 20, name: "Google Play", label: "Match Play", store: true, sourceName: "Google Play"},
+          triplebit: {order: 25, name: "Triplebit Apps", label: "Match Triplebit Apps", store: true, sourceName: "Triplebit Apps"},
           apkpure: {order: 30, name: "APKPure", label: "Match APKPure", store: true, sourceName: "Custom (APKPure)"},
           appverifier: {order: 40, name: "AppVerifier", label: "Match Appverifier", store: false, sourceName: "AppVerifier"},
           direct: {order: 50, name: "Direct APK Link", label: "", store: false, sourceName: "Direct APK Link"}

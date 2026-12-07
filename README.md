@@ -34,6 +34,7 @@ When a maintainer is ready to review a submission, we will run automated checks 
 - F-Droid Official
 - F-Droid IzzyOnDroid
 - Google Play
+- Triplebit Apps
 
 If the submitted hash matches any of the above, those results will be displayed in a new issue comment and the issue will be labeled accordingly.
 
@@ -185,10 +186,11 @@ Common values for the source `name` include:
 - `F-Droid` - Signatures we checked against the APK file in the **official** (default) F-Droid repository.
 - `F-Droid (IzzyOnDroid)` - Signatures we checked against the APK file in the [IzzyOnDroid](https://izzyondroid.org/) F-Droid repository.
 - `Google Play` - Signatures we checked against the APK file in Google Play.
+- `Triplebit Apps` - Signatures we checked against the APK file in the [Triplebit Apps](https://github.com/triplebit/AppStore) repository.
 - `HTTPS Verified Domain` - Signatures we checked against the developer's [verified domain](#domain-verification) using a [Digital Asset Links](#https-verification) (`assetlinks.json`) file.
 - `DNS Verified Domain` - Signatures we checked against the developer's [verified domain](#domain-verification) using a [DNS TXT record](#dns-verification).
 
-Additionally, we check direct links to APK files (e.g. GitHub Releases) and custom F-Droid repos (i.e. developer-run) when provided by the submitter. We will include the `link:` or `repo:` key respectively to assist others in finding where exactly the verification was obtained from if it was not one of the five well-known sources.
+Additionally, we check direct links to APK files (e.g. GitHub Releases) and custom F-Droid repos (i.e. developer-run) when provided by the submitter. We will include the `link:` or `repo:` key respectively to assist others in finding where exactly the verification was obtained from if it was not one of the well-known sources.
 
 Signatures we obtained from a direct APK link will currently always have the `name:` value set to `Direct APK Link`.
 

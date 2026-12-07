@@ -268,6 +268,40 @@ jobs:
           userSignature: ${{ needs.parse.outputs.packageSignature }}
           source: gplay
 
+  triplebit:
+    name: Triplebit Apps
+    runs-on: ubuntu-latest
+    needs: parse
+    if: needs.parse.outputs.isDuplicate != 'true'
+    continue-on-error: true
+    permissions:
+      contents: read
+
+    env:
+      PACKAGE_NAME: ${{ needs.parse.outputs.packageName }}
+
+    steps:
+      - name: Download Repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: "false"
+
+      - name: Download from Triplebit Apps
+        id: appDownload
+        uses: ./.github/actions/download-triplebit
+        with:
+          packageName: ${{ env.PACKAGE_NAME }}
+
+      - name: Verify APK signature
+        id: verify
+        if: steps.appDownload.outputs.found == 'true'
+        uses: ./.github/actions/verify-store-apk
+        with:
+          apkPath: ${{ steps.appDownload.outputs.apkPath }}
+          packageName: ${{ env.PACKAGE_NAME }}
+          userSignature: ${{ needs.parse.outputs.packageSignature }}
+          source: triplebit
+
   apkpure:
     name: APKPure
     runs-on: ubuntu-latest
@@ -496,7 +530,7 @@ jobs:
   summary:
     name: Generate Summary
     runs-on: ubuntu-latest
-    needs: [parse, fdroid, customFdroid, gplay, apkpure, appverifierDb, directApk, domainCheck]
+    needs: [parse, fdroid, customFdroid, gplay, triplebit, apkpure, appverifierDb, directApk, domainCheck]
 
     if: always() && needs.parse.result == 'success' && needs.parse.outputs.isDuplicate != 'true' && github.event.label.name == 'Run Checks'
     permissions:
@@ -537,7 +571,7 @@ jobs:
           DOMAIN_TABLE_ROW: ${{ needs.domainCheck.outputs.found == 'true' && needs.domainCheck.outputs.tableRow || '' }}
         run: |
           set -euo pipefail
-          intro="We attempted to check F-Droid (F-Droid and IzzyOnDroid), Google Play"
+          intro="We attempted to check F-Droid (F-Droid and IzzyOnDroid), Google Play, Triplebit Apps"
           if jq -e 'any(.[]; .name == "AppVerifier")' "${RUNNER_TEMP}/sources.json" > /dev/null; then
             intro+=", AppVerifier's internal database"
           fi
@@ -716,7 +750,7 @@ jobs:
     # No data-yml-writes lock: this job only builds the entry delta (read-only). Holding the
     # lock here would risk GitHub cancelling a queued prepare and dropping a submission; the
     # actual write is serialized in commitAsIsPush, which re-applies onto the latest main.
-    needs: [parse, fdroid, customFdroid, gplay, apkpure, appverifierDb, directApk, domainCheck]
+    needs: [parse, fdroid, customFdroid, gplay, triplebit, apkpure, appverifierDb, directApk, domainCheck]
     if: |
       always() &&
       !cancelled() &&
