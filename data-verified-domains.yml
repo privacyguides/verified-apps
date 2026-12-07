@@ -694,6 +694,16 @@ domains:
         fingerprints:
           - 81:B0:48:87:E8:EB:8A:20:9F:2E:5E:40:42:AD:CF:69:6B:F7:51:E9:9A:BD:BD:A1:32:B6:61:67:FD:CA:94:31
           - C5:6F:50:A8:26:02:9D:BD:89:3A:52:71:03:A2:24:CA:1C:A2:07:4E:D7:9D:EE:E7:6F:AE:18:E1:D6:E6:C7:68
+  - domain: fortress.jonaharagon.dev
+    method: dns
+    issue:
+      - GH-9352
+    checked: "2026-12-07T10:11:02Z"
+    packages:
+      - package: dev.jonaharagon.fortress
+        fingerprints:
+          - 33:71:84:DC:BA:CD:1B:90:EB:C3:A7:7C:51:12:39:CD:42:3D:9C:6C:88:DC:EF:51:B1:20:89:C2:03:C3:82:D6
+    dnssec: false
   - domain: fotoshi.com
     method: https
     issue:

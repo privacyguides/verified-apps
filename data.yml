@@ -23842,6 +23842,21 @@ packages:
             issue: GH-698
             apk:
               sha256: 49f863a01cd412ec1faf46e278847d7bee42dd477b07dbf08048c145a97c5e54
+  - package: dev.jonaharagon.fortress
+    signature:
+      - fingerprint: 33:71:84:DC:BA:CD:1B:90:EB:C3:A7:7C:51:12:39:CD:42:3D:9C:6C:88:DC:EF:51:B1:20:89:C2:03:C3:82:D6
+        sources:
+          - name: DNS Verified Domain
+            issue: GH-9352
+          - name: Direct APK Link
+            issue: GH-9352
+            apk:
+              sha256: 333c556ef7727d495f1c918c42bba2c98ebd5c57c6b424975440e26fec1b375c
+              link: https://github.com/jonaharagon/fortress/releases/download/0.1.0/Fortress-0.1.0.apk
+          - name: Triplebit Apps
+            issue: GH-9352
+            apk:
+              sha256: 333c556ef7727d495f1c918c42bba2c98ebd5c57c6b424975440e26fec1b375c
   - package: dev.jonaharagon.freighter
     signature:
       - fingerprint: 33:71:84:DC:BA:CD:1B:90:EB:C3:A7:7C:51:12:39:CD:42:3D:9C:6C:88:DC:EF:51:B1:20:89:C2:03:C3:82:D6
