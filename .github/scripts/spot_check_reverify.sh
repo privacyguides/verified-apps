@@ -9,7 +9,8 @@
 #   - ADD    a source that now verifies a recorded fingerprint but isn't listed for that
 #            store yet (e.g. Google Play scannable again, or an old entry predating the
 #            domain-verification check). Only for mainstream/authoritative stores
-#            (Google Play, F-Droid, IzzyOnDroid, AppVerifier, verified domain) and only
+#            (Google Play, F-Droid, IzzyOnDroid, Triplebit Apps, AppVerifier, verified
+#            domain) and only
 #            when the current signature EXACTLY equals an existing recorded fingerprint.
 #   - DELETE a recorded source only on a definitive, LINEAGE-UNRELATED substitution: the
 #            store serves a signature that shares no certificate with the recorded fingerprint
@@ -77,12 +78,16 @@ mkdir -p "$WORK" "$WORK/model"
 
 FDROID_OFFICIAL_URL="https://f-droid.org/repo"
 IZZY_URL="https://apt.izzysoft.de/fdroid/repo"
+TRIPLEBIT_URL="https://apps.triplebit.org"
+TRIPLEBIT_PUBKEY="${REPO_ROOT}/.github/actions/download-triplebit/apps.0.pub"
+TRIPLEBIT_META="${WORK}/triplebit-metadata.json"
 LOOKUP_PY="${REPO_ROOT}/.github/actions/lookup-appverifier-database/lookup.py"
 
 # Canonical source names (must match data.yml exactly).
 SRC_GPLAY="Google Play"
 SRC_FDROID="F-Droid"
 SRC_IZZY="F-Droid (IzzyOnDroid)"
+SRC_TRIPLEBIT="Triplebit Apps"
 SRC_APPVERIFIER="AppVerifier"
 SRC_APKPURE="Custom (APKPure)"
 SRC_DIRECT="Direct APK Link"
@@ -344,6 +349,39 @@ pass_izzy() {
   pass_perpkg_apk izzy "$SRC_IZZY" dl_fdroid false
 }
 
+# The Triplebit steps mirror .github/actions/download-triplebit/action.yml: the metadata is
+# signify-signed, and it lists the SHA-256 of each APK, which is checked after the download.
+dl_triplebit() { # pkg -> prints the APK path
+  local pkg="$1" row vc sha dest="${WORK}/triplebit.apk"
+  row=$(jq -r --arg p "$pkg" '
+    [.packages[$p].variants // {} | .[]] | max_by(.versionCode) // empty
+    | "\(.versionCode) \(.apkHashes[.apks | index("base.apk")])"' "$TRIPLEBIT_META") || return 1
+  [[ -n "$row" ]] || return 1
+  read -r vc sha <<< "$row"
+  rm -f "$dest" "${dest}.br"
+  curl -fsSL --retry 3 --retry-delay 2 -o "${dest}.br" "${TRIPLEBIT_URL}/packages/${pkg}/${vc}/base.apk.br" || return 1
+  brotli -d -f -o "$dest" "${dest}.br" || return 1
+  if ! printf '%s  %s\n' "$sha" "$dest" | sha256sum -c >&2; then
+    log "${pkg}: Triplebit Apps APK does not match the hash in the signed metadata"; return 1
+  fi
+  printf '%s' "$dest"
+}
+
+pass_triplebit() {
+  log "Pass: Triplebit Apps"
+  local raw="${WORK}/triplebit-metadata.sjson" sig="${WORK}/triplebit-metadata.sig"
+  # The file is the JSON, a newline and a 100-character signature line: 102 bytes after the JSON.
+  # A metadata failure skips the pass (no results, so nothing is added or removed) and says so.
+  if ! curl -fsSL --retry 3 --retry-delay 2 -o "$raw" "${TRIPLEBIT_URL}/metadata.1.0.sjson" \
+    || ! head -c -102 "$raw" > "$TRIPLEBIT_META" \
+    || ! printf 'untrusted comment: signature\n%s\n' "$(tail -n 1 "$raw")" > "$sig" \
+    || ! signify-openbsd -V -p "$TRIPLEBIT_PUBKEY" -m "$TRIPLEBIT_META" -x "$sig" >&2; then
+    emit_info "(sweep)" "$SRC_TRIPLEBIT" "could not download or verify the signed metadata; Triplebit Apps sources were not re-checked this run"
+    return 0
+  fi
+  pass_perpkg_apk triplebit "$SRC_TRIPLEBIT" dl_triplebit false
+}
+
 pass_apkpure() {
   if [[ "$NEED_APKEEP" == "true" ]]; then
     log "Pass: APKPure (recorded sources only)"
@@ -428,7 +466,8 @@ sig_recognized_for_pkg() { # pkg sig
   return 1
 }
 
-# Per-package store with one current signature (Google Play, F-Droid, IzzyOnDroid, APKPure).
+# Per-package store with one current signature (Google Play, F-Droid, IzzyOnDroid, Triplebit
+# Apps, APKPure).
 reconcile_perpkg() { # pkg store sname allow_add
   local pkg="$1" store="$2" sname="$3" allow_add="$4"
   local st has_src; st=$(result_status "$pkg" "$store" "")
@@ -691,6 +730,7 @@ reconcile() {
     reconcile_perpkg "$pkg" gplay "$SRC_GPLAY" true
     reconcile_perpkg "$pkg" fdroid "$SRC_FDROID" true
     reconcile_perpkg "$pkg" izzy "$SRC_IZZY" true
+    reconcile_perpkg "$pkg" triplebit "$SRC_TRIPLEBIT" true
     reconcile_perpkg "$pkg" apkpure "$SRC_APKPURE" false
     reconcile_direct "$pkg"
     reconcile_customfdroid "$pkg"
@@ -898,7 +938,7 @@ report() {
 # written down for the next: the JSONL sinks above, the models in $WORK/model, and state.sh
 # (the package list, the per-store results and the tool paths).
 # ---------------------------------------------------------------------------
-PHASES=(select setup gplay fdroid izzy apkpure direct customfdroid reconcile apply report)
+PHASES=(select setup gplay fdroid izzy triplebit apkpure direct customfdroid reconcile apply report)
 STATE="${WORK}/state.sh"
 SELECTED=()
 
@@ -954,6 +994,7 @@ run_phase() {
     gplay) pass_gplay ;;
     fdroid) pass_fdroid ;;
     izzy) pass_izzy ;;
+    triplebit) pass_triplebit ;;
     apkpure) pass_apkpure ;;
     direct) pass_direct ;;
     customfdroid) pass_customfdroid ;;

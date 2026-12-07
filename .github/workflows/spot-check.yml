@@ -94,6 +94,13 @@ jobs:
       - name: Re-check IzzyOnDroid
         run: bash .github/scripts/spot_check_reverify.sh izzy
 
+      # Ubuntu's package named signify is an unrelated tool.
+      - name: Install signify and brotli (for Triplebit Apps)
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends signify-openbsd brotli
+
+      - name: Re-check Triplebit Apps
+        run: bash .github/scripts/spot_check_reverify.sh triplebit
+
       - name: Re-check APKPure
         run: bash .github/scripts/spot_check_reverify.sh apkpure
 
