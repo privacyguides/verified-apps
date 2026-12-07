@@ -32043,6 +32043,12 @@ packages:
             issue: GH-8309
             apk:
               sha256: 735d2212a427af014955997c5390d26064be9fd17fb5cece2cf31ea7fd5e5dc2
+      - fingerprint: 20:69:1F:D0:EE:8A:76:29:CB:9F:9B:90:8E:DD:3B:F7:02:2C:7F:6B:A7:B6:48:1F:C4:E9:DA:FB:2C:A0:60:E1
+        sources:
+          - name: Google Play
+            issue: GH-8684
+            apk:
+              sha256: 063bc568153aa0098be662b2c7cf20236db285773e5763b8dc8aa6829a622eea
   - package: org.maintainteam.hypatia
     signature:
       - fingerprint: 1B:00:8D:64:BB:95:AB:47:74:D6:8B:87:F2:2B:8B:E9:A2:72:F4:92:4D:F5:20:29:D7:E6:18:38:35:D9:18:CC
