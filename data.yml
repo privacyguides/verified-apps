@@ -30948,6 +30948,14 @@ packages:
             apk:
               sha256: 554fdf79852087503fb2b5517b94c9e7b605234e2ae188fcb56811a91352796e
               link: https://github.com/openboard-team/openboard/releases/download/v1.4.5/app-release.apk
+  - package: org.duckassist.app
+    signature:
+      - fingerprint: 98:A0:E0:75:73:DC:1F:A5:29:13:28:CC:E9:19:06:BC:4E:B4:23:7E:FD:43:E6:E3:D4:C0:C3:00:D3:B7:B3:EA
+        sources:
+          - name: F-Droid
+            issue: GH-8911
+            apk:
+              sha256: 18e2a807be79ddc4eca853d1dda4b1ac47433399c69eee5dbc4be4735abce95f
   - package: org.dydlakcloud.resticopia
     signature:
       - fingerprint: D0:45:06:07:A6:35:6D:31:60:3D:22:04:88:8B:53:26:AA:F0:18:33:81:99:A8:07:CC:7F:81:A1:EB:76:29:BF
