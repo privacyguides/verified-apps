@@ -6285,6 +6285,14 @@ packages:
             issue: GH-8791
             apk:
               sha256: 803552732d9eec7595259352d3f314e9ca4582de6bfaa32bdd21c6bde7e58e8d
+  - package: com.cube.arc.lts
+    signature:
+      - fingerprint: 0D:54:4C:E9:08:7E:18:3E:A4:E1:03:6C:30:F6:41:FB:48:A7:CA:BA:66:76:42:BA:27:F8:86:3E:A4:8A:B8:D0
+        sources:
+          - name: Google Play
+            issue: GH-9210
+            apk:
+              sha256: dc7b1a2208294b271e16cc8cd21e2a612c85d77341ae4bf601d7f44f300d338d
   - package: com.cube.arc.pfa
     signature:
       - fingerprint: 0D:54:4C:E9:08:7E:18:3E:A4:E1:03:6C:30:F6:41:FB:48:A7:CA:BA:66:76:42:BA:27:F8:86:3E:A4:8A:B8:D0
