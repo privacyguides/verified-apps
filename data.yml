@@ -16794,6 +16794,14 @@ packages:
               sha256: 2badef75db6f27724ed2c667fa5d5a4ab91c40fa425826bb00c5bfbd41de4f17
           - name: HTTPS Verified Domain
             issue: GH-6787
+  - package: com.robosats
+    signature:
+      - fingerprint: 21:A2:CE:F6:9F:8A:30:49:45:D1:D5:7A:B1:67:47:97:1C:08:D2:88:C1:3E:07:56:F0:F6:5D:6E:70:C9:C9:24
+        sources:
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-8917
+            apk:
+              sha256: e6f71c6dc9cd7e80bf7bbeffcef8118d9f6a31fa5bcf7d67ac89303d47e7f82a
   - package: com.rode.rodecentralmobile
     signature:
       - fingerprint: 80:76:3F:94:79:A1:2F:8F:DB:D7:9C:D0:48:F5:22:58:8C:1C:2A:39:8D:DF:A0:33:04:D4:7C:B5:28:F8:95:B1
