@@ -34550,6 +34550,14 @@ packages:
             issue: GH-5719
             apk:
               sha256: 82da076fccabf8fa5808d5255db3ec5ed2be77d4ca2215c6a4f44e23c25814f7
+  - package: sixpack.sixpackabs.absworkout
+    signature:
+      - fingerprint: B3:6E:49:EC:CB:4C:4C:B7:5C:E1:00:1A:59:1A:79:A4:A6:DB:77:94:8D:9C:9C:B0:52:CD:E6:63:89:50:9B:DA
+        sources:
+          - name: Google Play
+            issue: GH-9022
+            apk:
+              sha256: 55d39fd9e304ad7e6d1cefe68fb6d87444d3e6e3af7941452c554476dec60393
   - package: sk.styk.martin.apkanalyzer
     signature:
       - fingerprint: 4F:BD:F1:4A:FD:9C:5F:C8:37:ED:BE:61:BC:C4:5F:63:47:99:4F:F3:8E:4E:F3:26:29:F0:8F:13:FA:54:FC:BC
