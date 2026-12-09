@@ -14783,6 +14783,14 @@ packages:
             issue: GH-2629
             apk:
               sha256: 9c82f5eba170d8e50699640eec1b0c65060263212e5582ccc1ea409ae8524620
+  - package: com.nexstreaming.app.kinemasterfree
+    signature:
+      - fingerprint: B2:B9:0F:2F:5A:36:79:18:6F:B8:2A:6F:B8:C0:7F:5E:6A:B4:B5:5E:A0:1B:56:25:B2:8A:9B:55:49:FC:69:88
+        sources:
+          - name: Google Play
+            issue: GH-9255
+            apk:
+              sha256: c58d13d47f55ece5c159cd08b36f4a7637cf3f87fea2be26cafe5c58bf096df4
   - package: com.nextcloud.client
     signature:
       - fingerprint: 57:09:57:6F:9D:6C:6A:76:87:DD:5D:56:B2:69:D1:FA:5E:37:97:02:B9:1B:C8:3F:39:FD:7B:7C:59:7C:1B:83
