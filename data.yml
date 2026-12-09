@@ -20921,6 +20921,14 @@ packages:
               sha256: d8c58d4340196e50437bd204c04265f2751460b2851c21a1481b9798e92b745c
           - name: HTTPS Verified Domain
             issue: GH-2812
+  - package: com.whering.app
+    signature:
+      - fingerprint: A4:7C:C7:9F:21:5E:A3:B2:F8:DF:62:7D:CC:52:70:A2:B8:80:42:5D:47:95:E5:47:E2:02:75:2E:49:C6:5A:8C
+        sources:
+          - name: Google Play
+            issue: GH-9035
+            apk:
+              sha256: e08334fa731932bef811318cf62f47c13d0b5f03b13c229db32b6d41a9f35069
   - package: com.whoop.android
     signature:
       - fingerprint: 4F:F1:DA:C8:48:2C:CE:1E:12:1E:B1:97:96:9F:86:34:BA:34:08:EE:16:A1:71:97:D4:BB:FC:DB:6D:B9:C8:E2
