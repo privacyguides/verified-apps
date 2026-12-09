@@ -17975,6 +17975,14 @@ packages:
             issue: GH-2736
             apk:
               sha256: a528c1d62099a9b5ad831bf31f0f96478d8721bb4c60d496302d526b58f10e9c
+  - package: com.sephora
+    signature:
+      - fingerprint: 1C:E1:6B:E0:A6:B0:E4:4E:30:44:A3:EF:F8:4C:0A:BD:AE:C6:D0:E7:DB:89:9C:2B:37:D8:75:FD:94:44:D8:1E
+        sources:
+          - name: Google Play
+            issue: GH-9205
+            apk:
+              sha256: 6d334f4c5de6feb40a43bb621aa4ae2b70d70d9c7020c4419f3706bbbc3cb3c8
   - package: com.server.auditor.ssh.client
     signature:
       - fingerprint: 73:07:1D:45:01:B1:9A:76:B9:73:67:B5:16:1F:70:3F:1E:1D:53:D7:6A:25:7A:4B:3D:76:6D:90:83:39:78:F0
