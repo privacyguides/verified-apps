@@ -17848,6 +17848,16 @@ packages:
             issue: GH-9116
             apk:
               sha256: 255d26352ab1247c42736402af15e3ad4ec33951ac385817666a67dcc5c0f858
+  - package: com.seterra
+    signature:
+      - fingerprint: |-
+          21:A6:DC:35:E1:BB:D5:E7:67:66:D1:EA:BC:11:92:43:F5:87:D5:2B:5B:92:29:9A:09:88:A2:67:9C:8B:A6:85
+          D2:BD:D4:87:94:B5:32:AD:47:9D:96:4A:85:41:F8:B8:A5:DE:A0:F7:26:6D:CA:2A:13:49:19:4E:89:FF:34:38
+        sources:
+          - name: Google Play
+            issue: GH-9127
+            apk:
+              sha256: e0f458dd76f161ac700a0d13d5bfcbb96763d6126316125891974e9853bfc940
   - package: com.shalenmathew.movieflix
     signature:
       - fingerprint: EC:20:B7:0F:D6:28:FE:F4:2B:53:BA:82:65:0B:7B:15:B9:E8:3C:0B:62:ED:08:86:36:5B:1E:6A:2E:C7:22:31
