@@ -13315,6 +13315,14 @@ packages:
             issue: GH-9438
             apk:
               sha256: 6afa3b7f7b717cbc59ec45b3a6dedece2f9f1f82dc6a36c39aff8959a477a759
+  - package: com.linmedia.newstouch.wood
+    signature:
+      - fingerprint: 17:FB:96:AB:27:32:05:14:7C:D5:B5:E2:7C:69:16:13:54:49:7D:9F:C3:02:85:19:DE:00:97:EA:5C:E5:8B:AA
+        sources:
+          - name: Google Play
+            issue: GH-9442
+            apk:
+              sha256: 9b4202350f4974f80b001cf95fed63a999a16644bcb13e8b2a1eeb685eac66db
   - package: com.lionbridge.aurorastudio
     signature:
       - fingerprint: 0E:87:61:B7:2F:B0:19:C4:53:5B:03:A9:1C:E5:41:A1:C1:0A:E0:C3:67:0C:42:BD:13:70:99:51:22:50:32:07
