@@ -29509,6 +29509,14 @@ packages:
             issue: GH-5505
             apk:
               sha256: 9a90146555df32edb6ae2e7a08cf86e2a41caeefabd47443378706ad8a86823b
+  - package: io.github.yawnoc.strokeinput
+    signature:
+      - fingerprint: D6:40:45:81:A1:28:46:E0:70:4E:FD:C1:CB:6A:E4:47:E1:05:5F:2D:EE:DB:86:F5:CB:31:6A:B7:12:CA:B4:7A
+        sources:
+          - name: F-Droid
+            issue: GH-9534
+            apk:
+              sha256: ad93ba7163330f355d2df834613fa1e4d672b95ef60912ab50b87a856ac3ba45
   - package: io.github.yazanj082.momiji
     signature:
       - fingerprint: D0:E5:EF:0D:66:27:E1:17:7B:7A:CB:9F:F1:C1:28:86:95:77:0B:F2:FE:BD:60:71:15:47:9B:7B:B7:C9:C5:B8
