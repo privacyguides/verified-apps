@@ -15327,6 +15327,14 @@ packages:
             issue: GH-4211
             apk:
               sha256: a9db02f7ba9e5884c747a0003c3c28857608af49ad766d735425d12a8f7ce1ff
+  - package: com.olo.jambajuice
+    signature:
+      - fingerprint: C2:AA:94:0F:56:43:7E:49:55:53:0B:B8:14:93:F9:9E:82:A2:4C:0B:1E:3D:85:23:83:D7:1D:43:CB:CA:2C:C0
+        sources:
+          - name: Google Play
+            issue: GH-9224
+            apk:
+              sha256: 2aa1f8a5acb8b908496d0c79a5017f7f2a8e0775ec431ee060ca2fbe13a06afd
   - package: com.om1cael.hidroly
     signature:
       - fingerprint: EC:D9:3B:0E:94:44:D2:F2:AD:98:5D:35:03:1B:A0:C9:AB:2B:17:08:DC:9B:4E:6A:E7:39:15:13:59:45:EF:A0
