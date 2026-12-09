@@ -21161,6 +21161,14 @@ packages:
             issue: GH-1830
             apk:
               sha256: b34a2589c89eafaab177595e0dad300acd4cd933699b162f7ddf4863e0a6ef95
+  - package: com.wifiaudio.AudioPro
+    signature:
+      - fingerprint: 8D:61:85:34:B5:E5:AF:19:9D:D7:1F:9E:1C:15:FE:5B:0F:9F:0F:06:67:61:14:B5:52:6C:F0:16:4D:85:A2:5E
+        sources:
+          - name: Google Play
+            issue: GH-9186
+            apk:
+              sha256: 65df3b6f81ce672aaee9b79d89dd9c774d2a5c7443662db0399e076da9a2dbb0
   - package: com.wildspike.wormszone
     signature:
       - fingerprint: FE:B5:03:DD:9F:22:02:65:AB:BF:EF:7F:3F:C7:42:C6:A5:65:E7:34:19:78:A2:3B:3D:BC:C3:4D:44:B2:52:4B
