@@ -13289,6 +13289,14 @@ packages:
             issue: GH-282
             apk:
               sha256: cd82720732a16ae642ac8c9f83738f105e6444a37da8bae287e6a0f4629e0a45
+  - package: com.lulu786.Alternate
+    signature:
+      - fingerprint: D7:A1:A6:7A:80:14:23:7A:54:FC:94:9E:3B:58:22:98:D0:C3:D0:45:90:24:62:10:64:AF:D0:FB:D7:57:A3:FD
+        sources:
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-9334
+            apk:
+              sha256: f514fc9b6a2bf0cbd455a5043d9e2229de281274ce37fb2b980212af46814349
   - package: com.m57.hermescontrol
     signature:
       - fingerprint: B5:12:25:8D:20:FD:4E:65:A1:EA:4F:62:62:3B:D4:F1:87:00:C1:CE:48:C3:02:AE:0F:BB:5E:31:73:6D:19:2F
