@@ -5760,6 +5760,14 @@ packages:
             issue: GH-6946
             apk:
               sha256: ae54e572c13df53aa8cf2d367e37d46d9fb57c203a5820e5f6fd80f372b3e48b
+  - package: com.cineasterna
+    signature:
+      - fingerprint: 54:A2:80:73:C5:71:F9:99:16:20:E6:E6:25:0C:7B:E5:D9:63:F9:1F:56:7C:F9:97:3C:DE:89:48:39:B0:5B:18
+        sources:
+          - name: Google Play
+            issue: GH-9105
+            apk:
+              sha256: 5ad21ef03f296463cb653bb1e9d2a81eaaf3f1320d6aed15f1fd0ee1e0b696a7
   - package: com.cisco.anyconnect.vpn.android.avf
     signature:
       - fingerprint: 48:2B:9D:63:DC:26:39:53:B2:62:97:3E:C3:06:89:8B:89:2B:EB:09:7E:DF:32:99:82:6E:A9:37:27:51:3E:D8
