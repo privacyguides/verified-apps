@@ -19863,6 +19863,14 @@ packages:
             issue: GH-2802
             apk:
               sha256: 55915dd12f93ae1ce49ae64a50b35bbe21e838d32d9956afc8a5a31ce77c31e2
+  - package: com.trailrunproject.android
+    signature:
+      - fingerprint: FB:49:01:0F:53:58:AC:7C:B3:5A:BD:1B:EC:A1:4B:14:C3:0B:0F:0F:A8:97:76:AF:98:1E:11:3E:F5:CC:94:1F
+        sources:
+          - name: Google Play
+            issue: GH-9212
+            apk:
+              sha256: c4ca2181749e292f0fc9906984880a37e983739c493e532a4d0ffca70ee57b9d
   - package: com.trainose.android
     signature:
       - fingerprint: 17:F1:55:9B:7F:CD:C9:37:38:06:CE:B6:64:58:B4:34:AA:A5:6A:D8:7E:AF:1B:B8:CC:31:F9:34:D5:E3:E5:4A
