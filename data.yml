@@ -9332,6 +9332,14 @@ packages:
             issue: GH-1436
             apk:
               sha256: 7e80608184f463d0837328998983beb30799d13de2d5b28dca8f76978dc8a05c
+  - package: com.gianlu.aria2android
+    signature:
+      - fingerprint: 57:E2:AC:C3:E9:36:AF:A3:A3:1E:5B:55:1F:2A:7D:2F:0D:7E:D0:E1:95:F2:61:AC:7D:90:A6:7C:F2:62:E6:6E
+        sources:
+          - name: F-Droid
+            issue: GH-9276
+            apk:
+              sha256: c532543625b49185b48d499e7e3ac4eb95ce603e45841f2ed0e8b88500072a5e
   - package: com.gifboard
     signature:
       - fingerprint: 17:87:24:E7:94:A0:3A:85:71:EA:71:D6:B1:F8:0D:F9:AA:CB:8B:88:34:0D:E5:09:30:1A:0A:6C:AE:84:04:A4
