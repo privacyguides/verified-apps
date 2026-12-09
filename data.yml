@@ -20381,6 +20381,14 @@ packages:
             issue: GH-9412
             apk:
               sha256: 273ccd4f36bc94a2707cd1b760915297983b78b22769df916837309edca580a1
+  - package: com.themobilecompany.Onderweg
+    signature:
+      - fingerprint: 6D:AD:ED:E4:DB:B5:EE:45:5F:A2:7F:A5:8A:B2:83:5E:64:0F:8F:F4:FF:21:4C:33:F7:58:4E:64:D4:B4:05:9E
+        sources:
+          - name: Google Play
+            issue: GH-9559
+            apk:
+              sha256: b743cd0fa081380fb74e623d5a2dd54d087ea08a2a55091f58a2662931108fc6
   - package: com.theripper.slowmail
     signature:
       - fingerprint: CA:F5:AC:43:0E:EE:B7:85:0F:CF:3F:F5:A2:BA:33:98:FA:4C:26:B4:0C:F0:A6:9B:A1:A5:69:B1:55:AE:EB:65
