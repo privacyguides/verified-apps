@@ -8524,6 +8524,14 @@ packages:
             issue: GH-6757
             apk:
               sha256: 427799b4f8abb6071428915e663e326c60febc623ebbc67a2cff97f9d43c40af
+  - package: com.fredhappyface.ewesticker
+    signature:
+      - fingerprint: 02:40:BA:4D:54:35:30:60:AC:1B:1B:45:6C:74:22:2F:AE:11:48:EA:C5:A0:D2:25:5B:3B:A9:CF:72:3A:A5:52
+        sources:
+          - name: Google Play
+            issue: GH-8932
+            apk:
+              sha256: 306003b1c2cdbadc021984ee1ff764b38b733b17dd4e9dae94745f42e8ba8e5f
   - package: com.freeftp.app
     signature:
       - fingerprint: 48:7A:89:F8:44:21:E7:6A:CD:81:69:5C:4F:83:8E:EF:E1:EF:A8:CD:DC:B9:01:2E:11:D7:39:B0:7A:4A:29:A0
