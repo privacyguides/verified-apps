@@ -30190,6 +30190,14 @@ packages:
               sha256: 17281575a5334f20854244c0b9e2d81ad3c8011ec80344912dd04fcab24c9a07
           - name: HTTPS Verified Domain
             issue: GH-8288
+  - package: jp.konami.mo.pvt.aww
+    signature:
+      - fingerprint: D5:6E:7A:A0:50:A2:A1:A9:E4:04:2F:C9:19:31:4A:70:44:65:BB:7F:51:72:23:A2:E5:13:B8:ED:35:AC:9B:F1
+        sources:
+          - name: Google Play
+            issue: GH-9510
+            apk:
+              sha256: c4e90503e242da0a8b250d1814663243426ad9f3448671bb0787192437954fac
   - package: jp.naver.line.android
     signature:
       - fingerprint: |-
