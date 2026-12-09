@@ -35136,6 +35136,16 @@ packages:
             issue: GH-9170
             apk:
               sha256: 280f6887150154b014bab014216675a6b8113b058fbe9db0900fac2b75c66c25
+  - package: se.nordea.mobilebank
+    signature:
+      - fingerprint: |-
+          3E:46:30:6E:A8:93:00:F6:24:40:F2:03:5C:E7:AF:7B:45:D6:D0:75:4E:BB:8E:0C:13:63:D3:8F:18:34:6C:8F
+          C8:82:3E:B1:26:28:75:F4:18:9D:B7:DD:98:76:97:07:EC:80:9F:CB:8F:0F:83:CB:DF:62:0D:48:A5:E7:3A:EF
+        sources:
+          - name: Google Play
+            issue: GH-9309
+            apk:
+              sha256: ffc08ced1613615313bc7af5176ec2d50ad8f6bcd80a33b6ad87e945cdbdad2e
   - package: se.nullable.flickboard
     signature:
       - fingerprint: 51:61:2A:90:8A:AF:90:AF:F6:6D:12:60:A0:19:92:B3:DD:E7:3A:3E:E3:A9:40:69:41:2B:E2:01:22:72:02:0F
