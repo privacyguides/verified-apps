@@ -14911,6 +14911,14 @@ packages:
             issue: GH-599
             apk:
               sha256: 9a690abf87b0399c91294dddd2d32c4c1b32223489e35c2ed165e5771df3783e
+  - package: com.noodlecake.altosadventure
+    signature:
+      - fingerprint: 08:C7:34:8B:F7:FA:61:75:FD:B0:EC:52:13:64:63:58:2E:B0:91:50:A7:C5:81:84:10:38:9D:1A:D8:D9:97:33
+        sources:
+          - name: Google Play
+            issue: GH-9181
+            apk:
+              sha256: a18ba91612f790cc1f97eb17d3f4b291d106ea96854c8f94652976b3a530252c
   - package: com.noodlecake.reallybadchess
     signature:
       - fingerprint: 08:C7:34:8B:F7:FA:61:75:FD:B0:EC:52:13:64:63:58:2E:B0:91:50:A7:C5:81:84:10:38:9D:1A:D8:D9:97:33
