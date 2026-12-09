@@ -7936,6 +7936,14 @@ packages:
             issue: GH-290
             apk:
               sha256: c39352b73edc91c5e3e44386f0a3e15731f24cfceba5372b6ad67cf290c190cb
+  - package: com.explusalpha.Snes9xPlus
+    signature:
+      - fingerprint: AF:1B:DC:5B:05:1E:E9:26:74:BB:0E:EC:7E:34:18:11:7B:CD:4A:98:CE:AD:A1:35:98:4D:2F:BD:87:49:8B:27
+        sources:
+          - name: Google Play
+            issue: GH-9184
+            apk:
+              sha256: 36e31c7d14e86ac26b9d2c9a09bf792f92846cfc2fb515ceae7c5dcb36430320
   - package: com.expressvpn.keys
     signature:
       - fingerprint: |-
