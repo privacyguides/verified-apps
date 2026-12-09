@@ -34200,6 +34200,14 @@ packages:
             issue: GH-7139
             apk:
               sha256: f998e7a3ff026d87e014789181ca1335a3f8bb359c5701c9a8b1b7af99a2b33c
+  - package: running.tracker.gps.map
+    signature:
+      - fingerprint: 15:57:DC:1A:EB:03:FA:71:43:54:23:84:9B:AD:95:CF:97:1B:AB:7F:95:02:69:68:38:02:13:67:91:84:CB:58
+        sources:
+          - name: Google Play
+            issue: GH-9009
+            apk:
+              sha256: e80862cd7e26c1fb913ef24b5a7b28edb63c87a4aadc5450dfb029763d542e36
   - package: s1m.hwfido2provider
     signature:
       - fingerprint: 94:BD:36:BA:46:48:D3:86:97:CD:FC:F3:38:5B:6C:00:88:FF:3D:55:1C:E9:FC:16:05:0E:E0:80:B9:55:3E:C5
