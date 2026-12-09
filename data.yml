@@ -15087,6 +15087,14 @@ packages:
             issue: GH-9405
             apk:
               sha256: 9e3018435dd21a5e4f9c204f36772a62b9949af22c83aa72e754d701237e31fa
+  - package: com.newssynergy.ourquadcities
+    signature:
+      - fingerprint: F4:DE:DF:0A:14:6E:26:B9:97:42:19:77:E5:BD:A0:DF:BF:96:AE:08:5C:E6:8B:85:21:F3:82:21:A4:E9:CA:EF
+        sources:
+          - name: Google Play
+            issue: GH-9408
+            apk:
+              sha256: e64a4d080ae0295cb5b59b19f90ffb0640cbaf7eb7495a59480531ff90b7afd2
   - package: com.newssynergy.pahompage
     signature:
       - fingerprint: E3:1E:0B:52:46:6D:CD:A1:AB:35:7F:44:09:22:34:92:32:FD:85:3B:B9:95:E0:F4:A1:05:48:3B:38:32:72:E9
