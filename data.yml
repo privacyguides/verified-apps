@@ -34697,6 +34697,14 @@ packages:
             issue: GH-309
             apk:
               sha256: be067845ec87458b658653e4d5c33f3ae789bc3e2e5994035748e1f9a148cd8d
+  - package: se.mecenat.app
+    signature:
+      - fingerprint: 96:8B:4B:5B:C8:E9:AB:7F:52:EB:53:4B:4B:58:D6:E0:7B:26:78:4F:3F:19:DD:01:9B:3B:54:64:4A:73:38:BA
+        sources:
+          - name: Google Play
+            issue: GH-9170
+            apk:
+              sha256: 280f6887150154b014bab014216675a6b8113b058fbe9db0900fac2b75c66c25
   - package: se.nullable.flickboard
     signature:
       - fingerprint: 51:61:2A:90:8A:AF:90:AF:F6:6D:12:60:A0:19:92:B3:DD:E7:3A:3E:E3:A9:40:69:41:2B:E2:01:22:72:02:0F
