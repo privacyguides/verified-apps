@@ -22336,6 +22336,14 @@ packages:
             issue: GH-8761
             apk:
               sha256: 5a1805c355409cc91b5be73b006e48550a10ba726e9d2ea9741967a90a31166d
+  - package: com.wreg.android.weather
+    signature:
+      - fingerprint: CC:FF:A5:B8:C8:8E:28:FC:B8:85:0F:BA:84:D7:08:04:63:26:CD:0C:C3:17:98:6D:A0:C5:62:FB:49:91:AC:A6
+        sources:
+          - name: Google Play
+            issue: GH-9446
+            apk:
+              sha256: bb063e1b6da7471a45bf641f5e93c5545fc210a6d3202722fecfb5ddc5c86093
   - package: com.wreg.localtv
     signature:
       - fingerprint: B7:F4:61:85:9A:DC:5A:AF:FB:3B:55:4B:7C:28:C5:DE:C1:1A:B1:51:DC:E0:73:04:FC:33:B3:45:1E:CB:C9:70
