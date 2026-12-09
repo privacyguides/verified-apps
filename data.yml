@@ -10039,6 +10039,14 @@ packages:
             issue: GH-392
             apk:
               sha256: 48d80ef611832eb84d2c0427717e1404518a3b8e0b2c4689a4f7e08a19dc3aa0
+  - package: com.goforit.localtv
+    signature:
+      - fingerprint: B7:F4:61:85:9A:DC:5A:AF:FB:3B:55:4B:7C:28:C5:DE:C1:1A:B1:51:DC:E0:73:04:FC:33:B3:45:1E:CB:C9:70
+        sources:
+          - name: Google Play
+            issue: GH-9386
+            apk:
+              sha256: 771b1b93377a36f5e28b40a66cddae8819087ee184dda133066cbec8e3d6c5d9
   - package: com.gokadzev.musify
     signature:
       - fingerprint: A3:FD:D7:9D:AE:93:83:81:B8:58:25:53:B1:38:2F:96:F1:BC:78:A3:B7:02:8F:FD:07:EC:06:1C:18:42:82:3A
