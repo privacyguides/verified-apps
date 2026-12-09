@@ -20017,6 +20017,14 @@ packages:
             issue: GH-9411
             apk:
               sha256: 9b97dd98a18dd5897d36fa497688180942af68bdb5165eca1ace7fa3126d7928
+  - package: com.thehill.thehill
+    signature:
+      - fingerprint: 42:6B:7F:7A:A4:69:D7:2C:C8:51:54:82:F6:71:86:CF:E8:22:DB:E5:6C:E7:F2:D6:9A:23:2D:18:F4:B5:80:C2
+        sources:
+          - name: Google Play
+            issue: GH-9412
+            apk:
+              sha256: 273ccd4f36bc94a2707cd1b760915297983b78b22769df916837309edca580a1
   - package: com.theripper.slowmail
     signature:
       - fingerprint: CA:F5:AC:43:0E:EE:B7:85:0F:CF:3F:F5:A2:BA:33:98:FA:4C:26:B4:0C:F0:A6:9B:A1:A5:69:B1:55:AE:EB:65
