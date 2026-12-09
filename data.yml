@@ -18860,6 +18860,12 @@ packages:
             issue: GH-4502
             apk:
               sha256: 0e46d2aecb424f60e3e768226e9feffc09379b0e1533aa14161c4ee510be4315
+      - fingerprint: FF:CE:98:42:73:01:AD:B2:80:FB:37:D3:6B:82:AF:74:EA:D3:F1:9B:05:C7:B7:6D:8A:6F:53:7F:7B:A4:85:89
+        sources:
+          - name: F-Droid
+            issue: GH-9082
+            apk:
+              sha256: 66de8c2f410aba4a3a5aa25fbaad32bf9466c901efefe2b79a0d7e0a9b6a7d28
   - package: com.swim.abrechnung
     signature:
       - fingerprint: 56:BF:71:34:10:D2:90:0F:20:03:7A:B6:D4:1D:03:91:71:AC:02:36:3C:75:F2:D8:95:CF:B7:26:A4:1F:25:B5
