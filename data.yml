@@ -6079,6 +6079,14 @@ packages:
             issue: GH-2535
             apk:
               sha256: d691e6ba5f47a9b4c8b08e95f7e256a1710a930fa70e3a8d74d3c40bcec1079f
+  - package: com.coldbeamgames.beathazardarcade
+    signature:
+      - fingerprint: F0:49:72:CD:06:FE:F6:74:95:85:8B:3B:39:53:A1:47:E8:46:8E:82:68:2A:74:A9:11:25:75:0C:68:21:BE:B8
+        sources:
+          - name: Google Play
+            issue: GH-9242
+            apk:
+              sha256: 285bf6315a1f5c4263a3df267e696ac58bcf71570840c3269f6477cd33fe2ed7
   - package: com.collabora.libreoffice
     signature:
       - fingerprint: 57:32:58:C8:4E:14:9B:5F:4D:92:99:E7:43:4B:2B:69:A8:41:03:72:92:1D:4A:E5:86:BA:91:EC:76:78:92:CC
