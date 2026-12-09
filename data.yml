@@ -34863,6 +34863,14 @@ packages:
             issue: GH-6736
             apk:
               sha256: 3e5286b80aa57a24e95ab1110f1d9b47237ccc339d0991d14d0fc2509f4b79ae
+  - package: tv.arte.plus7
+    signature:
+      - fingerprint: 82:3F:77:3E:EA:19:C9:8B:B1:82:2E:EF:21:0C:61:59:F1:BC:33:A2:BB:B5:2E:D0:F2:72:ED:5F:B6:89:3C:6D
+        sources:
+          - name: Google Play
+            issue: GH-9000
+            apk:
+              sha256: 7e77bd27bb6ce0222295b34414980fe0bdce462d6b9bebfa3df0320f28c9b450
   - package: tv.cleanyour.app
     signature:
       - fingerprint: EA:F7:AF:38:67:BB:29:FF:4B:B0:38:85:48:42:C9:3F:42:FF:E4:19:8A:08:7E:61:1C:B1:8F:92:52:01:CD:65
