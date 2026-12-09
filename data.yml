@@ -26971,6 +26971,14 @@ packages:
             issue: GH-931
             apk:
               sha256: eef73a49ae186487ee5d4f17c5633a2545afc268de66471e4d4a4a6e17c42e2d
+  - package: foss.cnugteren.nlweer
+    signature:
+      - fingerprint: 7A:07:03:17:36:AE:6B:D8:F8:5E:E0:67:A7:45:49:DD:40:9F:58:31:DA:38:C0:C7:B8:C8:10:54:2F:10:DA:F6
+        sources:
+          - name: F-Droid
+            issue: GH-9563
+            apk:
+              sha256: fe0fec0dc3615a458aa172d0edb59640ea573758cbe9e9df427a74ddaad55af1
   - package: fr.cnamts.it.activity
     signature:
       - fingerprint: 11:B6:A8:B3:19:FC:ED:5A:3E:FC:88:0B:B3:73:BD:81:58:CB:3C:7F:F8:3D:F2:05:1F:E2:A3:60:13:E8:A1:D9
