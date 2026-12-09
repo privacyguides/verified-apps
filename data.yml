@@ -20245,6 +20245,14 @@ packages:
             issue: GH-5069
             apk:
               sha256: 5cd3211e0c0ba57a329bd89cfbfc5b1351eeda7300cd22b59661b131647ddf55
+  - package: com.vaesttrafik.vaesttrafik
+    signature:
+      - fingerprint: 89:FB:CF:38:79:86:38:0B:A1:5D:09:6F:E4:84:32:F6:6B:0C:C2:B0:9E:0B:28:F5:77:C6:6F:1A:9C:7D:05:8E
+        sources:
+          - name: Google Play
+            issue: GH-9140
+            apk:
+              sha256: 2575c5b49841306405137fca5e8317b071f2ba45a340681bc5bf7513027fcd7f
   - package: com.vakarux.instadownload
     signature:
       - fingerprint: E1:A5:67:FC:CC:F9:80:D5:85:19:95:78:06:00:0C:24:33:C6:8A:BF:2F:B4:D1:C2:F6:80:47:FA:DB:3A:5A:FA
