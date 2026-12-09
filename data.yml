@@ -23148,6 +23148,16 @@ packages:
               sha256: 86f14e1101e7f98952bc402234a7223e99a9defa100a4e12918ee3d88192e448
           - name: HTTPS Verified Domain
             issue: GH-6137
+  - package: de.telekom.android.customercenter
+    signature:
+      - fingerprint: |-
+          1C:53:36:2B:55:0A:B7:23:D1:89:B9:CA:C9:66:0C:E5:0E:68:2F:52:EF:A5:2E:1A:33:05:03:95:B5:99:6F:30
+          EE:40:3A:97:B0:76:CD:EA:7A:8E:8E:9B:C8:01:1C:0A:45:CE:C0:89:05:F4:00:EB:EC:E6:2C:94:66:14:97:7D
+        sources:
+          - name: Google Play
+            issue: GH-8985
+            apk:
+              sha256: 0eda0977e6cba07e6388b0cb7548ad7617540921688232855ae96690beb6526b
   - package: de.themorpheus.morphcook
     signature:
       - fingerprint: 87:3F:DC:82:99:2D:A8:03:AD:AB:88:A4:C3:92:C8:EA:4D:F4:CF:76:C5:7E:7B:F2:98:69:44:A2:73:69:2A:45
