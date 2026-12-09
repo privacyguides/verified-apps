@@ -31173,6 +31173,14 @@ packages:
             issue: GH-2239
             apk:
               sha256: c91a5f6e93ec8328fe4e2ffdabf5085abd6c7ea695ee6e0f8eca0518094cb3c3
+  - package: notion.id
+    signature:
+      - fingerprint: 60:07:89:A4:63:AC:58:12:B9:44:C6:95:C1:8C:89:AC:AE:94:57:99:9D:8C:D3:5C:A2:7A:09:2C:DD:5D:9A:8D
+        sources:
+          - name: Google Play
+            issue: GH-9250
+            apk:
+              sha256: 1f37741f3f600f8d383d842685f3ca8a8ee264d4ca68199b0828a265e8e7f553
   - package: nz.eloque.foss_wallet
     signature:
       - fingerprint: BF:8A:F6:D8:9E:55:95:D9:5F:4D:22:9E:C0:FD:97:1A:3C:75:2F:DB:AB:E8:33:77:23:0E:F9:2C:70:44:43:05
