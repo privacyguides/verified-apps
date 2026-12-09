@@ -8416,6 +8416,14 @@ packages:
             issue: GH-2563
             apk:
               sha256: cd66397579f33f819890accb75b5a434a412181060e557c6b5949b7f850cc91f
+  - package: com.fictionpress.fanfiction
+    signature:
+      - fingerprint: 24:46:CE:FA:D1:76:C4:C8:70:ED:C8:56:16:3E:02:7D:27:5D:D9:F8:A6:08:59:B4:CB:7B:14:A9:2A:32:63:2F
+        sources:
+          - name: Google Play
+            issue: GH-9567
+            apk:
+              sha256: 959a980c014ff35288b2a61ad59d68fe34d45ab4507d4da8673eb8dad4468004
   - package: com.fidelity.android
     signature:
       - fingerprint: |-
