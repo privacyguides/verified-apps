@@ -17853,6 +17853,12 @@ packages:
               sha256: db042e3d867046cc56ca9b7678191be026fe674c725beed087b1823f9d7dbf1d
   - package: com.simon.harmonichackernews
     signature:
+      - fingerprint: 2F:21:A1:44:38:00:49:48:FB:C3:C8:F6:81:0C:46:C4:52:2D:D6:54:2C:40:1E:08:36:BC:CF:61:65:10:68:72
+        sources:
+          - name: Google Play
+            issue: GH-8943
+            apk:
+              sha256: f5edd1943fa33f59dc4830464356d55cfd5cc6efeaf9c7514959698d5d7ebb1c
       - fingerprint: FB:12:DB:F6:D0:69:25:12:ED:70:18:15:06:37:A1:93:2E:AB:09:D6:7D:BF:99:00:45:70:96:A5:52:F8:8E:C6
         sources:
           - name: Direct APK Link
