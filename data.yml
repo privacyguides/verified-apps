@@ -32884,6 +32884,14 @@ packages:
             issue: GH-6941
             apk:
               sha256: 05d738f0f81d784f7cf24760a55d56218086e3e4020980c26193265a67bb326f
+  - package: org.famistudio
+    signature:
+      - fingerprint: 06:3D:A9:99:23:AE:4C:81:28:67:29:AF:6E:10:8D:82:05:43:D0:98:5C:0A:72:FA:9F:4A:5F:CF:35:FB:72:91
+        sources:
+          - name: Google Play
+            issue: GH-9460
+            apk:
+              sha256: 380ac37596999bf7ced743f7e31de585332b891d8751c5f4da48d52679a5561e
   - package: org.fcitx.fcitx5.android
     signature:
       - fingerprint: 06:53:6F:F6:E8:76:C0:14:E1:4B:44:6F:61:FA:2B:80:9E:06:67:39:A1:D1:17:0D:0A:7A:89:88:4C:48:00:33
