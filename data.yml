@@ -28698,6 +28698,14 @@ packages:
             issue: GH-2967
             apk:
               sha256: 2db25d295863e4e7a6229e2297102e87c14e55a5a92a13314744976be07ca80a
+  - package: it.dbtecno.pizzaboygba
+    signature:
+      - fingerprint: B3:EE:58:40:96:AC:F4:66:7B:B9:34:6D:AA:9C:CE:19:23:7E:F7:CE:95:C9:9E:92:60:AC:89:BE:0F:7D:61:30
+        sources:
+          - name: Google Play
+            issue: GH-9144
+            apk:
+              sha256: d656656abe648ca31253b83ca920749a1f494f2c9baf38f3e5d2db7c15660280
   - package: it.fast4x.rimusic
     signature:
       - fingerprint: A1:BA:8B:D7:4A:F8:F9:2C:B3:71:9A:07:21:13:A2:18:CF:AE:C0:2B:CE:2B:73:6A:28:0E:31:D8:CD:11:80:8C
