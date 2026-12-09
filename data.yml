@@ -28192,6 +28192,14 @@ packages:
             issue: GH-7935
             apk:
               sha256: be1857d97fe58c1c659648b37a114aed13190dc48822c4464e51e54f1e7fc1a3
+  - package: io.searchvector.app
+    signature:
+      - fingerprint: 3A:1F:15:D8:9B:AD:D4:47:C8:52:98:13:A2:F4:3E:51:47:76:93:1C:97:C7:8C:17:73:F7:7A:C6:11:2E:7A:98
+        sources:
+          - name: Google Play
+            issue: GH-9019
+            apk:
+              sha256: 454c3563a88e78fb72293bc0561a41bcd10f1d8f450918d11b6f199756194036
   - package: io.silentsuite.android
     signature:
       - fingerprint: 80:35:A4:FF:15:11:E2:04:5C:57:9C:90:5D:26:E9:3A:F6:00:9B:23:9E:74:1E:F7:85:42:AE:04:E7:A7:CA:79
