@@ -14911,6 +14911,14 @@ packages:
             issue: GH-8739
             apk:
               sha256: 9558e3c02fc2bdf804ed97f75201e4a50a798ec5044f043b466a20dd83cc56be
+  - package: com.newssynergy.your4state
+    signature:
+      - fingerprint: 02:CC:73:6B:03:87:AC:38:4B:32:4D:E9:29:E3:8A:1B:2D:AE:62:FF:C8:67:39:C5:49:B7:7A:2B:DE:46:D0:87
+        sources:
+          - name: Google Play
+            issue: GH-9371
+            apk:
+              sha256: e5ed7b8bd3be37e361b06c5db74715211aca9999998373869429cd445e351b43
   - package: com.nexowallet
     signature:
       - fingerprint: 4C:59:7D:8B:39:5C:20:6A:3D:68:4B:9B:D5:F7:A4:A7:2E:06:6A:CA:FE:CB:FB:FD:00:6C:99:C0:48:D0:F3:A8
