@@ -11076,6 +11076,14 @@ packages:
             issue: GH-7173
             apk:
               sha256: ff43a397f1acb85c69153baa6354d77702ed407cb472a303350a76dbf6e9e218
+  - package: com.hyperionics.avar
+    signature:
+      - fingerprint: A9:53:EC:00:5E:7F:B5:AD:A7:54:78:34:B8:83:58:80:62:DF:FD:38:B1:05:E6:AD:17:49:A9:2F:15:DA:1B:92
+        sources:
+          - name: Google Play
+            issue: GH-8989
+            apk:
+              sha256: 37c6a4da1ecac8e33255a5a8a811b860c256a2d0d3c1e21a2a8ad9d5039b22fc
   - package: com.i4season.supanesok
     signature:
       - fingerprint: 57:87:09:04:C4:53:36:E5:C0:C0:EF:65:72:04:BC:EA:AA:C2:4F:88:0A:68:BE:4F:F9:0A:2A:C5:3B:8A:A3:A5
