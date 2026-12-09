@@ -24293,6 +24293,14 @@ packages:
             issue: GH-850
             apk:
               sha256: c54115da817d70906f60bcd652a1883f6b493de407f1474a9c129ada1b1da162
+  - package: de.mobilesoftwareag.clevertanken
+    signature:
+      - fingerprint: EE:76:64:78:A9:7F:08:C7:1F:13:A6:05:23:24:7F:67:22:6F:8F:29:84:0B:39:9C:68:C9:E6:5F:06:8B:65:FF
+        sources:
+          - name: Google Play
+            issue: GH-9593
+            apk:
+              sha256: cf0d354aa8a33c62497d9ebaf5b4da8004cc3b71907f29948029971a09cd893e
   - package: de.moekadu.tuner
     signature:
       - fingerprint: D1:AC:7F:2F:F8:9E:6D:C1:A1:04:9D:6E:EA:22:ED:A0:5A:0D:91:DC:4C:97:3C:D6:B5:D7:C6:98:D9:5A:9B:02
