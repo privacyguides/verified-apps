@@ -30729,6 +30729,14 @@ packages:
             issue: GH-5343
             apk:
               sha256: 7a6b5f09519db1551fa6257001dcca5b87afc54d06347e0d01ad4b66987084f7
+  - package: net.orb.orb
+    signature:
+      - fingerprint: CE:80:C7:FA:BC:08:10:2B:22:DB:95:E3:43:13:ED:20:F5:3F:E5:C7:20:1B:A0:9F:30:C0:1B:80:79:2F:A7:96
+        sources:
+          - name: Google Play
+            issue: GH-9344
+            apk:
+              sha256: cf95f23b9f28864903c3bc68fe51a65fd80e9851c678cc29fef6240e4c6c1583
   - package: net.osmand.plus
     signature:
       - fingerprint: 38:29:4E:AA:C9:5C:3B:B5:A9:94:69:2C:D7:75:8F:8B:CD:BF:FB:40:81:9A:F6:E8:06:EB:7F:E4:82:32:4D:CD
