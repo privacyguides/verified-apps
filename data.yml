@@ -5540,6 +5540,14 @@ packages:
             issue: GH-1460
             apk:
               sha256: 55822a55d95278d3843707165f3a58ed9ffba1e5c78af6319b1a0b3415848cf4
+  - package: com.canon.Blizzard
+    signature:
+      - fingerprint: 6D:5D:98:19:3C:B8:E6:71:12:4D:8F:2B:AD:C7:6A:BB:89:50:7D:8B:66:16:6B:FF:BF:98:7F:7B:3C:46:F3:1A
+        sources:
+          - name: Google Play
+            issue: GH-9597
+            apk:
+              sha256: 572f058043bef2f6e7e53d3a3948fb87ab826dd01234ffb84df18146f5e13375
   - package: com.capcom.smurfsandroid
     signature:
       - fingerprint: FA:46:4D:52:5C:B4:B8:8E:2D:4D:B3:98:84:9D:E8:C4:A0:B7:42:AD:C0:D3:58:E3:0D:E6:12:E2:F7:69:90:7A
