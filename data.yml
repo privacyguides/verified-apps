@@ -28237,6 +28237,14 @@ packages:
             issue: GH-4526
             apk:
               sha256: 100d75129b3fc6d0d5b220d0a4dc75351084be44294152b1bd411e5847e32f30
+  - package: io.timetrack.timetrackapp
+    signature:
+      - fingerprint: D3:36:41:4A:04:3A:97:13:F6:E6:8F:3E:7C:7B:41:3A:69:F3:70:13:EA:24:24:6F:7D:F6:BE:73:A9:2A:1A:51
+        sources:
+          - name: Google Play
+            issue: GH-8990
+            apk:
+              sha256: fd3c7b5521abb1d1092fc5a878b2353dab1ffa592bf04917952cc19e8eae1285
   - package: io.vertretungsplan.client.android
     signature:
       - fingerprint: 2F:E2:B0:9C:20:DC:13:3F:DB:E3:02:12:7B:92:86:7E:1A:EA:8E:03:5B:46:60:2C:37:E0:B8:06:23:DB:7D:4A
