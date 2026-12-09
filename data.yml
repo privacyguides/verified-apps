@@ -18091,6 +18091,14 @@ packages:
             issue: GH-2148
             apk:
               sha256: 37e4b57a99d31a19fd067dc693ff430a6f647084d1f6dd7e49830f015484d44e
+  - package: com.skgames.trafficrider
+    signature:
+      - fingerprint: 02:63:47:F5:21:64:BF:9F:2B:15:9E:AF:C2:99:59:E1:E5:73:13:88:1E:98:E5:7F:E0:4C:2C:42:2E:F5:24:66
+        sources:
+          - name: Google Play
+            issue: GH-9025
+            apk:
+              sha256: 46be172d9e3ba646667e1e256540b90f196044e95fee54cd9fb48b2994499e25
   - package: com.skj.money.swield.expense.tracker.foss
     signature:
       - fingerprint: EB:CD:F6:EA:02:31:59:3E:05:46:41:68:16:E7:2A:5D:24:96:CF:7E:01:5E:9E:C0:D4:E3:B6:41:0A:8F:A9:E0
