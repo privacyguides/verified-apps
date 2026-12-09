@@ -8748,6 +8748,14 @@ packages:
             issue: GH-1527
             apk:
               sha256: 68ceaaa080904311ad726fc6628eac32dcf118f56825e287fa8febc4af1a19fd
+  - package: com.funnmedia.waterminder
+    signature:
+      - fingerprint: 2E:2D:A4:E9:77:2C:BC:7B:42:D3:09:C7:F6:FF:31:29:4E:59:D2:62:2A:E1:5C:8C:7A:FD:25:F0:18:27:03:D1
+        sources:
+          - name: Google Play
+            issue: GH-9031
+            apk:
+              sha256: 94c6c9b5dbd45a7b99b91a20a203dfe76142293b1f03836e2af6c0d3b0e1184f
   - package: com.funnycat.virustotal
     signature:
       - fingerprint: 42:6A:A4:14:0F:71:CD:1F:F2:C3:B9:F6:A3:BC:17:D9:A1:A8:F7:9C:2C:EB:46:61:29:10:43:FC:55:7A:A7:9A
