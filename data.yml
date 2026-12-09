@@ -6144,6 +6144,14 @@ packages:
             issue: GH-1210
             apk:
               sha256: 842de04407732a3b2fed24f5fc43a64487e868b1c37bd9d88a1f376795b007c6
+  - package: com.copur.dayssince
+    signature:
+      - fingerprint: 05:6A:94:5E:2B:D6:79:4C:96:9E:01:30:20:AD:16:9A:12:76:E0:7F:79:26:60:E0:7E:CB:F5:AB:BF:EA:AC:4B
+        sources:
+          - name: Google Play
+            issue: GH-9187
+            apk:
+              sha256: 4eddffac11b452d37347994d8a32e7973f8f93d217c4d6c087ec33bdc0a3dd4b
   - package: com.corphish.quicktools
     signature:
       - fingerprint: C3:8C:54:BA:54:FA:67:18:A5:6A:8E:E3:19:CF:82:91:32:98:60:BA:09:22:90:74:3B:7D:EF:D8:13:FA:9D:E7
