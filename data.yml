@@ -30108,6 +30108,14 @@ packages:
             issue: GH-6869
             apk:
               sha256: 3b39d37fa62d80985a6d488ec64a5850b7847234325b551cbb8f30d2825430fb
+  - package: net.seobility.seocheck
+    signature:
+      - fingerprint: 9B:A9:B3:28:42:98:76:EB:02:1B:50:7B:74:93:B8:36:95:84:0A:E6:9C:05:6B:10:D8:2F:0C:75:B8:D9:64:05
+        sources:
+          - name: Google Play
+            issue: GH-9018
+            apk:
+              sha256: ac4a16eaee87f969f0d24a4b79470b88d072a0647955b3076d07a221eaebb8b9
   - package: net.serverdata.ascend
     signature:
       - fingerprint: FF:02:EF:D2:E9:12:E6:1E:1A:17:AE:91:FD:8E:E0:C8:9C:BF:6C:EB:07:15:9E:EE:2F:3B:75:48:2F:01:69:CA
