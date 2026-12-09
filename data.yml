@@ -6495,6 +6495,17 @@ packages:
             issue: GH-7162
             apk:
               sha256: f76528013bdae7939ed780a7a12216f03e5fa8c16aeffaf0840dfd716f334155
+  - package: com.dbinfrago.dbinfo
+    signature:
+      - fingerprint: |-
+          49:E5:CF:F9:8A:30:EA:7C:36:C5:A7:7D:9C:78:5C:57:5C:7C:A8:6D:B7:69:92:82:6D:61:15:22:D8:9B:4B:C4
+          5C:FC:53:41:59:9C:7C:4F:AD:CA:A9:D6:71:D0:4C:E6:B1:13:9E:45:FD:0E:F9:EB:9F:5A:44:D3:16:19:5C:32
+          89:58:74:88:A9:A9:66:E7:8B:B4:B1:99:D4:15:01:D7:85:E7:B8:2B:E4:4C:61:65:B1:4C:C2:4D:66:3A:EB:7D
+        sources:
+          - name: Google Play
+            issue: GH-8978
+            apk:
+              sha256: d68d90ad979015cad147a793c0995e49c16ae8c1c73e5a6bc84c1d552fb5b47f
   - package: com.dc.bm6_ancel
     signature:
       - fingerprint: B3:88:6B:F5:D0:E0:5E:EA:CA:0D:CC:11:17:81:D5:6A:EC:4C:D1:4B:6E:75:35:B2:37:CF:39:E5:5B:7D:2E:4C
