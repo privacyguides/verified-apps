@@ -4618,6 +4618,14 @@ packages:
             issue: GH-2326
             apk:
               sha256: b88d7a4c37a3352f996bb14dc5309ee20b6ee02366dc298e923bbe845ef4cf86
+  - package: com.beeptopay.android
+    signature:
+      - fingerprint: C2:14:93:AA:8D:44:FB:F2:B8:BB:4B:25:75:5C:80:A6:4C:38:A4:11:35:98:4B:19:45:B2:1A:95:DF:D9:B4:62
+        sources:
+          - name: Google Play
+            issue: GH-9338
+            apk:
+              sha256: 92f4cc023f941368fce09a5627da7c690f77d2028ddfa41fabd55b0618ce2daa
   - package: com.belo.android
     signature:
       - fingerprint: 04:C9:AD:EB:F9:9F:18:BA:08:4C:DE:D9:6F:68:18:D0:62:AA:84:3F:23:58:C6:01:59:2B:EB:24:A7:6A:AB:3E
