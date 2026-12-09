@@ -6485,6 +6485,14 @@ packages:
             issue: GH-6708
             apk:
               sha256: 2746560d2a2eb69c17537832d7b978364995a8a7d65f53880940db2b96980d0b
+  - package: com.d2l.brightspace.student.android
+    signature:
+      - fingerprint: CA:A4:DC:EB:2E:22:76:1A:2D:B5:E8:6A:C2:00:DD:C7:7C:F9:52:9B:E5:D8:12:82:BA:3E:1B:42:78:5E:00:C1
+        sources:
+          - name: Google Play
+            issue: GH-9546
+            apk:
+              sha256: 49e97f6835a5566b50bac97ba98d2faab1bacd84ee34d4f63cbd9c3b39f60793
   - package: com.daemon.ssh
     signature:
       - fingerprint: 81:99:41:D0:0C:32:95:33:AF:BE:3A:8C:5B:08:39:26:91:92:C6:2C:88:6F:E2:AF:40:DD:97:41:D8:EA:D3:5C
