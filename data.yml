@@ -21631,6 +21631,14 @@ packages:
             issue: GH-841
             apk:
               sha256: 09d1a31494b82a242d2d573da53df59797d82c641869817ca337575e49d6e002
+  - package: com.viki.android
+    signature:
+      - fingerprint: 3A:9E:FF:41:88:BA:62:BB:B6:FF:B5:98:E3:86:96:8C:40:14:5D:E6:30:CB:11:31:C8:02:82:46:D6:16:7B:42
+        sources:
+          - name: Google Play
+            issue: GH-9525
+            apk:
+              sha256: 7c6517ff8c343f2f273c87bff1a00dcbbc3109871a1dfdb0b3ecc11eb9057d46
   - package: com.viktorholk.apipushnotifications
     signature:
       - fingerprint: D5:25:C1:D5:97:48:B9:70:40:90:AB:0E:DD:7C:78:7D:9C:75:ED:A8:FA:AE:FF:77:87:6C:17:8D:24:C1:F6:06
