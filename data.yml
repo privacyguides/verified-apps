@@ -34545,6 +34545,14 @@ packages:
             issue: GH-9112
             apk:
               sha256: 7a89dc88cdc6ec207a567d3b94526d2bebfb090b7e1cfd6833f1e07405e36525
+  - package: se.icabanken
+    signature:
+      - fingerprint: 28:F3:D0:3F:96:F2:B5:C2:05:25:50:B7:16:EF:FE:50:D0:03:4F:E1:26:00:A7:F8:4B:2B:24:C0:0E:B9:F9:DC
+        sources:
+          - name: Google Play
+            issue: GH-9115
+            apk:
+              sha256: 9ab9a72055635724aa07cfb4564862ad3ff62936b42f97f9a5f18f540e493fc1
   - package: se.infospread.android.mobitime.r.vtab
     signature:
       - fingerprint: 4F:F9:31:A7:5E:75:A8:61:D2:90:57:94:54:CC:B7:CC:E5:CD:3D:D4:DE:BE:1B:34:DD:BF:07:9B:BE:F3:2D:29
