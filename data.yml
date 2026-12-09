@@ -33863,6 +33863,10 @@ packages:
             issue: GH-6536
             apk:
               sha256: 2f936077029eb943bceb9eedd20ddf144b41d1aef42bbe86950ddcd13092a6c2
+          - name: Google Play
+            issue: GH-9491
+            apk:
+              sha256: 756ef05df5e97db7e700b8c11928889641e895083b2d9b609eb5b89d19771ce3
   - package: org.hzontal.tellaFOSS
     signature:
       - fingerprint: 0F:98:D1:62:B4:43:E7:1D:E1:41:A9:3A:EC:27:C6:D5:AC:AA:72:5D:BA:4C:3F:CA:97:45:72:58:C1:93:A7:29
