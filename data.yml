@@ -20535,6 +20535,14 @@ packages:
             issue: GH-4897
             apk:
               sha256: ed831def483a5e590f5752d66abe08977c1fa186eab5b14061ebed5a0bf944d3
+  - package: com.vipmonkey.studentunderhallning
+    signature:
+      - fingerprint: BC:A6:5A:59:AA:53:3F:E1:8F:81:60:7C:E8:42:4F:CC:3E:BD:2C:BB:73:31:AE:3B:CA:BB:4B:2A:C5:A5:FE:47
+        sources:
+          - name: Google Play
+            issue: GH-9129
+            apk:
+              sha256: eb14fc4f7a2d81eb8a680779739f39cd54b1b4d7a9c0d998dd1ef0dcb0a3089e
   - package: com.virginaustralia.vaapp
     signature:
       - fingerprint: C8:8F:A9:C8:DE:DC:75:E8:C3:95:6F:55:17:6C:25:C7:71:73:47:C0:DD:98:05:DF:28:6B:C2:C2:A1:69:AB:1A
