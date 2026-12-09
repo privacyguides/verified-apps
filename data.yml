@@ -6591,6 +6591,14 @@ packages:
             issue: GH-8719
             apk:
               sha256: e6534fd3135e563fb4faaa6c178d431f4de5137bf7d9539b770fefc2a1282669
+  - package: com.dark.tool_neuron
+    signature:
+      - fingerprint: 36:D7:4F:A2:9A:2E:7E:0A:33:36:1E:D5:34:C1:6A:95:45:27:A6:76:36:00:8F:52:91:AD:F7:AF:44:30:D7:C2
+        sources:
+          - name: Google Play
+            issue: GH-9530
+            apk:
+              sha256: 92bfe2f04ad638b6c6054193f22bdebde80ad027c6f703ffd18e780cece62e1f
   - package: com.darkempire78.opencalculator
     signature:
       - fingerprint: 21:05:0F:D6:D3:67:98:D9:75:8B:6C:A5:20:2A:EB:50:A5:BB:BD:C7:56:14:1D:94:E3:6F:6C:8C:16:8C:09:59
