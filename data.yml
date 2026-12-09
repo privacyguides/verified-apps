@@ -17751,6 +17751,16 @@ packages:
             issue: GH-5863
             apk:
               sha256: c4f1a9e7a76e02ba547d51c6198af85dc08583cf612c0d29b748c90ef0f45d71
+  - package: com.scannerradio
+    signature:
+      - fingerprint: |-
+          1B:32:4B:76:2A:C0:81:C6:53:39:54:A7:01:9D:2C:B3:3D:DE:E4:85:47:28:89:E3:F9:4F:74:FC:AD:60:02:B8
+          3F:33:16:D3:80:C3:8D:17:9E:B5:1C:32:8A:BA:A8:96:E9:DF:29:CD:34:4D:F2:77:23:31:38:C2:4C:28:D9:80
+        sources:
+          - name: Google Play
+            issue: GH-9204
+            apk:
+              sha256: 21de8dc4c48822a3743037dead421449b0a5e25fcb8a184bf1d83b1154ba1f47
   - package: com.scariflabs.horus
     signature:
       - fingerprint: 31:1E:3D:58:A6:F9:2B:27:04:AF:F6:FA:BB:5A:D2:F1:CE:DD:FE:8B:4B:DA:2E:D4:DA:FE:B7:28:19:B7:11:2C
