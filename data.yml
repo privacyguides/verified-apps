@@ -22427,6 +22427,16 @@ packages:
             issue: GH-521
             apk:
               sha256: 06f917b44c543dcc922df10768f9e4211fc244a9e99db60b01c36fb263508254
+  - package: de.j4velin.wallpaperChanger
+    signature:
+      - fingerprint: |-
+          8B:35:2D:8E:66:A7:91:56:11:61:6D:D1:F5:A4:86:52:D1:7A:5D:12:8C:4B:A8:FF:72:31:F9:0E:40:05:E1:D3
+          B0:30:9A:BE:F7:3B:61:EC:F8:32:0B:4B:77:65:A5:4B:9D:55:46:EE:F7:5A:97:C6:3F:6F:04:20:60:02:4D:1C
+        sources:
+          - name: Google Play
+            issue: GH-9029
+            apk:
+              sha256: 4c604ba0d00528485f7cfa0d540e88e4c09054850ab18fe94fd0d20a30782847
   - package: de.j4velin.wifiAutoOff
     signature:
       - fingerprint: DB:0A:4A:E4:6B:CA:B0:A1:25:B3:03:56:58:3F:8B:A8:F9:C8:29:81:51:89:D9:46:09:B3:C9:A1:41:99:DB:1A
