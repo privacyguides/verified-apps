@@ -30768,6 +30768,14 @@ packages:
             issue: GH-5968
             apk:
               sha256: 7fbfaee87f3402f7c4b269ac42a36a2ff2c91b382655647efad23d631caff944
+  - package: org.birthdayadapter
+    signature:
+      - fingerprint: B4:D5:00:46:25:9E:B0:C5:CF:0F:6A:2E:BB:F9:DB:46:5E:6E:55:96:2C:36:A5:22:5F:C8:8E:33:E6:FC:3D:46
+        sources:
+          - name: F-Droid
+            issue: GH-8996
+            apk:
+              sha256: 6d52fda411b9c4c9020f331b08d281994bf983f0c8f88d8300131674fbe7b5fa
   - package: org.bitsrc.schussel
     signature:
       - fingerprint: BA:AA:A1:BE:C7:B0:C2:D6:DD:6D:17:66:40:FD:6D:C1:08:DC:94:C5:43:DA:4A:40:3E:84:0F:C0:AE:A3:D6:67
