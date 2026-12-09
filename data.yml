@@ -1557,6 +1557,14 @@ packages:
             issue: GH-8422
             apk:
               sha256: b296b0f5b389dc79a847af1b8c2d7728ff2085a54ae6f78ee28837c85a33a325
+  - package: bbl.intl.bambulab.com
+    signature:
+      - fingerprint: 58:F8:43:1A:D0:F1:98:7E:8D:3E:6E:3B:6C:35:5B:90:94:F6:AF:C8:0E:AF:A3:F4:37:E6:32:A6:BF:D5:6D:BA
+        sources:
+          - name: Google Play
+            issue: GH-8974
+            apk:
+              sha256: d982b7d22870681a921100b645ca63ad75aad80a115dacc42f02d65205962307
   - package: be.Nextel.EmergencyApp112
     signature:
       - fingerprint: A2:D5:E3:65:D7:83:47:7F:D9:38:DF:1B:E8:B1:D2:E3:DB:B9:32:62:7C:2A:B4:2C:5A:6A:FC:16:83:52:24:02
