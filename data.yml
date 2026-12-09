@@ -31845,6 +31845,12 @@ packages:
             issue: GH-3364
             apk:
               sha256: 7e5e7d871c2eeb4b066a249cf2f07efb706fc80982a9d04dcdae69e5ea183c2a
+      - fingerprint: DA:BE:A1:96:B5:D6:A2:83:3C:E8:1E:75:AB:F0:A3:FF:0A:8D:28:1D:E0:3D:02:95:75:E9:60:FC:42:77:15:CF
+        sources:
+          - name: F-Droid
+            issue: GH-9337
+            apk:
+              sha256: c8b06c2d5a97c3ea7b1309e57365ef9d921244baf36023b637a1ff48e4804e5c
   - package: org.cromite.cromite
     signature:
       - fingerprint: 63:3F:A4:1D:82:11:D6:D0:91:6A:81:9B:89:66:8C:6D:E9:2E:64:23:2D:A6:7F:9D:16:FD:81:C3:B7:E9:23:FF
