@@ -1902,6 +1902,14 @@ packages:
               sha256: 1730236a2f8e31fadad249347f232da01e85eae6d727dc5acd1dd1f9ec548193
           - name: HTTPS Verified Domain
             issue: GH-1498
+  - package: cc.forestapp
+    signature:
+      - fingerprint: 8F:63:7A:2A:66:6B:23:76:2C:C9:3D:EE:A4:0C:B3:16:EF:49:1C:36:9E:FF:B3:F8:7B:97:A1:DB:D1:1C:3F:11
+        sources:
+          - name: Google Play
+            issue: GH-9008
+            apk:
+              sha256: 4e997bd733e4aa02709271a94d48818ad1a319d3e4bd9c9acd349f060910fa18
   - package: cc.narumi.chaldea
     signature:
       - fingerprint: 32:3A:BD:30:AE:C1:C0:15:EF:AF:AA:3C:B1:49:DF:74:26:57:86:30:1B:D6:A9:D9:8A:40:62:A7:A5:A6:1E:99
