@@ -4499,6 +4499,14 @@ packages:
             issue: CB-279
             apk:
               sha256: 51201990c468e057bb44f3d0332662d2ac8d23d86ed9f917aba7c097dca79af0
+  - package: com.baron.wboy.wboystormtracker12
+    signature:
+      - fingerprint: 99:53:36:A0:AB:AF:2B:1F:8D:2A:51:30:81:6B:64:EB:2E:27:E0:45:13:75:A1:29:EB:D8:9E:A3:7B:A2:81:D0
+        sources:
+          - name: Google Play
+            issue: GH-9419
+            apk:
+              sha256: 37519c559fc3a31a331cf9e889e59215476e55f2a9ede259c63a9420e7e57db4
   - package: com.bartixxx.oneplusarbchecker
     signature:
       - fingerprint: 81:C9:0F:D1:6A:84:68:04:A6:13:AF:12:C6:83:B8:E0:F3:19:AE:F7:DA:C5:15:C3:3B:3D:C6:C7:FC:75:5D:B7
