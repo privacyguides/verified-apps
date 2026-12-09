@@ -7257,6 +7257,14 @@ packages:
             issue: GH-8754
             apk:
               sha256: d4c762ba48ed1eb22e00b4292afd9b07afb72124d6d01f29cae8d993b77ccb7d
+  - package: com.doapps.android.mln.MLN_d47268e9db2e9aa3827bba3afb7ff94a
+    signature:
+      - fingerprint: 8C:D0:14:BE:B4:1A:59:45:00:6C:03:43:78:49:16:DF:3D:A7:3A:41:B0:13:FF:78:D9:F5:35:A6:0C:37:D9:EA
+        sources:
+          - name: Google Play
+            issue: GH-9418
+            apk:
+              sha256: f2c968c08a18f435a9a971b3862b632f447fd893a1d5a3bafbfc09be21ecb5ce
   - package: com.doapps.android.mln.MLN_d6bcd10196773d6203b7e9b10e53fea3
     signature:
       - fingerprint: 8C:D0:14:BE:B4:1A:59:45:00:6C:03:43:78:49:16:DF:3D:A7:3A:41:B0:13:FF:78:D9:F5:35:A6:0C:37:D9:EA
