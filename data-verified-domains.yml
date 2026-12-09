@@ -1636,6 +1636,16 @@ domains:
       - package: ru.yandex.translate
         fingerprints:
           - AC:A4:05:DE:D8:B2:5C:B2:E8:C6:DA:69:42:5D:2B:43:07:D0:87:C1:27:6F:C0:6A:D5:94:27:31:CC:C5:1D:BA
+  - domain: tryhackme.com
+    method: https
+    issue:
+      - GH-9629
+    checked: "2026-12-09T05:10:20Z"
+    packages:
+      - package: com.tryhackme.mobileapp
+        fingerprints:
+          - 06:6E:11:96:74:2F:1C:BA:3D:27:26:83:D5:37:F1:B8:A1:5C:FC:D8:06:1D:4E:33:AD:7C:CD:84:8F:FF:55:96
+          - 4B:45:10:B7:6B:63:5D:00:B7:0F:0F:24:9E:B2:7B:8C:84:C9:13:F7:5D:6E:3F:8D:94:2F:43:95:15:A3:67:09
   - domain: tubitv.com
     method: https
     issue:

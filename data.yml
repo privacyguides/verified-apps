@@ -21178,6 +21178,8 @@ packages:
             issue: GH-2839
             apk:
               sha256: 3d437b7fcdf6b529b0dabd5b4b3475f2e0e7ab63712e4570611f07121e002339
+          - name: HTTPS Verified Domain
+            issue: GH-9629
   - package: com.ttxapps.autosync
     signature:
       - fingerprint: 25:A9:C8:EA:6D:2D:64:93:EB:CE:25:08:82:5F:4A:4F:6D:D0:6F:AE:87:A0:7D:1C:5A:D9:7A:25:4A:4F:FA:AB
