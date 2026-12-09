@@ -21441,6 +21441,14 @@ packages:
             issue: GH-2175
             apk:
               sha256: b6630d0b758afb7ca47bfdf6707ba6ba303f18a8af56fe73bd9144f57e05d288
+  - package: com.xiaomi.smarthome
+    signature:
+      - fingerprint: B0:31:FE:98:A4:DB:B0:D4:D8:26:61:78:7F:25:DE:64:31:82:B3:78:E9:EF:63:2D:8A:DE:A7:5A:AB:58:F2:D8
+        sources:
+          - name: Google Play
+            issue: GH-9185
+            apk:
+              sha256: 2325d803d92255dace0c8126793d9d92afe8d6df3e6b1d6ec2067ba11b943a01
   - package: com.xiaomi.wearable
     signature:
       - fingerprint: |-
