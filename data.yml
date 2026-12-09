@@ -8141,6 +8141,14 @@ packages:
             issue: GH-7302
             apk:
               sha256: 4b1048a819ea80db92a877aefc683a8891d8af15bc0276e99cd089eb877fdc68
+  - package: com.evertechsandbox
+    signature:
+      - fingerprint: 65:EA:5D:5B:BF:F3:B8:A0:B7:7C:F2:A8:E4:12:F7:C1:B6:93:8C:BA:1C:6E:1A:25:9A:16:06:BA:BB:F0:19:71
+        sources:
+          - name: Google Play
+            issue: GH-9266
+            apk:
+              sha256: 855d065ea9f209ad204aee5bed2e12239129141838a6b9870c0451d01ff0ddc9
   - package: com.everydollar.android
     signature:
       - fingerprint: 57:3D:6C:04:CE:97:96:CE:41:19:6A:81:87:96:DF:1E:C0:46:F3:26:6B:35:46:91:E1:2D:E6:C8:32:0B:DB:9E
