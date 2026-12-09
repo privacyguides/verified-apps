@@ -2583,6 +2583,14 @@ packages:
             issue: GH-7379
             apk:
               sha256: f2f28ff99e9ce935956e4ffb6173a45b3d07db309b4fcc4af611da3e47a3b83d
+  - package: com.Overcurve.Corebound
+    signature:
+      - fingerprint: 80:AC:E5:1D:B1:FE:19:A3:EF:B5:B1:40:0D:08:5D:02:D6:5B:69:F4:F5:C6:6E:E6:70:F9:31:4B:61:36:C1:39
+        sources:
+          - name: Google Play
+            issue: GH-9245
+            apk:
+              sha256: c6d95b4bd3e12671c72093612a124e19ac1268e4db10ea1523c2ab91a930f42d
   - package: com.PigeonGames.Phigros
     signature:
       - fingerprint: 20:CD:CB:DA:89:07:DC:18:93:FE:A5:3B:3F:D2:84:4E:EF:F9:52:7D:DA:D7:96:7C:13:65:A0:79:75:D7:57:C1
