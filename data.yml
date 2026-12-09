@@ -17840,6 +17840,14 @@ packages:
             issue: GH-8261
             apk:
               sha256: 7978c01d1c75a9bf424f39f8c372eb0d3134c4800b78bf6a2516903dcae35ff1
+  - package: com.serwylo.lexica
+    signature:
+      - fingerprint: C8:2E:0F:64:CA:38:B8:8C:8A:6E:6A:45:91:83:F8:B8:31:EB:3E:AF:FE:03:3D:BD:A1:38:52:33:1D:57:54:2F
+        sources:
+          - name: F-Droid
+            issue: GH-9116
+            apk:
+              sha256: 255d26352ab1247c42736402af15e3ad4ec33951ac385817666a67dcc5c0f858
   - package: com.shalenmathew.movieflix
     signature:
       - fingerprint: EC:20:B7:0F:D6:28:FE:F4:2B:53:BA:82:65:0B:7B:15:B9:E8:3C:0B:62:ED:08:86:36:5B:1E:6A:2E:C7:22:31
