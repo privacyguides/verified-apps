@@ -10859,6 +10859,14 @@ packages:
             issue: GH-5557
             apk:
               sha256: 0598008444921fb444fbed34ba0142ee8e0d467144e7be7a7878cfed6d4a8740
+  - package: com.hackerapps.c2k
+    signature:
+      - fingerprint: A4:D8:F5:1C:09:62:0C:0B:CB:E2:C3:ED:97:95:8D:17:85:C6:C2:AC:7A:B9:FB:F5:04:65:0F:69:45:40:78:96
+        sources:
+          - name: F-Droid
+            issue: GH-9102
+            apk:
+              sha256: b042a32137d73f24eafc6e9febe69cddd333984bac6d0a4975e1188d38a949f4
   - package: com.hackerapps.jargon
     signature:
       - fingerprint: FD:7D:80:37:10:A1:D4:3E:48:C3:C5:DF:4C:6A:49:0E:62:73:BF:7D:33:3C:98:DC:26:CB:BD:02:D1:48:49:2E
