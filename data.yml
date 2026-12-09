@@ -5237,6 +5237,14 @@ packages:
             issue: GH-4263
             apk:
               sha256: b016d2a71792d1391b4a52fa1578f6936acab0ce87b570fe2cf7cc9b8beb3583
+  - package: com.burockgames.timeclocker
+    signature:
+      - fingerprint: 5B:4A:A5:4D:C2:51:4C:27:2E:0A:00:5E:4C:69:D8:7F:BC:67:FF:74:74:67:63:AA:D7:09:E7:81:4C:61:75:93
+        sources:
+          - name: Google Play
+            issue: GH-9023
+            apk:
+              sha256: 79937d01bf27af0dffe8a542a673db4c9d8ef63d70b67db281661e26be480578
   - package: com.busuu.android.enc
     signature:
       - fingerprint: C5:BF:5F:1F:5F:71:57:C1:43:9F:E2:89:E3:AB:E3:C0:97:B0:80:37:CA:72:D5:4A:5F:DA:95:42:67:73:56:F6
