@@ -18715,6 +18715,14 @@ packages:
             issue: GH-3861
             apk:
               sha256: 0a467a837f6a296c8d13dfc3d06f48680a65915b2932286bf2a3d0139f61ad95
+  - package: com.studo.unibremen
+    signature:
+      - fingerprint: 9F:42:51:22:86:45:2F:0C:43:92:3E:19:D9:6C:3C:5E:3D:BE:4B:87:5D:4A:8E:E7:C5:11:98:70:60:17:C4:09
+        sources:
+          - name: Google Play
+            issue: GH-9068
+            apk:
+              sha256: 7c903033a446f56daf910437d6db952543fee514104323be9dfdf9564ece0d0b
   - package: com.sube.app
     signature:
       - fingerprint: 0B:30:E6:36:FE:98:0A:30:1E:81:E3:5C:03:A7:37:FD:47:DA:B1:6A:71:46:2A:94:75:57:C4:DD:3D:83:B4:4E
