@@ -7842,6 +7842,14 @@ packages:
         sources:
           - name: Developer's Website
             issue: GH-424
+  - package: com.epson.mobilephone.creative
+    signature:
+      - fingerprint: 4B:7F:15:5D:83:4E:8D:45:28:9D:F3:F0:34:58:29:29:37:EA:CC:14:A1:8F:D0:0F:33:72:C6:28:FE:84:8D:6D
+        sources:
+          - name: Google Play
+            issue: GH-9251
+            apk:
+              sha256: 290d5de3a61ec83d771ba9a7713735f8dc1b252b62eeb3f6b3c78b01303467b6
   - package: com.erfangholami.solidshare
     signature:
       - fingerprint: 69:15:B7:42:F4:02:2B:0E:1A:0A:05:C0:C5:BA:C9:63:9A:26:0E:F1:23:95:3A:4F:DB:03:94:BA:C0:6F:F4:D6
