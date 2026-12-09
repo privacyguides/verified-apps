@@ -32298,6 +32298,14 @@ packages:
             issue: GH-3441
             apk:
               sha256: 294854c717334fe46d11360fe2fc659b761f282c72dc7fcd8ce3501606710963
+  - package: no.jottacloud.jottacloudphotos
+    signature:
+      - fingerprint: 58:44:12:13:3C:FF:5B:2C:C9:A7:A1:E4:CA:A6:73:E6:68:23:3E:72:CF:16:9B:B1:B6:E8:15:DC:AE:3A:BB:30
+        sources:
+          - name: Google Play
+            issue: GH-9577
+            apk:
+              sha256: 10c4a258a4466dac611bd87f3c92fd0ad00a7fdba01e40a90b3cff52001e4832
   - package: no.mobitroll.kahoot.android
     signature:
       - fingerprint: 9C:67:D3:2C:A3:20:4E:A7:80:40:F7:78:AC:DE:0D:08:B1:BC:6A:0F:19:88:05:BD:0B:CF:C3:92:BE:5C:C2:F8
