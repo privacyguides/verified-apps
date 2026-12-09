@@ -32134,6 +32134,14 @@ packages:
             issue: GH-8402
             apk:
               sha256: 5d0650ee9addbc22b83dfe7aa5ecd9def9530fa049c3c6472addd98edc02f584
+  - package: nl.appademic.esn
+    signature:
+      - fingerprint: 23:38:AE:84:FD:BF:83:C3:6E:6C:25:E2:D0:DE:4C:79:28:8E:DB:4B:C6:E5:A3:AD:86:F8:DF:E6:48:0A:87:3B
+        sources:
+          - name: Google Play
+            issue: GH-9587
+            apk:
+              sha256: 44379d89446cf126085b604d9e24d4ab2cacbdd312a97e6311cc915b33dcedfe
   - package: nl.appyhapps.healthsync
     signature:
       - fingerprint: F7:BB:BD:D2:F3:A3:FE:CA:52:2D:C7:CA:B7:0C:62:0F:C1:17:A1:67:68:C1:AF:64:41:34:F6:DA:C0:F9:E7:BC
