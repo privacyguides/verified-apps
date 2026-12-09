@@ -14343,6 +14343,16 @@ packages:
             issue: GH-2447
             apk:
               sha256: 03fe158eb59441f048bf7c38d66cef3aac270d75704fc2ad58d2ec8342d122ef
+  - package: com.moonshot.kimichat
+    signature:
+      - fingerprint: |-
+          12:D3:15:DF:AF:11:9F:44:A0:8B:9C:22:55:D7:95:72:2C:C4:85:0F:D8:00:24:A2:7B:97:7C:DF:87:F0:A6:9A
+          FF:E2:37:C0:E0:32:CA:5D:2E:E2:17:D6:85:ED:F2:53:38:2A:C7:C5:43:16:B5:B7:B7:B0:99:E4:0D:BB:EC:3B
+        sources:
+          - name: Google Play
+            issue: GH-9254
+            apk:
+              sha256: cbf62861e3e4a27cbe046a616bc336227e35bd285428c3fceae02ee09357b477
   - package: com.mossapps.flick
     signature:
       - fingerprint: AA:6B:04:B6:D8:6F:F4:45:15:25:39:7B:3D:11:3F:8A:5D:E8:90:CB:69:FC:22:A4:B3:A4:FD:3A:FE:CA:F0:DA
