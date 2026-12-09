@@ -4194,6 +4194,14 @@ packages:
             issue: GH-5190
             apk:
               sha256: 0bc92762c4feadb6c01a6a2dc4c0624f58928ffb367d8530b97a4300b114cc01
+  - package: com.avuscapital.trading212
+    signature:
+      - fingerprint: 78:3F:A1:73:A6:BB:E1:8D:BF:BB:C1:A0:D5:16:5B:FF:22:C3:07:6C:13:09:92:4B:EC:F8:CC:6B:DD:57:E7:23
+        sources:
+          - name: Google Play
+            issue: GH-8967
+            apk:
+              sha256: e6914f9d23a60be88bae901c9c8bb93a203a1d6196f115fb2add2c468348c0d6
   - package: com.awagam.android
     signature:
       - fingerprint: 05:97:AE:6F:8C:8C:E4:E5:AE:28:9E:03:48:D1:A0:3D:5B:82:78:93:00:BC:E0:BD:94:50:68:09:9C:3D:51:05
