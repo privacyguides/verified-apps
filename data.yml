@@ -7224,6 +7224,14 @@ packages:
             issue: GH-2257
             apk:
               sha256: efd36133ec63ef5f27f43cccbeb865b68e7cdac1a6af45f00ebaa7a2d7c6cade
+  - package: com.downlood.sav.whmedia
+    signature:
+      - fingerprint: B8:7D:BB:DD:86:9F:60:3E:2F:1A:05:A4:90:6F:A5:A9:F9:C9:21:3D:F0:01:F7:00:DE:87:66:9E:E4:46:E3:33
+        sources:
+          - name: Google Play
+            issue: GH-9034
+            apk:
+              sha256: 09af751865281dbfda6f8ce4dfdf9208d421ba5bc7a4ba32ed203ad6099112c4
   - package: com.dozingcatsoftware.bouncy
     signature:
       - fingerprint: 0E:7B:40:3C:10:1B:C1:F6:19:BA:55:38:29:31:EE:F8:CF:0B:69:4E:B3:C4:19:DB:3D:B1:7C:7F:72:E8:DF:A3
