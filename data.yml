@@ -14855,6 +14855,14 @@ packages:
             issue: GH-9358
             apk:
               sha256: fd2d55597a360fe9679facd84f55060638f4bf1ca432625e483ce35418807120
+  - package: com.newssynergy.bigcountryhomepage
+    signature:
+      - fingerprint: C8:6B:DE:EB:03:1A:16:91:03:5B:52:85:38:51:25:7B:E8:20:EE:40:6F:C6:5C:79:FB:F3:38:F4:7F:67:13:08
+        sources:
+          - name: Google Play
+            issue: GH-9367
+            apk:
+              sha256: 8c4887ec69908f092983360dff6c581eb8df7fd81eeb999b1c8e8de54e2bc108
   - package: com.newssynergy.ciproud
     signature:
       - fingerprint: C0:DF:86:26:15:CD:C0:A6:89:45:21:AF:11:E8:93:37:69:71:6D:5E:9C:E7:91:D8:BE:69:27:CA:E7:EC:28:D1
