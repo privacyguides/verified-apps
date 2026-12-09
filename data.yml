@@ -16916,6 +16916,14 @@ packages:
             issue: GH-4851
             apk:
               sha256: 1f78656e308a6a777ab2c5bcc7c0b2310b8ff7253a472e60b0a849968b8ec045
+  - package: com.phonecastsolutions.bzreisadvies
+    signature:
+      - fingerprint: 41:5E:92:FC:51:0A:58:BF:AD:54:F6:7E:BB:97:44:91:A3:34:B8:6C:39:AC:BC:C3:DF:1A:04:80:49:48:65:89
+        sources:
+          - name: Google Play
+            issue: GH-9544
+            apk:
+              sha256: bb1e563632a2e5528cc0417177c8d94cff2563d41dc3443482d7c3664e89db9f
   - package: com.phonepe.app
     signature:
       - fingerprint: 53:35:BC:49:61:58:0B:2E:39:CF:E6:61:35:53:86:63:68:40:68:6A:D0:0B:8D:C1:60:61:D2:22:36:AA:7D:13
