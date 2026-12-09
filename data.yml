@@ -26293,6 +26293,14 @@ packages:
             issue: GH-6058
             apk:
               sha256: b80d456f7d70a6741eb920b42d6ef2b6fdced246969309299f473511707f71e3
+  - package: fr.twentynine.keepon
+    signature:
+      - fingerprint: C9:D0:2B:DD:79:DC:FE:C9:5D:8F:C2:0A:2F:7D:6B:97:03:DD:1E:6F:69:62:F0:54:30:5F:4A:E0:9F:D4:4E:DE
+        sources:
+          - name: F-Droid
+            issue: GH-9256
+            apk:
+              sha256: 9e4efcde216dda87f80e68fd41fdbfdbefb742e8d986e36d1543d54ae2a9d544
   - package: fr.vinted
     signature:
       - fingerprint: A0:6A:61:7E:8C:14:A1:EA:65:F6:4D:6E:79:30:39:9B:45:1A:00:1C:A8:87:C1:4C:A4:09:D1:87:8E:1B:2E:5B
