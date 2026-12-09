@@ -12510,6 +12510,14 @@ packages:
             issue: GH-3073
             apk:
               sha256: b69b7a837bdb1898bd17ad83a698cfb314903ba47ff5e071e98771297c87b0a8
+  - package: com.lebara.wallet
+    signature:
+      - fingerprint: 3A:12:86:9C:2B:09:3F:EA:0A:1E:9A:7F:A9:CD:E8:8F:05:7A:14:06:70:C1:34:09:8F:A9:C3:B4:56:3E:E6:08
+        sources:
+          - name: Google Play
+            issue: GH-8961
+            apk:
+              sha256: 6f58b15d9d2b229bbb6ebe6a1fa9357ee27968beb4e569b5df9ca94e1263c344
   - package: com.leekleak.trafficlight
     signature:
       - fingerprint: 5D:C0:01:06:C7:7C:B2:85:C0:B2:C5:18:81:EE:E9:50:73:E5:DD:0C:5F:6D:9F:09:98:07:D7:A3:D7:AC:CF:37
