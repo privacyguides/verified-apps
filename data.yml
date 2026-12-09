@@ -3345,6 +3345,14 @@ packages:
             issue: GH-713
             apk:
               sha256: 036e33c2e0862d526045b57f5aeb69250e96cd47435c64d45a0ae95eab4e0a64
+  - package: com.alibaba.mnnllm.android.release
+    signature:
+      - fingerprint: 72:F6:CF:2A:79:D8:D4:5F:28:E9:78:78:E5:97:58:28:87:25:DD:98:A0:E8:3E:26:62:29:0D:55:D6:A4:6F:D8
+        sources:
+          - name: Google Play
+            issue: GH-9566
+            apk:
+              sha256: 05ad0a89ec855b4e0c76ba0b66552648f34778e3f8f3d663b47d2430afa0d13b
   - package: com.allsides
     signature:
       - fingerprint: 95:20:E2:BB:FF:35:7B:8C:EE:09:54:43:B2:DB:BB:06:4E:B1:57:4E:AC:82:6C:67:71:F9:B6:20:4F:6F:0F:05
