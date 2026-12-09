@@ -15756,6 +15756,14 @@ packages:
             issue: GH-7851
             apk:
               sha256: 08af3188f6fed5a8c0fea718296e03ac76848bde1005b2200d04bff862a788f3
+  - package: com.passesalliance.wallet
+    signature:
+      - fingerprint: E7:AA:10:AA:75:B5:D0:9A:A7:C5:A4:B0:3C:1D:75:DE:76:09:24:81:56:1B:78:15:81:E9:51:A6:2B:07:BD:7F
+        sources:
+          - name: Google Play
+            issue: GH-9192
+            apk:
+              sha256: fe7035bdc532a39dbd1ab820bc567e2d4d8ce358ab9653806a5518e2deeec6c4
   - package: com.passpony.android
     signature:
       - fingerprint: F0:49:55:BB:3C:F6:D8:A7:A9:E5:D1:09:C7:41:A5:2E:E6:DF:95:4A:6B:AB:29:DB:5B:F3:D3:CE:B6:10:F5:F0
