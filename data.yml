@@ -1343,6 +1343,14 @@ packages:
             issue: GH-2640
             apk:
               sha256: 64eca16131b45c5072d9303ba5d74db27eb9ff9d934621bc2001bba3af8389ac
+  - package: at.clavierhaus.claviertuner
+    signature:
+      - fingerprint: 36:7C:17:E5:71:96:74:D6:C5:05:11:B6:E4:1D:E8:02:6C:F7:62:A6:3D:06:5E:D0:03:77:52:85:33:3A:B5:E3
+        sources:
+          - name: F-Droid
+            issue: GH-9592
+            apk:
+              sha256: 69f6385ceeea1a032615af3d6d261bd66644451508b413621849fc23e62e7c93
   - package: at.csdlabs.emurmurprimer.paid
     signature:
       - fingerprint: F4:94:C7:B4:03:03:3C:AB:98:66:EC:03:4C:5E:3C:A4:FF:79:2F:02:6D:49:CA:62:1E:3B:0A:BB:7F:C8:07:DF
