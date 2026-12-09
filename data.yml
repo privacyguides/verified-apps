@@ -10019,6 +10019,17 @@ packages:
             issue: GH-2729
             apk:
               sha256: 527c46ead5e711e983fbd7ab93957315621d2c41efaa592a2ef7bf77b333ac14
+  - package: com.google.android.apps.playconsole
+    signature:
+      - fingerprint: |-
+          24:CB:8F:4E:97:1A:30:12:89:DE:9F:F6:F6:FD:E0:57:2B:A6:06:DC:3C:E9:F8:E3:D3:1B:03:D7:5F:8F:2D:F6
+          90:F2:20:36:1A:89:F3:01:C5:C9:AD:A0:B7:1E:86:C9:4E:96:46:0E:CB:66:59:E3:03:24:45:93:52:B9:51:78
+          D6:7E:56:32:56:0A:02:C5:25:58:C6:14:B6:B4:5F:57:B4:14:DE:A3:D0:A7:6C:13:6E:EC:AA:57:70:14:60:53
+        sources:
+          - name: Google Play
+            issue: GH-8963
+            apk:
+              sha256: 92810ea17c115282aff5710b4fc80216f559018a16c452033d0ded1783604b3b
   - package: com.google.android.apps.recorder
     signature:
       - fingerprint: |-
