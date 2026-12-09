@@ -17210,6 +17210,14 @@ packages:
             issue: GH-917
             apk:
               sha256: 0448cf0086e1670e6ff2bb31901f33597acfd5bb45758c70540d8e01ef623069
+  - package: com.plugz.app50five
+    signature:
+      - fingerprint: F9:02:BB:A8:83:77:56:0A:AA:61:CB:D6:B9:E8:35:E4:42:10:AE:94:30:C8:23:EF:C6:8B:56:BF:64:87:48:06
+        sources:
+          - name: Google Play
+            issue: GH-9605
+            apk:
+              sha256: be62a9b61cf0c27c2fbee173fab0b183db1c8601b4b21477322f4fbba61c5203
   - package: com.plum0.jabralibre
     signature:
       - fingerprint: 9D:C5:56:9C:52:36:DC:1C:41:3D:CF:46:CF:FF:47:98:3D:EF:45:24:5E:45:62:54:0B:E4:BA:7F:B4:81:58:7B
