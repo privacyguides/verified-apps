@@ -15411,6 +15411,14 @@ packages:
             issue: GH-592
             apk:
               sha256: e453ac17dbdc93ee23dd2056bf721b62d41d1ffc7886cca36bc16771e2b0af64
+  - package: com.pal.train
+    signature:
+      - fingerprint: 95:63:3E:54:05:97:40:21:F4:C3:76:93:B2:1C:AC:93:6E:DF:25:2F:E3:84:E8:D3:19:65:AB:DF:D7:B2:16:3E
+        sources:
+          - name: Google Play
+            issue: GH-8968
+            apk:
+              sha256: 9bcc938d35d78a25330248edf499c6fa185e30646778883f61e6907735d112ae
   - package: com.pandaexpress.app
     signature:
       - fingerprint: 00:1F:07:60:80:3B:4A:A3:69:05:84:D1:6D:84:68:68:14:64:D2:0E:AB:CE:76:2D:DC:92:DA:25:77:B1:BC:CD
