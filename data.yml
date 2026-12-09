@@ -13283,6 +13283,14 @@ packages:
             issue: GH-9417
             apk:
               sha256: ae311c51805b81fa2c3ae40acc812a7fc35fb27faec907476bf6106c82cdb66b
+  - package: com.linmedia.newstouch.wdtn
+    signature:
+      - fingerprint: 17:FB:96:AB:27:32:05:14:7C:D5:B5:E2:7C:69:16:13:54:49:7D:9F:C3:02:85:19:DE:00:97:EA:5C:E5:8B:AA
+        sources:
+          - name: Google Play
+            issue: GH-9423
+            apk:
+              sha256: 3c192d79f008829f865ec382c807d350d10532664445d52e52372c4e8197fb24
   - package: com.linmedia.newstouch.wiat
     signature:
       - fingerprint: 17:FB:96:AB:27:32:05:14:7C:D5:B5:E2:7C:69:16:13:54:49:7D:9F:C3:02:85:19:DE:00:97:EA:5C:E5:8B:AA
