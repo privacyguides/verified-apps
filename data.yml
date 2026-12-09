@@ -2813,6 +2813,14 @@ packages:
             issue: GH-5402
             apk:
               sha256: 2676e93a0179356df0cccb9c760e7c56b114eb049c5e539893014586c489bfc9
+  - package: com.actiondash.playstore
+    signature:
+      - fingerprint: 87:1B:BE:58:5A:49:E7:C6:EA:14:95:CA:D2:76:DE:76:51:18:A1:80:34:D8:47:EE:0A:D6:49:AD:8A:A9:ED:B9
+        sources:
+          - name: Google Play
+            issue: GH-9496
+            apk:
+              sha256: 4a8caa007aa9d6f7fa3ababcbe13dc095585b40ef88950cadebea808be016a3e
   - package: com.activision.callofduty.shooter
     signature:
       - fingerprint: 79:AF:5C:28:6E:D6:54:BA:73:44:2D:E7:66:68:BD:4F:A7:FC:92:EC:C3:00:31:67:8B:EC:A8:7C:7F:61:00:70
