@@ -19927,6 +19927,14 @@ packages:
             issue: GH-2802
             apk:
               sha256: 55915dd12f93ae1ce49ae64a50b35bbe21e838d32d9956afc8a5a31ce77c31e2
+  - package: com.trailbehind.android.gaiagps.pro
+    signature:
+      - fingerprint: BF:FB:19:31:7A:FA:3C:81:F2:6C:05:92:74:6A:4B:40:72:64:CA:F7:99:84:E4:BA:54:87:16:66:DE:80:E2:FE
+        sources:
+          - name: Google Play
+            issue: GH-9226
+            apk:
+              sha256: ab0299fb6f5119d0bbd514ded4304e138457ed7eb45ad22bf610c85d5e6d0584
   - package: com.trailrunproject.android
     signature:
       - fingerprint: FB:49:01:0F:53:58:AC:7C:B3:5A:BD:1B:EC:A1:4B:14:C3:0B:0F:0F:A8:97:76:AF:98:1E:11:3E:F5:CC:94:1F
