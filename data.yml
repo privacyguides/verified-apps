@@ -22045,6 +22045,14 @@ packages:
               sha256: 46ed4254527e7050782f8c6a50df4a662a9de442a78491fa11e0054e27057d88
           - name: HTTPS Verified Domain
             issue: GH-2312
+  - package: com.zoox.android.ride
+    signature:
+      - fingerprint: FD:AA:26:E6:B1:93:02:39:C3:C3:E6:31:72:4D:D0:99:02:0C:13:46:9E:A4:0C:19:27:D0:67:AE:29:39:49:51
+        sources:
+          - name: Google Play
+            issue: GH-9216
+            apk:
+              sha256: b27ed3b2d9ebf4d21d34fb0b4be6e4a42ee7f78692d3a11b9567aa43ffc4243b
   - package: com.zorinos.zorin_connect
     signature:
       - fingerprint: 59:03:68:B1:E3:29:90:14:EE:14:88:E1:28:C0:C7:71:4E:67:20:A2:62:D6:9B:80:7F:19:44:DF:A5:9C:63:9B
