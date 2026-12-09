@@ -1006,6 +1006,14 @@ packages:
             issue: GH-7607
             apk:
               sha256: 77fb2f7965baecbca9e50e7a0a8d82999d7e9d756b7b29c7eca519c518cc2b2b
+  - package: app.seeneva.reader
+    signature:
+      - fingerprint: D8:9F:C7:17:92:BE:F9:C1:14:57:99:7D:B3:1A:81:58:95:81:1D:89:8C:46:A7:47:37:5C:FA:BE:C0:42:C7:A2
+        sources:
+          - name: F-Droid
+            issue: GH-9308
+            apk:
+              sha256: 5fde146d4233fa5f1fd09c1e810a5dbd7792ed599adb691d78c6259d84bdd52e
   - package: app.simple.inure
     signature:
       - fingerprint: 4A:3F:71:11:42:25:08:05:C7:BB:5C:0A:5A:32:87:63:1B:DB:94:88:16:E6:F4:AF:C9:52:4D:0E:B4:6B:6B:1B
