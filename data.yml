@@ -3351,6 +3351,14 @@ packages:
             issue: GH-1263
             apk:
               sha256: aea71fa0daafdb13c97b1df839c80648c93792a7facbe8b0133d97841409b8df
+  - package: com.aloha.browser
+    signature:
+      - fingerprint: 12:36:88:A4:7F:71:83:91:65:FF:60:44:CD:3B:E2:16:8D:1F:A4:CD:28:3C:80:37:61:2C:0B:0A:20:46:77:01
+        sources:
+          - name: Google Play
+            issue: GH-9180
+            apk:
+              sha256: cd8b0fe902c0cac17be599691240d42d7471079263569f1bfa686be7dac55035
   - package: com.alovoa.expo
     signature:
       - fingerprint: BD:0B:EC:9E:C4:D3:5C:B3:94:AF:31:70:D6:40:28:E9:77:16:A3:6E:2B:CA:92:49:CC:43:DE:B6:86:74:46:F0
