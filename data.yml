@@ -30395,6 +30395,14 @@ packages:
             issue: GH-3441
             apk:
               sha256: 294854c717334fe46d11360fe2fc659b761f282c72dc7fcd8ce3501606710963
+  - package: no.mobitroll.kahoot.android
+    signature:
+      - fingerprint: 9C:67:D3:2C:A3:20:4E:A7:80:40:F7:78:AC:DE:0D:08:B1:BC:6A:0F:19:88:05:BD:0B:CF:C3:92:BE:5C:C2:F8
+        sources:
+          - name: Google Play
+            issue: GH-8984
+            apk:
+              sha256: e3401e3afa0cb6c1b72a8bc23fd114cb750a07db55604cb8cfd6b51167d27009
   - package: no.nrk.yr
     signature:
       - fingerprint: |-
