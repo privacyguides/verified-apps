@@ -16973,6 +16973,14 @@ packages:
             issue: GH-674
             apk:
               sha256: ec0bde236aac9e5e2eb95c46ea805966ace8ecd6bf49fffa85e00ce03ec60251
+  - package: com.riotgames.league.teamfighttactics
+    signature:
+      - fingerprint: 93:1D:96:95:02:F3:DE:01:A4:C2:39:E4:19:92:11:EB:DC:57:BB:9A:75:26:39:4B:9E:3E:2D:1C:C0:79:FF:0C
+        sources:
+          - name: Google Play
+            issue: GH-9133
+            apk:
+              sha256: a82db3b9be682111841028a6b75a0ba37c39e74d31a80854a35bf885a8fcea21
   - package: com.riotgames.league.wildrift
     signature:
       - fingerprint: 93:1D:96:95:02:F3:DE:01:A4:C2:39:E4:19:92:11:EB:DC:57:BB:9A:75:26:39:4B:9E:3E:2D:1C:C0:79:FF:0C
