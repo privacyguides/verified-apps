@@ -20204,6 +20204,14 @@ packages:
             issue: GH-5324
             apk:
               sha256: e14ec8edb40c9274856e288dc95c4c7a23fa0e5eb3e5acdd1037ba144f5dfcf0
+  - package: com.tachibana.downloader
+    signature:
+      - fingerprint: D5:86:07:D4:CF:D4:25:AA:D1:C0:2E:8A:61:16:8A:72:4D:EC:82:7A:53:4F:1D:A8:15:52:CB:45:15:C5:71:EA
+        sources:
+          - name: F-Droid
+            issue: GH-9164
+            apk:
+              sha256: af006d58ebbcbb365f84b725089db90cf844324fdc9e39174deb492f537ea472
   - package: com.tacobell.canada
     signature:
       - fingerprint: A3:2B:7E:AE:14:A6:9F:24:01:7E:2C:7F:B3:1E:5B:FD:30:4F:8A:78:86:4E:C7:B4:DA:F1:52:5D:AE:2A:AB:F3
