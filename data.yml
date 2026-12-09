@@ -10487,6 +10487,16 @@ packages:
             issue: GH-1040
             apk:
               sha256: ca4496c0e8e196234267eb33bb4e043f8e1302ce16d4c0d4bd20e9b9ec82c88f
+  - package: com.google.ar.core
+    signature:
+      - fingerprint: |-
+          44:EC:33:98:4C:BE:5E:CC:F2:82:A7:E4:99:DF:D9:86:65:A8:FD:6B:E5:03:EB:5A:71:81:A5:32:6E:22:6B:9E
+          6E:91:3F:65:EA:53:32:1E:AD:69:32:FF:77:7E:1B:7F:94:BB:BA:7E:2B:0D:AF:DD:84:94:B1:00:10:1E:37:97
+        sources:
+          - name: Google Play
+            issue: GH-8982
+            apk:
+              sha256: 096459a7df45fc4c516746be10953dc620fe732d280fb0e89c0b3ee1c91c0e93
   - package: com.google.ar.lens
     signature:
       - fingerprint: DE:BA:CC:A8:0B:C7:1A:A7:DF:5F:0F:FB:76:9F:36:20:7E:A0:AE:36:18:01:97:B6:1D:26:67:E9:B9:8B:4B:8E
