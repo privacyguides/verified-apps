@@ -18021,6 +18021,14 @@ packages:
               sha256: 2badef75db6f27724ed2c667fa5d5a4ab91c40fa425826bb00c5bfbd41de4f17
           - name: HTTPS Verified Domain
             issue: GH-6787
+  - package: com.roborock.smart
+    signature:
+      - fingerprint: F4:2F:F8:E9:FD:AE:07:91:D8:2F:54:FB:6E:DC:F2:45:02:8A:26:80:E4:04:60:82:2A:FA:CC:6C:E2:70:64:3B
+        sources:
+          - name: Google Play
+            issue: GH-9542
+            apk:
+              sha256: f26660665dcb39b4688e976d16ff2dc270f31867780c3b1628f0263a6fa03203
   - package: com.robosats
     signature:
       - fingerprint: 21:A2:CE:F6:9F:8A:30:49:45:D1:D5:7A:B1:67:47:97:1C:08:D2:88:C1:3E:07:56:F0:F6:5D:6E:70:C9:C9:24
