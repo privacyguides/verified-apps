@@ -5645,6 +5645,14 @@ packages:
             issue: GH-676
             apk:
               sha256: 83b41f9359303d96efc6482284a99d25e3c96bcd65afe37dc3af6056174fd97f
+  - package: com.cg.lrceditor
+    signature:
+      - fingerprint: 4F:31:5E:47:5F:40:44:67:A7:6A:93:FB:5A:6F:1B:07:17:A9:59:32:D4:57:0D:A4:0C:8D:2A:84:D1:45:07:7E
+        sources:
+          - name: F-Droid
+            issue: GH-9257
+            apk:
+              sha256: ea720cf8ae77d9dcae2f5639654ae03f9309c9de49b6abb166d4a93c1d20f016
   - package: com.chamberlain.android.liftmaster.myq
     signature:
       - fingerprint: 3C:49:83:4E:C2:79:0E:B4:72:33:08:04:01:A5:D3:7B:35:4B:D5:AC:63:9B:EE:AF:BB:EF:7C:56:20:05:E4:0C
