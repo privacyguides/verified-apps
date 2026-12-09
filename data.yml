@@ -28665,6 +28665,14 @@ packages:
             issue: GH-8212
             apk:
               sha256: 696769a786b44d6aa3e4bb02d5be06f0a08f7f50db8f8399c8482e9b43c397ab
+  - package: io.github.hathibelagal.eidetic
+    signature:
+      - fingerprint: F0:02:51:14:EE:3C:26:40:B1:31:6A:48:17:44:E2:EF:2D:FC:9E:92:EB:15:DC:6F:45:99:91:5D:9F:E3:B6:B2
+        sources:
+          - name: F-Droid
+            issue: GH-9588
+            apk:
+              sha256: 3e499242bc63bc9151b24f98585a0db828acab10b0abbfdebda71b6164f8918f
   - package: io.github.hddq.restoid
     signature:
       - fingerprint: F1:5F:66:10:3E:E8:DA:AF:23:C3:91:30:25:50:0F:08:EF:36:08:49:A6:9C:42:7B:ED:7D:B7:01:6C:3B:14:D3
