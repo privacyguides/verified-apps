@@ -22484,6 +22484,14 @@ packages:
             issue: GH-8787
             apk:
               sha256: 28a5f9ae7d69bd49b209e0148d3cbcad6b823a746497e852e3944fe96b3d4cfd
+  - package: com.wuxialearn.wuxialearn
+    signature:
+      - fingerprint: EE:52:CC:99:7B:C1:E0:56:3B:8C:79:B9:15:84:43:1E:8D:D9:8D:9B:11:50:8B:5E:1E:1E:AF:44:91:32:BB:DC
+        sources:
+          - name: F-Droid
+            issue: GH-9522
+            apk:
+              sha256: 2c20d5c26604fa2b706dc779e22ddf4b3f922e79009a8425318932a490b383a1
   - package: com.wzzm.android.weather
     signature:
       - fingerprint: CC:FF:A5:B8:C8:8E:28:FC:B8:85:0F:BA:84:D7:08:04:63:26:CD:0C:C3:17:98:6D:A0:C5:62:FB:49:91:AC:A6
