@@ -14989,6 +14989,14 @@ packages:
               sha256: ce33aa0f1160afdf73221cf068278003ffa834eb9054fba36bbec576d0f97e7d
           - name: HTTPS Verified Domain
             issue: GH-2301
+  - package: com.one37view.camescape
+    signature:
+      - fingerprint: FA:BB:B7:71:A8:D2:44:6D:9C:71:14:4D:C9:66:AF:37:47:73:18:1A:EC:6A:00:3A:12:0C:D6:BB:9E:9F:6A:62
+        sources:
+          - name: F-Droid
+            issue: GH-8910
+            apk:
+              sha256: a22b3e1384f98f52d9ea72390abeb76c3fd3aecc78899058999dcf7100e9521b
   - package: com.onedebit.chime
     signature:
       - fingerprint: 84:DB:41:B7:C8:51:7F:F3:02:02:48:13:7D:16:90:A1:F1:94:A9:E6:6B:B6:4F:0D:47:28:7A:AD:EA:BA:BE:F0
