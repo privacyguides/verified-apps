@@ -20011,6 +20011,14 @@ packages:
               sha256: decf683c6a37d583429e45d5203e334dfdabf130642299db0f7cbf21ef60ee8f
           - name: HTTPS Verified Domain
             issue: GH-2678
+  - package: com.transsion.oraimosound
+    signature:
+      - fingerprint: CF:2E:32:9F:11:1C:4D:BE:CD:21:61:CB:BD:50:C1:DE:0D:20:30:BC:EB:85:3C:C7:E9:99:E1:E9:EF:1C:4D:73
+        sources:
+          - name: Google Play
+            issue: GH-9262
+            apk:
+              sha256: 9559adf13098f52640e256d9958224a4fe7a6edc32eaf67a9c7def80728f554a
   - package: com.tranzmate
     signature:
       - fingerprint: C4:2F:90:60:27:4B:C6:22:DD:53:D1:AC:25:DC:1C:01:67:C3:02:3E:C3:D8:76:49:C3:C9:EC:10:E3:AD:7D:B0
