@@ -14986,6 +14986,14 @@ packages:
             issue: GH-194
             apk:
               sha256: b40b42a67e647746bd5c77465e305e4f13772ca5bbe17fa9a8ea5ac60f289992
+  - package: com.nordvpn.android
+    signature:
+      - fingerprint: BC:64:AE:07:25:AF:65:6B:3B:10:B6:84:CD:1D:F4:C9:D6:B7:F8:1B:C5:DC:32:DF:3A:3B:2C:E9:4C:E6:14:66
+        sources:
+          - name: Google Play
+            issue: GH-9199
+            apk:
+              sha256: f88c084e16f071b52225880932998621f5185228639e88f2203b08a8ffd0bc0c
   - package: com.norsehorse.scrubpony
     signature:
       - fingerprint: 89:A2:3C:AC:79:36:DD:0B:67:A9:E9:1D:D9:44:FD:E5:40:F7:8E:B6:B0:FB:12:3B:AD:39:39:98:7E:2B:1E:E3
