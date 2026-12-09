@@ -23738,6 +23738,14 @@ packages:
             issue: GH-6540
             apk:
               sha256: 26062939ae59cd4ed518f957e319c10c1883ff315002b3992f7e6eb5542f6708
+  - package: de.horsimann.pixelc
+    signature:
+      - fingerprint: 10:24:FA:7E:6D:73:2C:8E:B6:B6:24:62:4F:C3:87:3E:2D:CE:2F:5C:69:56:0F:7D:AF:5D:82:B8:4F:D2:93:B2
+        sources:
+          - name: Google Play
+            issue: GH-9464
+            apk:
+              sha256: a1cfdd5af13c282b6888fbcebaf29b24f27212762ace3b669b052c9b9c98a7ce
   - package: de.indie42.guessiron
     signature:
       - fingerprint: 4F:00:A2:EF:3A:49:69:96:98:64:F8:9F:59:AF:BB:B8:6E:12:F6:0A:7D:15:01:42:00:1A:10:01:AB:8A:29:FD
