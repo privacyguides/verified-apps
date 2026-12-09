@@ -9944,6 +9944,16 @@ packages:
             issue: GH-235
             apk:
               sha256: 313a4b1f7a0245875d4bebdd17b7aa26773e09d348a7eeb336e2ed7f8d8beb66
+  - package: com.global.foodpanda.android
+    signature:
+      - fingerprint: |-
+          2C:C3:E9:57:97:28:16:AE:41:BF:54:97:6B:20:DF:0D:16:FC:81:12:ED:76:1B:8C:D5:C5:F0:40:86:73:50:5E
+          AF:47:25:90:AD:C7:F3:90:D8:AA:24:BD:B2:B0:49:59:1E:FD:F3:5B:0A:08:37:58:28:90:AA:7D:22:76:C6:63
+        sources:
+          - name: Google Play
+            issue: GH-9340
+            apk:
+              sha256: 46b1a2f74ac00406e24aba21cd6139961e7da6d151feb543aa765fb9bb864e69
   - package: com.glosdalen.app
     signature:
       - fingerprint: 02:90:7B:D6:CC:40:41:89:FE:4C:17:D4:29:8A:BF:28:7F:02:05:7D:2E:B9:4E:A5:41:C2:76:3F:A3:D3:83:6A
