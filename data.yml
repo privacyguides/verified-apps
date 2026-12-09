@@ -17040,6 +17040,14 @@ packages:
             issue: GH-8917
             apk:
               sha256: e6f71c6dc9cd7e80bf7bbeffcef8118d9f6a31fa5bcf7d67ac89303d47e7f82a
+  - package: com.rocket9labs.boxcars
+    signature:
+      - fingerprint: 32:93:1C:2B:DD:CF:CC:31:81:C2:62:DA:8D:15:9C:20:44:2D:14:41:A3:46:C2:DE:7E:58:2F:62:19:2B:6B:19
+        sources:
+          - name: F-Droid
+            issue: GH-9099
+            apk:
+              sha256: 11d97ae669d97e893026ac5fc5449fe4476f5ac7363bf8bda2ef0f79fde3ac6f
   - package: com.rode.rodecentralmobile
     signature:
       - fingerprint: 80:76:3F:94:79:A1:2F:8F:DB:D7:9C:D0:48:F5:22:58:8C:1C:2A:39:8D:DF:A0:33:04:D4:7C:B5:28:F8:95:B1
