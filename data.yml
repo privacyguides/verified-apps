@@ -21079,6 +21079,14 @@ packages:
             issue: GH-2889
             apk:
               sha256: a022a6dbe3e52f4bf9dc098d778139dd1ed73552e8e9fd31a97fc3dbaab5a0a3
+  - package: com.waymo.carapp
+    signature:
+      - fingerprint: C6:00:DA:FE:48:F6:EE:77:0D:D8:14:26:1B:D4:B6:47:08:BC:19:DD:01:43:22:10:7B:58:E8:36:D8:F2:63:4E
+        sources:
+          - name: Google Play
+            issue: GH-9215
+            apk:
+              sha256: 8089d9ddb3a992265d4e7c3f2d9542e07867e8776faf9119884fa04f4395821f
   - package: com.waze
     signature:
       - fingerprint: 03:63:7F:6C:5D:8F:60:4E:6F:DB:79:A6:FF:BF:A5:78:DE:4E:31:8F:8D:A2:2F:C6:10:66:65:24:7F:88:07:D7
