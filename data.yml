@@ -25643,6 +25643,12 @@ packages:
             issue: GH-2842
             apk:
               sha256: 3cff97a1986ca511e75052d58258199e5d02746ecc0e13b1f353329dc5638bf7
+      - fingerprint: 9F:C0:D9:35:E2:11:A5:0D:0E:34:5E:AA:06:88:DF:15:77:3C:99:8A:3D:BD:05:EB:D1:45:56:BB:3C:75:84:6E
+        sources:
+          - name: Google Play
+            issue: GH-9058
+            apk:
+              sha256: 93e2c2b2a6b3e92d25cb303f4644758cd126e858be7044cd53fb8c5b69391de6
   - package: fr.geovelo
     signature:
       - fingerprint: 77:B7:74:FA:C6:DA:18:B8:AA:80:DD:34:3C:3E:18:6D:89:CC:51:69:ED:BE:52:72:AA:12:55:A2:7E:DA:9E:1C
