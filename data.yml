@@ -21693,6 +21693,14 @@ packages:
             issue: GH-6755
             apk:
               sha256: ac2f569045bc818bc9af6c906d94d58dc2b5063587dbc66f59bc296d5e0807a1
+  - package: com.vishnu.whatsappcleaner
+    signature:
+      - fingerprint: 0E:72:F4:1A:F2:0D:4B:04:07:02:09:90:61:B4:E3:17:8D:95:3F:2B:DA:94:54:85:32:8C:2C:FB:6C:4F:CC:62
+        sources:
+          - name: F-Droid
+            issue: GH-9521
+            apk:
+              sha256: 9957c78f0f6e97cd019fcc7d3b451d1a74db8bc8b34ef081338bb557d8947f3a
   - package: com.vitexsoftware.zabb
     signature:
       - fingerprint: 9B:DB:49:A7:DB:AC:FB:EB:E2:61:24:80:04:CF:83:72:92:37:9E:B8:45:DD:42:39:8F:1E:83:B7:D3:FC:8B:A6
