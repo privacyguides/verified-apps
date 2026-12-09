@@ -21763,6 +21763,14 @@ packages:
             issue: GH-693
             apk:
               sha256: e9ee15d7cd4b0190d81021e0f0576dc27adacbac3c2434f37e1f2e77423095ee
+  - package: com.wghp.localtv
+    signature:
+      - fingerprint: B7:F4:61:85:9A:DC:5A:AF:FB:3B:55:4B:7C:28:C5:DE:C1:1A:B1:51:DC:E0:73:04:FC:33:B3:45:1E:CB:C9:70
+        sources:
+          - name: Google Play
+            issue: GH-9404
+            apk:
+              sha256: b285ab00aefe59c85e2944e476958e4184836f21d6302ddbee7e45bb53c2d3dc
   - package: com.wgmbweather
     signature:
       - fingerprint: 99:20:1F:7E:12:F9:49:37:49:FC:54:D8:73:4D:AF:C0:20:FC:46:6A:30:F4:1A:FA:32:A8:DF:8D:9B:3A:58:AD
