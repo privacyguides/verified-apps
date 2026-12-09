@@ -16110,6 +16110,14 @@ packages:
             issue: GH-3975
             apk:
               sha256: 9878f589db7378b5bfb6fdf5f0d8acfdc70f2d5900879c3202f494cf55ed7a0d
+  - package: com.producdevity.emureadylite
+    signature:
+      - fingerprint: 80:F9:26:85:7E:8E:B3:9C:E4:4A:24:FD:43:8A:08:83:F7:56:BF:3D:58:18:6B:73:EA:7A:66:A7:50:74:16:70
+        sources:
+          - name: Google Play
+            issue: GH-8931
+            apk:
+              sha256: 9b224e204244112fb3c600df0f55e3414a82a8f96245773ff99ca68a855f5d9f
   - package: com.prof18.feedflow
     signature:
       - fingerprint: 90:EF:EB:4F:04:23:6A:1D:D4:8B:83:0E:5B:53:0E:47:40:64:53:93:5A:16:B2:BD:C4:F1:11:A4:83:A8:14:7D
