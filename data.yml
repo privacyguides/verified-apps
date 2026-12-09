@@ -15989,6 +15989,14 @@ packages:
             issue: CB-57
             apk:
               sha256: 747dc04a3bd64f5d90588054076799401606c04f959e657e71b0f8d071e68a4e
+  - package: com.petco.mobile
+    signature:
+      - fingerprint: C2:D5:E1:17:51:75:2A:29:51:83:F0:33:99:49:94:5B:FB:79:EB:EB:A9:9F:AA:B7:3D:BD:EA:BF:C9:0D:BD:81
+        sources:
+          - name: Google Play
+            issue: GH-9208
+            apk:
+              sha256: a2d2b26454290a042708bf84ffc810d228530218c4938ec716c1f0c9649c0134
   - package: com.petrocanada.my_petro_canada
     signature:
       - fingerprint: 58:9C:3F:38:A7:4E:77:28:60:92:C7:10:7E:14:8E:BC:BC:27:F0:5D:52:F8:A9:8A:FA:B6:B6:41:86:B3:24:75
