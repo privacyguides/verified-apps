@@ -14669,6 +14669,14 @@ packages:
             issue: GH-7864
             apk:
               sha256: 6ee905c0c9883e9e9f160221fb281022ab2f2bda9a237770427fa9a9e3a00559
+  - package: com.ngc.fora
+    signature:
+      - fingerprint: 90:0E:DB:DA:9D:EF:A8:7B:2C:63:FE:0B:32:CC:68:66:7C:B3:78:93:4F:E8:C5:98:6B:92:F2:78:75:06:25:97
+        sources:
+          - name: Google Play
+            issue: GH-9111
+            apk:
+              sha256: 9e6833d81da41a6554dfb55168180364b74a97de905fd8255a92d930e5992387
   - package: com.nhn.android.band
     signature:
       - fingerprint: 0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB
