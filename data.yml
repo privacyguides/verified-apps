@@ -1136,6 +1136,14 @@ packages:
             issue: GH-7861
             apk:
               sha256: c4c20bd20722b9255e59c8070bda84cb8ad487bbd55564058b09aeea13956874
+  - package: app.tvviewer.player
+    signature:
+      - fingerprint: AD:BE:00:E7:FE:C3:16:01:56:E4:A3:A9:7F:0F:02:48:01:F7:BD:98:42:0E:F5:49:3D:C0:6F:A4:5A:A4:CA:15
+        sources:
+          - name: F-Droid
+            issue: GH-9475
+            apk:
+              sha256: f551adea575c7f3f0a62997fe3ec4922696752b5e7f77136168d9f558cb3cc06
   - package: app.udderance
     signature:
       - fingerprint: 33:2C:41:70:E0:4D:5D:D0:E7:D1:C4:E7:19:3C:E9:95:91:24:13:46:38:8A:B3:CD:02:0A:D2:9F:6F:03:D3:13
