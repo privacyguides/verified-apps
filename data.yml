@@ -8238,6 +8238,14 @@ packages:
             issue: GH-8736
             apk:
               sha256: 160e5953162277c23972c78b3f34662339a703c069b54ce0e81619567e9b31ea
+  - package: com.fivetsolutions.onpageseoanalyzer
+    signature:
+      - fingerprint: AA:2A:50:B6:E5:90:00:DE:BC:24:47:EB:A1:E0:D0:B0:53:50:33:D8:92:BC:8E:AE:E6:06:EE:E5:2E:4A:28:00
+        sources:
+          - name: Google Play
+            issue: GH-9016
+            apk:
+              sha256: 16df047d66af6d34546dde6a4956b3bd62288151fe1432eb71032756fe34ae30
   - package: com.fixupxer
     signature:
       - fingerprint: 78:E3:69:50:96:3A:98:EA:39:FE:30:B9:55:C2:73:64:E1:87:FE:CA:85:A1:AF:6A:D1:09:87:D1:5F:18:EC:2F
