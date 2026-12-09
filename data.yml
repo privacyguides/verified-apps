@@ -14776,6 +14776,14 @@ packages:
             issue: GH-5576
             apk:
               sha256: 5303b2ac80c3861b05092494f593a267085636dfd34f37e00c3c7a8d5dce2597
+  - package: com.mustafaali.sensorssandbox
+    signature:
+      - fingerprint: 92:CA:A1:D7:89:AB:EE:64:42:8A:82:BA:01:9D:60:78:50:C4:6A:25:AD:33:F5:D6:0F:F4:AD:D3:2F:1D:6B:52
+        sources:
+          - name: F-Droid
+            issue: GH-9540
+            apk:
+              sha256: a38005b802bed57024120dff2cbb896c546fec7b585a32e4bc955248163b4766
   - package: com.myfitnesspal.android
     signature:
       - fingerprint: E2:F3:91:85:31:50:95:61:1B:23:F9:60:2C:EF:63:32:A8:9D:B8:96:0E:E7:6A:45:FB:41:EE:EF:49:75:D9:5D
