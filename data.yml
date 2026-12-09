@@ -34479,6 +34479,14 @@ packages:
             issue: GH-896
             apk:
               sha256: 060ee62638739451f1ab8c21ecfb5e4b5340c653fc5a66460d4ce86dbff37eb9
+  - package: ph.seabank.seabank
+    signature:
+      - fingerprint: 7E:65:3C:C2:7F:E2:40:AE:B5:AC:E3:98:85:7F:44:C1:90:7A:29:3F:2D:05:8C:27:98:A6:47:36:35:9F:47:93
+        sources:
+          - name: Google Play
+            issue: GH-9342
+            apk:
+              sha256: f84ba58efb923265e57d7396c19472a403345d5071e1cc0c480cfd76bbb23c68
   - package: pl.allegro
     signature:
       - fingerprint: 10:3F:3E:C4:68:35:A8:D0:D2:DF:A6:C0:51:78:0F:68:E4:36:0B:A2:EF:FC:2D:87:A7:FB:A1:03:FC:8A:2E:3F
