@@ -21294,6 +21294,14 @@ packages:
             issue: GH-9035
             apk:
               sha256: e08334fa731932bef811318cf62f47c13d0b5f03b13c229db32b6d41a9f35069
+  - package: com.wholefoods.wholefoodsmarket
+    signature:
+      - fingerprint: 8F:94:A9:06:A2:18:A7:A4:D4:61:3F:30:79:6F:76:A8:F4:CA:8D:90:22:C3:54:0D:D9:88:36:02:0E:82:F1:FA
+        sources:
+          - name: Google Play
+            issue: GH-9217
+            apk:
+              sha256: c88bad9f6fb3b496adb97e19f7c3d1183b74a6fb0a29724f01515d8a55ad5d6c
   - package: com.whoop.android
     signature:
       - fingerprint: 4F:F1:DA:C8:48:2C:CE:1E:12:1E:B1:97:96:9F:86:34:BA:34:08:EE:16:A1:71:97:D4:BB:FC:DB:6D:B9:C8:E2
