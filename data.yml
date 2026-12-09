@@ -5219,6 +5219,14 @@ packages:
             issue: GH-8807
             apk:
               sha256: 955dd54b34e695169deb50ddd68d9fef5daefbc7e185f619f792705fa1983260
+  - package: com.bsteadyqnew.brica
+    signature:
+      - fingerprint: BA:E4:77:AD:CB:A7:DF:B7:CA:BA:A9:FF:B5:C4:B8:63:96:FE:92:B0:7F:A6:B4:FE:4E:07:10:2A:F1:96:78:9D
+        sources:
+          - name: Google Play
+            issue: GH-9158
+            apk:
+              sha256: 55df43b51867d8a51404d6156c400ecee310e46c2b2780e1bf169696ae8d9714
   - package: com.budget.tracker_app
     signature:
       - fingerprint: DA:FB:B7:B4:4D:19:6D:98:0C:B1:49:F8:6C:7B:38:B4:D0:5D:E4:96:0E:1A:37:3D:89:27:AE:56:3A:77:9A:B6
