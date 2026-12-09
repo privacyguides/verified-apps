@@ -19054,6 +19054,12 @@ packages:
               sha256: 3d79610f6683ebe9a0f68c6a8c8baf998ca4361b5a0c11def0d320d5508a3fd0
   - package: com.sidhant.wallet
     signature:
+      - fingerprint: 5E:4C:34:03:E1:6C:C6:02:17:D2:9E:89:77:3E:31:65:6A:A7:7F:40:7F:1F:32:10:BD:80:C3:70:E5:41:33:79
+        sources:
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-9493
+            apk:
+              sha256: f78193e901c29098df0cd69228941a4f67ad12413093087d8b3cad8c84d7f6f8
       - fingerprint: 89:DA:6C:B3:D0:C1:1C:36:59:D5:C0:F6:37:C4:9C:70:90:C2:71:0F:DB:25:3F:D9:0F:A1:D9:7E:B0:38:C7:D5
         sources:
           - name: F-Droid
