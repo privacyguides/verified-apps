@@ -32090,6 +32090,14 @@ packages:
             issue: GH-1793
             apk:
               sha256: 4098314cced5ffe6b6b92888cb7e003493ac01c36fbf46ba4e9025a8cd29d1da
+  - package: nl.vidua.wallet
+    signature:
+      - fingerprint: 5D:8E:6E:41:F8:83:75:E5:F4:36:B2:4D:5C:F6:47:F1:76:80:81:C5:6D:56:1B:5D:5F:70:76:72:08:BC:DD:A6
+        sources:
+          - name: Google Play
+            issue: GH-9526
+            apk:
+              sha256: cb4172f39c8ba2c38c59735b2ab4a53b6bc1a85b153598d4c5f2d7a7dd39a5fe
   - package: no.ambulansestasjon.newskalkulator
     signature:
       - fingerprint: E1:69:B6:54:0B:77:18:B5:49:0F:D0:AA:57:B1:39:D6:AF:86:13:CA:BD:CE:86:21:06:62:F5:29:AE:25:0C:0B
