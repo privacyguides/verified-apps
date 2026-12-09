@@ -23468,6 +23468,14 @@ packages:
             issue: GH-1113
             apk:
               sha256: 2bce2f2c32e97b89ede5bd0ee95f482a358015e9dd11584a7016b8b822710f2c
+  - package: de.autodoc.gmbh
+    signature:
+      - fingerprint: CB:9B:3A:C0:1C:64:62:56:2F:CD:D2:1B:A1:F4:CF:C0:C8:82:A6:2E:07:66:7E:0F:44:CD:5F:32:8A:2F:31:FE
+        sources:
+          - name: Google Play
+            issue: GH-9601
+            apk:
+              sha256: cb3352a3e837f1872a996c5a7f6c40f61405019c27ea5526ecf9157eccf74296
   - package: de.bahn.callabike
     signature:
       - fingerprint: C6:8D:75:3E:BC:9D:4D:5A:B7:20:C3:38:05:1B:29:FE:66:C7:0A:6A:00:51:FD:A0:0F:0F:D2:E9:B6:AA:25:E9
