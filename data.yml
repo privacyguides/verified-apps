@@ -2517,6 +2517,14 @@ packages:
             issue: GH-6480
             apk:
               sha256: 984c911fec94d60d60f91b6f64db0fa066e202e9bfeeffb34ffe4d06c3687a09
+  - package: com.Forklift.TrickyBridge
+    signature:
+      - fingerprint: CC:98:FB:D6:F0:48:1D:5E:57:B9:E8:8F:62:9F:D9:89:12:06:0A:AE:32:EC:65:03:65:EC:4A:97:54:B3:17:00
+        sources:
+          - name: Google Play
+            issue: GH-9214
+            apk:
+              sha256: 42603a31608b4ff63954036c2b57683d55ad84dbd87fb6954f675c675ad27173
   - package: com.JindoBlu.OfflineGames
     signature:
       - fingerprint: 42:97:93:CE:BF:8F:EF:E6:21:17:D4:98:47:BD:3D:71:4A:E4:03:D8:43:5C:E9:D5:C5:49:39:DA:F2:F7:2D:09
