@@ -439,6 +439,14 @@ packages:
             issue: GH-6931
             apk:
               sha256: 062f12a538fe72850d7a8ebe954534ec10e158489541b6e46c8632296d3f7ed2
+  - package: app.fedilab.openmaps
+    signature:
+      - fingerprint: 55:A9:5E:10:9F:0D:CB:14:03:DA:FE:15:2C:BC:26:E7:6C:8E:73:0F:A4:B3:B3:D1:3F:61:20:C6:1D:19:61:08
+        sources:
+          - name: F-Droid
+            issue: GH-9218
+            apk:
+              sha256: f8f74eb4efd87d25113e960af3f1469839042fbe4da0eea0075290944cc5fb53
   - package: app.floatdeck
     signature:
       - fingerprint: 28:EA:89:1B:D0:AC:88:E7:6E:D8:4C:2A:BD:29:91:94:B8:9F:0A:2F:57:1C:1B:20:A0:FA:F6:72:E6:03:8C:48
