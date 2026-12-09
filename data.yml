@@ -14939,6 +14939,14 @@ packages:
             issue: GH-1853
             apk:
               sha256: a2fd303c9b54672478d81011b0b2fdd595c5327ffe453e2aeb6c789a5ba07c52
+  - package: com.nintendo.znba
+    signature:
+      - fingerprint: 13:0C:F2:03:A0:B5:99:A8:8A:56:3C:9E:46:B8:13:ED:90:FF:65:5A:F2:5C:29:3D:43:24:66:C1:CD:76:D9:1A
+        sources:
+          - name: Google Play
+            issue: GH-9285
+            apk:
+              sha256: ad06f5372c0e582ba1d5777c583e925bf1e6f3da4c894568560cac9538d5830c
   - package: com.nintendo.znca
     signature:
       - fingerprint: 1B:C2:C2:5D:00:8B:FD:03:02:3C:1B:A6:01:40:DF:D2:C1:7F:85:0A:4A:D5:25:03:88:E2:CF:29:2E:02:16:7D
