@@ -17415,6 +17415,14 @@ packages:
             issue: GH-832
             apk:
               sha256: acd7513ba9b70ac314d620c14b989995a04f461094753708a10fa528f8dd79f7
+  - package: com.samco.trackandgraph
+    signature:
+      - fingerprint: EC:C7:02:E0:DF:B1:22:19:63:DE:03:0B:02:6F:98:B6:9A:3E:0F:C4:91:32:6A:57:08:AE:35:75:9E:1D:A8:39
+        sources:
+          - name: F-Droid
+            issue: GH-9148
+            apk:
+              sha256: a4c78bd0e10d7370c31126ba2cb6ec91b6e072bc460215e49f9a6ad4895ae9bc
   - package: com.samsung.a100hz
     signature:
       - fingerprint: 09:87:0A:35:F5:05:C1:BD:DD:79:F8:74:8B:7C:C8:77:C1:0D:71:99:EA:10:52:06:09:D1:39:3F:79:E9:BA:7C
