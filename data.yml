@@ -13203,6 +13203,14 @@ packages:
               sha256: 195f854ab1449eded5f53413fdc87692d44f4481c02f3d6d3e463c778deed2c6
           - name: HTTPS Verified Domain
             issue: GH-2332
+  - package: com.linmedia.newstouch.koin
+    signature:
+      - fingerprint: 17:FB:96:AB:27:32:05:14:7C:D5:B5:E2:7C:69:16:13:54:49:7D:9F:C3:02:85:19:DE:00:97:EA:5C:E5:8B:AA
+        sources:
+          - name: Google Play
+            issue: GH-9389
+            apk:
+              sha256: e7cb2167e68294a8298b4ad4be3ba84f929e4fe0bbd57d58b17ea0e934c5bfa6
   - package: com.linmedia.newstouch.wiat
     signature:
       - fingerprint: 17:FB:96:AB:27:32:05:14:7C:D5:B5:E2:7C:69:16:13:54:49:7D:9F:C3:02:85:19:DE:00:97:EA:5C:E5:8B:AA
