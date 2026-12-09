@@ -34585,6 +34585,14 @@ packages:
             issue: GH-3332
             apk:
               sha256: e18e30286b31a23a121a50ab08e98489ec9cf7c0bb5a6f0260571af21563aa00
+  - package: org.pocketworkstation.pckeyboard
+    signature:
+      - fingerprint: AE:1E:4A:A2:AF:A6:B1:FF:A0:3D:C2:A3:86:00:61:04:DA:51:E4:B3:EF:AD:37:6A:19:F1:EE:92:F5:5E:50:BC
+        sources:
+          - name: F-Droid
+            issue: GH-9581
+            apk:
+              sha256: 641ab8a614f496765bb841665aa894fdb9d1f908c22ffb01af2059c7600ed0d3
   - package: org.polymorphicshade.tubular
     signature:
       - fingerprint: 8A:D7:02:5A:8C:91:14:54:E2:A7:B4:51:5E:36:0C:52:CA:63:EC:04:10:A0:42:FF:46:E9:AD:05:B5:09:E1:87
