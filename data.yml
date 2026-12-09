@@ -27171,6 +27171,14 @@ packages:
             issue: CB-78
             apk:
               sha256: abdbdf7e01fb94db37745e12b56098aea8237e634ee77954194ce11b947f61e0
+  - package: games.wfs.anothereden
+    signature:
+      - fingerprint: C7:1F:2E:D1:43:75:5C:58:7E:2D:71:9A:76:2C:87:BF:55:12:D1:34:69:3E:4C:EE:E5:45:87:4D:FB:4A:F6:97
+        sources:
+          - name: Google Play
+            issue: GH-9490
+            apk:
+              sha256: 8a9ccb421212b731f492c8ac2934d31dad9f2313372a43ab02427610228ae87a
   - package: ginlemon.iconpackstudio
     signature:
       - fingerprint: DB:C3:EF:FB:13:DA:2F:74:47:A0:7F:29:B9:E9:C6:05:E3:01:D0:01:19:63:01:89:7A:16:56:C7:5B:22:DE:60
