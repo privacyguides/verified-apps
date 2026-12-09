@@ -20027,6 +20027,14 @@ packages:
             issue: GH-7820
             apk:
               sha256: 7d7e16ca9352d3f97dfe3b1da306060ce99c76d334443f1675bf716e803e9c78
+  - package: com.superthomaslab.hueessentials
+    signature:
+      - fingerprint: C5:D7:9D:26:EA:64:9D:16:EA:50:34:25:FE:22:0C:F6:1F:3E:2A:C1:35:0B:69:FA:07:33:02:3F:AE:C1:35:2D
+        sources:
+          - name: Google Play
+            issue: GH-9578
+            apk:
+              sha256: 6e6c652cdb15aa592222efb9793b920877d02df9ca7aca6a1267bb4a99311e71
   - package: com.svenjacobs.app.leon
     signature:
       - fingerprint: 3E:94:E0:C5:89:4C:17:5F:7F:15:F5:17:D4:46:FE:E0:71:10:12:B1:B1:E7:62:ED:0C:B5:B2:8C:2C:20:13:5D
