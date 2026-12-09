@@ -31085,6 +31085,14 @@ packages:
             issue: GH-1223
             apk:
               sha256: 0de00a58a0dbb4c4b6befc9fe1f5e53800993484baab955824798f46fbf3338e
+  - package: org.ahnow.phar
+    signature:
+      - fingerprint: 3D:98:9B:03:34:75:9E:FB:04:44:E9:D0:3B:35:F8:83:83:D5:D4:75:30:66:D5:C5:6B:CC:38:07:76:3B:CD:19
+        sources:
+          - name: Google Play
+            issue: GH-9202
+            apk:
+              sha256: ec5c70f90b6643425a84a6b0066a2e28250639155fb350749b8dff4e6b13aeaf
   - package: org.akanework.gramophone
     signature:
       - fingerprint: F4:51:19:7A:D7:B8:0B:D1:BC:98:1B:A3:8A:2C:49:D4:71:85:6F:B3:8B:CC:33:36:76:D6:E8:F8:F3:CE:5D:6E
