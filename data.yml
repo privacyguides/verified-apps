@@ -21668,6 +21668,14 @@ packages:
             issue: GH-7098
             apk:
               sha256: cb12da47c646ae517554d2609c831c6898cd14c34165a9326ce88185d0cf0076
+  - package: cz.csob.smartklic
+    signature:
+      - fingerprint: 02:8E:5F:FA:00:24:4C:27:AF:16:44:FB:4B:A5:F4:10:B7:DB:F6:B7:B4:BF:0D:4D:AB:C3:02:18:DC:4A:68:B7
+        sources:
+          - name: Google Play
+            issue: GH-8993
+            apk:
+              sha256: 2325bc8cda84d01f19daf76330b0c4ceeb9674746eefdfc19389d52ef908be89
   - package: cz.gov.edoklady
     signature:
       - fingerprint: 22:4D:AD:90:C2:82:5B:B6:34:05:1B:35:AF:B9:7B:B0:2D:B1:2A:61:9D:5B:D7:AD:13:CF:5F:14:B2:2F:01:09
