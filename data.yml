@@ -12406,6 +12406,14 @@ packages:
             issue: GH-4789
             apk:
               sha256: 45c51e0c46f34e8f1ae7cf50f9023051f110ccfd0b214c95355884df5cba15ca
+  - package: com.kdvr.localtv
+    signature:
+      - fingerprint: B7:F4:61:85:9A:DC:5A:AF:FB:3B:55:4B:7C:28:C5:DE:C1:1A:B1:51:DC:E0:73:04:FC:33:B3:45:1E:CB:C9:70
+        sources:
+          - name: Google Play
+            issue: GH-9379
+            apk:
+              sha256: 8485d586bffe66dc389dc27654270b586d543c4c3b97249663bf3813fe37ce6d
   - package: com.kepat.unscopemydata
     signature:
       - fingerprint: 60:80:1D:9F:92:61:8B:30:0B:8A:E0:B4:EF:94:7B:EB:A7:C8:78:85:BF:C2:7D:5E:01:98:CA:D2:19:9B:9A:E6
