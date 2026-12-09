@@ -29860,6 +29860,14 @@ packages:
             issue: GH-9312
             apk:
               sha256: 0b3292d54a1e2dcb24359099ff6a6bb7cf99dc537c2c5e5a4ec10d3a13b10ac8
+  - package: io.wifimap.wifimap
+    signature:
+      - fingerprint: 8A:DA:FC:C9:54:51:73:32:30:78:1B:86:64:36:54:07:E2:B4:64:D6:53:4D:48:87:42:06:ED:5F:3E:E1:5A:67
+        sources:
+          - name: Google Play
+            issue: GH-9518
+            apk:
+              sha256: bed30404b87ca000ff856b70f627e56e96f038ab4b9b34a975d8db3802dc739f
   - package: io.yuka.android
     signature:
       - fingerprint: A7:E3:C4:A6:12:68:01:86:93:7B:02:E7:B8:95:74:D5:FD:62:79:8B:8C:B6:68:97:39:92:FA:89:F6:19:8F:CB
