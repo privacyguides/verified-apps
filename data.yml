@@ -14919,6 +14919,14 @@ packages:
             issue: GH-9382
             apk:
               sha256: 300753bcd6dcc26c3e6a5e4135bc56fae1d917f2c9b06f60aa9b8327511f7f42
+  - package: com.newssynergy.arklatexhomepage
+    signature:
+      - fingerprint: A8:C9:65:D5:A5:C6:70:41:4D:80:87:4C:0C:42:A7:6D:47:AA:4D:FB:C0:AE:E2:78:E8:44:14:29:8D:A7:30:A6
+        sources:
+          - name: Google Play
+            issue: GH-9395
+            apk:
+              sha256: 4f716882081a11798f1ded60043bc7de1bc8464ca133487d76ff06859e9e5dad
   - package: com.newssynergy.arkmattersweather
     signature:
       - fingerprint: 38:C5:B7:69:D6:DD:26:43:59:02:5A:07:C2:B8:62:6F:71:0A:9C:EE:46:63:79:DD:91:EC:78:BC:E9:D1:C7:13
