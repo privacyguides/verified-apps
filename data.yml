@@ -1269,6 +1269,14 @@ packages:
             issue: GH-8003
             apk:
               sha256: 6706928e455dbabdfd51bbbc181f3b5ec0cec4f7863a6bc6e68d1f3284df8891
+  - package: arrowloop.halleluja.design
+    signature:
+      - fingerprint: E0:82:9A:4F:37:4D:22:FD:75:34:FE:56:24:F2:3B:DC:9E:BD:47:48:C6:F2:AD:FD:99:4F:6F:11:F5:85:3B:AC
+        sources:
+          - name: F-Droid
+            issue: GH-9053
+            apk:
+              sha256: f0afc26d2b0b92bbf2a43172071aa2e9c4af76ec48a704849e2826b47655f3b0
   - package: art.widgeet.android.clock.flip
     signature:
       - fingerprint: AA:CE:28:B9:AA:9B:E9:3B:9E:DE:28:B0:1A:28:97:0B:A5:DE:A5:37:61:D7:C5:B8:F4:E7:72:BB:21:65:1F:8E
