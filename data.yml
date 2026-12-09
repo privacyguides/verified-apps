@@ -34527,6 +34527,16 @@ packages:
             issue: GH-9103
             apk:
               sha256: 090e960294a10aa87d88976f5d57a7a93438fbe688e9ef2d6ae5bc15d3b5d7d2
+  - package: se.forsakringskassan.android
+    signature:
+      - fingerprint: |-
+          34:DB:18:C2:9E:CC:6C:BA:35:D6:7A:06:D9:83:2C:34:1C:7E:8C:F1:B4:F1:58:7E:B3:23:3E:45:32:2B:CD:08
+          DB:1D:6C:AC:73:8E:66:CD:68:00:8A:68:44:96:EF:80:73:D1:DE:36:27:DF:E9:97:C6:DF:5E:93:28:A0:1A:F9
+        sources:
+          - name: Google Play
+            issue: GH-9112
+            apk:
+              sha256: 7a89dc88cdc6ec207a567d3b94526d2bebfb090b7e1cfd6833f1e07405e36525
   - package: se.infospread.android.mobitime.r.vtab
     signature:
       - fingerprint: 4F:F9:31:A7:5E:75:A8:61:D2:90:57:94:54:CC:B7:CC:E5:CD:3D:D4:DE:BE:1B:34:DD:BF:07:9B:BE:F3:2D:29
