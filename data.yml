@@ -9367,6 +9367,14 @@ packages:
             issue: GH-2260
             apk:
               sha256: 990f61386cb827e3e23244173d19dc2fcb6321286a9efa74715904303ff37ba5
+  - package: com.garmin.connectiq
+    signature:
+      - fingerprint: 84:FF:2B:FA:39:5C:5A:21:E5:3A:E2:96:33:E4:A6:E6:8B:6B:5C:67:07:BB:60:84:C2:5B:70:F8:66:B7:17:29
+        sources:
+          - name: Google Play
+            issue: GH-9548
+            apk:
+              sha256: 6776a0a49bd7ff055c1e62d8b0556a27c59dc6af0d83e96ecc033d61f24e8a2f
   - package: com.gartic.garticphone
     signature:
       - fingerprint: 8E:ED:7F:8C:D9:D0:10:39:ED:F6:22:1F:8B:A7:85:2C:88:D8:78:94:2A:5F:99:67:B5:00:D2:15:84:C3:93:EC
