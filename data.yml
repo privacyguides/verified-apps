@@ -6841,6 +6841,14 @@ packages:
             issue: CB-212
             apk:
               sha256: a4abad6ed03fbd99bfaa75fffd3748af944d5a12b0d3da14527f2dd2aad2361a
+  - package: com.delphicoder.flud
+    signature:
+      - fingerprint: F8:A7:AE:76:A5:E4:A5:AF:3D:74:6F:AF:A3:D5:4A:0A:7E:B8:23:CB:09:4C:E5:C3:2B:25:C7:F0:81:B1:B9:23
+        sources:
+          - name: Google Play
+            issue: GH-9356
+            apk:
+              sha256: 855ec9ae52fe3756915066c00206728e8e1814d797dc55a59333111e847ad308
   - package: com.delta.mobile.android
     signature:
       - fingerprint: DC:BE:F3:76:6B:C1:AA:52:28:EB:75:AC:A9:C7:AE:02:3C:FE:BB:43:83:90:CB:73:75:85:28:0A:26:DE:AA:11
