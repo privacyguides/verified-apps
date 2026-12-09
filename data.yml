@@ -33250,6 +33250,12 @@ packages:
             issue: GH-8265
   - package: org.framasoft.peertube
     signature:
+      - fingerprint: 42:EF:90:EB:33:D7:D3:66:7C:6F:B6:A3:C1:88:D0:ED:AE:5F:C4:78:F7:21:56:A5:44:8B:54:C3:91:88:92:B6
+        sources:
+          - name: Google Play
+            issue: GH-9472
+            apk:
+              sha256: 50e7aedcbcc87065a2cc9f49cd73e2bfed0e9bb197578e87d5b909bd7835e389
       - fingerprint: C3:C6:05:C9:38:7A:A2:D6:FD:01:70:FB:E3:96:36:DC:83:84:5A:C4:E6:55:B4:E8:22:FD:BD:34:9B:02:93:DB
         sources:
           - name: F-Droid
