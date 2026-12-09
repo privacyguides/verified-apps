@@ -34681,6 +34681,14 @@ packages:
             issue: GH-277
             apk:
               sha256: 9e095a4cf5505e4754e412d33522eda1422390401bff16abe9d662ca31bf3eb9
+  - package: se.brpsystems.mobility
+    signature:
+      - fingerprint: 84:7C:E5:8F:CF:98:12:EF:08:05:C3:B0:86:9E:F3:29:C9:5E:7E:BA:0E:60:67:3F:93:E7:9B:F2:E0:1A:9D:9A
+        sources:
+          - name: Google Play
+            issue: GH-9188
+            apk:
+              sha256: d093286513b4a85fe2d244940123bb0b4fecc34f3cfc294da03e9ef2ab2165fd
   - package: se.chalmers.maps.android
     signature:
       - fingerprint: 7E:D4:13:06:DE:0D:F4:F5:B3:E9:45:B4:4A:1A:97:A9:3D:70:95:3F:B8:59:64:80:50:F1:A9:12:60:8A:56:29
