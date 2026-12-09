@@ -27240,6 +27240,14 @@ packages:
             issue: GH-5193
             apk:
               sha256: f088a29e1c5ba4aab57de64b97bdd65bde21a08bbcbe5fa28094d759b7c6279d
+  - package: gov.nhtsa.safercar2
+    signature:
+      - fingerprint: 1C:6B:B7:31:EE:F9:9D:C9:10:CA:DE:8D:EF:01:47:51:79:3C:9E:2D:F9:A1:03:BA:53:76:39:EE:C7:B5:F9:1A
+        sources:
+          - name: Google Play
+            issue: GH-9473
+            apk:
+              sha256: ed2fb4b885a15c82cd7a61a9470dfebe82528c04a55a5e9770def2946dd10ec8
   - package: gov.nps.mobileapp
     signature:
       - fingerprint: 42:DC:0C:80:5C:82:13:90:91:C8:99:FA:09:8D:3B:BF:3E:B5:E2:0C:EB:90:C2:DD:64:36:49:29:EC:CC:66:B4
