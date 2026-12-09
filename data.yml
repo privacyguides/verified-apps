@@ -20295,6 +20295,14 @@ packages:
             issue: GH-1057
             apk:
               sha256: 857886974a556c7759816b68b585766b0e24564f124d2aa9ec8dc11e1840710a
+  - package: com.tribtv.kswb2
+    signature:
+      - fingerprint: E6:6C:C0:5C:28:FC:23:3B:E2:87:AB:97:74:B9:F6:6F:9E:A5:9D:78:23:F7:AE:F7:22:25:40:E9:CC:17:80:62
+        sources:
+          - name: Google Play
+            issue: GH-9375
+            apk:
+              sha256: deaee665dabc541233a51a7cf28221e1e3a3a0e2d1c2d15bd9c5c89283e83f1a
   - package: com.tribtv.wtic
     signature:
       - fingerprint: 6D:80:94:24:12:FF:8E:42:47:FE:9D:5B:7B:38:00:C4:4B:40:B5:C8:0D:1A:A1:89:67:F3:AC:F8:24:A8:A4:A3
