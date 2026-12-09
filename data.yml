@@ -555,6 +555,12 @@ packages:
             issue: GH-3171
             apk:
               sha256: 28cf11361c6601f5d5f8be45c7e2bdfa76c633cb7ded03e908338120424e0bed
+      - fingerprint: F7:86:8B:84:26:94:A7:93:D2:AF:E4:71:CE:10:79:77:3C:9C:7C:52:8A:51:85:CB:41:5C:8D:CC:BF:1B:78:4D
+        sources:
+          - name: Google Play
+            issue: GH-9469
+            apk:
+              sha256: b4f6b9a6a77eb4c6444f2f68b1e8811f0472b35e57659bb24b736a5c148a86ec
   - package: app.iremote
     signature:
       - fingerprint: 4A:ED:2F:69:1D:F6:4A:7B:0F:EA:25:A6:B8:C8:01:83:C6:DC:52:0E:04:9D:AC:01:78:DE:FA:1D:64:72:22:8F
