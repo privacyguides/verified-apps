@@ -5660,6 +5660,14 @@ packages:
             issue: GH-7380
             apk:
               sha256: 99f7c9a93147fd747e27875f14056f3539b569bbd144e20793975476ec811f15
+  - package: com.catawiki2
+    signature:
+      - fingerprint: 42:B5:EC:2E:CF:D6:E4:37:0A:96:A9:58:1F:E9:C8:BE:0B:F0:44:FE:60:80:E3:D0:BD:FB:74:0D:6D:9B:8C:F1
+        sources:
+          - name: Google Play
+            issue: GH-9595
+            apk:
+              sha256: 8f84ffb05cd23c7f5b6b1d55e05b999fb0f1c8d3afcf50ecd89d9d513d1c2f3d
   - package: com.catpuppyapp.hahanote
     signature:
       - fingerprint: 48:A2:3E:C0:89:CB:F1:A5:0A:42:78:9D:D0:CC:44:E1:13:99:B3:C1:3B:50:6C:09:55:1B:CE:BF:00:BE:DB:E9
