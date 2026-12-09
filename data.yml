@@ -2562,6 +2562,14 @@ packages:
             issue: GH-1124
             apk:
               sha256: d7cf647df1bbdf6e54ab08649901ba7bcbcd00c652a9bcf1a594f81ed9ce1fcb
+  - package: com.Neurononfire.SupremeDuelist
+    signature:
+      - fingerprint: BD:5B:EA:CF:06:CB:0B:61:A2:AB:8E:58:1A:DE:E3:A9:80:0E:5A:27:FF:81:EA:52:8F:BE:5F:9E:4D:28:A9:69
+        sources:
+          - name: Google Play
+            issue: GH-9249
+            apk:
+              sha256: e57639fbc701ff3e4f7e4f8c6f079328d691c97ccbf14536b7582716795b07a4
   - package: com.Ounzy.OpenBl
     signature:
       - fingerprint: E0:65:09:F0:1C:3D:D4:57:6C:66:EF:C7:0B:CC:5F:40:12:88:5F:BA:A4:C8:AD:F0:69:71:3C:6B:DC:30:5A:95
