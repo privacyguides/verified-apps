@@ -16980,6 +16980,12 @@ packages:
             issue: GH-4332
             apk:
               sha256: ddb79bf520136d00be5f5cef9ba5858fa58899c39f04d4e2774fb608dad23645
+      - fingerprint: CC:19:91:48:BF:25:2D:73:B2:D3:49:06:A6:80:F3:D8:61:44:33:28:E9:0C:FD:0A:3D:56:6D:AD:E7:15:91:6F
+        sources:
+          - name: F-Droid
+            issue: GH-9006
+            apk:
+              sha256: 2fe2ae46bfba4aa20e7247db7d416b5f2c257694ed8ed31f525c11c4daa0a3bf
   - package: com.rosan.dhizuku
     signature:
       - fingerprint: 89:34:DF:3B:40:2D:65:0E:0E:C7:B5:D1:E3:A8:CF:CC:11:81:B4:37:8E:1B:8D:F2:57:EA:12:6D:47:4C:68:5A
