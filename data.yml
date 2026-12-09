@@ -26248,6 +26248,14 @@ packages:
             issue: GH-5193
             apk:
               sha256: f088a29e1c5ba4aab57de64b97bdd65bde21a08bbcbe5fa28094d759b7c6279d
+  - package: gov.nps.mobileapp
+    signature:
+      - fingerprint: 42:DC:0C:80:5C:82:13:90:91:C8:99:FA:09:8D:3B:BF:3E:B5:E2:0C:EB:90:C2:DD:64:36:49:29:EC:CC:66:B4
+        sources:
+          - name: Google Play
+            issue: GH-9207
+            apk:
+              sha256: 6ebbac21ec02bd893c934cca61011ea25d0c476ff9ee00a98150616ab035d651
   - package: gov.va.mobileapp
     signature:
       - fingerprint: 04:0F:38:7B:1B:F0:11:D7:4D:2B:C4:B0:EC:AC:9C:A8:95:B9:7C:83:8E:B4:10:CF:EA:6A:C8:E4:E6:86:7A:25
