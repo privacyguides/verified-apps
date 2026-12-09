@@ -28228,6 +28228,14 @@ packages:
             issue: GH-4664
             apk:
               sha256: aa7781492c2f237633ab93b014e877d4a90d4252e7028878ab9ac5c599977c86
+  - package: io.netbird.client
+    signature:
+      - fingerprint: 8F:07:C4:3F:89:8B:94:96:1A:06:D7:81:76:04:6B:D4:2A:D9:36:08:24:63:8D:17:73:8F:4C:3E:AE:E1:FE:50
+        sources:
+          - name: Google Play
+            issue: GH-9040
+            apk:
+              sha256: 652b9e1bd5d8a50300bb8191fea438cab0d30e8086dc706a2f2e1b6a5d4a75ff
   - package: io.netool.Pro2
     signature:
       - fingerprint: 51:42:F6:94:1E:27:13:AC:B8:75:A3:CA:BE:98:6A:62:8F:63:2E:CF:51:60:02:84:F5:A5:72:73:57:F5:BD:45
