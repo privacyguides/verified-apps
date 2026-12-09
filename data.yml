@@ -11401,6 +11401,14 @@ packages:
             issue: GH-9104
             apk:
               sha256: 33925c92960589982119e6c1e5cc18614c413d7c51356bc024885ad1ac2a950f
+  - package: com.herocraft.game.free.medieval
+    signature:
+      - fingerprint: 4F:B1:2F:E2:2E:84:E6:01:60:EF:62:74:DE:BE:C9:91:0D:45:5A:D7:D5:8D:6D:28:92:08:9A:16:36:AB:5F:BC
+        sources:
+          - name: Google Play
+            issue: GH-9568
+            apk:
+              sha256: c41ba8fdbd4a69c5dc11aafca9d1956f43751607ef815f60d0a29e1cce8cf7a0
   - package: com.heronikostudios.metajammer
     signature:
       - fingerprint: 36:D6:9B:D7:8C:8A:44:90:C2:BC:3F:53:29:6A:BD:68:88:7E:2A:50:AD:9B:9D:A1:C3:6C:CC:D6:4E:96:AF:01
