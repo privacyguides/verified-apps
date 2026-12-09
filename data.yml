@@ -8619,6 +8619,14 @@ packages:
             issue: GH-1664
             apk:
               sha256: f270b5dc2e2f82199ae50bec58e90ba8153b1588981bc336a3a406b85e9c55c3
+  - package: com.fossor.panels
+    signature:
+      - fingerprint: A7:93:25:C2:24:0F:50:5A:F6:3A:98:BA:89:6B:F2:E4:EE:A9:3E:67:59:3F:F0:E4:A1:A2:A1:DB:44:A8:6D:A0
+        sources:
+          - name: Google Play
+            issue: GH-9193
+            apk:
+              sha256: e5e3fc553e5fad93efc9b1c017e425706eb3cbff1c8ef97a926f1f9928a35f52
   - package: com.fotoshi.app
     signature:
       - fingerprint: 2A:C2:C9:12:62:C2:E0:E1:64:C9:95:C8:BC:B9:5E:B0:32:C3:11:2D:8A:5F:59:63:17:E3:A0:F4:B0:76:00:F8
