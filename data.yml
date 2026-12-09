@@ -4386,6 +4386,14 @@ packages:
             issue: CB-163
             apk:
               sha256: d2c9b6e6c0f4a488dd1b2cece8ee2b0b27a6086e572b8ed3f7bad6178b521903
+  - package: com.bca.mybca.omni.android
+    signature:
+      - fingerprint: F6:89:E9:19:F1:6C:11:94:3E:F5:CA:33:1F:B3:3F:79:87:A1:78:48:51:84:74:6D:10:CA:33:D2:40:9B:17:99
+        sources:
+          - name: Google Play
+            issue: GH-8896
+            apk:
+              sha256: 9e6febbd07d67ef7d8f449e8ca47c6b80e3183d0a9c8a40c7315026e0b72db23
   - package: com.bcp.bank.bcp
     signature:
       - fingerprint: B1:63:C1:C3:CB:B9:AB:7F:44:72:87:37:60:17:E9:88:6C:27:35:3E:E8:6C:C1:2C:94:BF:94:2B:46:77:9C:A1
