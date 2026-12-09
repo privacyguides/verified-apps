@@ -34718,6 +34718,14 @@ packages:
             issue: GH-9130
             apk:
               sha256: f7406e2c35a5a24769943a0db4fd218d6d9997cdefe5084eb1f908380936a91c
+  - package: se.svt.android.svtplay
+    signature:
+      - fingerprint: 32:CF:98:5B:5C:6F:37:51:FE:A6:26:71:7B:C2:12:82:E5:E1:CC:B6:40:2D:00:1D:13:DA:99:3C:56:14:5F:3C
+        sources:
+          - name: Google Play
+            issue: GH-9131
+            apk:
+              sha256: e51b836f6334abe36abe460a9a275b7ae06e64f88be081a00f57aff946aada67
   - package: se.ul.app
     signature:
       - fingerprint: 67:E3:2A:6E:6A:7A:85:FF:5D:AE:BB:B1:D1:01:2E:1A:F2:A5:2A:4C:54:C0:FA:EF:54:9B:20:CC:12:4E:DA:CE
