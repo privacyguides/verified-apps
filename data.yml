@@ -14815,6 +14815,14 @@ packages:
             issue: GH-8766
             apk:
               sha256: dd4b7467445d6398414d094b6116ccd58f8885b1b9e4623095f456e9225f593f
+  - package: com.newssynergy.arkmattersweather
+    signature:
+      - fingerprint: 38:C5:B7:69:D6:DD:26:43:59:02:5A:07:C2:B8:62:6F:71:0A:9C:EE:46:63:79:DD:91:EC:78:BC:E9:D1:C7:13
+        sources:
+          - name: Google Play
+            issue: GH-9358
+            apk:
+              sha256: fd2d55597a360fe9679facd84f55060638f4bf1ca432625e483ce35418807120
   - package: com.newssynergy.rocketcitynow
     signature:
       - fingerprint: 4C:A1:EB:68:6E:16:AF:6A:3E:C0:93:0E:E0:46:67:2C:BB:60:89:1D:9B:E6:A4:AC:AF:B2:51:49:E1:14:45:FC
