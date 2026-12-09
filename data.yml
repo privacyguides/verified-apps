@@ -13123,6 +13123,14 @@ packages:
             issue: GH-7077
             apk:
               sha256: 2d06eac225d34317ab24acd40881c0fc8ac1f6784c48024a74273cd6bc20e815
+  - package: com.literalword.mobile_app
+    signature:
+      - fingerprint: 05:52:A2:0F:CC:9A:A6:86:3E:A7:58:FB:24:82:AB:AE:61:9F:82:82:27:D6:A6:E7:9A:BD:C9:02:95:B5:B1:2C
+        sources:
+          - name: Google Play
+            issue: GH-9281
+            apk:
+              sha256: d5cdcfc12b1fc8761838c5481724e74cffc5e506857bea1272eda4c7d395c7c9
   - package: com.livescore
     signature:
       - fingerprint: 82:BF:3A:1C:64:98:D9:3A:22:C4:FE:6A:B8:F2:72:D5:A8:49:50:93:A8:E0:4A:66:B0:B1:C9:2C:DC:D1:2E:BB
