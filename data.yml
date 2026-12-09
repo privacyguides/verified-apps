@@ -17381,6 +17381,14 @@ packages:
             issue: GH-4559
             apk:
               sha256: 765cfc861a1aee90545091d4b99f1f031be2bb264020304a3763e73fbc2e4833
+  - package: com.saic.airnow
+    signature:
+      - fingerprint: 44:BA:27:23:FA:B8:CF:D7:F7:60:7A:A1:D0:2A:C3:7A:D0:5B:88:24:5A:28:E3:72:F7:1A:3E:6B:A2:E0:9A:97
+        sources:
+          - name: Google Play
+            issue: GH-9173
+            apk:
+              sha256: c96daf834790b3e2eb7e3f90a53a172720237fa6323039e18229ee2ff8ba5563
   - package: com.saily.android
     signature:
       - fingerprint: 0C:75:9D:2C:84:F0:F0:21:31:F7:9E:4A:23:FF:97:8F:BB:0D:8A:43:F8:05:EF:4E:BF:4F:66:EB:D5:E6:84:1A
