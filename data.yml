@@ -9407,6 +9407,14 @@ packages:
             issue: CB-426
             apk:
               sha256: 233367ab9db5557cc7becebe28c5d8fec92cf4d9195481f1e09bab86592010e2
+  - package: com.gbgames.mahjongunlimited
+    signature:
+      - fingerprint: FD:58:32:21:6B:BC:31:95:67:FF:87:97:3A:48:E5:EC:D7:1B:03:89:BD:8F:99:72:66:23:30:EC:EB:40:79:E6
+        sources:
+          - name: Google Play
+            issue: GH-9572
+            apk:
+              sha256: ed5acfc34ff5178fef96057eba65e4eeb99d60b83ef418d582aaaf0bbdd39774
   - package: com.gbros.tabslite
     signature:
       - fingerprint: 49:80:5B:38:5A:A9:7F:72:5A:37:22:D3:D1:95:DE:84:A3:76:10:4A:AD:26:BD:FB:08:D5:2A:59:CB:CB:97:47
