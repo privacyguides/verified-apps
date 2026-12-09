@@ -8799,6 +8799,14 @@ packages:
             issue: GH-1434
             apk:
               sha256: 043d7cbcc85c6828e6c8ce26d58c838c9c5b7364bb6f3b40e2ac053ca6548707
+  - package: com.foxtwonow.localtv
+    signature:
+      - fingerprint: B7:F4:61:85:9A:DC:5A:AF:FB:3B:55:4B:7C:28:C5:DE:C1:1A:B1:51:DC:E0:73:04:FC:33:B3:45:1E:CB:C9:70
+        sources:
+          - name: Google Play
+            issue: GH-9374
+            apk:
+              sha256: 41c88eaba2696a3d04cbb49e6cd2c54a3c8b4b6bb7bfa13bde40c676c96bd919
   - package: com.fp.cheapoair
     signature:
       - fingerprint: C1:C9:92:9E:15:5F:67:A9:0A:E1:6D:5D:73:5C:50:CD:86:1D:39:B3:9B:A0:E6:79:EA:1E:2B:3F:7C:0C:9A:82
