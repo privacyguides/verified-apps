@@ -34487,6 +34487,14 @@ packages:
             issue: GH-277
             apk:
               sha256: 9e095a4cf5505e4754e412d33522eda1422390401bff16abe9d662ca31bf3eb9
+  - package: se.chalmers.maps.android
+    signature:
+      - fingerprint: 7E:D4:13:06:DE:0D:F4:F5:B3:E9:45:B4:4A:1A:97:A9:3D:70:95:3F:B8:59:64:80:50:F1:A9:12:60:8A:56:29
+        sources:
+          - name: Google Play
+            issue: GH-9103
+            apk:
+              sha256: 090e960294a10aa87d88976f5d57a7a93438fbe688e9ef2d6ae5bc15d3b5d7d2
   - package: se.infospread.android.mobitime.r.vtab
     signature:
       - fingerprint: 4F:F9:31:A7:5E:75:A8:61:D2:90:57:94:54:CC:B7:CC:E5:CD:3D:D4:DE:BE:1B:34:DD:BF:07:9B:BE:F3:2D:29
