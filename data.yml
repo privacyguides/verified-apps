@@ -8361,6 +8361,14 @@ packages:
             issue: GH-8821
             apk:
               sha256: 39a1d0eca475a9d0d89939b78067a7c4e6a2328a00dc5dc3383a3634c8406728
+  - package: com.flipperdevices.app
+    signature:
+      - fingerprint: 3F:8F:3C:D7:B1:F9:98:5D:2C:B0:9B:83:C5:AA:DF:F7:A2:CF:B4:B3:B7:5E:03:60:0D:70:24:06:23:52:01:FC
+        sources:
+          - name: Google Play
+            issue: GH-9047
+            apk:
+              sha256: c48ac93e31b5ec1edb12885eff538133496d99b67f18e7e21d40375e5179b8f7
   - package: com.floatplane.floatplane
     signature:
       - fingerprint: 33:43:3E:E6:A8:96:1C:D6:A1:22:6C:FB:B7:C8:C2:2C:90:F8:2D:69:F6:5D:5D:1E:99:3E:92:5C:A9:C8:28:44
