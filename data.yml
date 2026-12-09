@@ -18925,6 +18925,14 @@ packages:
             issue: GH-3908
             apk:
               sha256: 972d42cf7701eacf7e80302433e43a8f5d50ab8ea1d3f99bb05dcdd1b31d662f
+  - package: com.tencent.mm
+    signature:
+      - fingerprint: 0F:E4:FF:85:C2:15:91:83:96:DA:DC:7C:D8:CE:69:63:33:9A:F3:3D:37:75:1A:56:E5:4C:72:06:B6:3A:3C:7C
+        sources:
+          - name: Google Play
+            issue: GH-9004
+            apk:
+              sha256: 39ba01db1fe2eab23144512a131c49555bfe741bb424c06df5d4d0d0e8fa7b79
   - package: com.tengu.sharetoclipboard
     signature:
       - fingerprint: 54:42:CF:0E:2D:A7:60:00:EC:EA:EE:73:73:AE:5D:6A:3E:E3:32:FB:32:CF:5D:3D:A0:50:3A:1D:D3:1A:26:26
