@@ -34670,6 +34670,14 @@ packages:
             issue: GH-341
             apk:
               sha256: 41a25b6e6c9f42c9a22afae858d3796fee34401f52c18a75687341f3dab754b0
+  - package: se.sbab.bankapp
+    signature:
+      - fingerprint: 91:31:46:87:55:2A:B5:CA:BB:A0:97:35:13:45:5A:F2:C4:00:1B:E2:05:A3:A5:2F:12:5B:DC:06:44:66:3B:EE
+        sources:
+          - name: Google Play
+            issue: GH-9125
+            apk:
+              sha256: fc47e20c68dd73f02f3b2b0f41b4d0837531bb92e7f92d21fac17740276c4cdb
   - package: se.sj.android
     signature:
       - fingerprint: 44:D2:7F:68:AA:D1:74:12:78:28:F1:9B:8E:CE:0F:97:66:01:F8:32:FD:E4:22:AB:36:CF:FC:64:99:9A:64:B2
