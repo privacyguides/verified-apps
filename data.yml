@@ -19829,6 +19829,14 @@ packages:
             issue: GH-8404
             apk:
               sha256: e3aafd4fa61bf1a28f6baf5347757342c3484eb1a42e4e60ffd9a873ee426782
+  - package: com.triodos.bankinguk
+    signature:
+      - fingerprint: 6F:21:8F:4E:BB:4D:CC:21:95:6A:10:84:24:F1:C4:98:D2:D4:06:56:B2:BF:A8:C6:FB:71:3E:41:18:AC:F7:6B
+        sources:
+          - name: Google Play
+            issue: GH-9157
+            apk:
+              sha256: 8ef47631c09b6ae2b0601cbd572708a6178f6454196756f7f6b36d3f811921b2
   - package: com.tripadvisor.tripadvisor
     signature:
       - fingerprint: E9:8D:02:21:B0:BD:46:E4:74:5A:12:8A:96:A0:18:24:74:D0:C7:48:29:E5:1D:87:A3:90:1E:FD:D1:98:C8:FE
