@@ -12970,6 +12970,14 @@ packages:
             issue: GH-1050
             apk:
               sha256: ba0f8c361c35bc07f291a9403d53dec430013afcbd14190ab0c323f752421ee5
+  - package: com.magneticchen.daijishou
+    signature:
+      - fingerprint: C1:DC:92:9E:DF:4C:06:2E:AE:EE:60:9E:C0:09:C7:85:9E:34:05:0E:62:05:82:82:D1:EA:F5:E8:B2:C2:2F:51
+        sources:
+          - name: Google Play
+            issue: GH-8930
+            apk:
+              sha256: be7f02c0e27f0698570d1ff660cf6ab00f904a1d637c582f0067f7e50615696d
   - package: com.maize.digitalClock
     signature:
       - fingerprint: 06:7C:3E:76:6B:D5:E4:86:72:1D:51:D0:8D:13:AE:3A:AD:E6:07:04:9A:DB:DB:0F:A5:CA:35:FD:0B:C8:A5:9B
