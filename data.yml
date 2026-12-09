@@ -18506,6 +18506,14 @@ packages:
             issue: GH-4745
             apk:
               sha256: 32959e66698c7e330a49b13830c0542cdd8c7f7d9ec66f4702bfff689449f422
+  - package: com.stickify.stickermaker
+    signature:
+      - fingerprint: 81:52:5D:2F:07:F2:D8:9E:75:A3:72:06:68:02:9A:38:C1:F3:62:B2:B2:E1:EC:FA:8F:66:54:BD:61:60:A7:BC
+        sources:
+          - name: Google Play
+            issue: GH-9024
+            apk:
+              sha256: 9012f488c19e8b0aa552b6e4505a907f4d4182a95a78b9809987c4b438da7b44
   - package: com.stockanalysis.app
     signature:
       - fingerprint: 20:9B:71:35:14:DA:06:1D:EA:EC:E5:BC:D4:DC:AE:3D:0F:B7:C9:E3:EC:D3:DC:FE:4A:AD:18:3F:63:63:97:43
