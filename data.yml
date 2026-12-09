@@ -20447,6 +20447,14 @@ packages:
             issue: GH-9375
             apk:
               sha256: deaee665dabc541233a51a7cf28221e1e3a3a0e2d1c2d15bd9c5c89283e83f1a
+  - package: com.tribtv.ktla2
+    signature:
+      - fingerprint: 74:8C:BE:61:CC:E0:6B:63:6D:94:50:4E:7D:EA:EE:29:5A:A4:E1:50:01:53:76:57:53:E5:9A:7B:4A:86:5E:CD
+        sources:
+          - name: Google Play
+            issue: GH-9396
+            apk:
+              sha256: b9d42c8c85abce62a075ed3aabbf8daa049ee11e96d1124e88bc066fda5f849e
   - package: com.tribtv.wtic
     signature:
       - fingerprint: 6D:80:94:24:12:FF:8E:42:47:FE:9D:5B:7B:38:00:C4:4B:40:B5:C8:0D:1A:A1:89:67:F3:AC:F8:24:A8:A4:A3
