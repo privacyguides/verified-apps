@@ -2493,6 +2493,14 @@ packages:
             issue: GH-2732
             apk:
               sha256: e3721bf8764e7d41b760173048f1485e9492be9c252fffa46c8f8383e65f9373
+  - package: com.DevExtras.VoiceTools
+    signature:
+      - fingerprint: 8C:9B:D2:CB:4D:4D:45:9E:20:AA:A7:B5:F7:7C:7B:AD:94:86:E3:19:8C:18:A2:38:79:92:A7:D9:36:0B:63:6B
+        sources:
+          - name: Google Play
+            issue: GH-9030
+            apk:
+              sha256: c8c3eba388d06f7cb987551e369dd35596d7a9d2e23567cc9d597a9ab34ab285
   - package: com.FDGEntertainment.redball4.gp
     signature:
       - fingerprint: 46:5E:93:D5:C0:8C:1C:BD:5F:28:DE:82:7F:98:BB:D7:85:E5:17:6F:D2:75:96:CC:BB:02:98:7F:3E:B5:36:31
