@@ -13494,6 +13494,14 @@ packages:
             issue: GH-2474
             apk:
               sha256: cc31407cfc53689a4396ddc8071c74a459374e1bb88ab507bea4ec697c74f46c
+  - package: com.mentallabs.mentalhealth
+    signature:
+      - fingerprint: 78:6C:84:89:EE:B0:E9:77:3B:A3:1D:27:FA:22:23:9F:28:2E:0D:C0:63:A5:1A:63:22:3B:98:47:A0:BF:DF:52
+        sources:
+          - name: Google Play
+            issue: GH-9020
+            apk:
+              sha256: aefa9a42035eb4ec305732eccb94328fd43bc70137bc8e62d09a42a702b902e7
   - package: com.meraki.Dashboard
     signature:
       - fingerprint: EE:4D:C3:EC:F5:DD:BA:D2:36:6B:1A:DB:4C:33:AA:4B:99:6E:E5:D5:26:DE:60:E0:D5:FF:83:D3:BD:80:06:BD
