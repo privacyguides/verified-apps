@@ -8964,6 +8964,14 @@ packages:
             issue: GH-6757
             apk:
               sha256: 427799b4f8abb6071428915e663e326c60febc623ebbc67a2cff97f9d43c40af
+  - package: com.frankenergie.frank
+    signature:
+      - fingerprint: EE:EF:B1:B3:B4:BA:0B:69:4D:73:E1:63:7B:F7:61:6E:80:A4:9B:F8:21:69:CF:DA:1F:F2:45:BA:6A:0D:34:87
+        sources:
+          - name: Google Play
+            issue: GH-9586
+            apk:
+              sha256: 9c7953a965d9cb7ce7aad0431d1e7d913f4f0a0e661cf85d29ab4a28c424eee1
   - package: com.fredhappyface.ewesticker
     signature:
       - fingerprint: 02:40:BA:4D:54:35:30:60:AC:1B:1B:45:6C:74:22:2F:AE:11:48:EA:C5:A0:D2:25:5B:3B:A9:CF:72:3A:A5:52
