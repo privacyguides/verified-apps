@@ -19116,6 +19116,14 @@ packages:
             issue: GH-8022
             apk:
               sha256: 3d79610f6683ebe9a0f68c6a8c8baf998ca4361b5a0c11def0d320d5508a3fd0
+  - package: com.sidhant.puzzle
+    signature:
+      - fingerprint: C7:53:AF:7E:70:EF:82:99:33:76:CA:F2:70:0B:85:65:82:6E:DF:F1:B0:6E:61:05:04:DF:C4:42:67:60:3F:38
+        sources:
+          - name: F-Droid
+            issue: GH-9547
+            apk:
+              sha256: 45d0a5d326ac0023aa19b55a9f7d1e75018e2ce6a54f99ae46a23e39e6e31f6a
   - package: com.sidhant.wallet
     signature:
       - fingerprint: 5E:4C:34:03:E1:6C:C6:02:17:D2:9E:89:77:3E:31:65:6A:A7:7F:40:7F:1F:32:10:BD:80:C3:70:E5:41:33:79
