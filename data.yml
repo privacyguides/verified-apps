@@ -7223,6 +7223,14 @@ packages:
             issue: GH-6487
             apk:
               sha256: bb6a30e27ed10d2d41d689ea2c568706f1c86cb0f54d2efc7896cdf0baa74042
+  - package: com.dnfapps.arrmatey
+    signature:
+      - fingerprint: 76:62:24:EA:C5:DF:1A:08:20:8F:FA:97:20:FF:ED:AB:F2:D4:E5:14:34:B9:AF:FC:DF:E0:B4:9B:C9:29:AA:5B
+        sources:
+          - name: F-Droid
+            issue: GH-9501
+            apk:
+              sha256: 3cce877d2a2e1c16eb553dea72cc98ddef806842884f250269f09a9fde38bd90
   - package: com.doapps.android.mln.MLN_02c81d50e7a767c8153677647dbfd406
     signature:
       - fingerprint: 8C:D0:14:BE:B4:1A:59:45:00:6C:03:43:78:49:16:DF:3D:A7:3A:41:B0:13:FF:78:D9:F5:35:A6:0C:37:D9:EA
