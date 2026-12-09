@@ -29040,6 +29040,14 @@ packages:
             issue: GH-1405
             apk:
               sha256: 9e5bc065a975c4b6f7708cfee22b8fd4780767f120929b28dddc1c6999f78cde
+  - package: io.wedobooks.biblio
+    signature:
+      - fingerprint: CA:B7:25:99:10:1C:E4:E0:83:F1:35:F9:21:31:75:1D:B8:5F:F7:1D:DE:EF:06:C3:71:24:11:3C:61:47:67:F3
+        sources:
+          - name: Google Play
+            issue: GH-9312
+            apk:
+              sha256: 0b3292d54a1e2dcb24359099ff6a6bb7cf99dc537c2c5e5a4ec10d3a13b10ac8
   - package: io.yuka.android
     signature:
       - fingerprint: A7:E3:C4:A6:12:68:01:86:93:7B:02:E7:B8:95:74:D5:FD:62:79:8B:8C:B6:68:97:39:92:FA:89:F6:19:8F:CB
