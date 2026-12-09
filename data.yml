@@ -18504,6 +18504,14 @@ packages:
             issue: GH-6707
             apk:
               sha256: b4949a2ff9530f9ac1c64f9e5ea73843910a03286a1bb540496c3cf8e1c630cb
+  - package: com.stayfocused
+    signature:
+      - fingerprint: 28:8C:87:9A:5F:25:BF:DB:E8:99:1F:63:E3:F2:D9:68:1C:68:A0:DC:D5:F2:0C:9B:60:49:88:40:28:E5:FF:37
+        sources:
+          - name: Google Play
+            issue: GH-9036
+            apk:
+              sha256: 15f1ff29e89492fd51750ea9fafa91b9f153f315a397965b4d8ec076675a9153
   - package: com.steel101.musicplayer
     signature:
       - fingerprint: 87:5E:F7:0F:6A:6D:FE:2E:64:10:98:F5:95:C3:92:7F:CC:D3:0E:3A:A2:7E:92:C6:F1:94:DC:68:AE:79:94:C6
