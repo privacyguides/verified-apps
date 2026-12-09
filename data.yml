@@ -33279,6 +33279,14 @@ packages:
             issue: GH-7127
             apk:
               sha256: e5b2492f2b8994eeb8d841cf756c8a120f6f8de070ecf7ac90a61ad1a65ea7b4
+  - package: org.secuso.privacyfriendly2048
+    signature:
+      - fingerprint: 91:7C:E5:BF:72:C6:1E:07:77:51:3A:6B:18:FB:DA:95:7F:A7:71:2A:C2:50:E9:98:54:D5:98:41:9B:69:95:85
+        sources:
+          - name: F-Droid
+            issue: GH-9179
+            apk:
+              sha256: 02c799d3d582669daf2acf920093c68d2933f60aa937bb72fa2a805557233fe8
   - package: org.secuso.privacyfriendlyfinancemanager
     signature:
       - fingerprint: 8F:BB:64:54:B1:15:50:2E:2B:5B:18:A5:A7:40:12:C3:AF:4D:8F:53:61:45:3A:C4:08:62:1E:0F:38:75:B2:47
