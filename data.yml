@@ -32114,6 +32114,14 @@ packages:
             issue: GH-1793
             apk:
               sha256: 4098314cced5ffe6b6b92888cb7e003493ac01c36fbf46ba4e9025a8cd29d1da
+  - package: nl.transip.stack
+    signature:
+      - fingerprint: 58:A3:D4:C7:F5:25:2C:C3:4A:CA:EA:16:55:66:F1:74:BA:B1:D7:40:CD:90:E7:61:7F:43:0F:DE:DE:4A:8A:A9
+        sources:
+          - name: Google Play
+            issue: GH-9535
+            apk:
+              sha256: 9c224cd5d4617ec0e686f5a4495248175cf46598e8846b75042311289fdee1fa
   - package: nl.vidua.wallet
     signature:
       - fingerprint: 5D:8E:6E:41:F8:83:75:E5:F4:36:B2:4D:5C:F6:47:F1:76:80:81:C5:6D:56:1B:5D:5F:70:76:72:08:BC:DD:A6
