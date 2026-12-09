@@ -18155,6 +18155,14 @@ packages:
             issue: GH-9127
             apk:
               sha256: e0f458dd76f161ac700a0d13d5bfcbb96763d6126316125891974e9853bfc940
+  - package: com.severeweatheralerts
+    signature:
+      - fingerprint: B4:F7:73:B5:05:C3:A4:79:9A:98:3C:1E:10:14:92:DE:A0:A9:1A:1E:55:03:88:57:49:B4:EA:9F:31:B0:70:29
+        sources:
+          - name: Google Play
+            issue: GH-9288
+            apk:
+              sha256: b27d9536d21aac44be24d0996fab0be60c7e0103242366141bd9d9ebe0807ebc
   - package: com.shalenmathew.movieflix
     signature:
       - fingerprint: EC:20:B7:0F:D6:28:FE:F4:2B:53:BA:82:65:0B:7B:15:B9:E8:3C:0B:62:ED:08:86:36:5B:1E:6A:2E:C7:22:31
