@@ -7107,6 +7107,14 @@ packages:
             apk:
               sha256: 2a620c930d1761401f1fc08a7a4044792fb473a2123878e3d0322705d540d9fa
               link: https://github.com/DobbyVPN/DobbyVPN/releases/download/v1.3.5/DobbyVPN-v1.3.5-sign.apk
+  - package: com.dolarapp
+    signature:
+      - fingerprint: 91:0E:1F:E7:D8:F1:7D:5E:09:86:51:C8:A3:C2:FF:8E:70:71:6C:1A:CD:44:A6:89:AA:C6:67:93:5C:F8:5C:AF
+        sources:
+          - name: Google Play
+            issue: GH-9017
+            apk:
+              sha256: 10c37835101790ab283d0d03956ab0db11af26de0c0143f02c3a9c37320f1ba0
   - package: com.dolby.dolby234
     signature:
       - fingerprint: 0D:08:DE:C2:D2:CF:EC:EE:4F:BA:35:E8:9B:E4:29:65:E7:66:40:9E:B0:5E:7E:F0:43:78:F9:EB:15:50:B1:40
