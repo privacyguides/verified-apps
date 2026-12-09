@@ -19060,6 +19060,14 @@ packages:
             issue: GH-3861
             apk:
               sha256: 0a467a837f6a296c8d13dfc3d06f48680a65915b2932286bf2a3d0139f61ad95
+  - package: com.studio27.MelonPlayground
+    signature:
+      - fingerprint: EE:01:36:65:08:66:4A:85:5A:0C:49:03:1E:D1:C0:7B:62:80:80:3A:41:32:CA:CF:17:BE:CF:A9:B1:65:F5:90
+        sources:
+          - name: Google Play
+            issue: GH-9258
+            apk:
+              sha256: 6c805675a11c40994412de9921f10bc2d26ea30a819092c60c74380ec20d6ce3
   - package: com.studo.unibremen
     signature:
       - fingerprint: 9F:42:51:22:86:45:2F:0C:43:92:3E:19:D9:6C:3C:5E:3D:BE:4B:87:5D:4A:8E:E7:C5:11:98:70:60:17:C4:09
