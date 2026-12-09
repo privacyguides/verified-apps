@@ -29699,6 +29699,14 @@ packages:
             issue: GH-7140
             apk:
               sha256: 2cedee39db8d7329a8f68e6eaa8f86d1cf01d1d2dfe13552caad29998797aad6
+  - package: net.mentz.sbsgullivrapp
+    signature:
+      - fingerprint: 5B:3C:48:BC:74:7D:70:D7:BA:30:4A:41:EF:4B:49:96:F5:64:29:CA:E5:86:A3:37:DA:4D:6D:E1:5F:AF:85:DB
+        sources:
+          - name: Google Play
+            issue: GH-8971
+            apk:
+              sha256: ad9d9ce3292e2ce40e2b9601d9f2be5953cf277dcde93cc8ed3ba639c682b972
   - package: net.meshmapper.app
     signature:
       - fingerprint: E9:BF:9C:74:ED:96:F4:E6:CA:AE:69:D2:95:99:E7:73:33:58:FB:E4:02:A3:81:CE:28:DF:31:F5:40:18:8F:FA
