@@ -34630,6 +34630,14 @@ packages:
             issue: GH-4625
             apk:
               sha256: 0915eae783198bbb2411e22462f7dbda42af5910ec26128d504f55b4e7d4fa89
+  - package: rocks.poopjournal.fucksgiven
+    signature:
+      - fingerprint: FA:9D:E2:21:FE:8D:D0:EE:E5:9D:71:12:38:F8:86:0A:F6:39:70:F4:34:F4:69:ED:87:24:D2:52:82:BE:4A:70
+        sources:
+          - name: F-Droid
+            issue: GH-9253
+            apk:
+              sha256: bfd654d0a15c03d40a906c91ee9b1fc258b5332a961ee4fb60649ba7202a39ed
   - package: rocks.poopjournal.vacationdays
     signature:
       - fingerprint: 01:11:EE:02:B4:12:3C:DB:F7:D4:7D:54:A2:E3:84:72:14:2E:E6:76:F8:42:AD:E5:11:D5:6E:D4:66:F1:BE:53
