@@ -24927,6 +24927,14 @@ packages:
             issue: GH-337
             apk:
               sha256: 3ccbb551cdc986939339f11195c294d43b132587d0d59e80f12985b54a7384aa
+  - package: egov.app
+    signature:
+      - fingerprint: 4B:9A:9D:98:09:8A:74:72:F5:CA:9F:72:06:FF:26:3C:09:07:93:8F:9C:CE:83:32:BC:BC:9E:75:20:1C:48:88
+        sources:
+          - name: Google Play
+            issue: GH-9048
+            apk:
+              sha256: a4ee0768e431302621c5c1ca43fcfd08678e266a5bd2b4d025c05196b8c95452
   - package: energy.octopus.electricjuice.android
     signature:
       - fingerprint: 6C:1B:F3:DD:76:0D:9C:E2:00:C4:8E:88:33:66:A3:B1:A4:3F:35:08:8A:F1:35:78:5D:C8:17:80:8E:74:4E:E9
