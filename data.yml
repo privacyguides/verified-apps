@@ -31902,6 +31902,14 @@ packages:
             issue: GH-6193
             apk:
               sha256: 3a79dcc01871f5e77e363c28bc8ed5577bf5f3191d2cf61705bbdc6eeb4be013
+  - package: nl.achmea.zka.declaratie
+    signature:
+      - fingerprint: C5:F2:EF:EE:83:04:F9:59:60:4F:E6:EC:C7:21:D7:D0:7F:59:4A:BA:89:64:F9:68:B1:70:77:70:85:07:7F:9D
+        sources:
+          - name: Google Play
+            issue: GH-9519
+            apk:
+              sha256: 028770ee3dacde04b6b69a3627d14d9ee853a98bbf0c92d6ba7575fdd370599e
   - package: nl.amersfoortse.android.mijnamersfoortse
     signature:
       - fingerprint: F9:B2:D5:9D:DA:F5:C8:78:9C:EF:1B:79:87:53:E5:6F:13:4A:3E:27:31:80:DD:67:37:F1:4A:E1:91:44:87:78
