@@ -11032,6 +11032,14 @@ packages:
             issue: GH-8552
             apk:
               sha256: 0db671a4705eb232af031007dfca0d15312f81b2048ddbc624dc432538c83ac5
+  - package: com.helo.karappen
+    signature:
+      - fingerprint: 9D:9E:1A:95:B7:48:2B:CC:5F:D3:D9:CB:3C:78:C6:46:4E:15:04:33:51:EA:AF:AF:72:14:4F:37:5E:BF:AD:A1
+        sources:
+          - name: Google Play
+            issue: GH-9104
+            apk:
+              sha256: 33925c92960589982119e6c1e5cc18614c413d7c51356bc024885ad1ac2a950f
   - package: com.heronikostudios.metajammer
     signature:
       - fingerprint: 36:D6:9B:D7:8C:8A:44:90:C2:BC:3F:53:29:6A:BD:68:88:7E:2A:50:AD:9B:9D:A1:C3:6C:CC:D6:4E:96:AF:01
