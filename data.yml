@@ -21681,6 +21681,14 @@ packages:
             issue: GH-6832
             apk:
               sha256: 72a14ebb210a141c4a6f3db8d8c0a8205dbbdefd7106c8502e0b0d4cdbb587ec
+  - package: com.wmbb.android
+    signature:
+      - fingerprint: 08:0F:4A:F8:AC:43:63:70:30:E8:94:47:07:45:32:BA:83:05:A3:FA:8B:59:95:1D:2D:CF:F7:41:05:05:3D:EB
+        sources:
+          - name: Google Play
+            issue: GH-9360
+            apk:
+              sha256: 7521924f739e71dc5fb9521ed4a21062b845826d8e0e7a9c8cac639a6be8d1e5
   - package: com.wnep.localtv
     signature:
       - fingerprint: B7:F4:61:85:9A:DC:5A:AF:FB:3B:55:4B:7C:28:C5:DE:C1:1A:B1:51:DC:E0:73:04:FC:33:B3:45:1E:CB:C9:70
