@@ -36487,6 +36487,14 @@ packages:
             issue: GH-9364
             apk:
               sha256: b15f14a0b29e78294145052ce6cf4d2c094c9a1f430732eaa987c1d4d587dd18
+  - package: tv.nexstar.id3556
+    signature:
+      - fingerprint: B3:45:6A:2E:B1:43:9F:E4:72:74:23:A7:7E:6C:1D:71:79:C9:BB:E1:FA:18:AB:7D:4A:03:BA:AC:F9:92:1D:77
+        sources:
+          - name: Google Play
+            issue: GH-9440
+            apk:
+              sha256: 036ea3049fd1f923d1734cd2936c2dc3c42fdc9474fa666147caf26e17301638
   - package: tv.nexstar.id3561
     signature:
       - fingerprint: F2:4E:02:57:3B:26:A9:16:3C:E5:BD:34:6B:40:08:7F:D3:9D:F3:62:FF:23:FE:BB:8E:E6:71:93:70:04:DF:84
