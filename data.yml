@@ -15039,6 +15039,14 @@ packages:
             issue: GH-2629
             apk:
               sha256: 9c82f5eba170d8e50699640eec1b0c65060263212e5582ccc1ea409ae8524620
+  - package: com.nexstar.id3549
+    signature:
+      - fingerprint: 90:1A:3A:B8:0B:00:CA:44:16:CF:DA:95:AE:6B:66:AE:89:3E:9D:8B:3B:6B:9B:61:DD:5F:97:70:78:35:D5:05
+        sources:
+          - name: Google Play
+            issue: GH-9388
+            apk:
+              sha256: 4e33fc0e661a70bf6bd6b9ddaafab333d573289d6f0c3602c4502f5b1375d5f9
   - package: com.nexstar.id3559
     signature:
       - fingerprint: C9:24:95:F0:4A:4D:27:1D:E8:DF:1F:33:F9:2E:6C:BC:EB:F2:95:C7:3B:91:3E:71:17:EF:9F:08:AD:19:C6:53
