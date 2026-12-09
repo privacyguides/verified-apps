@@ -5660,6 +5660,14 @@ packages:
             issue: GH-3735
             apk:
               sha256: 861068bca353ed30dd8e97af104210ee752dca4fcfbe7e99d5522e60c9317c54
+  - package: com.chillingo.robberybob2.android.gplay
+    signature:
+      - fingerprint: 98:EB:BA:3B:09:D6:D9:CD:9B:90:9C:93:D4:1C:D6:18:F1:CE:F2:00:9F:02:58:2C:5C:C7:EE:2D:6C:FA:5C:0B
+        sources:
+          - name: Google Play
+            issue: GH-9011
+            apk:
+              sha256: 97404bd23b64870629ab972b6e15219bac6be258828f60983d44f33d977ae7e8
   - package: com.chilllive.chillwallpaperproject
     signature:
       - fingerprint: B3:79:89:49:8C:9E:28:30:F3:EF:B6:F5:02:10:2D:66:2A:CC:A8:85:1E:2C:CE:04:15:9C:29:94:D7:BE:45:56
