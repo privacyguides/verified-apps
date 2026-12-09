@@ -13334,6 +13334,14 @@ packages:
             issue: GH-2519
             apk:
               sha256: e0cd36ccb33c49d0bf0feb8f71f34bd3b302c21b1c375d5e6bd709381a6aa407
+  - package: com.marinetraffic.android
+    signature:
+      - fingerprint: 74:96:1B:9A:09:C2:95:8D:1A:9F:76:2E:DE:25:7C:15:69:3A:5D:D4:D4:07:F6:74:76:67:B0:22:19:6B:CA:21
+        sources:
+          - name: Google Play
+            issue: GH-9200
+            apk:
+              sha256: e5656a0de949844661427148ed1fff996b584dc513bd804b4512b4e32c609ba2
   - package: com.marktka.calculatorYou
     signature:
       - fingerprint: 6C:19:A6:2C:AD:E3:20:62:62:4B:33:EF:EA:5C:67:6C:C8:98:23:8E:DB:50:B2:DE:DF:8F:67:1A:04:94:C2:A4
