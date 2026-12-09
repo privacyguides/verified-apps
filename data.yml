@@ -14270,6 +14270,16 @@ packages:
             issue: GH-2882
             apk:
               sha256: 57c44971bac393394de76354e6b13a7222e5bd5d62094d9eecdc1f4bf68b9fdd
+  - package: com.mtrexpress
+    signature:
+      - fingerprint: |-
+          71:B9:11:D5:2A:07:5C:E2:42:81:67:42:1A:99:C5:74:62:EC:96:EC:FA:09:F5:68:6D:AF:E3:BD:46:5B:28:89
+          CB:E0:E9:81:AE:EF:8B:28:2E:3D:F5:57:89:54:3F:24:ED:F6:75:85:7C:CF:79:41:9B:FC:A4:EF:04:78:6E:ED
+        sources:
+          - name: Google Play
+            issue: GH-9139
+            apk:
+              sha256: 9f7426864d6d31a5cd5d34552991e13aef4b179ef0e5f55a496d518c87c432ee
   - package: com.mttnow.droid.easyjet
     signature:
       - fingerprint: BA:E1:4D:59:3D:B0:DA:16:45:1B:1A:85:2B:72:C8:8F:38:5C:93:5E:12:A5:43:ED:15:28:EC:D2:4B:D6:6A:C2
