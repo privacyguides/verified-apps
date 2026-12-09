@@ -15997,6 +15997,14 @@ packages:
             issue: GH-3611
             apk:
               sha256: 4d3b4ebe25470cc73e0bd12fe5f3e19de25dc654261d8b3e80caf7640c267341
+  - package: com.petsmart.consumermobile
+    signature:
+      - fingerprint: DF:BE:E5:1D:D0:6A:DE:54:B6:A7:CC:43:02:47:2F:56:2E:8A:64:9A:78:B9:11:2F:D0:66:5D:FF:A6:33:F7:71
+        sources:
+          - name: Google Play
+            issue: GH-9206
+            apk:
+              sha256: 76b80ce42a0762b4bef89ea781a1bea0949a14034374040a731160ba7ef29870
   - package: com.pettoxic.android
     signature:
       - fingerprint: 0C:B9:56:7B:61:79:2C:94:8A:89:60:3A:2F:0A:FF:83:4F:27:1C:9C:CA:3A:CD:97:A5:8A:94:67:D8:12:ED:90
