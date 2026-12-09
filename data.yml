@@ -9469,6 +9469,14 @@ packages:
             issue: GH-5197
             apk:
               sha256: 8cd278b08b21ad2b9f1404e880027e18ad538ce92179e770b98ed8f74754dada
+  - package: com.github.timboode.statefulspeedometer
+    signature:
+      - fingerprint: 49:90:6C:F2:89:75:81:55:8A:85:88:A2:B2:49:07:89:E4:F9:CB:6E:98:02:EA:25:5B:F2:B8:F9:13:D9:09:FF
+        sources:
+          - name: F-Droid
+            issue: GH-8922
+            apk:
+              sha256: 6af8e56bf4ef635b8aeff7bd61398ea46e1f728911a5f5c7b6344039f0ba90af
   - package: com.github.tmo1.sms_ie
     signature:
       - fingerprint: C1:05:E6:D9:67:55:42:D4:34:A9:CD:E9:DC:79:B2:49:F1:AC:0A:FC:3B:8A:AE:C7:D5:C8:20:11:36:CF:FD:BE
