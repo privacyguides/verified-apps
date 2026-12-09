@@ -19769,6 +19769,14 @@ packages:
             issue: GH-2079
             apk:
               sha256: d19f5e7e81c652d6afe19de9f86887dd7fbf024a8e05a109378e6cd810f1528b
+  - package: com.totalwine.app.store
+    signature:
+      - fingerprint: 29:C0:9B:7F:E6:B0:41:32:20:A8:3A:6B:2C:F4:80:BE:AB:9E:7D:75:18:C6:D9:F9:F6:47:AD:11:37:0B:FC:70
+        sources:
+          - name: Google Play
+            issue: GH-9211
+            apk:
+              sha256: bd200ce464bd2b2d3f87eef12dcc12301686d3fa66574b371a9e396bba324bf3
   - package: com.totum.student
     signature:
       - fingerprint: F6:80:5C:AC:38:CD:DA:D1:E9:05:CD:0C:3B:FF:A6:5C:04:0F:FA:46:43:91:50:37:ED:1D:EC:60:E2:F9:68:CF
