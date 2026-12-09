@@ -5336,6 +5336,14 @@ packages:
               link: https://github.com/moneytoo/Player/releases/download/v0.211/Just.Player.v0.211.apk
           - name: Google Play
             issue: GH-109
+  - package: com.browzine
+    signature:
+      - fingerprint: 6D:7E:7C:EA:13:6B:D4:26:B0:89:4D:3E:71:F7:67:5A:99:DF:11:26:C5:B3:0C:3F:CE:40:E6:39:9C:58:68:E2
+        sources:
+          - name: Google Play
+            issue: GH-9599
+            apk:
+              sha256: 739e9fe8aa32af60a2b1e1e63622dd6de2babdf8e116a00dd9a639d5c4208890
   - package: com.brubank
     signature:
       - fingerprint: 73:80:E0:4A:50:F7:81:C6:61:86:4C:17:7B:2C:51:AA:98:C0:B5:01:83:BF:CE:46:66:64:6D:E7:C9:12:E9:F4
