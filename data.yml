@@ -21540,6 +21540,14 @@ packages:
             issue: GH-8459
             apk:
               sha256: abca0de65acdf108ccd15d1178d76ad9f9ae42368678990706f0594a5725669c
+  - package: com.zerodha.varsity
+    signature:
+      - fingerprint: 1C:AD:89:DE:36:AD:17:79:7A:EF:3F:E2:B3:E7:28:01:AA:1B:54:D2:B8:15:9D:02:D3:A6:3C:C5:56:5D:AC:65
+        sources:
+          - name: Google Play
+            issue: GH-9026
+            apk:
+              sha256: 3737ed5b7b4fea3e5cf08e4cc89bc457f43e94f8c022141ee7614cd975a3a83f
   - package: com.zhangke.fread
     signature:
       - fingerprint: 9A:45:61:55:28:D4:38:69:FE:9D:D9:C2:5B:26:04:D7:A2:D9:5F:F1:A8:5B:CB:94:F8:FF:B7:4E:BA:75:2D:AB
