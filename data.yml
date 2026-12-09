@@ -20890,6 +20890,14 @@ packages:
             issue: GH-6770
             apk:
               sha256: 5920d762d6035db2c1f34923ff885a98a8b57f858f2d2d9bc151c0aba08a5821
+  - package: com.wassabi.psmobile
+    signature:
+      - fingerprint: B4:48:44:AA:FB:0A:8B:48:C8:00:5E:EB:BD:E3:A2:19:EC:57:CD:27:E7:B9:75:45:7A:8E:25:FB:9A:BB:61:7D
+        sources:
+          - name: Google Play
+            issue: GH-9172
+            apk:
+              sha256: ace69d53034c6a28aa839ee6cf0547e1cf97d176888f5a5e67cc4248e05f56e4
   - package: com.watchfun.earjoy
     signature:
       - fingerprint: D9:F6:01:E5:D5:C0:BA:2C:13:08:F9:D7:9A:07:46:37:9C:F6:E3:65:2F:1B:F0:9E:21:3C:55:11:1B:EE:55:6D
