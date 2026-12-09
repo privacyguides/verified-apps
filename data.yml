@@ -10061,6 +10061,14 @@ packages:
             issue: GH-1450
             apk:
               sha256: 7c6381e24e01213ad9acaae86537a6a3269bc120529543bf220eeeb8c0593c32
+  - package: com.gmail.mfnboer.skywalker
+    signature:
+      - fingerprint: D4:0E:CA:F6:E2:98:C1:40:CE:51:6A:47:FE:CC:D2:B0:0A:B3:D4:AE:13:79:EE:94:41:7D:B9:40:86:ED:E4:EE
+        sources:
+          - name: Google Play
+            issue: GH-9474
+            apk:
+              sha256: cf1e56672e1dc1cd4cbda4f75fc6f55fba9fc272b081689538619409b9dc13d4
   - package: com.gnivts.selfemployed
     signature:
       - fingerprint: 5C:08:21:C1:67:6A:01:1A:D6:3C:92:E3:CB:D7:92:37:5D:53:32:09:F7:6C:7A:AE:82:6F:E0:48:E9:C7:45:6B
