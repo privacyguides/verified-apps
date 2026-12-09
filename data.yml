@@ -29937,6 +29937,12 @@ packages:
             issue: GH-2049
             apk:
               sha256: 8eddfbcb64c57616b09269f2369381ebf60324afb37af5429a62b23cd633573d
+      - fingerprint: F6:0A:21:D2:08:65:7A:46:F6:57:3A:01:9E:F5:D3:09:05:23:E5:0A:EB:FD:0F:73:6F:DE:DC:F9:73:87:C4:96
+        sources:
+          - name: Google Play
+            issue: GH-9470
+            apk:
+              sha256: 3657598ee4d4db860d5251562bbbbf139c40127316a6312b6516db03018148f7
   - package: it.ottaviomiele.chd
     signature:
       - fingerprint: BB:02:1C:F1:AA:27:95:75:40:BF:A6:F0:03:9E:3D:8D:31:DB:BC:03:21:36:BA:EA:D7:85:BF:7E:25:7C:4B:5F
