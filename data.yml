@@ -26381,6 +26381,14 @@ packages:
             issue: CB-78
             apk:
               sha256: abdbdf7e01fb94db37745e12b56098aea8237e634ee77954194ce11b947f61e0
+  - package: ginlemon.iconpackstudio
+    signature:
+      - fingerprint: DB:C3:EF:FB:13:DA:2F:74:47:A0:7F:29:B9:E9:C6:05:E3:01:D0:01:19:63:01:89:7A:16:56:C7:5B:22:DE:60
+        sources:
+          - name: Google Play
+            issue: GH-9279
+            apk:
+              sha256: b4f3153c7f78aa3f44eb0258338f9a04897dea69250a30153a485cad4223e7b4
   - package: github.daisukikaffuchino.rebootnya
     signature:
       - fingerprint: F2:8A:4E:14:D2:A2:C5:01:4B:E5:46:CB:1A:FF:7A:AF:0B:DC:F8:EA:85:34:A2:9F:9C:35:C2:0A:4A:A8:CF:E7
