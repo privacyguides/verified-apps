@@ -20182,6 +20182,14 @@ packages:
             issue: GH-5252
             apk:
               sha256: 1bf2e1960fe72640f38aecc0efc2aaaffa2a07bfb24d2edb3ee7a980cc6022e4
+  - package: com.thirtnow.localtv
+    signature:
+      - fingerprint: B7:F4:61:85:9A:DC:5A:AF:FB:3B:55:4B:7C:28:C5:DE:C1:1A:B1:51:DC:E0:73:04:FC:33:B3:45:1E:CB:C9:70
+        sources:
+          - name: Google Play
+            issue: GH-9433
+            apk:
+              sha256: 5dc84f14f74cfa7ab8780c9e7ef208d0cd70964d19d1b9561ff67676c135c6af
   - package: com.thirtytwo.steps
     signature:
       - fingerprint: B5:02:E2:F0:F3:CB:78:08:0F:85:08:B4:46:0B:C6:59:58:79:8A:10:D9:70:29:CD:59:45:A6:57:75:48:87:5B
