@@ -31083,6 +31083,12 @@ packages:
             issue: GH-5629
             apk:
               sha256: c0836fce4581bd08e47acafa378d6b84c4457e82ec4d66c879519d0d097195c5
+      - fingerprint: C2:0D:A2:1D:DA:9D:35:45:26:75:34:19:11:B0:01:E5:32:80:B5:C8:91:AB:90:9B:13:BF:27:63:77:40:A6:AF
+        sources:
+          - name: Google Play
+            issue: GH-9071
+            apk:
+              sha256: 43c7d399e81ec7977a0452db3b4bb20215f2ea22235f4c922105c13187bf33af
   - package: org.azahar_emu.azahar
     signature:
       - fingerprint: 5B:A2:56:3E:0D:13:FA:E2:AB:A0:67:D1:C2:30:CD:1C:86:3A:93:00:5C:10:D6:48:CE:5B:33:17:92:AA:0A:F1
