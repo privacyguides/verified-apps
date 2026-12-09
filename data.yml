@@ -27257,6 +27257,14 @@ packages:
             issue: GH-6058
             apk:
               sha256: b80d456f7d70a6741eb920b42d6ef2b6fdced246969309299f473511707f71e3
+  - package: fr.tramb.park4night
+    signature:
+      - fingerprint: C5:66:E9:FD:33:91:11:CB:1C:13:F6:59:D3:DD:CD:4F:BD:F7:DA:74:44:1A:14:70:E3:DD:8C:2C:3F:7B:D1:18
+        sources:
+          - name: Google Play
+            issue: GH-9558
+            apk:
+              sha256: 25fe8c6ee90d7883bd6089eb0abd61098f704090a1914a9c0367a5dae42f0d17
   - package: fr.twentynine.keepon
     signature:
       - fingerprint: C9:D0:2B:DD:79:DC:FE:C9:5D:8F:C2:0A:2F:7D:6B:97:03:DD:1E:6F:69:62:F0:54:30:5F:4A:E0:9F:D4:4E:DE
