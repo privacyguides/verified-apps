@@ -15023,6 +15023,14 @@ packages:
             issue: GH-9370
             apk:
               sha256: c8bc39d17bced7e7c64ef41a5d5912edd0b058553cb2a0c0433783b4c311005e
+  - package: com.newssynergy.dothanfirst
+    signature:
+      - fingerprint: 3F:3C:B3:FB:99:59:6E:7F:92:59:10:88:E2:1D:DA:90:16:24:34:B8:13:3E:87:8A:1C:B3:9E:29:DB:63:16:74
+        sources:
+          - name: Google Play
+            issue: GH-9422
+            apk:
+              sha256: d2ecefb63d5854f87ae8936a0e37a5c3ff198dd72acad60d4697742da7c17f20
   - package: com.newssynergy.elpasoproud
     signature:
       - fingerprint: 50:3C:28:D9:5A:4F:AE:54:18:FD:5F:8C:DB:FA:58:CB:FD:DA:7B:E9:E7:C0:DD:54:01:98:9D:BE:1B:55:8D:59
