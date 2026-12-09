@@ -34742,6 +34742,14 @@ packages:
             issue: GH-9132
             apk:
               sha256: 2331b4818e4010bc2a00fbe69d6b94f3f6853f66a705471735e9534e4b2b8da7
+  - package: se.tv4.tv4playtab
+    signature:
+      - fingerprint: A7:D9:BE:8C:50:80:00:1A:62:F4:DA:12:99:50:EC:50:CE:01:FB:63:7A:BB:22:4E:73:2D:32:EF:4D:C6:E2:A0
+        sources:
+          - name: Google Play
+            issue: GH-9135
+            apk:
+              sha256: 5b3e7386d2e8380eedfe9d43d7fdbc424d749fb08b87f93271b58480c82c5e64
   - package: se.ul.app
     signature:
       - fingerprint: 67:E3:2A:6E:6A:7A:85:FF:5D:AE:BB:B1:D1:01:2E:1A:F2:A5:2A:4C:54:C0:FA:EF:54:9B:20:CC:12:4E:DA:CE
