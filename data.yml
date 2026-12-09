@@ -32338,6 +32338,14 @@ packages:
             issue: GH-1793
             apk:
               sha256: 4098314cced5ffe6b6b92888cb7e003493ac01c36fbf46ba4e9025a8cd29d1da
+  - package: nl.rijksoverheid.mbb.pub
+    signature:
+      - fingerprint: 41:C3:DE:BC:42:AE:39:AA:05:2F:58:CF:C3:EC:0A:F8:F8:63:5F:E1:67:11:A4:95:55:31:D5:E6:69:1F:4D:B1
+        sources:
+          - name: Google Play
+            issue: GH-9600
+            apk:
+              sha256: fb61d9d39e068494fb8dcd29fb4122bf4d5bce39cbea9ded40604f29de774729
   - package: nl.topicus.somtoday.leerling
     signature:
       - fingerprint: 99:90:6A:95:2A:1F:12:14:F5:0C:AC:EC:DF:9D:6F:0E:FD:AB:80:97:3A:7E:9C:32:6C:C1:EE:B1:42:72:6A:A7
