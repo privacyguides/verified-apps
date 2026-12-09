@@ -2077,6 +2077,12 @@ packages:
             issue: GH-1572
             apk:
               sha256: c398fef906d6f55ae876f26e304ca9c79907b6ab5f38c2fbbc6aedc252e6dda1
+      - fingerprint: 79:E5:64:BF:9D:DD:0D:FB:AC:5B:E0:AC:B1:FB:C9:B0:C5:6B:37:E4:51:0E:64:A5:6B:1D:B1:E8:6D:93:82:01
+        sources:
+          - name: Google Play
+            issue: GH-9336
+            apk:
+              sha256: 3cec3e81e5d10c0e423e35a0a9fa76755d9825a7a1f4fe9d3833dd04c44c538f
   - package: ch.protonmail.android
     signature:
       - fingerprint: DC:C9:43:9E:C1:A6:C6:A8:D0:20:3F:34:23:EE:42:BC:C8:B9:70:62:8E:53:CB:73:A0:39:3F:39:8D:D5:B8:53
