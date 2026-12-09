@@ -26750,6 +26750,14 @@ packages:
             issue: GH-5955
             apk:
               sha256: 3d0caae9a6edb57f945c43e11070d16d19d333f93326d0870606cfc36b9b5cbc
+  - package: exo.vpn.app
+    signature:
+      - fingerprint: 2A:62:2D:43:BB:8A:05:48:58:63:CB:DD:8F:E9:00:C7:8A:09:55:66:76:BD:F0:39:F2:47:28:3D:0A:42:C2:DB
+        sources:
+          - name: Google Play
+            issue: GH-9503
+            apk:
+              sha256: 792cec2a9758cad38b64f251af5ee5a1d935733a3bec5fcd1532b349ffbdb820
   - package: f.cking.software
     signature:
       - fingerprint: DC:AD:DD:B8:63:2D:D0:84:02:57:D4:98:83:79:3C:D0:1B:44:68:06:4F:FF:F2:AD:95:EE:20:9A:20:61:5C:B2
