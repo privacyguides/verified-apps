@@ -2921,6 +2921,14 @@ packages:
             issue: GH-6973
             apk:
               sha256: febf8998399e3aa7497043e7cacd8e8ab2dfe6ccb50d9a6c3ebad01eadabcb97
+  - package: com.adobe.digitaleditions
+    signature:
+      - fingerprint: 4A:11:0C:1F:DA:9F:73:FE:49:48:4A:8C:8A:63:69:5E:C5:B9:BC:FE:62:DB:53:8B:57:AD:71:9E:5F:CA:8A:55
+        sources:
+          - name: Google Play
+            issue: GH-9607
+            apk:
+              sha256: fce2c0d532b3914e7e32e7344b4c54e181ef2a4a56a378c321c46f87f60e7116
   - package: com.adobe.reader
     signature:
       - fingerprint: B6:DD:05:62:25:64:87:FC:D6:C9:8C:DE:13:78:58:EF:50:D9:AD:B9:F9:CD:2F:1C:A5:8C:53:57:EF:DF:0F:AF
