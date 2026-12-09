@@ -12279,6 +12279,14 @@ packages:
             issue: GH-7944
             apk:
               sha256: c2d22e10b7cd3f6f82288823d657c89e1ab35dcad92c59ee87aee804a353f94d
+  - package: com.jetstartgames.chess
+    signature:
+      - fingerprint: 9B:E7:C2:47:66:2C:27:F9:BA:F5:2B:19:E1:35:9C:32:F7:6C:8C:12:D3:A6:FB:B6:82:E2:2E:18:DA:DE:2D:CB
+        sources:
+          - name: Google Play
+            issue: GH-9594
+            apk:
+              sha256: 7ea48071cb80d472ffc5dd14b995ac106f8b6d3d2eea4c089518b7648cbcbe71
   - package: com.jgeek00.adguard_home_manager
     signature:
       - fingerprint: 1A:28:1D:5C:9E:26:52:25:44:03:1F:15:F4:EA:A3:FC:E6:75:10:3D:02:31:17:6E:EE:78:C2:5A:AD:81:76:75
