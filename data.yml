@@ -15191,6 +15191,14 @@ packages:
             issue: GH-9414
             apk:
               sha256: 506cde8a837285160c3dce2a821cc21d2a6f77e5ee6613e9fe81153cbc64cdf0
+  - package: com.newssynergy.rochesterhomepage
+    signature:
+      - fingerprint: 38:DB:19:A8:77:1B:43:8C:52:91:A3:C9:76:3D:BA:36:21:A3:F3:FB:96:F8:A8:64:EA:5D:57:07:76:69:B1:B9
+        sources:
+          - name: Google Play
+            issue: GH-9449
+            apk:
+              sha256: 5370b650d02f9d55a169457f803db5c09b59077b8d60e2c1c1d0446a4497d66b
   - package: com.newssynergy.rocketcitynow
     signature:
       - fingerprint: 4C:A1:EB:68:6E:16:AF:6A:3E:C0:93:0E:E0:46:67:2C:BB:60:89:1D:9B:E6:A4:AC:AF:B2:51:49:E1:14:45:FC
