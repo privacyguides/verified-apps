@@ -20633,6 +20633,14 @@ packages:
             issue: GH-1971
             apk:
               sha256: 5ae8f3ff43c38c49e1f2369f145f3590e6ee8977211061f5cfd29e32301e3a00
+  - package: com.wallpaperscraft.wallpaper
+    signature:
+      - fingerprint: 30:AC:49:0A:4F:4B:07:1E:67:39:16:09:55:D6:3E:A4:84:3B:2C:43:B2:D9:4A:6F:0B:3E:24:D0:1A:6A:40:48
+        sources:
+          - name: Google Play
+            issue: GH-9028
+            apk:
+              sha256: 4c7134f75168c1a0c643d6327915626b60d6d07b15ed843dc699dddaedcfb8cd
   - package: com.walmart.android
     signature:
       - fingerprint: F3:CF:E9:B2:7C:F7:7A:41:40:51:73:4B:6A:07:42:2E:D8:B8:ED:71:DE:02:E0:D1:E8:A3:69:94:C1:5A:17:A2
