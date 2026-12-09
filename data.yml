@@ -34702,6 +34702,14 @@ packages:
             issue: GH-2193
             apk:
               sha256: 5c0af860d799a4d34c53bfe6988290aacc9e24f0c249c310a554bd4f1318591d
+  - package: se.sr.android
+    signature:
+      - fingerprint: 78:23:B1:57:15:37:F2:DF:32:86:6B:15:D5:F0:2B:F3:27:73:18:98:FA:B4:A8:0D:51:0F:09:6D:53:C4:95:19
+        sources:
+          - name: Google Play
+            issue: GH-9130
+            apk:
+              sha256: f7406e2c35a5a24769943a0db4fd218d6d9997cdefe5084eb1f908380936a91c
   - package: se.ul.app
     signature:
       - fingerprint: 67:E3:2A:6E:6A:7A:85:FF:5D:AE:BB:B1:D1:01:2E:1A:F2:A5:2A:4C:54:C0:FA:EF:54:9B:20:CC:12:4E:DA:CE
