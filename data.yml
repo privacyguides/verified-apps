@@ -34726,6 +34726,14 @@ packages:
             issue: GH-9131
             apk:
               sha256: e51b836f6334abe36abe460a9a275b7ae06e64f88be081a00f57aff946aada67
+  - package: se.swedbank.mobil
+    signature:
+      - fingerprint: 89:75:94:AC:FB:1C:C7:14:A7:95:C3:61:B2:E5:FD:4A:7B:D6:AB:C4:6E:44:80:C8:13:80:4C:23:13:FE:72:81
+        sources:
+          - name: Google Play
+            issue: GH-9132
+            apk:
+              sha256: 2331b4818e4010bc2a00fbe69d6b94f3f6853f66a705471735e9534e4b2b8da7
   - package: se.ul.app
     signature:
       - fingerprint: 67:E3:2A:6E:6A:7A:85:FF:5D:AE:BB:B1:D1:01:2E:1A:F2:A5:2A:4C:54:C0:FA:EF:54:9B:20:CC:12:4E:DA:CE
