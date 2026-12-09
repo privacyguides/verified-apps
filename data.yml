@@ -9375,6 +9375,14 @@ packages:
             issue: GH-2274
             apk:
               sha256: fe48378c2e13eece1f9c6f6f2f6a96c8adc05678c280231d10db3afb5159c02f
+  - package: com.garmin.android.apps.golf
+    signature:
+      - fingerprint: 84:FF:2B:FA:39:5C:5A:21:E5:3A:E2:96:33:E4:A6:E6:8B:6B:5C:67:07:BB:60:84:C2:5B:70:F8:66:B7:17:29
+        sources:
+          - name: Google Play
+            issue: GH-9570
+            apk:
+              sha256: 883b774d1a310dea5dc3af9fa1f7d10f6a85c2d45b138537fe40d10f3e413f11
   - package: com.garmin.android.apps.messenger
     signature:
       - fingerprint: 84:FF:2B:FA:39:5C:5A:21:E5:3A:E2:96:33:E4:A6:E6:8B:6B:5C:67:07:BB:60:84:C2:5B:70:F8:66:B7:17:29
