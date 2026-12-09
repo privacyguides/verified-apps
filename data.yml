@@ -3538,6 +3538,14 @@ packages:
             issue: GH-5253
             apk:
               sha256: 961433818c75b59637b327fbf9bc95bac8b7f69bf7943f5b79f7f76cd48be5c4
+  - package: com.angkas.customer
+    signature:
+      - fingerprint: A2:CF:40:E6:45:9A:17:0C:4A:3D:D2:1C:92:BF:F4:34:33:17:75:04:FC:D8:E0:03:80:6F:BF:DF:E3:C2:B6:AF
+        sources:
+          - name: Google Play
+            issue: GH-8957
+            apk:
+              sha256: d1572e185277ffa4ed6ec4f7df8476b053367cc32757976a3bfd9fe9f19b202f
   - package: com.anindra.messages
     signature:
       - fingerprint: CF:86:0E:C3:45:A6:81:02:30:62:9E:24:A6:6A:DA:A5:8C:31:1E:F2:DA:E2:D7:7D:A0:2B:85:D4:02:2B:F6:08
