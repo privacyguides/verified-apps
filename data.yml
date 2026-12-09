@@ -2493,6 +2493,14 @@ packages:
             issue: GH-7969
             apk:
               sha256: cb2e5f0bbf6fda5813d6a97244bbe62d6a7698f33df0e28f038330505bc6662a
+  - package: com.JindoBlu.TwoPlayerGamesChallenge
+    signature:
+      - fingerprint: 8B:62:5E:1B:DB:60:FC:F3:49:45:69:35:7C:C2:DC:75:A0:61:52:EE:FC:7C:6D:EA:D0:2F:A8:F7:16:BB:BD:47
+        sources:
+          - name: Google Play
+            issue: GH-8970
+            apk:
+              sha256: c39ebd4eb0a6bcd0df00b7e921f98ca1f187716760ee37ccf603d5cac6332f18
   - package: com.KaraWilson.JellyBook
     signature:
       - fingerprint: 82:9C:56:9D:05:27:20:86:80:76:49:23:6B:65:44:11:33:88:FC:3B:1E:BE:3F:34:95:75:51:F4:AB:38:FB:3B
