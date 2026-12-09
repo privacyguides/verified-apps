@@ -14839,6 +14839,14 @@ packages:
             issue: GH-9358
             apk:
               sha256: fd2d55597a360fe9679facd84f55060638f4bf1ca432625e483ce35418807120
+  - package: com.newssynergy.lasvegasnow
+    signature:
+      - fingerprint: DD:7B:B0:17:92:DB:9E:6D:43:A1:2C:4D:0D:0E:45:E2:B6:FA:F5:2B:66:A4:F4:91:9F:C5:34:C4:98:1A:AB:02
+        sources:
+          - name: Google Play
+            issue: GH-9363
+            apk:
+              sha256: f77e853766fa61475aec1a16766d9031a95d210732bae36a3c459b9021da10c6
   - package: com.newssynergy.pahompage
     signature:
       - fingerprint: E3:1E:0B:52:46:6D:CD:A1:AB:35:7F:44:09:22:34:92:32:FD:85:3B:B9:95:E0:F4:A1:05:48:3B:38:32:72:E9
