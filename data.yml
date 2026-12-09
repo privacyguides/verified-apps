@@ -14643,6 +14643,14 @@ packages:
             issue: GH-3507
             apk:
               sha256: 412092f29a458afe9896887bc4b9cfdf540dc6758a02875f0b63837626db7e97
+  - package: com.nll.cb
+    signature:
+      - fingerprint: 56:15:8A:AD:73:62:5E:51:3F:BF:EE:EB:E1:C4:F0:4D:7A:99:28:22:D8:C4:91:6A:82:57:EE:19:B4:AC:D8:B5
+        sources:
+          - name: Google Play
+            issue: GH-8992
+            apk:
+              sha256: 571c2068f8b751c69e62202bbaf0ea0d021b2fa05b146a7fbfced66a38cd9497
   - package: com.noahjutz.gymroutines
     signature:
       - fingerprint: C5:0C:37:9B:64:63:43:CF:83:85:F4:21:E9:DE:27:BC:BA:DB:29:05:4F:81:67:52:52:37:B7:AB:F4:A2:8E:31
