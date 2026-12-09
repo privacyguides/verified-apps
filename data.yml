@@ -6921,6 +6921,14 @@ packages:
         sources:
           - name: Google Play
             issue: GH-421
+  - package: com.dimowner.audiorecorder
+    signature:
+      - fingerprint: A8:D7:18:96:5F:FA:5E:7C:21:78:D6:63:56:27:D9:75:3D:0C:59:E7:24:33:95:A7:AE:DA:BE:36:F3:DB:35:00
+        sources:
+          - name: F-Droid
+            issue: GH-9041
+            apk:
+              sha256: b4076bf8f1c64ada10614acdd04968ae95e8a4f434bc3763d8f5680de697be4e
   - package: com.dingleinc.texttoolspro
     signature:
       - fingerprint: 10:2B:0E:6F:94:31:45:D0:FC:9F:96:4A:BB:16:4E:0E:DD:DE:7E:A2:C6:E9:41:19:65:4F:73:6E:69:91:63:9E
