@@ -15239,6 +15239,14 @@ packages:
             issue: GH-8794
             apk:
               sha256: 2eeeee7cd675e4c292f9dd734003672d33e620a6b16984bcd422211a046fc9dc
+  - package: com.newssynergy.wearecentralpa
+    signature:
+      - fingerprint: D2:48:72:74:5F:16:92:BE:E7:5F:CB:A4:93:A8:4B:53:BF:F6:EB:82:3F:73:A5:E2:58:81:BF:74:17:3F:93:53
+        sources:
+          - name: Google Play
+            issue: GH-9453
+            apk:
+              sha256: 1807b81915fdeadb9fe54003b2a208fab2b4f6e097e1dde433edf99453ce400a
   - package: com.newssynergy.wearegreenbay
     signature:
       - fingerprint: E4:0A:31:E7:29:3F:DE:62:5D:96:49:B8:25:36:B8:56:19:B6:F1:7A:10:3F:85:0D:3C:1F:7E:01:96:D8:C3:48
