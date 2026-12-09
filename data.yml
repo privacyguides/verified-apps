@@ -26417,6 +26417,14 @@ packages:
             issue: GH-1193
             apk:
               sha256: b594bc1ac098c9ceb8b01afd4c68d3a7960d539bdc74f52c99fbeab49f0acf26
+  - package: eu.basicairdata.clinometer
+    signature:
+      - fingerprint: 3B:0E:03:58:03:7F:F2:D0:35:CA:A8:22:93:6D:50:43:05:88:50:C1:D6:C6:31:5D:F9:76:D6:E0:99:5A:F5:4A
+        sources:
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-9557
+            apk:
+              sha256: 56d3b7900813c0fe6b581afdb8b0ca28a5932b52fcaad72f9c223bdbaba34f5d
   - package: eu.coolblue.shop
     signature:
       - fingerprint: DA:67:E6:12:CA:21:53:3F:55:B8:9E:83:CA:5D:EE:71:BF:0B:90:D0:37:C0:6E:A5:EC:49:A5:6F:1B:35:13:5D
