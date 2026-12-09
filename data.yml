@@ -2890,6 +2890,17 @@ packages:
             issue: GH-4565
             apk:
               sha256: 87df6098ee8b0741161e9c770a39b4e4efa0b8bc6f4a7e289b1a4fadab82429b
+  - package: com.aeriumbrowser.android
+    signature:
+      - fingerprint: |-
+          BD:ED:28:12:DF:1D:31:54:C0:1A:E7:13:89:D4:52:D9:21:00:02:00:D4:66:C1:90:4D:9A:DF:A8:45:68:5D:D4
+          DF:97:B4:42:2A:8E:3B:D4:88:BA:31:C3:29:4A:25:91:BA:74:BC:1F:DF:CB:34:D0:AC:03:B8:81:56:69:3A:4D
+          FC:20:0D:57:1C:59:12:E3:8D:02:A2:CB:82:21:F3:2C:F4:79:34:20:2E:61:2D:CA:76:B5:1E:07:3C:FB:27:4B
+        sources:
+          - name: Google Play
+            issue: GH-9190
+            apk:
+              sha256: 628689228b012f0037aaa316d169e58d8b8053ae957cc9f67e9a1cb957ec4443
   - package: com.aeroshark333.artofearthify
     signature:
       - fingerprint: D9:61:D7:16:56:26:D4:B9:46:D6:FB:0D:CB:38:11:E8:27:AD:F2:C4:BE:32:12:D2:71:DB:82:01:75:E0:55:F2
