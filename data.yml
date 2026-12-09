@@ -35448,6 +35448,14 @@ packages:
             issue: GH-4285
             apk:
               sha256: 2989f32e4ca9e9bd8f071af67951bcbd5e5950073dd3bc8a7b05f31adc27e8f5
+  - package: pl.satel.versacontrol
+    signature:
+      - fingerprint: 0F:F9:55:6B:11:95:14:F5:57:2E:7A:22:7A:47:96:7C:82:CB:F9:E7:2F:C8:B7:C1:7A:2F:87:DD:FB:BB:01:4F
+        sources:
+          - name: Google Play
+            issue: GH-9527
+            apk:
+              sha256: 79d0c112e11aa4f6d9993240abbdf14b87b4979900980535cbcf2162872c7f9a
   - package: pl.solidexplorer2
     signature:
       - fingerprint: C5:CA:43:B9:65:6D:72:80:3E:23:2F:97:08:78:36:62:D3:47:51:A4:D6:A9:F4:C3:77:B2:40:84:27:88:F2:C3
