@@ -18713,6 +18713,14 @@ packages:
             issue: GH-835
             apk:
               sha256: b63b611ba3e05da1234e317761a3151e5941056e780ab85b6248faa177787423
+  - package: com.sophos.smsec
+    signature:
+      - fingerprint: 78:9E:47:EA:40:15:D7:C4:A8:77:04:6A:AF:BE:09:BC:C4:61:1B:4B:66:66:77:23:99:CB:29:BE:BB:03:D7:D9
+        sources:
+          - name: Google Play
+            issue: GH-9341
+            apk:
+              sha256: 4ed78e30863f2a35c63cb0e03d4d825df387b9eed65a69ccee61a21d4e116e19
   - package: com.sosauce.cinnamon
     signature:
       - fingerprint: B8:C8:8B:D4:1B:C8:AC:24:05:1D:15:E7:0D:18:D8:B1:91:9A:26:1E:B8:7F:D8:6D:B6:88:2D:21:92:88:7A:55
