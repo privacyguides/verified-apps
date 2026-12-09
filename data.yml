@@ -8791,6 +8791,14 @@ packages:
             issue: GH-5188
             apk:
               sha256: a9556f51e33f86c2c51846c98e3de3cca3d0e2e48221867dfe160df1a589c24b
+  - package: com.foxeigflash.localtv
+    signature:
+      - fingerprint: B7:F4:61:85:9A:DC:5A:AF:FB:3B:55:4B:7C:28:C5:DE:C1:1A:B1:51:DC:E0:73:04:FC:33:B3:45:1E:CB:C9:70
+        sources:
+          - name: Google Play
+            issue: GH-9377
+            apk:
+              sha256: a08cf7043eac6721e72e401bc5361d6c8ad231a11b3d5a137fb80bb9db7c192d
   - package: com.foxit.mobile.pdf.lite
     signature:
       - fingerprint: 1A:D0:DE:1D:95:54:C5:3F:6C:45:3A:4B:7A:89:1F:11:EF:DE:F0:9B:74:93:C3:8D:BF:A7:3E:4C:4F:94:FC:8F
