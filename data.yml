@@ -21178,6 +21178,8 @@ packages:
             issue: GH-2839
             apk:
               sha256: 3d437b7fcdf6b529b0dabd5b4b3475f2e0e7ab63712e4570611f07121e002339
+          - name: HTTPS Verified Domain
+            issue: GH-9664
   - package: com.ttxapps.autosync
     signature:
       - fingerprint: 25:A9:C8:EA:6D:2D:64:93:EB:CE:25:08:82:5F:4A:4F:6D:D0:6F:AE:87:A0:7D:1C:5A:D9:7A:25:4A:4F:FA:AB
@@ -31402,6 +31404,10 @@ packages:
             issue: GH-7549
             apk:
               sha256: c72d658419d9fb0d253bf0032d85ed646c944b499c7b1f6d9c7f2db728529f58
+          - name: Google Play
+            issue: GH-9664
+            apk:
+              sha256: 30c0828c293de63b12bd29c780ac5c06288f9c7d2e35429235286d63ed71f1f8
   - package: net.asksakis.massdroidv2.tv
     signature:
       - fingerprint: DC:75:3B:B1:44:8A:83:7F:4F:C3:73:1A:47:7B:3E:2B:3F:1C:81:B6:11:EE:C7:84:DF:DC:95:0D:58:16:DD:F1
