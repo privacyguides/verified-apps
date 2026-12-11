@@ -13076,6 +13076,18 @@ packages:
             issue: GH-4374
             apk:
               sha256: 91e4fba7459919f7ceb8861f70a87b110e6b6694d367b65ef27e09b454a74783
+  - package: com.kwasow.musekit
+    signature:
+      - fingerprint: E9:82:34:AB:49:42:2F:A3:32:6C:AD:C2:D9:39:C5:CD:EA:1A:56:E7:59:CA:30:AF:01:A9:EB:71:21:F6:3A:60
+        sources:
+          - name: F-Droid
+            issue: GH-9685
+            apk:
+              sha256: b92bc0f950a6d46d73bde234ab401c50b5eec31b546016398835c30101dafcce
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-9685
+            apk:
+              sha256: af81f0247ef9fa7496f307a113dd7cb9f9a99fd1fac81232f40d4cd5d3572225
   - package: com.kxan.android.weather
     signature:
       - fingerprint: CC:FF:A5:B8:C8:8E:28:FC:B8:85:0F:BA:84:D7:08:04:63:26:CD:0C:C3:17:98:6D:A0:C5:62:FB:49:91:AC:A6
