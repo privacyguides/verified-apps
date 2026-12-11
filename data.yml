@@ -31706,6 +31706,10 @@ packages:
             apk:
               sha256: e88cdcced7aa3dca25e6b9c7a9bdcfad3e3988ee545be951f42bf9441b5e46bf
               link: https://github.com/gsantner/markor/releases/download/v2.16.1/net.gsantner.markor-v163-2.16.1-flavorDefault-release.apk
+          - name: Google Play
+            issue: GH-9696
+            apk:
+              sha256: 50958409a8124ee812df517ed0f72499bb8f98403a45cf20e1d7e2d09e24a0e5
       - fingerprint: 9C:70:03:32:37:DC:46:FE:50:52:E4:20:C6:65:70:8D:E8:B3:10:5B:89:84:28:43:81:89:81:82:6B:7E:EC:9C
         sources:
           - name: AppVerifier
