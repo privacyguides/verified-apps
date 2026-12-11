@@ -6639,6 +6639,14 @@ packages:
             issue: GH-6621
             apk:
               sha256: ed8801301d92dbafcaf74752a97738b97218c0cf6604415187c286f0b1bd4bc4
+  - package: com.daraz.android
+    signature:
+      - fingerprint: 2A:DE:D5:A5:5A:70:48:39:4E:17:EC:5C:DC:97:24:B5:64:03:20:58:18:CE:89:E8:A7:B9:89:9C:FA:A3:97:40
+        sources:
+          - name: Google Play
+            issue: GH-9656
+            apk:
+              sha256: 2b29f34fbd09738b0ac8173bee6d4d4a7be447964d4d4035b6e66dccbda26e9b
   - package: com.darden.mobile.olivegarden
     signature:
       - fingerprint: 6A:AD:F0:F6:CF:A3:48:15:91:F1:48:EE:6A:20:89:63:77:6E:9E:3A:57:96:6F:FD:51:9A:A0:E8:6D:08:E7:EB
