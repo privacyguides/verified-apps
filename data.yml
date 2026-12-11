@@ -27881,6 +27881,14 @@ packages:
             issue: GH-4456
             apk:
               sha256: d42f3b4bd70b0b9d5d63fcf0cdab1afc36db59299edade108ac39e0409eec063
+  - package: in.tickertape
+    signature:
+      - fingerprint: 29:0B:C5:D6:A6:48:65:C8:A7:C9:2D:3A:B1:28:B6:5D:5B:BE:82:F1:B4:96:62:EA:ED:33:20:F0:99:7A:CA:BE
+        sources:
+          - name: Google Play
+            issue: GH-9635
+            apk:
+              sha256: de3f90824774293ba3d6aeb810f4da4c29c4358c45919ab9c1b2852d339a91c4
   - package: info.guardianproject.ripple
     signature:
       - fingerprint: 92:7F:7E:38:B6:AC:BE:CD:84:E0:2D:AC:E3:3E:FA:9A:7A:2F:09:79:75:0F:28:F5:85:68:8E:E3:8B:3A:4E:28
