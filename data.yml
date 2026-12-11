@@ -17895,6 +17895,14 @@ packages:
             issue: GH-7089
             apk:
               sha256: 72ce81bad2f0353481c417bfddf8008fd215ec06190af6cfef1a29c3d205b8fd
+  - package: com.remarkable.mobile
+    signature:
+      - fingerprint: 5E:49:36:43:FA:91:1C:64:9C:81:6B:ED:A4:32:81:85:63:E9:8D:78:8F:BB:78:02:DD:0D:DD:10:3A:B4:A6:4A
+        sources:
+          - name: Google Play
+            issue: GH-9627
+            apk:
+              sha256: 26134313700dbda782c922812a5f9d6cc5265216247aa093aeb40d0dadd47963
   - package: com.remotephone
     signature:
       - fingerprint: DC:75:65:36:18:FA:AD:BD:4A:9B:A9:7E:2B:28:7A:54:FB:54:1A:6F:9F:38:8E:C4:EB:24:E6:AC:FE:EC:0D:CC
