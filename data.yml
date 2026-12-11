@@ -10463,6 +10463,14 @@ packages:
             issue: GH-8446
             apk:
               sha256: 627bfda1a69bf02a0c4c595164e440e7c008ca7ea9fca3ada347eb5b96b03825
+  - package: com.google.android.apps.googleassistant
+    signature:
+      - fingerprint: 7F:7A:E2:92:E8:7D:10:3D:DE:32:74:52:09:BD:E4:7B:A8:F9:B2:F6:32:D4:E8:C9:5B:63:E3:24:3B:31:20:3E
+        sources:
+          - name: Google Play
+            issue: GH-9665
+            apk:
+              sha256: 03c7262364206ee0d19bbedc7f4c286e6f7146a51a55f79b8a91fd9275a986b8
   - package: com.google.android.apps.googlevoice
     signature:
       - fingerprint: |-
