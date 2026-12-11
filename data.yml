@@ -14976,6 +14976,16 @@ packages:
             issue: GH-6402
             apk:
               sha256: 1d4da9e505155b79673dd3cf6e55a8e4fa98593cb6d5830345ec851856d5a3e9
+  - package: com.natfirst.truthin
+    signature:
+      - fingerprint: |-
+          1D:8C:B1:AC:22:A0:CE:2F:80:CD:43:10:D6:44:39:BA:3F:71:E2:96:24:BF:94:10:9C:02:2A:05:BE:B3:EC:0A
+          2D:08:A4:FF:1F:53:80:A5:4E:E0:28:16:81:E2:A5:11:83:AC:99:9F:98:C9:AF:1C:B8:17:1E:45:10:50:9F:43
+        sources:
+          - name: Google Play
+            issue: GH-9637
+            apk:
+              sha256: fb410d1d9e5f363cf705cb196c34d6f74ebc6d67e9ff7971c24b615bb3929e2c
   - package: com.naturalgrocers.app
     signature:
       - fingerprint: BB:99:9C:EB:66:01:97:64:66:5F:9C:11:F5:08:53:A1:57:7D:7F:B3:E0:42:EC:37:41:02:0C:AA:B3:4C:05:24
