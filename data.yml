@@ -31745,6 +31745,14 @@ packages:
             issue: GH-6047
             apk:
               sha256: f1ad2749adb2ee05ce1549a4848bff1a6b455161a1d36fc0f6b4ae45d4f5c318
+  - package: net.hilson.qrieux
+    signature:
+      - fingerprint: 12:F4:FC:AE:46:CC:18:34:AE:A9:E9:7E:72:63:0D:D1:0A:33:1D:B7:FC:4F:CA:36:C2:18:2C:36:0D:5D:7D:EB
+        sources:
+          - name: F-Droid
+            issue: GH-9686
+            apk:
+              sha256: 099e5170ff177c1fe0c50e85e015387b1e84ad87f261e9fa25f36bfc502204a2
   - package: net.i2p.android
     signature:
       - fingerprint: 22:65:8C:C6:9F:48:D6:3F:63:C3:D6:4E:20:41:C8:17:14:E2:74:9F:3F:6E:54:45:C8:25:29:7A:00:DD:C5:B6
