@@ -18775,6 +18775,14 @@ packages:
             issue: GH-9630
             apk:
               sha256: b6a83e567d80604b613f84e11c5a7926744181f019e6308915bf2a85320cca90
+  - package: com.sbi.lotusintouch
+    signature:
+      - fingerprint: 43:57:76:89:1F:2C:A2:14:E3:ED:16:7C:42:F6:0E:47:D9:6F:A4:9E:0C:9E:A7:6D:BD:99:36:FA:54:F1:5F:42
+        sources:
+          - name: Google Play
+            issue: GH-9631
+            apk:
+              sha256: 89994f55093c952c0b59222f5d62257ed9419ec1406ebe5b828602b311023799
   - package: com.sbs.train
     signature:
       - fingerprint: B5:27:33:9F:F8:9D:5E:2A:97:EE:76:D9:3A:7E:77:62:8F:AC:84:FA:2E:75:C1:74:CD:E8:CF:EC:A1:E3:C0:34
