@@ -16574,6 +16574,14 @@ packages:
             issue: GH-6329
             apk:
               sha256: 6f8e47cf7a0df96d5c4fa622169e4c7eec07a37535efccd1566f493ea42d158f
+  - package: com.organum.playscore
+    signature:
+      - fingerprint: 25:12:DA:71:0C:42:ED:AA:AD:84:D4:5B:50:2D:28:B6:A3:16:EA:B0:2E:82:F5:0D:42:0E:C8:CD:27:F5:3D:6C
+        sources:
+          - name: Google Play
+            issue: GH-9687
+            apk:
+              sha256: 387c6ebd0361c57615c46b2e3aa70721db9bae05b26321b9ad8394ad05ab0e69
   - package: com.orgzlyrevived
     signature:
       - fingerprint: 6F:C9:C2:E2:2D:07:D2:5C:E7:7E:2E:96:34:55:05:3C:38:B8:31:8A:1A:24:91:B3:ED:95:D5:0C:BA:85:49:3D
