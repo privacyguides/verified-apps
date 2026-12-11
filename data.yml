@@ -7142,6 +7142,14 @@ packages:
             issue: GH-802
             apk:
               sha256: c394abbbbf65422b0b1bf062ce2c63ccbf238f32a77ba01578c4416b0d9d69ff
+  - package: com.devolverdigital.poinpy
+    signature:
+      - fingerprint: 02:1C:68:8A:D9:31:16:87:6A:A5:87:D1:52:48:91:31:32:3A:7B:F2:15:01:76:10:F5:1D:4F:38:A9:24:C4:EF
+        sources:
+          - name: Google Play
+            issue: GH-9654
+            apk:
+              sha256: 301b3971604cd4a26aae1ea011c8704585036f475b3a6e6b2373181b9c612c6b
   - package: com.devwithzachary.completelinuxinstaller
     signature:
       - fingerprint: C5:32:D7:63:FD:4E:C8:38:FA:11:80:05:D9:EB:51:EC:13:CE:72:16:7D:2B:0A:1A:84:52:CE:36:FC:49:19:9E
