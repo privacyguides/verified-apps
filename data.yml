@@ -23020,6 +23020,14 @@ packages:
             issue: GH-6701
             apk:
               sha256: 78ade24545d9b430b0c6f110261e0fa08e7f98b938c210ec5c5f63cc2f6094ab
+  - package: com.ytheekshana.apkextractor
+    signature:
+      - fingerprint: 03:8F:0B:30:D3:16:A5:C9:14:2D:4F:8A:16:10:C7:47:74:61:E7:E6:ED:FB:2D:1E:D3:CF:A3:94:9B:EB:65:8C
+        sources:
+          - name: Google Play
+            issue: GH-9636
+            apk:
+              sha256: a40e26cb7bad5faea26180bc56313cd584c0b63dafd83e07ec4731604129cf46
   - package: com.yubico.yubioath
     signature:
       - fingerprint: 3E:21:DA:5A:CA:A8:D4:9C:E5:15:B1:C6:D2:A1:90:3B:AE:29:8D:09:11:43:2C:55:E7:5A:19:61:99:F2:B9:A0
