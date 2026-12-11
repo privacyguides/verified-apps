@@ -25258,6 +25258,14 @@ packages:
             issue: GH-7854
             apk:
               sha256: 4f6e56e40271c995b5afb8c21a3be20beecdffd66943cd77a15d7fd7d2d326f5
+  - package: de.zeit.online
+    signature:
+      - fingerprint: 5F:01:AF:61:CB:E5:6E:AE:94:73:4B:BA:FF:A4:19:50:FD:D5:FB:4A:3A:8B:26:E1:1B:51:56:45:E6:62:21:0D
+        sources:
+          - name: Google Play
+            issue: GH-9683
+            apk:
+              sha256: f65a0e19a0d5fcff25643bb429f6e23770c77c2876452ef989570b4f3cc55230
   - package: deckers.thibault.aves
     signature:
       - fingerprint: 12:54:B3:37:CD:99:15:75:57:FA:C4:75:9D:03:69:51:53:34:38:24:05:0E:C1:C9:3B:2D:26:42:C6:66:E4:E2
