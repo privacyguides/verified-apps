@@ -18767,6 +18767,14 @@ packages:
             issue: GH-1586
             apk:
               sha256: a4c7ca3859ae040879007268875ba68b71f6fd7915e6da73ae1076780bf9f71a
+  - package: com.sbi.authenticator
+    signature:
+      - fingerprint: 67:DC:94:51:A9:8A:BA:34:21:D8:0A:7D:DD:60:12:D9:E8:87:6A:7A:87:74:C8:12:56:31:0B:D4:48:86:7E:CE
+        sources:
+          - name: Google Play
+            issue: GH-9630
+            apk:
+              sha256: b6a83e567d80604b613f84e11c5a7926744181f019e6308915bf2a85320cca90
   - package: com.sbs.train
     signature:
       - fingerprint: B5:27:33:9F:F8:9D:5E:2A:97:EE:76:D9:3A:7E:77:62:8F:AC:84:FA:2E:75:C1:74:CD:E8:CF:EC:A1:E3:C0:34
