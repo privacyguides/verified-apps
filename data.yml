@@ -37007,6 +37007,12 @@ packages:
             issue: GH-8236
             apk:
               sha256: 534e3c22efdff10f87add3b4901d179df6ee2cfe4d2503a89060db9be6721214
+      - fingerprint: 20:C6:E4:EC:E8:D9:33:ED:41:25:EF:9A:FD:98:FC:25:72:CC:FB:EC:AA:56:58:88:D5:45:CC:21:39:D6:91:60
+        sources:
+          - name: Google Play
+            issue: GH-9670
+            apk:
+              sha256: b4f62b0521f3fa7054be27ca5b29d0f7420bb006ffd861e1d371aa6d1c282513
   - package: tech.mmarca.openwatch
     signature:
       - fingerprint: 74:63:D9:C8:60:F0:0C:E9:0C:B9:17:36:75:A0:D5:01:56:87:71:0C:BF:A7:12:A6:42:F0:33:46:3C:42:A0:CE
