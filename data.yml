@@ -6426,6 +6426,14 @@ packages:
             issue: GH-7653
             apk:
               sha256: 309a557d523a3e877780bfb4aa9d0e4b62737204f83ada647017ce50ded246b5
+  - package: com.crewmeister.timetrackCM
+    signature:
+      - fingerprint: BD:B7:1E:6E:3D:E9:0C:FC:16:1A:FF:6B:6A:7C:07:2F:6B:FE:CD:E5:05:DE:75:59:32:D4:6A:EE:91:0B:5B:F0
+        sources:
+          - name: Google Play
+            issue: GH-9682
+            apk:
+              sha256: 52120eba45b8d88591ef8ba2ffe28559388afe63b02c310f8bf3d4d906c1288d
   - package: com.criticalarc.safezoneapp
     signature:
       - fingerprint: 81:63:BF:52:BE:C4:12:1C:AF:CD:C2:4E:64:03:B6:32:BB:35:B7:80:D7:FA:2E:45:34:7D:81:B9:8B:9E:32:67
