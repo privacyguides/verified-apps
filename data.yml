@@ -16820,6 +16820,14 @@ packages:
             issue: GH-2773
             apk:
               sha256: 1f34634ef95c87facf4d9a1dcde35791914a69ed4cf69be0a0f36bed5b119bde
+  - package: com.pathao.user
+    signature:
+      - fingerprint: E9:8E:D2:EA:7B:18:99:C8:55:CB:50:2F:36:5A:45:8E:6A:73:D8:D1:8D:04:1D:05:E4:A0:32:2D:5E:DE:B9:C0
+        sources:
+          - name: Google Play
+            issue: GH-9658
+            apk:
+              sha256: acbe45550a4aa4ca55c7deea4a350ab534c0337dd9444a0dd334845c5f904207
   - package: com.patreon.android
     signature:
       - fingerprint: 58:47:49:64:02:54:70:A3:B9:5E:2A:1E:31:90:79:A7:87:18:08:78:AF:89:15:F8:1A:2D:1E:77:68:3A:E2:3A
