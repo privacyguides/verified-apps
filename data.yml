@@ -17270,6 +17270,14 @@ packages:
             apk:
               sha256: a71532d37273ea5d9bd0cb0e1e91ac894e3fd34e3ac2917e7c792425d7a8ca0c
               link: https://github.com/a-ghorbani/pocketpal-ai/releases/download/v1.15.1/app-prod-release.apk
+  - package: com.podcast.transcript
+    signature:
+      - fingerprint: C6:F7:57:4B:91:A9:9A:D2:11:F1:05:A6:39:39:D5:C4:2E:72:68:07:65:94:12:63:DB:CF:A7:29:49:A9:B6:38
+        sources:
+          - name: Google Play
+            issue: GH-9633
+            apk:
+              sha256: e22d5907a29ea77cff986222cfc45a4843f8828ca06474feb556c6afc6e4b412
   - package: com.podverse.fdroid
     signature:
       - fingerprint: C8:56:BB:36:F8:E0:66:15:25:78:87:2B:09:9E:5B:CB:63:E1:00:55:99:38:F7:71:49:B8:21:DC:DA:A1:82:47
