@@ -4440,6 +4440,14 @@ packages:
             issue: GH-8074
             apk:
               sha256: 2a40d3407820184663f76adbe9948213caa6ed4356bd49a8bbfd34a58ebc6933
+  - package: com.bKash.customerapp
+    signature:
+      - fingerprint: A9:6D:62:F6:22:96:EA:00:D8:F1:7B:4C:9F:F8:95:D7:3C:BA:6F:AB:F2:85:B3:C2:59:95:DF:33:C2:A4:6A:BF
+        sources:
+          - name: Google Play
+            issue: GH-9660
+            apk:
+              sha256: d41f33f037744b6d1f557ab01faf8f3eedd83dc3975a125724614cac94c9055e
   - package: com.ba.mobile
     signature:
       - fingerprint: A6:89:C4:47:4B:95:8E:C6:65:87:C1:E7:83:E7:52:FA:67:D9:10:62:D4:56:E0:67:19:47:8C:D8:83:01:3A:65
