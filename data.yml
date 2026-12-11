@@ -24150,6 +24150,14 @@ packages:
             issue: GH-6145
             apk:
               sha256: 0ab23302912b0b3ccd81c6124c5d2647cd65cf3d0b9860ee3c03561842119420
+  - package: de.hochbahn.hvvswitch
+    signature:
+      - fingerprint: F8:1C:0B:BF:23:3B:74:36:BA:51:2F:96:F1:FB:5A:81:A8:86:8A:33:A9:9E:C7:0D:8D:26:A9:A1:B5:06:3D:C6
+        sources:
+          - name: Google Play
+            issue: GH-9684
+            apk:
+              sha256: 3b7a41bee6fd794f468b36c75a8e67b97430eb3e3cdd4088e7a16f48b8282b66
   - package: de.hohnepeople.keepadb
     signature:
       - fingerprint: C5:2B:CD:17:1B:5C:CE:E8:87:F3:C1:6C:C3:A4:74:B3:8B:D9:CC:D7:71:CA:8C:D9:92:F8:2E:4D:17:75:3C:04
