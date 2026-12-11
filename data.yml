@@ -31717,6 +31717,14 @@ packages:
         sources:
           - name: F-Droid
             issue: GH-36
+  - package: net.koalapunch.pikubo
+    signature:
+      - fingerprint: D8:40:3C:C2:FF:1A:33:5E:CE:F7:7F:94:55:3F:23:4B:0A:8D:D7:8E:07:6B:3F:58:0C:BF:E2:8F:51:5A:0C:AD
+        sources:
+          - name: Google Play
+            issue: GH-9671
+            apk:
+              sha256: b3a8be5fde85daff4765327238dae851042584aad9aa4baa5519921d19bec4ce
   - package: net.kollnig.greasemilkyway
     signature:
       - fingerprint: 68:D8:43:DE:49:06:9D:3B:8B:C6:5C:0C:A2:69:01:5F:02:BD:2F:16:0A:2F:74:C0:69:0E:65:69:33:E1:F9:9E
