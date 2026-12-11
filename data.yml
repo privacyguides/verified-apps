@@ -21982,6 +21982,14 @@ packages:
             issue: GH-8231
             apk:
               sha256: 94f4f09a046ac29d05dd67afbde4a4a6108ac8feb32c851c69fc712ec6e01f00
+  - package: com.vivint.vivintsky
+    signature:
+      - fingerprint: F6:4C:44:37:9B:42:67:38:D5:F6:44:5E:1A:66:17:EE:6D:5C:0B:74:6D:CE:B4:E8:93:E4:6C:F2:0F:F7:0B:4F
+        sources:
+          - name: Google Play
+            issue: GH-9626
+            apk:
+              sha256: 9bde69c61c2f1c845316fd790f2ae8b8112d64102a460f6128995dd840c28909
   - package: com.vladpen.cams
     signature:
       - fingerprint: 04:14:F0:F0:AC:59:20:DA:07:1C:7C:19:FE:8D:FD:E5:19:6E:35:B1:57:AD:41:C7:E7:A1:45:D0:B2:CD:CF:26
