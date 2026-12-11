@@ -22303,6 +22303,17 @@ packages:
             issue: GH-2889
             apk:
               sha256: a022a6dbe3e52f4bf9dc098d778139dd1ed73552e8e9fd31a97fc3dbaab5a0a3
+  - package: com.wave.studio.editor
+    signature:
+      - fingerprint: |-
+          78:46:C3:DE:71:0A:E7:E4:C4:BC:3D:E0:2B:21:23:2D:64:CE:3F:B3:91:6C:AC:8E:F4:A6:F6:D0:F3:82:05:C0
+          C0:03:37:61:58:D8:1D:F1:F8:D9:F6:44:46:C4:19:16:E3:BA:79:75:86:46:ED:C9:86:CA:E9:A7:C0:77:3D:33
+          E7:2D:E2:30:9C:97:B7:09:99:E5:60:46:20:96:24:5E:CA:F7:59:92:6F:52:16:2F:04:4D:D6:B9:94:89:1A:B0
+        sources:
+          - name: Google Play
+            issue: GH-9678
+            apk:
+              sha256: ab61fe20285aa0980ccadac4a62d768508124881f0e4566179d7a39f5be238b0
   - package: com.waymo.carapp
     signature:
       - fingerprint: C6:00:DA:FE:48:F6:EE:77:0D:D8:14:26:1B:D4:B6:47:08:BC:19:DD:01:43:22:10:7B:58:E8:36:D8:F2:63:4E
