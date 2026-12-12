@@ -1282,8 +1282,13 @@ domains:
     method: https
     issue:
       - GH-2338
-    checked: "2026-06-23T05:40:35Z"
+      - GH-9717
+    checked: "2026-12-12T05:06:54Z"
     packages:
+      - package: io.ente.photos
+        fingerprints:
+          - 35:ED:56:81:B7:0B:B3:BD:35:D9:0D:85:6A:F5:69:4C:50:4D:EF:46:AA:D8:3F:77:7B:1C:67:5C:F4:51:35:0B
+          - 37:D4:0B:10:3B:BF:86:43:EB:AE:23:B3:BB:73:F8:65:B4:E9:3A:BF:65:45:EF:37:12:8A:4C:EA:5B:C2:7E:2E
       - package: io.ente.photos.independent
         fingerprints:
           - 35:ED:56:81:B7:0B:B3:BD:35:D9:0D:85:6A:F5:69:4C:50:4D:EF:46:AA:D8:3F:77:7B:1C:67:5C:F4:51:35:0B
