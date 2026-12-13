@@ -1135,6 +1135,17 @@ domains:
       - package: com.usaa.mobile.android.usaa
         fingerprints:
           - 28:8C:B7:0D:CF:14:7E:1E:A6:D0:AD:F6:70:F9:3F:17:82:58:42:25:A8:E2:00:73:D2:7A:6C:38:F4:16:DE:1B
+  - domain: mona.deliacheminot.com
+    method: https
+    issue:
+      - GH-9765
+    checked: "2026-12-13T21:31:51Z"
+    packages:
+      - package: com.deliacheminot.mona
+        fingerprints:
+          - BC:40:9D:AC:FB:EC:35:69:9B:8C:E9:37:51:DA:85:92:34:19:A2:A1:E7:1B:3C:50:09:B6:79:AE:FD:FA:56:F9
+          - D2:D1:1D:EA:48:AD:0C:0B:26:05:5A:39:4A:AE:54:EF:CB:83:14:37:7E:C3:E3:2C:67:6F:FA:11:A2:1E:03:3C
+          - E6:80:72:AD:47:A3:42:03:04:1B:2B:42:0B:DB:5E:D5:D1:F4:93:8D:AB:E7:0F:C2:34:CF:7A:CB:1A:7B:11:00
   - domain: monero.com
     method: https
     issue:

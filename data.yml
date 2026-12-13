@@ -6975,6 +6975,8 @@ packages:
             issue: CB-212
             apk:
               sha256: a4abad6ed03fbd99bfaa75fffd3748af944d5a12b0d3da14527f2dd2aad2361a
+          - name: HTTPS Verified Domain
+            issue: GH-9765
   - package: com.delphicoder.flud
     signature:
       - fingerprint: F8:A7:AE:76:A5:E4:A5:AF:3D:74:6F:AF:A3:D5:4A:0A:7E:B8:23:CB:09:4C:E5:C3:2B:25:C7:F0:81:B1:B9:23
