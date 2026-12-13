@@ -35088,10 +35088,6 @@ packages:
               sha256: 576228432fd261ab3d34b30ea9d5a23b3d53022e18c98f5b5e2e18b885988f05
       - fingerprint: CB:84:06:9B:D6:81:16:BA:FA:E5:EE:4E:E5:B0:8A:56:7A:A6:D8:98:40:4E:7C:B1:2F:9E:75:6D:F5:CF:5C:AB
         sources:
-          - name: F-Droid
-            issue: GH-601
-            apk:
-              sha256: eb56aa9ae68b4d4b04e40251d7fe7ea49f97e0c4be5a8384e28d98ee36b9c5e2
           - name: F-Droid (IzzyOnDroid)
             issue: GH-55
             apk:
