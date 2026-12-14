@@ -24315,6 +24315,12 @@ packages:
               sha256: 9b03c0a44d3e6f55580e035abb3f9086c79f199208012cf51c0b1ff512fb8907
   - package: de.kaffeemitkoffein.imagepipe
     signature:
+      - fingerprint: 36:91:F6:EF:66:DB:E3:F7:97:11:84:D3:BB:BC:F2:25:25:44:5B:41:58:AA:63:32:16:34:71:DB:4C:3B:F6:10
+        sources:
+          - name: F-Droid
+            issue: GH-9749
+            apk:
+              sha256: 7967bc32210508dc6a71494c80f04fd947a5317d7b18e01b920503d59a4a4d7c
       - fingerprint: 54:B3:C1:46:F2:C9:CC:D1:FE:23:17:13:20:51:7E:2A:AD:96:66:79:8D:38:3C:52:33:2F:FF:99:40:0A:79:6E
         sources:
           - name: F-Droid (IzzyOnDroid)
