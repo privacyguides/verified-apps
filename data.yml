@@ -36354,6 +36354,14 @@ packages:
             issue: GH-5414
             apk:
               sha256: 728c8b436b225890bc1bc06daa82b653c0a61da50868dd09a65427da857a9370
+  - package: ru.karasevm.privatednstoggle
+    signature:
+      - fingerprint: 13:47:C5:1F:78:D0:56:FB:15:FE:1E:EA:A1:A0:F3:4C:6A:08:E2:BF:E4:BC:E8:EA:1A:1A:BD:3D:B7:E2:C3:FB
+        sources:
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-9758
+            apk:
+              sha256: 7d42277188f9eeb219c203e9dfe894b90664895bc25a3847279ac1786eb6b26e
   - package: ru.netstatus.app
     signature:
       - fingerprint: 58:44:D6:44:B8:93:D2:99:A5:9C:F2:CC:DC:97:93:7E:DD:CA:DC:B6:35:C4:AF:EB:D8:D2:B3:C0:F7:E9:09:33
