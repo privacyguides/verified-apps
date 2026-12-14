@@ -32968,6 +32968,14 @@ packages:
             issue: GH-7363
             apk:
               sha256: fac05c01c87388e5cdc147fcbbf6f4633cd05de546af6013f420f5bf0343538b
+  - package: org.bepass.oblivion
+    signature:
+      - fingerprint: C5:8B:45:EA:F7:1A:46:55:F1:70:17:3B:D6:14:E1:52:49:A9:47:5D:E6:F3:96:9F:BF:0E:A7:41:CE:2B:03:C5
+        sources:
+          - name: Google Play
+            issue: GH-9723
+            apk:
+              sha256: 513b515682b9dc7eee0eb82098b32023a0176981d5f7418c3133b4308b18d257
   - package: org.billthefarmer.buses
     signature:
       - fingerprint: 10:51:3E:8B:9D:F6:B5:8D:2F:6B:83:A3:D9:37:EE:5C:F8:AA:9C:BB:E0:D6:94:39:E7:60:36:0C:A6:86:F0:7D
