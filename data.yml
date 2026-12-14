@@ -9616,6 +9616,14 @@ packages:
               sha256: 36bc747c6b4c1042557a640d9f7bfd4533bb28fafb02f57f6fdec8f84ebc7226
           - name: HTTPS Verified Domain
             issue: GH-8334
+  - package: com.ghostshippublishing.deeprockgalacticsurvivor
+    signature:
+      - fingerprint: 2B:4E:C0:0F:F7:58:52:61:DB:F0:D8:20:C7:CE:28:41:CC:1C:12:CD:CA:CB:04:22:51:A3:CE:55:09:F6:6A:CB
+        sources:
+          - name: Google Play
+            issue: GH-9767
+            apk:
+              sha256: 050d746b04359ddc8450cab566d9593c636f1b7287f1d8208fffa31c65462fa8
   - package: com.ghostsq.commander
     signature:
       - fingerprint: 42:B1:74:15:42:B9:B8:E2:2D:4F:0F:03:36:C9:68:8D:3B:69:5E:EF:1D:79:13:51:35:D5:39:52:1D:7E:8A:20
