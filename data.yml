@@ -17016,6 +17016,14 @@ packages:
             issue: GH-2315
             apk:
               sha256: 44a1b28a06a5187a48f9e6a8ebe4ad9f9cca2a0453adbaf4d3913a8399f030f3
+  - package: com.pentagranm.app
+    signature:
+      - fingerprint: 1C:39:22:0A:EE:DE:F3:06:67:EA:2F:E1:A8:D3:23:57:B1:A4:6E:A5:73:AF:DD:AF:46:95:CF:64:52:31:22:FD
+        sources:
+          - name: Google Play
+            issue: GH-9713
+            apk:
+              sha256: ef836712b5cc13d4f9c00e1ee5e0dc820ebe738801899a99c891fc5f9561cc14
   - package: com.pep1lo.bakerspercentagecalculator
     signature:
       - fingerprint: 76:9A:0F:A3:6F:E7:26:AA:D5:10:E0:B5:C5:7D:F3:F0:01:68:56:07:64:86:16:7F:79:FC:97:F7:93:1A:94:FF
