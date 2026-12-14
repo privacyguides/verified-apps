@@ -36379,6 +36379,14 @@ packages:
               sha256: 7dabc0d1be45c54e5bacf8e47850fc9a407e0f2e48b7281cfb760f271494674a
           - name: HTTPS Verified Domain
             issue: GH-5163
+  - package: ru.sigma.gisgkh
+    signature:
+      - fingerprint: 63:7F:3A:D0:5B:DD:56:7D:64:1D:C3:54:E1:2B:02:FF:F5:91:84:5C:58:6A:B5:FA:1B:05:68:4D:42:DB:49:1C
+        sources:
+          - name: Google Play
+            issue: GH-9743
+            apk:
+              sha256: 3b0c10f90f81bf2312f7c243ee2ea7f0ae40ed50f8f80cac095ad699aab7237b
   - package: ru.tech.imageresizershrinker
     signature:
       - fingerprint: 20:C1:FA:01:28:41:42:36:06:AB:C9:C9:2E:1F:92:DB:98:23:3C:3C:1D:AA:52:E3:38:BD:82:8B:FB:FD:F6:27
