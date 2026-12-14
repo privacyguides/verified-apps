@@ -694,6 +694,15 @@ domains:
         fingerprints:
           - 81:B0:48:87:E8:EB:8A:20:9F:2E:5E:40:42:AD:CF:69:6B:F7:51:E9:9A:BD:BD:A1:32:B6:61:67:FD:CA:94:31
           - C5:6F:50:A8:26:02:9D:BD:89:3A:52:71:03:A2:24:CA:1C:A2:07:4E:D7:9D:EE:E7:6F:AE:18:E1:D6:E6:C7:68
+  - domain: forestapp.cc
+    method: https
+    issue:
+      - GH-9786
+    checked: "2026-12-14T04:54:20Z"
+    packages:
+      - package: cc.forestapp
+        fingerprints:
+          - 8F:63:7A:2A:66:6B:23:76:2C:C9:3D:EE:A4:0C:B3:16:EF:49:1C:36:9E:FF:B3:F8:7B:97:A1:DB:D1:1C:3F:11
   - domain: fortress.jonaharagon.dev
     method: dns
     issue:
