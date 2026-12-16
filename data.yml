@@ -4300,6 +4300,10 @@ packages:
               link: https://gitlab.com/-/project/6922885/uploads/b9f5d827145461a2195699660545160a/AuroraStore-4.8.3.apk
           - name: F-Droid (IzzyOnDroid)
             issue: GH-488
+          - name: Triplebit Apps
+            issue: GH-9835
+            apk:
+              sha256: 8de3fee45516ceff15564606adc63e1032c9460c49521aa0c2fee9065d0424a1
       - fingerprint: 5C:83:C7:67:2B:92:99:55:DC:0A:1D:B8:9A:5E:6A:E4:38:9E:2E:AE:7E:C9:39:95:60:41:69:4E:58:15:F5:32
         sources:
           - name: AppVerifier
