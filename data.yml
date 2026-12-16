@@ -1964,6 +1964,8 @@ packages:
             issue: GH-9008
             apk:
               sha256: 4e997bd733e4aa02709271a94d48818ad1a319d3e4bd9c9acd349f060910fa18
+          - name: HTTPS Verified Domain
+            issue: GH-9786
   - package: cc.narumi.chaldea
     signature:
       - fingerprint: 32:3A:BD:30:AE:C1:C0:15:EF:AF:AA:3C:B1:49:DF:74:26:57:86:30:1B:D6:A9:D9:8A:40:62:A7:A5:A6:1E:99
