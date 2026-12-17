@@ -33693,6 +33693,14 @@ packages:
             issue: GH-4729
             apk:
               sha256: 9e93009a80a604194c80ce99683c54cb0177d17221a5c9141706b858a17e696c
+  - package: org.eehouse.android.xw4
+    signature:
+      - fingerprint: C1:B7:4F:66:08:AF:41:33:AC:51:47:10:A6:0B:97:BB:73:17:02:AB:F7:2B:8F:82:FF:E9:0B:AB:9C:17:1A:63
+        sources:
+          - name: F-Droid
+            issue: GH-9866
+            apk:
+              sha256: b8b638dc09927c86d0a8d3fa43efbf560be1a1e0d83926541add58432c7bf3e6
   - package: org.elnix.dragonlauncher
     signature:
       - fingerprint: 63:06:8D:94:E0:1E:EA:E5:0E:FC:B2:A0:C4:3D:FA:8A:C5:03:A4:21:CD:EA:F3:53:D4:5B:69:AB:93:3C:0A:06
