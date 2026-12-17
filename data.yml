@@ -12123,6 +12123,14 @@ packages:
             issue: GH-3573
             apk:
               sha256: 3b83338613dc529929f2bc0e63f581ac665e8cb70d69cfbc4699c83c98c96ca8
+  - package: com.infinitygames.shapes
+    signature:
+      - fingerprint: 5D:99:D8:12:8D:73:9A:E1:33:0F:34:A4:6E:10:56:69:34:81:50:0B:D4:4F:68:E2:C5:8C:29:B9:FE:E8:EC:CF
+        sources:
+          - name: Google Play
+            issue: GH-9946
+            apk:
+              sha256: b6f7dec35344ef7f04b0688415db1bf18539e6ea8e34b0bafebcd2536aeebb0e
   - package: com.infomaniak.drive
     signature:
       - fingerprint: BF:93:6C:18:D8:B3:B1:0A:14:2A:0A:05:26:FE:9F:44:72:31:95:5E:27:7F:10:10:2D:E6:66:50:5C:E4:FF:C5
