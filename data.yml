@@ -4662,6 +4662,14 @@ packages:
             issue: GH-8274
             apk:
               sha256: 1878ed41096ccb4ccab4223719227da6f5f7bd8ee66fc8cde048338e062e8dd1
+  - package: com.balysv.loop
+    signature:
+      - fingerprint: 10:60:3A:E0:1A:9F:88:27:70:3A:26:87:80:F7:00:05:78:DE:50:3F:84:A4:5B:F6:81:EF:A6:22:E1:C4:C0:55
+        sources:
+          - name: Google Play
+            issue: GH-9945
+            apk:
+              sha256: e8e25c0bb47103d39e2b5abc340736b6279c32515b55a406f73c44ea4bde2f80
   - package: com.bancodebogota.bancamovil
     signature:
       - fingerprint: FC:6B:24:9E:4F:75:A8:1B:51:85:33:6F:F5:A1:11:7A:5B:46:6E:C2:DC:E6:52:A9:49:45:E7:0C:2E:EC:26:10
