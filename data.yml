@@ -17084,6 +17084,16 @@ packages:
               sha256: 81d1759235dcd1ecda78bf0f905641babf6142741356c4e176ca866ec3a1bf00
           - name: HTTPS Verified Domain
             issue: GH-2069
+  - package: com.pbs.video
+    signature:
+      - fingerprint: |-
+          C7:2C:A5:A1:6E:76:AA:41:BB:EA:60:84:5D:49:BB:88:96:9F:0F:1E:B9:F4:BD:3D:49:51:DC:C5:78:A7:A6:2D
+          EB:B7:D1:AD:FD:72:C9:CE:82:27:89:20:68:96:55:03:0D:0C:0A:E4:78:5A:E9:37:B3:DF:24:DD:43:DF:56:4B
+        sources:
+          - name: Google Play
+            issue: GH-9847
+            apk:
+              sha256: 1e372b7f236e97218f0819ab0570333a1dc6af3ea35cff116e75d5e144e969e9
   - package: com.pcapdroid.mitm
     signature:
       - fingerprint: AC:70:11:25:E6:53:18:9B:2B:BA:A7:8F:BA:60:C1:13:6B:88:B8:78:00:78:DB:0D:C4:25:7F:01:9C:81:C9:FE
