@@ -4220,6 +4220,14 @@ packages:
             issue: CB-118
             apk:
               sha256: 58000262bb6fcbab195501cc18d3f46685b06f0d65abb76e168ddf769b898e6a
+  - package: com.att.mobilesecurity
+    signature:
+      - fingerprint: C7:F7:9A:BA:69:D3:A7:5C:FA:4F:A0:35:99:D0:8E:EB:C5:D1:C0:EE:B1:C3:90:CF:6C:A8:79:40:D4:F1:92:AD
+        sources:
+          - name: Google Play
+            issue: GH-9772
+            apk:
+              sha256: 43b5f1168610fe200b984c33325c5ba26269d29ccbadd6fe99550ab2b57917f4
   - package: com.att.myWireless
     signature:
       - fingerprint: C7:F7:9A:BA:69:D3:A7:5C:FA:4F:A0:35:99:D0:8E:EB:C5:D1:C0:EE:B1:C3:90:CF:6C:A8:79:40:D4:F1:92:AD
