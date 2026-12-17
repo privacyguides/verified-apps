@@ -1318,6 +1318,14 @@ packages:
             issue: GH-8003
             apk:
               sha256: 6706928e455dbabdfd51bbbc181f3b5ec0cec4f7863a6bc6e68d1f3284df8891
+  - package: ardash.lato
+    signature:
+      - fingerprint: 91:69:DE:83:C6:D2:C7:7A:E9:D1:E5:57:22:39:25:84:CA:9A:C3:39:A8:E5:5C:AA:AF:B9:67:54:89:9D:33:31
+        sources:
+          - name: F-Droid
+            issue: GH-9873
+            apk:
+              sha256: e3f952792b892d0a7a058d942c86fc82f6b7f25ffe347a210108da9264c16aee
   - package: arrowloop.halleluja.design
     signature:
       - fingerprint: E0:82:9A:4F:37:4D:22:FD:75:34:FE:56:24:F2:3B:DC:9E:BD:47:48:C6:F2:AD:FD:99:4F:6F:11:F5:85:3B:AC
