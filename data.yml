@@ -3237,6 +3237,16 @@ packages:
             issue: GH-9890
             apk:
               sha256: eec384b8c5e4c499928a3c5bc0baed32b1baa5ad57123fcf69cb62cec72f6d97
+  - package: com.airlinemates.dicematch
+    signature:
+      - fingerprint: |-
+          7A:E1:C2:65:9B:63:F0:3E:D6:96:7F:EA:BF:00:52:CB:04:7D:25:A0:58:16:A3:29:92:ED:40:00:94:54:1B:08
+          BD:F9:96:66:FA:AC:B6:6B:65:0A:AA:93:E3:FE:08:E5:57:15:C1:BD:4E:BA:58:4B:F6:2D:97:B5:35:75:92:91
+        sources:
+          - name: Google Play
+            issue: GH-9891
+            apk:
+              sha256: 1aea497a550cf4b01ce5d7017d466bfb6dd7a58c201f913dcdb7ca306d2f52bf
   - package: com.airlinemates.mypets
     signature:
       - fingerprint: BD:F9:96:66:FA:AC:B6:6B:65:0A:AA:93:E3:FE:08:E5:57:15:C1:BD:4E:BA:58:4B:F6:2D:97:B5:35:75:92:91
