@@ -22779,6 +22779,14 @@ packages:
               sha256: 13bc83c4c21973728c0a388bc23e782592fed8ed20c68f18d35ac0330906c8f7
           - name: HTTPS Verified Domain
             issue: GH-2526
+  - package: com.weber.connect
+    signature:
+      - fingerprint: B4:59:79:1C:A1:5F:67:7A:92:23:F9:64:FE:77:0C:9F:CB:87:49:0E:A6:19:9E:D1:70:54:E2:98:64:07:C6:73
+        sources:
+          - name: Google Play
+            issue: GH-9906
+            apk:
+              sha256: 8c06a92c7b0ff8d723d0a63d126b5b35e287661c2d9b689a390b9f878c5bf39f
   - package: com.wegmans.wegmans2go
     signature:
       - fingerprint: 43:BC:14:3B:C9:62:7C:B3:45:FC:8A:F9:40:A1:21:DE:B3:6F:1D:C6:71:62:26:B1:46:2B:E5:2D:73:EB:58:F1
