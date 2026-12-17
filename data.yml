@@ -10200,6 +10200,14 @@ packages:
             issue: GH-1036
             apk:
               sha256: 88289dfff4227f54a00ee1343ea2b5c4debebe97917874a2b2f3b4bd07ed7e0a
+  - package: com.github.premnirmal.tickerwidget
+    signature:
+      - fingerprint: 9B:16:21:0A:0F:F9:06:57:EE:25:F6:95:6B:C3:52:BB:28:8E:0B:E3:9D:25:5D:E5:76:DB:EE:75:39:EE:50:45
+        sources:
+          - name: F-Droid
+            issue: GH-9909
+            apk:
+              sha256: f1058ef0a63146871ecec04fcd82071a20fa49551e7db3433f1cb349a1ac1c2b
   - package: com.github.soundpod
     signature:
       - fingerprint: 49:1C:A2:14:62:80:90:9F:3A:2A:89:9D:45:27:0C:A1:5A:96:36:B0:4E:D6:D4:75:EB:51:77:C0:1A:9A:18:3B
