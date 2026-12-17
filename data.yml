@@ -34288,6 +34288,14 @@ packages:
             apk:
               sha256: 9b24378a3c9b260a28dffe3d9b08d58f69975053a453f824f9cf171273f67d54
               repo: https://app.futo.org/fdroid/repo/
+  - package: org.gamatech.androidclient.app
+    signature:
+      - fingerprint: 4C:8F:4A:50:E5:25:5C:4E:BA:03:83:45:A5:AF:6F:B1:EB:B8:1B:25:7F:2B:BA:BA:CB:2D:B9:AD:2C:64:81:60
+        sources:
+          - name: Google Play
+            issue: GH-9888
+            apk:
+              sha256: 942a00c0a4492b417b423c39deff1ac1ffbf9a88d5e0720cb5b5062f584d0f1c
   - package: org.gateshipone.malp
     signature:
       - fingerprint: E3:40:FD:7A:5F:E9:FA:4D:8D:9F:7B:76:C2:17:1E:5A:A5:C8:FC:B2:43:0E:3A:20:59:FF:E8:BD:90:A1:24:C8
