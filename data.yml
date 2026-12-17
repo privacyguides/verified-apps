@@ -23134,6 +23134,14 @@ packages:
             issue: GH-7952
             apk:
               sha256: 9578c12e36f9e362518d06e32fa4df3ee5c67128d607daba31f3763c37ae2a30
+  - package: com.wixsite.ut_app.utalarm
+    signature:
+      - fingerprint: 69:95:37:26:C4:9C:B9:1F:6B:5F:16:61:15:2C:DD:1D:C9:19:E4:32:96:1A:E3:0D:B7:B0:56:3E:B1:EF:1A:7D
+        sources:
+          - name: Google Play
+            issue: GH-9929
+            apk:
+              sha256: 4d25ac8c55b69f3d373dd32006211420691c8e8ccc2b5619ae27c64d002410b5
   - package: com.wizards.mtga
     signature:
       - fingerprint: F3:1D:80:83:6A:33:E7:2A:37:82:B0:FE:0A:91:64:30:4C:25:61:AC:B0:78:97:15:38:90:E9:BB:44:52:A4:61
