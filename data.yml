@@ -3803,6 +3803,17 @@ packages:
             issue: GH-7396
             apk:
               sha256: 68cb5e47c730d4990f6065d7ebd7ff612891371919a65b8487434c24452720b5
+  - package: com.anthropic.aibo
+    signature:
+      - fingerprint: |-
+          90:21:BB:90:A8:1B:20:20:02:6F:9B:98:55:89:3F:F4:5C:E7:7E:45:E5:62:94:23:A6:1C:14:D0:6D:92:A1:2A
+          DE:0F:4C:D4:67:C3:6B:12:F3:F7:7B:EC:39:69:5F:14:82:98:93:F7:D0:D5:5E:99:2A:80:A4:B1:66:D5:14:98
+          FF:59:D3:5A:AC:21:2C:BC:A5:B5:E5:09:3F:05:25:F4:C8:B1:75:91:AE:90:96:40:D7:9F:44:FF:72:C6:89:F1
+        sources:
+          - name: Google Play
+            issue: GH-9822
+            apk:
+              sha256: f741e0d040be969cdc4e252feeebd8df1c3067351021184c3ec2c2b07b6185c3
   - package: com.anthropic.claude
     signature:
       - fingerprint: 30:5A:1E:8A:43:2E:5E:C0:C6:12:B2:46:53:59:C3:B8:8E:3C:95:D6:25:35:99:AC:60:88:56:2B:81:8B:64:A0
