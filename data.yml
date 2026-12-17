@@ -14250,6 +14250,17 @@ packages:
             issue: GH-4865
             apk:
               sha256: 93f03af0a75603d19029c0cbfadf194834024d55e29da5bc8bcc4bf7d76d4128
+  - package: com.mcdonalds.app
+    signature:
+      - fingerprint: |-
+          0E:E6:A2:F3:5E:B7:B8:91:37:64:F2:68:67:E6:EC:58:71:72:94:BF:8A:74:35:CE:EC:94:10:3F:EF:8D:D3:92
+          55:CB:98:77:9A:0A:5C:68:0A:2B:A6:A3:A5:BB:3D:32:D6:BA:FB:70:40:A3:C6:6B:21:AF:85:53:54:9B:16:51
+          E0:DD:06:E4:9A:39:E3:10:3A:43:95:25:E7:A1:19:B0:2C:BD:7B:CA:AE:66:95:5F:52:34:9D:9E:3F:95:01:EC
+        sources:
+          - name: Google Play
+            issue: GH-9840
+            apk:
+              sha256: 7277604348ec2a98e4ac089f4787aa1e55a461f29ccc111e39eba93aae46d941
   - package: com.mcu.reolink
     signature:
       - fingerprint: 5D:DB:D4:CF:DD:6E:4D:49:4B:64:3B:D1:61:4A:BD:8D:6A:1A:B3:C8:A4:49:E6:DB:E6:D4:7B:ED:A2:DE:C3:44
