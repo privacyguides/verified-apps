@@ -19591,6 +19591,14 @@ packages:
             issue: GH-9861
             apk:
               sha256: 4f238534c4107070699ffc8c912ce54a0a6ba81aeb7a6666dad481746d468262
+  - package: com.sidhant.match3
+    signature:
+      - fingerprint: DD:A2:10:D3:E5:8B:89:40:55:6D:D9:BA:E7:63:F5:C2:B1:67:D5:43:44:3A:8E:12:8F:D6:8F:5C:60:CC:4A:EA
+        sources:
+          - name: F-Droid
+            issue: GH-9875
+            apk:
+              sha256: 7f3ead84546609828606b9ad338be566b36b6dc907fc4a9ae6e49794ec1e8d30
   - package: com.sidhant.path
     signature:
       - fingerprint: 5E:4C:34:03:E1:6C:C6:02:17:D2:9E:89:77:3E:31:65:6A:A7:7F:40:7F:1F:32:10:BD:80:C3:70:E5:41:33:79
