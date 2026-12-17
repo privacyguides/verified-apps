@@ -5843,6 +5843,14 @@ packages:
             issue: GH-7380
             apk:
               sha256: 99f7c9a93147fd747e27875f14056f3539b569bbd144e20793975476ec811f15
+  - package: com.catalinagroup.callrecorder
+    signature:
+      - fingerprint: 90:CE:1B:28:0B:B7:FD:F0:6A:C2:06:35:AF:15:FF:11:E9:7D:0C:7E:EE:AA:A2:95:F2:47:CA:D2:36:EA:1D:3E
+        sources:
+          - name: Google Play
+            issue: GH-9921
+            apk:
+              sha256: 497d66afd857dc2ec49ffafeac2f2d1a8cd04501d75ad1c356d22c234a0b7af7
   - package: com.catawiki2
     signature:
       - fingerprint: 42:B5:EC:2E:CF:D6:E4:37:0A:96:A9:58:1F:E9:C8:BE:0B:F0:44:FE:60:80:E3:D0:BD:FB:74:0D:6D:9B:8C:F1
