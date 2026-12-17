@@ -10194,6 +10194,14 @@ packages:
             issue: GH-5764
             apk:
               sha256: 314510f723973b4ca5444a9e909d4e3b500cc5a95989402bfc8c25fce95b2c65
+  - package: com.github.vatbub.scoreboard
+    signature:
+      - fingerprint: 41:46:F4:15:B5:7E:C3:A0:11:57:5A:BC:4F:75:C4:75:19:43:A6:57:EC:83:CF:0C:CF:9E:91:85:46:79:A3:14
+        sources:
+          - name: F-Droid
+            issue: GH-9879
+            apk:
+              sha256: e537ad9a9792f926dcbaf1866cb90088edddf4053c6cfd5f75626efac1b58ced
   - package: com.github.vauvenal5.yaga
     signature:
       - fingerprint: 70:CD:1E:A0:F1:8E:B5:55:35:A5:94:E5:79:4D:90:E6:B9:3E:F2:5F:C4:1F:69:0A:A3:60:77:85:CB:5B:BD:23
