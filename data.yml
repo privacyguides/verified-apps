@@ -7983,6 +7983,14 @@ packages:
             issue: GH-2719
             apk:
               sha256: 1ba1d1cd7a2289cfccf46837aa9d2be29f5b332d42c5e114f5b9b84b6ab387b2
+  - package: com.ebsco.learningexpress.mobileapp
+    signature:
+      - fingerprint: 2A:6F:80:88:5D:6F:E4:31:FF:58:5F:65:54:F0:96:C8:97:64:6D:D2:BF:2C:EB:65:2E:72:6E:51:25:E3:0C:F5
+        sources:
+          - name: Google Play
+            issue: GH-9899
+            apk:
+              sha256: b776803abd8128de4c9e36f68393b08d5a6e17a25e246eac1e73fce30702ca38
   - package: com.eckey.vizpin.dm
     signature:
       - fingerprint: 43:F6:D7:1E:13:EA:F0:62:BB:9F:D3:4A:0C:6C:D5:B3:BA:A8:AD:14:DE:DC:87:99:23:7F:2F:F9:33:FD:53:DC
