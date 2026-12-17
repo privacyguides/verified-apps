@@ -35127,6 +35127,14 @@ packages:
             issue: GH-7518
             apk:
               sha256: 81838fe385cca6337d0bfaa9669c3755ccacdd0449ac17fe59b2f8c7026c87ca
+  - package: org.mbari.fathomverse
+    signature:
+      - fingerprint: 30:19:85:2E:B8:9D:DA:5A:AD:8B:22:E1:0C:71:CA:20:28:04:D2:16:AD:47:3F:E0:D9:A7:CE:98:E4:8E:01:5A
+        sources:
+          - name: Google Play
+            issue: GH-9940
+            apk:
+              sha256: 54a0011037764263ec871c0c7f8d42e2d79c68c9f5f189aa86bbb5048356dcc8
   - package: org.meetingguide
     signature:
       - fingerprint: 79:D5:76:8B:78:1B:9D:C5:A6:C6:3E:77:D4:57:A0:50:5C:C1:1D:D5:41:3F:13:89:3D:4B:78:09:A1:E9:5D:C7
