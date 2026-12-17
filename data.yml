@@ -10342,6 +10342,14 @@ packages:
             issue: GH-7037
             apk:
               sha256: ce5064f7207085bed0b5327d0a05b42e7cd7207c359942a41965b3e109948afb
+  - package: com.gombosdev.ampere
+    signature:
+      - fingerprint: AD:9B:FC:72:AB:FA:4E:6C:34:DD:14:F3:79:E5:F7:BF:73:37:4C:6D:AC:28:D8:B2:51:C3:AC:D9:00:A9:FA:E2
+        sources:
+          - name: Google Play
+            issue: GH-9812
+            apk:
+              sha256: d8e33b09042e98d83d3aed38d7bb30774461725d18a9c20092dfef77953bbfdf
   - package: com.goodify.matrixtinz.app
     signature:
       - fingerprint: 33:FF:79:E7:46:A8:98:97:FC:32:57:D8:F4:55:4D:F9:8B:1D:82:03:C7:BF:A3:D6:2A:16:FF:16:5F:F1:6B:11
