@@ -172,6 +172,17 @@ packages:
               sha256: 73a7e07376d31e9ab41d3f919275a3880937cb300e2d2c51c23cb8bcaf72908d
           - name: HTTPS Verified Domain
             issue: GH-8182
+  - package: ai.x.grok.bot
+    signature:
+      - fingerprint: |-
+          41:D0:C1:C7:5E:BA:00:EB:33:85:C7:5F:78:97:51:B5:3C:50:F5:6D:4D:58:80:69:46:86:55:E2:48:08:FA:50
+          A3:31:61:73:D7:73:69:BE:21:DD:22:99:05:00:58:B7:96:17:82:77:CD:2C:86:04:15:7C:99:CF:3A:28:FC:00
+          F6:88:72:EC:9F:95:89:4E:CE:A3:7B:F8:D0:96:D3:60:9A:BE:F7:27:65:D9:35:0C:F1:0F:1C:32:31:86:3B:74
+        sources:
+          - name: Google Play
+            issue: GH-9823
+            apk:
+              sha256: fc2ed958abf949d92c2c0e01c3f632628d50d7496eea41a1e28b50a9d8bc5e64
   - package: air.com.hypah.io.slither
     signature:
       - fingerprint: CC:50:D8:E5:45:33:AD:F0:E5:9E:50:8F:40:D3:C3:AB:FD:A8:A8:9E:09:1B:42:8F:4E:67:19:A6:40:D3:FA:F2
