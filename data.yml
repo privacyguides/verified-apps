@@ -24298,6 +24298,15 @@ packages:
             issue: GH-7710
             apk:
               sha256: 5b977ac9e9f425a2dcaeff03ab12312d77d4eacbc775b37e805fa29b3706534d
+      - fingerprint: |-
+          6C:FC:95:AF:7A:7C:78:62:23:15:16:7C:D7:EC:C5:95:E0:3B:57:1B:4D:7E:99:1B:B4:6D:3E:27:87:A2:94:DE
+          80:88:7F:23:3D:DC:9F:74:AC:61:E7:2E:23:C6:5E:00:6D:4F:6E:C2:3D:94:3A:F0:72:CA:D9:ED:95:DB:8A:71
+          93:88:08:0F:03:89:9B:EB:5A:10:4E:15:12:91:3F:FF:15:E2:73:B3:FF:58:0D:AC:2C:59:B2:99:9E:34:23:9C
+        sources:
+          - name: Google Play
+            issue: GH-9773
+            apk:
+              sha256: ed5f8e63a3c0ecdc8a8681b0183bdc5aa6af5588760e8a96e51fe1bc813b7640
   - package: de.jrpie.android.launcher
     signature:
       - fingerprint: 0B:5E:E0:40:00:B2:AB:F0:B2:C3:F8:2C:DA:9D:9A:3F:61:5F:36:43:BB:91:7F:F4:E5:16:27:0A:B5:DC:AF:12
