@@ -2695,6 +2695,14 @@ packages:
             issue: GH-4304
             apk:
               sha256: ec04680742010f647744d59270ed7b11a4b9d7d30514994b9715571ba2d7ec70
+  - package: com.Tableau.TableauApp
+    signature:
+      - fingerprint: 3E:D6:9E:E3:3F:74:3B:17:B5:46:F3:28:B9:B5:8A:63:C5:97:48:EC:A4:0F:F5:D6:7F:CD:D7:BC:7B:8F:4B:34
+        sources:
+          - name: Google Play
+            issue: GH-9841
+            apk:
+              sha256: f942cc409f88dc85aa28bf08da8841b59c8ee1174cbc2f397bfeff1fe0104f9f
   - package: com.TrainHeroic.TrainHeroic
     signature:
       - fingerprint: EB:94:E7:8E:50:A7:B2:16:27:1E:EA:55:2C:25:25:41:03:A0:5B:CE:AA:77:6F:EF:32:0F:5F:98:24:B3:8D:92
