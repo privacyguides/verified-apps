@@ -35176,6 +35176,14 @@ packages:
             issue: GH-3332
             apk:
               sha256: e18e30286b31a23a121a50ab08e98489ec9cf7c0bb5a6f0260571af21563aa00
+  - package: org.pbskids.gamesapp
+    signature:
+      - fingerprint: 22:09:A6:30:B9:BA:8E:8C:DD:75:87:C6:BF:07:78:9F:42:55:A7:27:1F:87:35:FC:CC:63:CC:CB:46:25:C5:14
+        sources:
+          - name: Google Play
+            issue: GH-9849
+            apk:
+              sha256: b933a116e36ba4ae7500bafe6ce16b95ce24a1737a06ddee7ea8e7c44cd40f9c
   - package: org.pocketworkstation.pckeyboard
     signature:
       - fingerprint: AE:1E:4A:A2:AF:A6:B1:FF:A0:3D:C2:A3:86:00:61:04:DA:51:E4:B3:EF:AD:37:6A:19:F1:EE:92:F5:5E:50:BC
