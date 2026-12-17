@@ -19567,6 +19567,14 @@ packages:
             issue: GH-9860
             apk:
               sha256: 093e41ccbf41e0cb6b026645781dfcd2fe8ae949bcf77e0a887ca9dcad348344
+  - package: com.sidhant.bubbleshooter
+    signature:
+      - fingerprint: 9A:9C:1F:19:B0:50:BF:FD:3E:86:0F:41:4F:64:0A:11:FA:7C:08:03:F4:D2:5A:42:E7:B1:D5:08:35:BA:8E:41
+        sources:
+          - name: F-Droid
+            issue: GH-9861
+            apk:
+              sha256: 4f238534c4107070699ffc8c912ce54a0a6ba81aeb7a6666dad481746d468262
   - package: com.sidhant.path
     signature:
       - fingerprint: 5E:4C:34:03:E1:6C:C6:02:17:D2:9E:89:77:3E:31:65:6A:A7:7F:40:7F:1F:32:10:BD:80:C3:70:E5:41:33:79
