@@ -13805,6 +13805,14 @@ packages:
             issue: GH-9334
             apk:
               sha256: f514fc9b6a2bf0cbd455a5043d9e2229de281274ce37fb2b980212af46814349
+  - package: com.lutron.mmw
+    signature:
+      - fingerprint: 6F:3C:C3:B8:CA:3B:FF:D8:81:BB:A9:1E:31:4C:E8:7B:70:57:91:72:AD:08:53:A2:9A:FF:A3:FA:34:2D:98:38
+        sources:
+          - name: Google Play
+            issue: GH-9775
+            apk:
+              sha256: 96d7a6b15983d15c22d9f094a2c392e07d4a729d018c84257d64d9d56b821d9e
   - package: com.m57.hermescontrol
     signature:
       - fingerprint: B5:12:25:8D:20:FD:4E:65:A1:EA:4F:62:62:3B:D4:F1:87:00:C1:CE:48:C3:02:AE:0F:BB:5E:31:73:6D:19:2F
