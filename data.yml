@@ -13703,6 +13703,14 @@ packages:
             issue: GH-2261
             apk:
               sha256: c7b8c698df6296d832365ca6f93becf007e3cba33acede6bd31867dc92336186
+  - package: com.libraryideas.freegalmusic
+    signature:
+      - fingerprint: 0A:4B:D3:4D:9F:5A:43:A1:C6:40:3C:58:26:2E:FA:1E:F4:8D:05:CC:6F:CB:5C:8F:4C:B0:B9:6A:85:70:7D:48
+        sources:
+          - name: Google Play
+            issue: GH-9951
+            apk:
+              sha256: 6659eab2b19e2b0f9f4d5ca6cb9229675269d6c93de9ba4eb8b4e3584c473975
   - package: com.librecrate.app
     signature:
       - fingerprint: 11:F8:60:EE:7A:C1:9B:8D:99:2A:52:BF:11:4A:49:1F:9B:8B:59:80:91:B7:A5:E9:4C:E7:75:B5:0E:6E:69:FA
