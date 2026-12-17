@@ -6338,6 +6338,14 @@ packages:
             issue: GH-2840
             apk:
               sha256: 612e701ef006ab18c8cc65ad99863b001caf821044e2c658f675800978378d67
+  - package: com.conanizer.pockettracker
+    signature:
+      - fingerprint: 2D:29:91:2C:DD:D4:EF:80:97:4F:67:81:F2:F5:E8:B9:2F:9E:ED:E2:C4:EE:49:DD:80:48:13:4C:F9:81:DE:22
+        sources:
+          - name: F-Droid
+            issue: GH-9800
+            apk:
+              sha256: cb070985d0061338bc1b7e0c263ea22c3d62a1c6a1e22419c9bd8ff72f3c287c
   - package: com.concealnetwork.concealmobile
     signature:
       - fingerprint: 90:DC:C6:23:57:30:8C:EE:4D:D6:2D:24:B1:50:15:42:72:BA:B6:C5:0B:30:56:CA:4F:06:C9:BB:C3:4A:A7:4B
