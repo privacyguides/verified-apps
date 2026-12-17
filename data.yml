@@ -30205,6 +30205,14 @@ packages:
             issue: CB-427
             apk:
               sha256: 61d96f4bcfb1f890aa10dd66dbeba55ffcdea8d98be56989360dbbffd0e81f49
+  - package: io.ipinfo.android
+    signature:
+      - fingerprint: 03:11:3F:3A:8D:58:92:8B:4B:37:4A:A0:DE:42:F2:09:28:CE:07:31:ED:F1:4B:DB:AC:51:AE:CC:EA:4F:6C:F3
+        sources:
+          - name: Google Play
+            issue: GH-9824
+            apk:
+              sha256: 0d643c53c5c9747f5f327a54a4075969499d13e18c3133219d5ab744ab6d376c
   - package: io.keepalive.android
     signature:
       - fingerprint: C4:55:67:B7:12:D6:FD:79:79:DF:14:F6:6F:8A:5C:25:85:9E:E2:23:E1:F0:7E:91:5A:7E:EE:20:1C:14:BA:EF
