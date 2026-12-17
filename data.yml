@@ -12782,6 +12782,14 @@ packages:
             issue: GH-9379
             apk:
               sha256: 8485d586bffe66dc389dc27654270b586d543c4c3b97249663bf3813fe37ce6d
+  - package: com.keepa.mobile
+    signature:
+      - fingerprint: 43:32:9E:3A:67:41:5D:EF:40:F3:07:E5:A7:B3:34:34:98:DB:9A:82:1F:43:67:85:D0:A5:48:7C:63:6B:9B:CD
+        sources:
+          - name: Google Play
+            issue: GH-9839
+            apk:
+              sha256: cd0c07bde58aecfc4090de846f86bfa85e1c53fec22967eda8c0e71884bab7fc
   - package: com.kepat.unscopemydata
     signature:
       - fingerprint: 60:80:1D:9F:92:61:8B:30:0B:8A:E0:B4:EF:94:7B:EB:A7:C8:78:85:BF:C2:7D:5E:01:98:CA:D2:19:9B:9A:E6
