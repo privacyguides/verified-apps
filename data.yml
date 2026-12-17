@@ -9263,6 +9263,14 @@ packages:
             issue: GH-6757
             apk:
               sha256: 427799b4f8abb6071428915e663e326c60febc623ebbc67a2cff97f9d43c40af
+  - package: com.france24.androidapp
+    signature:
+      - fingerprint: 8F:72:73:59:4A:81:3E:74:AF:14:7F:4B:79:F5:BD:BA:33:B1:C4:3E:4F:DF:C0:92:40:17:55:91:00:38:EB:1F
+        sources:
+          - name: Google Play
+            issue: GH-9941
+            apk:
+              sha256: b09997786e5f930e46039b251f5f0c9b1caad44e9a85b88392a5a209e2fdb64d
   - package: com.frankenergie.frank
     signature:
       - fingerprint: EE:EF:B1:B3:B4:BA:0B:69:4D:73:E1:63:7B:F7:61:6E:80:A4:9B:F8:21:69:CF:DA:1F:F2:45:BA:6A:0D:34:87
