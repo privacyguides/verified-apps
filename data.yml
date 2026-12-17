@@ -11132,6 +11132,14 @@ packages:
             issue: GH-8131
             apk:
               sha256: 6a20c7c74c53401077011acd303d37140c6c04796a0da5fbfe396a167ecdd0b9
+  - package: com.google.android.webview.beta
+    signature:
+      - fingerprint: 63:9F:C7:F1:C1:68:CB:8A:0D:F3:F6:6F:60:4F:28:29:67:F6:96:E9:1E:D2:86:12:F8:D8:51:1A:37:48:D2:AA
+        sources:
+          - name: Google Play
+            issue: GH-9832
+            apk:
+              sha256: a7edeab0a6272d0112177363b618d4e43a9481c91e0b470ea3c5b7c3dbe967d4
   - package: com.google.android.youtube
     signature:
       - fingerprint: |-
