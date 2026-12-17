@@ -3819,6 +3819,16 @@ packages:
             issue: GH-2185
             apk:
               sha256: 2cda66c742a0a2bbea7d0bddfd931cba210231b33f0368dc94cabe432850dc44
+  - package: com.anydesk.anydeskandroid
+    signature:
+      - fingerprint: |-
+          74:DC:84:52:00:7C:CD:FE:FC:36:6B:65:AD:53:61:A2:55:74:5D:1F:96:2A:35:65:E6:CF:0F:78:76:2D:B3:16
+          C4:F5:78:1D:F5:C7:F2:8E:81:67:D7:E6:9B:ED:E8:AE:A6:87:DA:8E:8D:0B:A4:BC:5F:B7:B2:38:CC:0F:8F:F5
+        sources:
+          - name: Google Play
+            issue: GH-9798
+            apk:
+              sha256: 12610b128cc3c0ea283aa964597d1c04d6c87f4094b9a45449ad488758da46c1
   - package: com.anysoftkeyboard.janus
     signature:
       - fingerprint: 7F:85:11:A4:ED:71:5D:0E:4C:7A:DA:A5:B6:6A:AD:46:34:55:63:7A:60:30:38:83:75:5A:03:DB:7C:F9:53:93
