@@ -20195,6 +20195,14 @@ packages:
               sha256: 9c9e75b65b8e56f867456f737cdf240727cf6b65a52b056bed866d9dfc8f7e7c
           - name: HTTPS Verified Domain
             issue: GH-2711
+  - package: com.squareenix.lis.bts
+    signature:
+      - fingerprint: AE:74:60:1B:B1:59:7F:1D:32:4A:55:2E:F9:A8:91:A0:2A:EA:11:2B:20:80:A4:21:24:CA:5A:07:7A:2B:36:5F
+        sources:
+          - name: Google Play
+            issue: GH-9943
+            apk:
+              sha256: b0df684081827996d688b96fe144274d0cdca9736903d6d4a533bff8d9d973b3
   - package: com.squareup
     signature:
       - fingerprint: |-
