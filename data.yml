@@ -11095,6 +11095,14 @@ packages:
             issue: GH-1883
             apk:
               sha256: 812678d5b46940e3e3578bbd127d60fc9650d057cd44e5de5e8560a67aab80e8
+  - package: com.google.android.diskusage
+    signature:
+      - fingerprint: EE:8C:CE:6A:77:2B:03:95:2F:B4:8D:20:F3:2F:6C:EA:83:49:AE:ED:8E:F6:B5:4E:A7:94:14:38:73:13:64:08
+        sources:
+          - name: F-Droid
+            issue: GH-9926
+            apk:
+              sha256: e72150e183dd7682737a828e9b80d5c1ceb9abf2891e07c97cd3693f9d06f9c2
   - package: com.google.android.gm
     signature:
       - fingerprint: |-
