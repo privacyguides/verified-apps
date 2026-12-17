@@ -2947,6 +2947,14 @@ packages:
             issue: GH-1283
             apk:
               sha256: 28bc5e5fb5fd72d66ddf223a4bef2becd8e062d906355e59f28ff953a8597041
+  - package: com.adobe.scan.android
+    signature:
+      - fingerprint: B6:DD:05:62:25:64:87:FC:D6:C9:8C:DE:13:78:58:EF:50:D9:AD:B9:F9:CD:2F:1C:A5:8C:53:57:EF:DF:0F:AF
+        sources:
+          - name: Google Play
+            issue: GH-9785
+            apk:
+              sha256: ddc90527912496f39db5d95ec69ec02b79480dbff379989e4786a35c2cf12890
   - package: com.adt.adtcontrolalarm
     signature:
       - fingerprint: 5F:CD:C6:E1:B0:20:D4:F0:52:17:F0:5C:BB:1D:AC:F4:35:5D:D9:9B:FB:A4:18:B9:F7:EB:B1:02:0B:30:43:75
