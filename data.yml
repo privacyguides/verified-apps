@@ -13208,6 +13208,14 @@ packages:
             issue: GH-4330
             apk:
               sha256: 00c6a3565959498709a4458f30e540df3f9125d63c55ba4706f44e17d854f492
+  - package: com.kumobius.android.duet
+    signature:
+      - fingerprint: 52:84:B7:25:27:42:A0:2B:04:D4:53:AD:2F:8C:90:0E:06:42:45:5F:D7:C3:BB:50:22:A5:5B:D2:F6:0F:02:E7
+        sources:
+          - name: Google Play
+            issue: GH-9898
+            apk:
+              sha256: ebd13db22dbdde9fef1f64e36e238504ed2e7ba473d6132f0a473cc8962dec7f
   - package: com.kumple
     signature:
       - fingerprint: 15:0B:91:EF:25:64:50:55:28:14:28:9A:4B:23:DA:94:71:28:C1:82:A0:CF:8B:F7:F7:8F:C3:33:79:05:7F:BC
