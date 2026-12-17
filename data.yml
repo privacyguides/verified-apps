@@ -7840,6 +7840,16 @@ packages:
             issue: GH-5182
             apk:
               sha256: d9330cb4d11e61f244eef2c81a5fdd0ebbe1ee0a84bd0673bc53e9c418379be7
+  - package: com.drweb
+    signature:
+      - fingerprint: |-
+          3E:50:86:1A:6C:8B:A4:49:FD:C7:1A:19:01:14:85:68:12:09:C1:5E:DB:1D:5B:17:29:91:C8:BC:20:96:36:74
+          F9:2E:87:21:EF:46:95:91:97:59:4D:F4:BB:6D:97:88:1B:AE:10:4A:73:DA:EA:55:53:6C:24:F7:3D:B0:6A:C0
+        sources:
+          - name: Google Play
+            issue: GH-9927
+            apk:
+              sha256: 47eb62cd2e4afacd9b156329cfdb6ba728fcdbcda31e1b42def7171dab84c6e9
   - package: com.dsalmun.luxalarm
     signature:
       - fingerprint: 32:6C:B2:FD:81:45:4D:4B:8C:88:81:E4:9C:69:78:90:84:94:83:19:D4:DB:83:2F:A7:59:B5:99:8E:59:15:A7
