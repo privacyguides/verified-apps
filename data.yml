@@ -28204,6 +28204,14 @@ packages:
             issue: GH-8792
             apk:
               sha256: e335b054adbdc474687600f59c3f255438b8b4575c4ca7d6fd6b506cda71d75b
+  - package: gov.fema.mobile.android
+    signature:
+      - fingerprint: 34:40:1E:F3:B8:A1:16:97:ED:E6:BC:93:CF:70:5E:53:21:3F:2D:C1:FD:41:31:F9:D5:C9:57:3B:51:C7:AB:16
+        sources:
+          - name: Google Play
+            issue: GH-9939
+            apk:
+              sha256: 97a39808eb9c0d98b4add6376a5c6a00b85706ecc465b3f44125f1a32089e375
   - package: gov.irs
     signature:
       - fingerprint: EF:FE:46:4F:33:B1:5C:5B:B1:0A:DC:EA:75:9B:1A:32:6C:37:D7:4F:1C:4C:56:78:F8:E6:1D:81:3F:85:8C:8A
