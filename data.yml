@@ -13951,6 +13951,14 @@ packages:
             issue: GH-8930
             apk:
               sha256: be7f02c0e27f0698570d1ff660cf6ab00f904a1d637c582f0067f7e50615696d
+  - package: com.main.gopuff
+    signature:
+      - fingerprint: 26:C9:E2:20:35:21:9E:DF:FA:54:FF:12:70:BD:37:2E:D0:28:C5:26:B5:60:E8:5F:82:F2:BD:A6:0B:B0:53:82
+        sources:
+          - name: Google Play
+            issue: GH-9838
+            apk:
+              sha256: 14c6a7cf89c9226578f4d5950ae4398587f2706cf1fd59db86758fc2705f6405
   - package: com.maize.digitalClock
     signature:
       - fingerprint: 06:7C:3E:76:6B:D5:E4:86:72:1D:51:D0:8D:13:AE:3A:AD:E6:07:04:9A:DB:DB:0F:A5:CA:35:FD:0B:C8:A5:9B
