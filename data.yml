@@ -2802,6 +2802,14 @@ packages:
             issue: GH-5870
             apk:
               sha256: e42690cf1ccdfb262427dc202d63ce150abe6f94feb87e26605a3f105da1f8f6
+  - package: com.abtools.chargingtest
+    signature:
+      - fingerprint: B1:BE:22:A5:A1:56:BD:BE:DC:C6:B4:50:F3:54:2C:10:D2:29:B7:03:D1:3E:2D:C4:1A:FA:2C:16:29:F0:36:67
+        sources:
+          - name: Google Play
+            issue: GH-9933
+            apk:
+              sha256: 397d9064bed0beb5c943abc50a40060e61be6fc95c8ffa298452eeb89ce12ae5
   - package: com.accuweather.android
     signature:
       - fingerprint: 46:12:0A:F6:3F:CC:75:CA:58:44:D1:81:A8:7C:66:E2:84:CB:0E:1D:6B:7F:7F:A5:6D:32:54:72:0B:A6:8E:02
