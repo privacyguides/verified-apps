@@ -5707,6 +5707,14 @@ packages:
             apk:
               sha256: 9f2527fa0716dcf5f14dd5f3ab4954f228361efd81da277ccf1d1f1410d2626c
               link: https://github.com/cake-tech/cupcake/releases/download/v1.1.0/Cupcake_v1.1.0_10.apk
+  - package: com.calm.android
+    signature:
+      - fingerprint: 36:BA:42:2F:D6:A0:30:B3:76:31:84:5D:8F:02:F1:5E:55:0A:48:9E:C8:E3:4C:2E:18:BF:67:58:F4:AA:53:3D
+        sources:
+          - name: Google Play
+            issue: GH-9932
+            apk:
+              sha256: 4ebf30342a590e953306f5bd3672b25fcc2da637505714fc1d80f7e70684178f
   - package: com.camerasideas.trimmer
     signature:
       - fingerprint: 09:20:A1:04:84:A7:52:8E:B2:0E:86:62:B9:1C:01:F7:26:3C:BF:72:5A:06:DC:50:7C:99:E3:26:7E:B3:8D:74
