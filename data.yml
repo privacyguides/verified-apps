@@ -15114,6 +15114,14 @@ packages:
             issue: GH-9637
             apk:
               sha256: fb410d1d9e5f363cf705cb196c34d6f74ebc6d67e9ff7971c24b615bb3929e2c
+  - package: com.nathanatos.Cuppa
+    signature:
+      - fingerprint: AA:A7:4D:C5:A3:E8:B4:25:A0:BB:05:E9:F4:09:02:C8:26:5B:F4:FF:81:11:03:BA:88:9F:0D:D6:A4:07:DC:71
+        sources:
+          - name: F-Droid
+            issue: GH-9819
+            apk:
+              sha256: 9dbfe3d07b80b49cc9133e3c8e1266b377d34c3380db1584de6fb30b9c2e033c
   - package: com.naturalgrocers.app
     signature:
       - fingerprint: BB:99:9C:EB:66:01:97:64:66:5F:9C:11:F5:08:53:A1:57:7D:7F:B3:E0:42:EC:37:41:02:0C:AA:B3:4C:05:24
