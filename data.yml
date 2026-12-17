@@ -10551,6 +10551,14 @@ packages:
             issue: GH-5738
             apk:
               sha256: 4d6e196d0cdfa781594a736a5b1e3ef2cf66464c458faa1404ef8fa6d5a40e2a
+  - package: com.google.android.apps.finance
+    signature:
+      - fingerprint: 52:08:42:47:AB:A3:08:CB:08:F4:BE:FC:89:E8:69:CE:3D:C4:CB:CE:23:29:F5:24:A9:BB:3B:10:BF:7D:98:64
+        sources:
+          - name: Google Play
+            issue: GH-9833
+            apk:
+              sha256: ec22fb744a64f86d3552113cbe92f0663b7fd0701a624a8e4620fb5b94e7c651
   - package: com.google.android.apps.giant
     signature:
       - fingerprint: |-
