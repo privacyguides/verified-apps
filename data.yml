@@ -12769,6 +12769,14 @@ packages:
             issue: GH-3215
             apk:
               sha256: d2056c4543995243a4a5373b88628b8295c544fffd7824977879153e5911406c
+  - package: com.kanopy
+    signature:
+      - fingerprint: 2B:2E:BE:D6:FF:E9:C3:0E:E6:0C:6E:79:56:02:14:88:59:65:B5:F8:D5:38:7F:68:4F:E8:8A:3D:92:5D:29:46
+        sources:
+          - name: Google Play
+            issue: GH-9850
+            apk:
+              sha256: 107ee714bcb895fa1043c460f727b813844acb26dae5fc6fb29771c2ed24dd56
   - package: com.kasette.app
     signature:
       - fingerprint: FB:2C:74:3E:5B:5C:F8:8A:42:17:A4:D4:18:4F:79:7B:88:44:89:4C:E9:DE:3C:76:1B:2D:07:0F:B5:9A:C3:66
