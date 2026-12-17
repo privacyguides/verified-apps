@@ -3247,6 +3247,14 @@ packages:
             issue: GH-9891
             apk:
               sha256: 1aea497a550cf4b01ce5d7017d466bfb6dd7a58c201f913dcdb7ca306d2f52bf
+  - package: com.airlinemates.fivedicestars
+    signature:
+      - fingerprint: BB:C7:A6:CC:56:DA:74:E4:ED:43:0B:EA:A9:37:40:6F:E5:D3:CD:A0:90:50:28:FA:26:87:FC:1A:3B:21:86:98
+        sources:
+          - name: Google Play
+            issue: GH-9892
+            apk:
+              sha256: 02f058e97aaf6cf97a6c85d58149cfaabcac4774c8df020816a25b1297bdb096
   - package: com.airlinemates.greedypig
     signature:
       - fingerprint: 4B:AF:9B:BF:A1:BC:40:12:7F:7D:FB:94:B3:D6:C5:BA:EA:7E:D7:7F:45:78:C0:9C:EB:E8:58:5F:BE:9D:A6:C8
