@@ -8103,6 +8103,14 @@ packages:
             issue: GH-1027
             apk:
               sha256: 42e65665cbe26e134a0a0b9ff81756d269f97e566287e03e4f9a46b7281bdf5a
+  - package: com.eis.mae.flipster.readerapp
+    signature:
+      - fingerprint: A7:F8:CF:83:CD:51:AC:F2:06:9E:EC:25:FE:97:08:A9:50:00:E2:A4:3B:8F:D5:25:26:14:45:03:45:97:1E:D7
+        sources:
+          - name: Google Play
+            issue: GH-9900
+            apk:
+              sha256: 78b191e653696ac7a8756afe19f8fe03b6728ba2c4349702399d927d79d7031c
   - package: com.elasticrock.keepscreenon
     signature:
       - fingerprint: BB:95:03:BE:14:86:02:81:33:B3:3E:AB:CE:97:32:10:0E:9A:33:10:65:E3:2F:A2:A0:33:A9:34:98:BA:E6:D6
