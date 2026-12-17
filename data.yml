@@ -19691,6 +19691,14 @@ packages:
             issue: GH-9025
             apk:
               sha256: 46be172d9e3ba646667e1e256540b90f196044e95fee54cd9fb48b2994499e25
+  - package: com.skillsoft.Percipio
+    signature:
+      - fingerprint: CC:6F:86:CE:AE:85:F2:11:F6:7A:7E:C1:FE:20:E8:F1:90:25:1A:A7:67:33:62:10:8B:3D:2F:09:52:77:CB:1A
+        sources:
+          - name: Google Play
+            issue: GH-9842
+            apk:
+              sha256: 47a1f2e3f40248afc9386d175a0240ca967a86261c09f0f8c21b479df0900204
   - package: com.skj.money.swield.expense.tracker.foss
     signature:
       - fingerprint: EB:CD:F6:EA:02:31:59:3E:05:46:41:68:16:E7:2A:5D:24:96:CF:7E:01:5E:9E:C0:D4:E3:B6:41:0A:8F:A9:E0
