@@ -6022,6 +6022,14 @@ packages:
             issue: GH-965
             apk:
               sha256: 221cab1a1741fbdce756a7bda811f575cddb33cb25d555e3fc08f167578aa715
+  - package: com.chewy.android
+    signature:
+      - fingerprint: 1E:10:6C:68:7C:75:EC:73:76:FE:74:35:DF:38:B9:EB:81:46:21:51:47:05:DE:3F:39:DF:EE:61:43:8E:5E:A9
+        sources:
+          - name: Google Play
+            issue: GH-9934
+            apk:
+              sha256: 6ae932d6cf2cb3a85de3e84f957e27d8098605dd5e7bc1bf979df79941dfe2e6
   - package: com.chickfila.cfaflagship
     signature:
       - fingerprint: F2:96:A4:7A:C1:44:15:C8:6D:B2:61:A0:0A:D6:DE:7F:97:3F:42:84:D3:6C:50:45:5F:C8:14:20:18:56:6B:91
