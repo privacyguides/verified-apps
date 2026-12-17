@@ -23631,6 +23631,12 @@ packages:
             issue: GH-2499
             apk:
               sha256: 09c719de42b00750da2d1d4c58ab7e9563821ec400155bca61822a3f3a0a86db
+      - fingerprint: 45:35:B5:2B:52:6F:50:B9:CD:3E:3D:8B:9F:C6:58:BB:95:9A:9F:E8:EE:04:50:15:40:85:E2:8D:4B:00:41:98
+        sources:
+          - name: F-Droid
+            issue: GH-9915
+            apk:
+              sha256: 8ec34f4cd0165298cb77d6c5615d1454da87191579b13a8c72218d4a2375127b
   - package: com.zell_mbc.medilog.fdroid
     signature:
       - fingerprint: 29:E7:94:D3:8B:45:DF:C7:DF:03:93:2A:92:CF:69:E0:EF:03:7E:E1:CD:6E:35:06:DC:82:89:5F:CF:37:9F:0F
