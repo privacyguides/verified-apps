@@ -34897,6 +34897,12 @@ packages:
             issue: GH-1546
             apk:
               sha256: 283f8492a1a6c4e3b80b2caf407914f4f9b20f83308fbfd9927c03851181ad31
+      - fingerprint: D3:50:AC:CD:C3:AA:47:40:BE:F1:DE:D9:5F:6F:46:69:82:E6:97:D7:D3:90:BB:7B:24:5B:12:4F:52:D9:BA:6B
+        sources:
+          - name: F-Droid
+            issue: GH-9852
+            apk:
+              sha256: a2e0a31d2ea1c7ac05331f9a7d305aa11f30b9e124307a75f807282e3e1105c3
   - package: org.mlm.mages
     signature:
       - fingerprint: 4A:ED:2F:69:1D:F6:4A:7B:0F:EA:25:A6:B8:C8:01:83:C6:DC:52:0E:04:9D:AC:01:78:DE:FA:1D:64:72:22:8F
