@@ -21719,6 +21719,14 @@ packages:
             issue: GH-2078
             apk:
               sha256: 267b655dcadb5829ec34ca4180bbc7ae2b49d8a7e7696653ba1e5099ce63b356
+  - package: com.usps.id45833
+    signature:
+      - fingerprint: 07:01:B3:F5:0E:49:B4:A7:C2:37:06:59:96:84:3D:32:D0:78:35:F1:6A:09:D0:BF:1D:12:30:7D:5F:29:40:DD
+        sources:
+          - name: Google Play
+            issue: GH-9810
+            apk:
+              sha256: 09b0df519c69bd799812802c1107a0cea3d6d70536aaa6c8a7c1a30eb73de85b
   - package: com.uvnv.mintsim
     signature:
       - fingerprint: B1:FC:C0:1C:13:BF:7C:BF:51:69:DA:2D:4A:A1:82:86:96:DA:CD:51:D5:D4:C7:0A:62:2F:4C:F1:CF:5F:45:3C
