@@ -37667,6 +37667,21 @@ packages:
               sha256: 4c3a1b92cb7d1cf70c8a4aadd0a67e698aa6e50e988b17d9afb042d42ca8b2ad
   - package: slowscript.warpinator
     signature:
+      - fingerprint: 35:DC:38:F1:E4:6F:82:CA:30:85:AA:A0:5A:F6:14:08:38:72:97:4D:A7:A6:5A:84:86:16:EF:9F:FF:8F:20:7C
+        sources:
+          - name: Direct APK Link
+            issue: GH-3172
+            apk:
+              sha256: a3407632c622c2ef2a730299f729a91d21e2254830e23b0a08d2db22ded2ceae
+              link: https://github.com/slowscript/warpinator-android/releases/download/v1.9/warpinator-android_1.9.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3172
+            apk:
+              sha256: a3407632c622c2ef2a730299f729a91d21e2254830e23b0a08d2db22ded2ceae
+          - name: Google Play
+            issue: GH-3172
+            apk:
+              sha256: ad4513de0ed2759426c1b07d45395a1d27dc6826497945d10fc93dce0efab6ff
       - fingerprint: EB:8C:95:5A:2A:5C:55:7D:61:8D:79:24:DC:0D:DF:C3:81:58:81:EB:93:A6:FA:CD:DD:A8:33:C0:DD:49:C2:37
         sources:
           - name: F-Droid
