@@ -29743,6 +29743,11 @@ packages:
     signature:
       - fingerprint: 64:CA:1F:A3:9D:DF:9E:0E:89:C5:7D:73:FB:68:1D:2A:5B:35:AE:20:F0:71:77:1E:2E:B4:01:B5:03:2E:F1:A9
         sources:
+          - name: Direct APK Link
+            issue: GH-3511
+            apk:
+              sha256: 3b2bf7b2f46bb116b2a75372e1ce08d39518d925d221dbc3519e462c719b81ec
+              link: https://github.com/jqssun/android-display-mirror/releases/download/v0.0.28/app-release.apk
           - name: F-Droid
             issue: GH-3509
             apk:
