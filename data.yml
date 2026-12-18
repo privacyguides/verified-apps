@@ -29734,10 +29734,15 @@ packages:
     signature:
       - fingerprint: 09:55:40:49:4D:53:F4:8C:A0:51:BC:86:C3:92:C4:6E:DB:29:72:5D:A5:59:2B:D8:AF:3C:3D:02:7B:31:66:BB
         sources:
-          - name: Google Play
-            issue: GH-8076
+          - name: Direct APK Link
+            issue: CB-198
             apk:
-              sha256: d0f38f915f7a1f4786933cd00bdab73b65868d84fa3775a0794cfc52b5d97d4b
+              sha256: ba3aa608d891682a098c7834b6198ebc57dec75e4741ddaf3906b136cb96c942
+              link: https://github.com/jqssun/android-helium-browser/releases/download/v150.0.7871.114/150.0.7871.114-1783763679-arm64-v8a.apk
+          - name: Google Play
+            issue: CB-198
+            apk:
+              sha256: a2e4a0be8dc621c5117832fc8f1dd3559c0a5b71a2b53fbd5eb913ec7fc3406d
   - package: io.github.jtrv.quickword
     signature:
       - fingerprint: 53:2B:66:65:53:56:62:4A:74:52:A9:8B:9C:C6:8B:3F:79:08:78:F7:8B:69:5A:74:D1:35:8C:C3:D0:E2:CC:0C
