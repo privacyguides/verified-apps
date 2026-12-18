@@ -12551,10 +12551,10 @@ packages:
       - fingerprint: 24:06:CA:D9:83:B1:C5:A1:D9:9C:5C:D5:06:4F:D3:D7:83:E9:85:02:7A:1C:4C:E9:CE:87:9B:50:ED:3C:08:B6
         sources:
           - name: Direct APK Link
-            issue: CB-97
+            issue: GH-3620
             apk:
-              sha256: 6f58a39296e5d6b2dac48d7d5f77cdfc8bb262bff0feca73dc09955cc5f556c0
-              link: https://gitlab.com/-/project/5252730/uploads/f2cdbbee4dd1ed72d0b478d2cd9e3426/scrambled-exif-standard-release-1.7.14.apk
+              sha256: 7cd8aed39a4ceb1d3e46602fff78bfa2dbbd86dc3dbcd337ebd7eeca7aed3a39
+              link: https://gitlab.com/-/project/5252730/uploads/6d54ffe216769b08ff64bbbed42eef98/scrambled-exif-standard-release-1.7.21.apk
           - name: Google Play
             issue: CB-97
             apk:
