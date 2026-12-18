@@ -694,6 +694,15 @@ domains:
         fingerprints:
           - 81:B0:48:87:E8:EB:8A:20:9F:2E:5E:40:42:AD:CF:69:6B:F7:51:E9:9A:BD:BD:A1:32:B6:61:67:FD:CA:94:31
           - C5:6F:50:A8:26:02:9D:BD:89:3A:52:71:03:A2:24:CA:1C:A2:07:4E:D7:9D:EE:E7:6F:AE:18:E1:D6:E6:C7:68
+  - domain: forestapp.cc
+    method: https
+    issue:
+      - GH-9786
+    checked: "2026-12-14T04:54:20Z"
+    packages:
+      - package: cc.forestapp
+        fingerprints:
+          - 8F:63:7A:2A:66:6B:23:76:2C:C9:3D:EE:A4:0C:B3:16:EF:49:1C:36:9E:FF:B3:F8:7B:97:A1:DB:D1:1C:3F:11
   - domain: fortress.jonaharagon.dev
     method: dns
     issue:
@@ -1135,6 +1144,17 @@ domains:
       - package: com.usaa.mobile.android.usaa
         fingerprints:
           - 28:8C:B7:0D:CF:14:7E:1E:A6:D0:AD:F6:70:F9:3F:17:82:58:42:25:A8:E2:00:73:D2:7A:6C:38:F4:16:DE:1B
+  - domain: mona.deliacheminot.com
+    method: https
+    issue:
+      - GH-9765
+    checked: "2026-12-13T21:31:51Z"
+    packages:
+      - package: com.deliacheminot.mona
+        fingerprints:
+          - BC:40:9D:AC:FB:EC:35:69:9B:8C:E9:37:51:DA:85:92:34:19:A2:A1:E7:1B:3C:50:09:B6:79:AE:FD:FA:56:F9
+          - D2:D1:1D:EA:48:AD:0C:0B:26:05:5A:39:4A:AE:54:EF:CB:83:14:37:7E:C3:E3:2C:67:6F:FA:11:A2:1E:03:3C
+          - E6:80:72:AD:47:A3:42:03:04:1B:2B:42:0B:DB:5E:D5:D1:F4:93:8D:AB:E7:0F:C2:34:CF:7A:CB:1A:7B:11:00
   - domain: monero.com
     method: https
     issue:
@@ -1282,8 +1302,13 @@ domains:
     method: https
     issue:
       - GH-2338
-    checked: "2026-06-23T05:40:35Z"
+      - GH-9717
+    checked: "2026-12-12T05:06:54Z"
     packages:
+      - package: io.ente.photos
+        fingerprints:
+          - 35:ED:56:81:B7:0B:B3:BD:35:D9:0D:85:6A:F5:69:4C:50:4D:EF:46:AA:D8:3F:77:7B:1C:67:5C:F4:51:35:0B
+          - 37:D4:0B:10:3B:BF:86:43:EB:AE:23:B3:BB:73:F8:65:B4:E9:3A:BF:65:45:EF:37:12:8A:4C:EA:5B:C2:7E:2E
       - package: io.ente.photos.independent
         fingerprints:
           - 35:ED:56:81:B7:0B:B3:BD:35:D9:0D:85:6A:F5:69:4C:50:4D:EF:46:AA:D8:3F:77:7B:1C:67:5C:F4:51:35:0B
@@ -1639,6 +1664,7 @@ domains:
   - domain: tryhackme.com
     method: https
     issue:
+      - GH-9629
       - GH-9664
     checked: "2026-12-10T05:07:48Z"
     packages:
