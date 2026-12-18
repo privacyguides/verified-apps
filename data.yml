@@ -18363,6 +18363,19 @@ packages:
             issue: GH-5744
             apk:
               sha256: b113cc6fcc7afdc22ec352f4281b4f882b98315436f27368a2ecdaaf505caf4d
+  - package: com.ravenfeld.panoramax.baba
+    signature:
+      - fingerprint: 5F:06:1B:B3:97:D0:F1:00:C2:82:EE:4A:41:4D:CE:12:A0:97:94:A6:75:E3:B3:8E:DD:1B:4B:27:69:84:FC:38
+        sources:
+          - name: Direct APK Link
+            issue: GH-1492
+            apk:
+              sha256: ccfb735b69f0ca54addbe5de91f06b2213d6cccf4360bf0d28ebf651c95a2340
+              link: https://gitlab.com/api/v4/projects/64819359/packages/generic/my_package/1.22.0/baba_1.22.0_arm64-v8a_release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-1492
+            apk:
+              sha256: 3a1029b3cfd0cce26141e48361a8b1975feaffa03be69684f25d4b0b1ede6b43
   - package: com.rawcam.app
     signature:
       - fingerprint: E6:CB:3D:3D:C3:C3:1C:4F:FB:CC:5A:2B:95:D7:18:75:C1:86:1E:E2:B1:7D:DC:3E:59:14:71:C2:74:BD:97:68
