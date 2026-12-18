@@ -14486,10 +14486,15 @@ packages:
     signature:
       - fingerprint: 5C:A7:32:AB:1F:65:7D:D9:E4:BE:FF:08:40:A8:B9:D1:9C:59:C3:0D:E3:AD:CF:4B:E6:A2:92:72:26:C1:1F:4F
         sources:
-          - name: Google Play
-            issue: GH-761
+          - name: Direct APK Link
+            issue: GH-3396
             apk:
-              sha256: 8a2d2b38dfbac371ff5276e6554fee86898bf60c573f05d23434195e5e221b82
+              sha256: 3b0a02ea0cdb2a9334692011b81ea7addb79fcfa98a70bcfcf41f19e8138596d
+              link: https://releases.mattermost.com/mattermost-mobile/2.42.0/782/Mattermost-arm64-v8a.apk
+          - name: Google Play
+            issue: GH-3396
+            apk:
+              sha256: 6afc0ac87571b99ee61b9fd6e1db283fe44f466a78d18efb88e8a421e363432d
   - package: com.mattermost.rnbeta
     signature:
       - fingerprint: 1E:C6:51:D6:8A:51:63:EF:4D:2B:BA:3B:E6:BC:A4:A1:8C:DF:2F:C1:F5:32:AB:0D:66:20:DC:95:6A:44:34:D7
