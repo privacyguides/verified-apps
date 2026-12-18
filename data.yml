@@ -23687,10 +23687,10 @@ packages:
       - fingerprint: 3E:21:DA:5A:CA:A8:D4:9C:E5:15:B1:C6:D2:A1:90:3B:AE:29:8D:09:11:43:2C:55:E7:5A:19:61:99:F2:B9:A0
         sources:
           - name: Direct APK Link
-            issue: CB-11
+            issue: GH-3076
             apk:
-              sha256: eb78736a5f97c028d9a83bbd034238bc8a9fdc5b55f68df89d62bfa9145fc252
-              link: https://github.com/Yubico/yubioath-flutter/releases/download/7.3.2/yubico-authenticator-7.3.2-android.apk
+              sha256: a6fe404c875216880e912b5f1c77bc0ea00e503c73e748db0365a469ddcc41b8
+              link: https://github.com/Yubico/yubioath-flutter/releases/download/7.4.1/yubico-authenticator-7.4.1-android.apk
           - name: Google Play
             issue: CB-11
             apk:
