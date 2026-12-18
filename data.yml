@@ -29714,6 +29714,11 @@ packages:
     signature:
       - fingerprint: 64:CA:1F:A3:9D:DF:9E:0E:89:C5:7D:73:FB:68:1D:2A:5B:35:AE:20:F0:71:77:1E:2E:B4:01:B5:03:2E:F1:A9
         sources:
+          - name: Direct APK Link
+            issue: GH-3506
+            apk:
+              sha256: 5aa9605ff6c913e808d97dee52378985dc7ee33765f490076cae29cefc9bacd5
+              link: https://github.com/jqssun/android-airplay-server/releases/download/v0.0.26/app-release.apk
           - name: F-Droid
             issue: GH-3505
             apk:
