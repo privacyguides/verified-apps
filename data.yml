@@ -21533,6 +21533,11 @@ packages:
     signature:
       - fingerprint: B4:CB:83:B4:DA:D9:9F:99:7D:BE:87:2F:01:3A:A1:6C:14:EE:C4:1D:16:70:21:F3:71:F7:E1:33:0F:27:3E:E6
         sources:
+          - name: Direct APK Link
+            issue: GH-2355
+            apk:
+              sha256: e0d32d2123532860f97123d927b1bb86c4e08e6fd8a48bfc6b5bee0afae9ebd5
+              link: https://github.com/topjohnwu/Magisk/releases/download/v30.7/Magisk-v30.7.apk
           - name: F-Droid (IzzyOnDroid)
             issue: GH-5631
             apk:
