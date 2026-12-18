@@ -5407,10 +5407,15 @@ packages:
     signature:
       - fingerprint: 9C:2D:B7:05:13:51:5F:DB:FB:BC:58:5B:3E:DF:3D:71:23:D4:DC:67:C9:4F:FD:30:63:61:C1:D7:9B:BF:18:AC
         sources:
-          - name: Google Play
-            issue: GH-5929
+          - name: Direct APK Link
+            issue: GH-2987
             apk:
-              sha256: 4b0a6dc69571e30057a819a50159242405941c89520fc781f506cd14fff06c46
+              sha256: 407520866be0f0f201fb75d2a8c70079df711f06bc99fd0bc8414a044b1a8db8
+              link: https://github.com/brave/brave-browser/releases/download/v1.94.41/Bravearm64Universal.apk
+          - name: Google Play
+            issue: GH-2987
+            apk:
+              sha256: cc2e05bf4e9db04d209fe246568cc4058c239fd72e8fab5c1815eafb8fce7309
           - name: HTTPS Verified Domain
             issue: GH-5929
   - package: com.breboucas.portuguesparaviajar

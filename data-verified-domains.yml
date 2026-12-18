@@ -405,7 +405,8 @@ domains:
     issue:
       - GH-2069
       - GH-5929
-    checked: "2026-11-25T07:15:55Z"
+      - GH-2987
+    checked: "2026-12-18T19:52:04Z"
     packages:
       - package: com.brave.browser
         fingerprints:
