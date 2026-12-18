@@ -25333,6 +25333,19 @@ packages:
             issue: GH-5662
             apk:
               sha256: 9024fa2778281837fe257d32bbad817f0752fc8bc4e4ca33a73a20670a435726
+  - package: de.reimardoeffinger.quickdic
+    signature:
+      - fingerprint: 3C:AD:69:90:CC:8A:1D:CC:A3:75:67:34:69:48:24:2F:0C:BD:19:77:D3:AE:62:2E:E9:61:73:72:D9:57:ED:BC
+        sources:
+          - name: Direct APK Link
+            issue: GH-1395
+            apk:
+              sha256: b2d641a66d95f757170f1b2189d56671c248b60e9e215e9971a6fb0d26e7819d
+              link: https://github.com/rdoeffinger/Dictionary/releases/download/v5.8.2/Dictionary-v5.8.2.apk
+          - name: Google Play
+            issue: GH-1395
+            apk:
+              sha256: a8085cfcb1e5d5df4622c4ed266005b4e325527cf9a024a0a3d4fd02e2ca2f9e
   - package: de.rossmann.app.android
     signature:
       - fingerprint: 17:D2:C7:65:FD:56:2F:4B:25:4F:1E:BB:95:74:30:2A:39:04:B1:73:99:1D:56:E8:8E:91:78:62:F1:2D:C2:74
