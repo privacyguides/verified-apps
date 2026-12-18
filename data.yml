@@ -22203,6 +22203,11 @@ packages:
         sources:
           - name: AppVerifier
             issue: GH-734
+          - name: Direct APK Link
+            issue: CB-16
+            apk:
+              sha256: 0c4efad049af622c994a3a7d0e6a0deb291e743cf8dde88bf8cc1669de48020d
+              link: https://media.steampowered.com/apps/steam-android/steam-3.10.9.apk
           - name: Google Play
             issue: GH-734
             apk:
