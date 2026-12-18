@@ -12567,6 +12567,17 @@ packages:
               sha256: b5edea35c0b3cb22675aa79fa0f920e17e2c35d31e19d8121d7e0e68c9c0e5d8
   - package: com.jarsilio.android.waveup
     signature:
+      - fingerprint: 24:06:CA:D9:83:B1:C5:A1:D9:9C:5C:D5:06:4F:D3:D7:83:E9:85:02:7A:1C:4C:E9:CE:87:9B:50:ED:3C:08:B6
+        sources:
+          - name: Direct APK Link
+            issue: GH-3622
+            apk:
+              sha256: 610e40eea535998ff521685b7bdc2f998b59b67816e9e1152524d20fae702ef2
+              link: https://gitlab.com/juanitobananas/wave-up/-/releases/v3.2.30/downloads/wave-up-standard-release-3.2.30.apk
+          - name: Google Play
+            issue: GH-3622
+            apk:
+              sha256: 9774afe911f103793c173b886a6b0ea511ec8fb97c4d4e15410647dec225f138
       - fingerprint: 76:BA:3A:A3:78:60:41:F0:F2:64:8F:28:78:21:F1:05:5C:07:1E:AE:E0:7A:A4:CF:7B:62:11:43:59:FF:48:5A
         sources:
           - name: F-Droid
