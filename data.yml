@@ -25606,6 +25606,17 @@ packages:
               sha256: 7f1a4eb2909afdda4abb09dab942b18a192e9c9ceb56083b6a79b64ec507ea87
   - package: de.tadris.fitness
     signature:
+      - fingerprint: 53:CB:FC:6B:E7:12:2F:7C:D2:FA:54:76:37:55:A1:FC:00:94:96:E1:57:07:FF:92:F2:98:EB:9F:7F:7B:58:FC
+        sources:
+          - name: Direct APK Link
+            issue: GH-1386
+            apk:
+              sha256: 0db3661934b6107f1256e840431230f052670b528f9a99ff32905f2803f2faa6
+              link: https://codeberg.org/jannis/FitoTrack/releases/download/v15.6/15.6.apk
+          - name: Google Play
+            issue: GH-1386
+            apk:
+              sha256: 6c186c5d6a6eff3df24cbb7d5781caf80e08dd3209549afb33a3efffa8d908a7
       - fingerprint: D6:0B:C3:DC:52:63:65:EA:58:83:B4:21:30:6A:A0:B5:0B:AD:E5:9A:ED:50:80:F1:07:0F:11:8F:E3:B7:F7:8E
         sources:
           - name: F-Droid
