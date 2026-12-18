@@ -2242,10 +2242,15 @@ packages:
     signature:
       - fingerprint: 35:5B:E2:C3:8E:C6:73:83:C1:02:FB:E0:3E:84:C4:BC:3E:6F:89:06:F8:D3:66:91:4F:84:52:82:08:13:2A:EE
         sources:
-          - name: Google Play
-            issue: GH-987
+          - name: Direct APK Link
+            issue: GH-3366
             apk:
-              sha256: ff952c37fbf0f669db43516533f19ceee4938a47940bbe32f7080f5cfc29e36f
+              sha256: c8259a3b013cf6cffba0da9088543521ec35e6ba69201b4b8976bf07a9f151ce
+              link: https://github.com/deltachat/deltachat-android/releases/download/v2.53.0/deltachat-gplay-release-2.53.0.apk
+          - name: Google Play
+            issue: GH-3366
+            apk:
+              sha256: cd538482c6327e36009873d25c42e112ec7e3d20c3a9cbf2843447111c1a5ad7
   - package: chat.delta.lite
     signature:
       - fingerprint: A2:ED:51:6B:AB:C5:8B:3E:DD:FD:35:3A:11:A9:DA:98:1B:4D:4C:A6:EE:C8:F1:98:7D:B3:28:8C:DF:51:F0:6A
