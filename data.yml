@@ -14560,6 +14560,21 @@ packages:
             issue: GH-4865
             apk:
               sha256: 93f03af0a75603d19029c0cbfadf194834024d55e29da5bc8bcc4bf7d76d4128
+  - package: com.mc.xiaomi1
+    signature:
+      - fingerprint: |-
+          A0:50:D8:FD:35:B1:6E:C1:D8:93:C3:B9:01:53:A4:DD:87:E5:74:FD:02:D3:65:F7:52:8F:1F:F1:D9:56:C2:78
+          F4:40:3A:4A:C1:A6:F2:C9:E6:AF:4D:DC:C4:16:BD:A3:E7:68:BC:66:B6:56:4F:08:88:D5:23:26:AA:FF:D5:C4
+        sources:
+          - name: Direct APK Link
+            issue: GH-2245
+            apk:
+              sha256: fe8e38f98778b0553cb168946f1330ab9842dbeebceb1c7b012a49c483aff946
+              link: https://mibandnotify.com/downloads/apk/com.mc.xiaomi1.apk
+          - name: Google Play
+            issue: GH-2245
+            apk:
+              sha256: e8d5842a0333c22b730e79fdfe5bd4dba296cb74d6238e6f8c65299736227f5a
   - package: com.mcdonalds.app
     signature:
       - fingerprint: |-
