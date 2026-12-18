@@ -36095,6 +36095,14 @@ packages:
             apk:
               sha256: 79a6627c546cdbc8b1890cd241bb85f251fc287cfddba76293846a08dd562d23
               link: https://dist.torproject.org/torbrowser/15.0.14/tor-browser-android-aarch64-15.0.14.apk
+  - package: org.torproject.torbrowser_alpha
+    signature:
+      - fingerprint: 15:F7:60:B4:1A:CB:E4:78:3E:66:71:02:C9:F6:71:19:BE:2A:F6:2F:AB:07:76:3F:9D:57:F0:1E:5E:10:74:E1
+        sources:
+          - name: Google Play
+            issue: CB-142
+            apk:
+              sha256: 06611e0790ed19cb4ac7bcdfcf6c7d94706cc0888756623533d66af20ff2a6dd
   - package: org.torproject.vpn
     signature:
       - fingerprint: 77:C3:CA:03:39:B2:10:64:59:48:67:FB:95:23:66:0D:7C:74:B2:60:1C:19:31:25:05:16:D5:F2:B3:4C:F5:E2
