@@ -23215,6 +23215,17 @@ packages:
             issue: GH-3393
             apk:
               sha256: 213aec73871210e267b96fd287a9f30dee179805a5c23b9fe9b487d0afd9b085
+      - fingerprint: 16:26:E3:F8:5D:FD:84:34:F7:86:66:44:48:61:F4:E5:C8:FB:37:7A:28:4C:1C:30:4C:B9:D5:85:28:8F:A3:52
+        sources:
+          - name: Direct APK Link
+            issue: GH-3394
+            apk:
+              sha256: 71f2852df7bc5a2cfdd3d991daf2947c5d2fd324d0cbad2c51906d0a53d76153
+              link: https://github.com/wireapp/wire-android/releases/download/v4.29.1/com.wire.android-v4.29.0-16041-prod-compatrelease.apk
+          - name: Google Play
+            issue: GH-3394
+            apk:
+              sha256: b7710eb36d57480851290581fb876439f3313cf384771da3ea2b5a7ffbb9527f
   - package: com.wireguard.android
     signature:
       - fingerprint: 84:A1:3F:A2:C4:E0:06:4B:0C:11:65:4B:8A:86:57:4B:7A:9B:93:52:A3:83:4C:EE:32:45:5B:06:1C:3D:41:27
