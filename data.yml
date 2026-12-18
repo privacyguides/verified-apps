@@ -11687,6 +11687,14 @@ packages:
             issue: GH-3534
             apk:
               sha256: 36c78cd832840a58b334e8858e7fe10de4f30b73777d2c34472416cadda5d5ae
+  - package: com.halfbrick.fruitninja
+    signature:
+      - fingerprint: C3:E0:EF:6A:2F:0A:B9:78:A9:BB:EA:30:AF:5E:21:6A:81:40:03:7A:B9:34:9C:AD:AD:BD:34:86:2C:F3:16:B9
+        sources:
+          - name: Google Play
+            issue: GH-3587
+            apk:
+              sha256: 11240e97ff09e7366a0a55163927c72514e69e5bc0858cd9e56c7f743509d7ff
   - package: com.halfbrick.jetpackjoyride
     signature:
       - fingerprint: 8B:33:A6:B6:E9:BD:64:E2:83:BC:34:8D:E7:74:1A:38:3A:30:37:D5:62:9B:FB:89:AA:27:C6:7D:CF:2D:DC:29
