@@ -14128,6 +14128,19 @@ packages:
             issue: GH-9775
             apk:
               sha256: 96d7a6b15983d15c22d9f094a2c392e07d4a729d018c84257d64d9d56b821d9e
+  - package: com.m2049r.xmrwallet
+    signature:
+      - fingerprint: 96:7C:A1:93:0C:19:F3:83:A4:37:29:A0:59:CD:21:72:78:55:F7:8C:D5:E0:D9:88:2F:78:01:89:FE:1D:8C:F1
+        sources:
+          - name: Direct APK Link
+            issue: GH-1569
+            apk:
+              sha256: 0b31ad7f0b1f677daa6dfeff95730241222467c33c4465469c7a0d820beb260a
+              link: https://github.com/m2049r/xmrwallet/releases/download/v4.1.7/monerujo-4x1x7_universal.apk
+          - name: Google Play
+            issue: GH-1569
+            apk:
+              sha256: e21269a0f92dd6b17e68fd690aca3a7cfa1f50e9d5a8d3570e200fde5a5f97e1
   - package: com.m57.hermescontrol
     signature:
       - fingerprint: B5:12:25:8D:20:FD:4E:65:A1:EA:4F:62:62:3B:D4:F1:87:00:C1:CE:48:C3:02:AE:0F:BB:5E:31:73:6D:19:2F
