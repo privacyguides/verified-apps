@@ -32685,6 +32685,21 @@ packages:
             issue: GH-9344
             apk:
               sha256: cf95f23b9f28864903c3bc68fe51a65fd80e9851c678cc29fef6240e4c6c1583
+  - package: net.osmand
+    signature:
+      - fingerprint: D1:92:F4:FF:FF:F2:FA:E3:7F:28:21:E4:CA:44:F4:CB:E2:48:3E:7F:FA:24:A8:47:20:43:F6:85:DD:5B:ED:27
+        sources:
+          - name: Direct APK Link
+            issue: GH-1578
+            apk:
+              sha256: 96c3e7b9fb0db280e59d65d27948a48a61e19541d287ee66b02016609a899b6f
+              link: https://download.osmand.net/releases/net.osmand-5.3.9.apk
+          - name: Google Play
+            issue: GH-1578
+            apk:
+              sha256: 245cfd3dc8d71de3b0217bb708fd79821a31a48633eb009285d465a17652beab
+          - name: HTTPS Verified Domain
+            issue: GH-1578
   - package: net.osmand.plus
     signature:
       - fingerprint: 38:29:4E:AA:C9:5C:3B:B5:A9:94:69:2C:D7:75:8F:8B:CD:BF:FB:40:81:9A:F6:E8:06:EB:7F:E4:82:32:4D:CD
