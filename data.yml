@@ -23648,10 +23648,15 @@ packages:
     signature:
       - fingerprint: 3E:21:DA:5A:CA:A8:D4:9C:E5:15:B1:C6:D2:A1:90:3B:AE:29:8D:09:11:43:2C:55:E7:5A:19:61:99:F2:B9:A0
         sources:
-          - name: Google Play
-            issue: GH-768
+          - name: Direct APK Link
+            issue: CB-11
             apk:
-              sha256: a316bac2a81571558c03cf76b0306c9079ba462769d90096057a260eb2f56a5b
+              sha256: eb78736a5f97c028d9a83bbd034238bc8a9fdc5b55f68df89d62bfa9145fc252
+              link: https://github.com/Yubico/yubioath-flutter/releases/download/7.3.2/yubico-authenticator-7.3.2-android.apk
+          - name: Google Play
+            issue: CB-11
+            apk:
+              sha256: 1502a92b07c391ef342b4c92c853f7e1e962fc8481600886a984903835c784f6
       - fingerprint: D8:67:8C:5E:E2:C5:E8:F8:0D:5D:24:F6:64:D8:6E:F3:F8:ED:69:19:14:89:D5:4D:66:49:5F:76:6A:25:6D:47
         sources:
           - name: F-Droid
