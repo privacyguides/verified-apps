@@ -35382,6 +35382,19 @@ packages:
             issue: GH-214
             apk:
               sha256: 790262c5f44a5988721e7c32d33f5eaa3213e75a503e569f90dd7dd4e1dcd698
+  - package: org.mozilla.fenix
+    signature:
+      - fingerprint: 50:04:77:90:88:E7:F9:88:D5:BC:5C:C5:F8:79:8F:EB:F4:F8:CD:08:4A:1B:2A:46:EF:D4:C8:EE:4A:EA:F2:11
+        sources:
+          - name: Direct APK Link
+            issue: GH-2011
+            apk:
+              sha256: 10dffe3cdc97c64a4886a5f6ed7a953894e3b0e90a44b5552ba1141b143e146f
+              link: https://archive.mozilla.org/pub/fenix/nightly/2026/06/2026-06-18-09-42-18-fenix-154.0a1-android-arm64-v8a/fenix-154.0a1.multi.android-arm64-v8a.apk
+          - name: Google Play
+            issue: GH-2011
+            apk:
+              sha256: ed107149e62d90d8285fd5e501e6df5ff22bd2506ad35b451876524d349244ea
   - package: org.mozilla.fennec_fdroid
     signature:
       - fingerprint: 06:66:53:58:EF:D8:BA:05:BE:23:6A:47:A1:2C:B0:95:8D:7D:75:DD:93:9D:77:C2:B3:1F:53:98:53:7E:BD:C5
