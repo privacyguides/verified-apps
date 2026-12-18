@@ -25469,13 +25469,13 @@ packages:
       - fingerprint: BA:61:B8:8F:0F:43:64:00:6F:A6:DB:84:B2:B9:2F:A6:19:12:A0:27:71:65:9B:20:7C:41:27:21:04:C2:E5:C4
         sources:
           - name: F-Droid
-            issue: GH-853
+            issue: GH-3977
             apk:
-              sha256: 11f2656b336b11b1f3e1b422dfec68605abce6591a91236749a50905fc9e9448
+              sha256: ea864067f2638248d1b47a0ec23fb366060c10bec1556c4683a27129fd712e87
           - name: Google Play
-            issue: GH-853
+            issue: GH-3977
             apk:
-              sha256: 8fa68638aeb80f277eaf23181ea628c6ceaeff4f35358b40bee71d99f7b11eaa
+              sha256: 72936193745f8470bccc50c7110de24856711454ddc960dad650cf4c49853cbd
   - package: de.schliweb.makeacopy
     signature:
       - fingerprint: AE:32:2D:3F:B7:1A:FE:21:DF:47:27:E3:7A:5C:68:03:51:1D:5A:2F:E1:FC:31:35:43:0C:EE:06:99:FA:1B:34
