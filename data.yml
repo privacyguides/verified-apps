@@ -35392,10 +35392,10 @@ packages:
       - fingerprint: 50:04:77:90:88:E7:F9:88:D5:BC:5C:C5:F8:79:8F:EB:F4:F8:CD:08:4A:1B:2A:46:EF:D4:C8:EE:4A:EA:F2:11
         sources:
           - name: Direct APK Link
-            issue: GH-2011
+            issue: GH-2980
             apk:
-              sha256: 10dffe3cdc97c64a4886a5f6ed7a953894e3b0e90a44b5552ba1141b143e146f
-              link: https://archive.mozilla.org/pub/fenix/nightly/2026/06/2026-06-18-09-42-18-fenix-154.0a1-android-arm64-v8a/fenix-154.0a1.multi.android-arm64-v8a.apk
+              sha256: 4bf7a64a500d1844897572b35f6cdfb8820fe07f125fd2932798ab71079d4397
+              link: https://archive.mozilla.org/pub/fenix/nightly/2026/07/2026-07-08-09-01-28-fenix-154.0a1-android-arm64-v8a/fenix-154.0a1.multi.android-arm64-v8a.apk
           - name: Google Play
             issue: GH-2011
             apk:
