@@ -15149,6 +15149,20 @@ packages:
               sha256: d521592fb849fcc24f0f9adb018a93a86d42f3cc9346dfaac3f52ea4fca46365
   - package: com.monero.app
     signature:
+      - fingerprint: C5:40:53:AB:0F:10:D9:54:17:62:A3:DA:76:65:AE:3D:BA:5E:7C:74:3A:B4:F1:08:A5:34:9D:62:AC:10:6E:F5
+        sources:
+          - name: Direct APK Link
+            issue: CB-116
+            apk:
+              sha256: 35d050c9e9a6c2313935d3468cefd3f7812849add285553f610006a9b41871ff
+              link: https://github.com/cake-tech/cake_wallet/releases/download/v6.5.0/Monero.com_v6.5.0-armeabi-v7a.apk
+          - name: F-Droid (fdroid.cakelabs.com)
+            issue: CB-116
+            apk:
+              sha256: db1bf397d09b1abe58a05ee8e46105141ac9e8f74aadf27d13913f36aeed2c7c
+              repo: https://fdroid.cakelabs.com/repo?fingerprint=ea44efaee0b641ee7a032d397d5d976f9c4e5e1ed26e11c75702d064e55f8755
+          - name: HTTPS Verified Domain
+            issue: CB-116
       - fingerprint: EA:C7:62:C6:D4:E9:7D:5A:BB:5F:0D:02:36:EA:32:CE:C4:B1:67:1F:9E:AA:FB:D1:25:5F:36:B4:D3:97:20:A9
         sources:
           - name: Google Play
