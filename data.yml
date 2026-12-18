@@ -9863,6 +9863,19 @@ packages:
             issue: GH-9276
             apk:
               sha256: c532543625b49185b48d499e7e3ac4eb95ce603e45841f2ed0e8b88500072a5e
+  - package: com.gianlu.aria2app
+    signature:
+      - fingerprint: F3:43:61:AD:CA:90:52:A5:33:5E:61:FF:E6:48:9E:AE:1E:DD:B6:86:40:B6:40:0E:06:42:5E:2E:E3:60:CA:57
+        sources:
+          - name: Direct APK Link
+            issue: GH-1488
+            apk:
+              sha256: 89ea5468442e73e875396e318eb0aa7aef97c686e3438a7df5aea6f29108b9b6
+              link: https://github.com/devgianlu/Aria2App/releases/download/v5.9.18/app-foss-release.apk
+          - name: Google Play
+            issue: GH-1488
+            apk:
+              sha256: ad8530cc286e541febc4eb74cf43e070cbef468108fe2536f2b7948394847b34
   - package: com.gifboard
     signature:
       - fingerprint: 17:87:24:E7:94:A0:3A:85:71:EA:71:D6:B1:F8:0D:F9:AA:CB:8B:88:34:0D:E5:09:30:1A:0A:6C:AE:84:04:A4
