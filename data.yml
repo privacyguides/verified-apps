@@ -23888,6 +23888,17 @@ packages:
             issue: GH-3077
             apk:
               sha256: 35a0973eb3b6a8a130c1a2d96b0db15387e33c9b6b67a078b8849e46d3c6c1bf
+      - fingerprint: B8:FE:F1:45:80:C6:1F:D9:34:1F:F0:FF:64:E0:6C:72:DF:22:75:0E:09:18:B3:3D:49:9B:DA:01:6F:71:D1:81
+        sources:
+          - name: Direct APK Link
+            issue: GH-3079
+            apk:
+              sha256: d9092c9d590ac020cbdc0db6e594f7ad225f396190682055e6937d573e56a944
+              link: https://github.com/0xZhangKe/Fread/releases/download/1.9.0/fread-109000-google-play-signed.apk
+          - name: Google Play
+            issue: GH-3079
+            apk:
+              sha256: d367db56e013b86bfba207cf1b6cd076f9263a4787696e0e1eee3ff4c953a287
   - package: com.zhiliaoapp.musically
     signature:
       - fingerprint: 90:41:80:3E:91:BC:B8:14:B4:B4:39:9F:B5:C8:5A:91:64:0B:75:5E:5E:8B:A7:68:13:81:4B:F4:CF:2A:B5:BA
