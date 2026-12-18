@@ -29766,10 +29766,10 @@ packages:
       - fingerprint: 09:55:40:49:4D:53:F4:8C:A0:51:BC:86:C3:92:C4:6E:DB:29:72:5D:A5:59:2B:D8:AF:3C:3D:02:7B:31:66:BB
         sources:
           - name: Direct APK Link
-            issue: CB-198
+            issue: GH-3553
             apk:
-              sha256: ba3aa608d891682a098c7834b6198ebc57dec75e4741ddaf3906b136cb96c942
-              link: https://github.com/jqssun/android-helium-browser/releases/download/v150.0.7871.114/150.0.7871.114-1783763679-arm64-v8a.apk
+              sha256: cc26ebacbead37596c79bb9ec247917c6eea5300dc82e1f0e2b4118b8fd3e6d6
+              link: https://github.com/jqssun/android-titanium-browser/releases/download/v151.0.7922.29/151.0.7922.29-1784383331-arm64-v8a.apk
           - name: Google Play
             issue: CB-198
             apk:
