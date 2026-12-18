@@ -35415,10 +35415,15 @@ packages:
     signature:
       - fingerprint: A7:8B:62:A5:16:5B:44:94:B2:FE:AD:9E:76:A2:80:D2:2D:93:7F:EE:62:51:AE:CE:59:94:46:B2:EA:31:9B:04
         sources:
-          - name: Google Play
-            issue: GH-1433
+          - name: Direct APK Link
+            issue: GH-2981
             apk:
-              sha256: 9c1ec068c4e6aed1f40c8489082653fd31b5cd6a5269314191da3606a1074c38
+              sha256: 7788ea94860d696a12e485dbbd7805a8750d14515f47bc3282f001cfcde1c785
+              link: https://archive.mozilla.org/pub/fenix/releases/153.0b10/android/fenix-153.0b10-android-arm64-v8a/fenix-153.0b10.multi.android-arm64-v8a.apk
+          - name: Google Play
+            issue: GH-2981
+            apk:
+              sha256: 8b1bbeee1e427bd7cf9a2431e217375624b2ef340e0afa994536db4f1dbf15d2
   - package: org.mozilla.focus
     signature:
       - fingerprint: 62:03:A4:73:BE:36:D6:4E:E3:7F:87:FA:50:0E:DB:C7:9E:AB:93:06:10:AB:9B:9F:A4:CA:7D:5C:1F:1B:4F:FC
