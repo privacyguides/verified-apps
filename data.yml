@@ -14259,6 +14259,11 @@ packages:
               sha256: 176deff1189734d014a8078d8221ae8b249ef1b042bd12837067265f1fb47d46
       - fingerprint: 2F:57:9D:5E:09:89:55:94:B1:EF:C5:64:58:DD:2B:AE:F9:00:B0:A0:9E:6C:7E:8A:F6:48:83:44:A9:22:A7:D0
         sources:
+          - name: Direct APK Link
+            issue: CB-18
+            apk:
+              sha256: 2e7ec55be61390764b1597bfda6ac9f1ced9d408988872d1e6a8a131c4513e14
+              link: https://github.com/maltaisn/another-notes-app/releases/download/v1.6.2/app-release.apk
           - name: Google Play
             issue: GH-821
             apk:
