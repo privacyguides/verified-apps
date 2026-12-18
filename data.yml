@@ -36088,13 +36088,15 @@ packages:
     signature:
       - fingerprint: 20:06:1F:04:5E:73:7C:67:37:5C:17:79:4C:FE:DB:43:6A:03:CE:C6:BA:CB:7C:B9:F9:66:42:20:5C:A2:CE:C8
         sources:
-          - name: Google Play
-            issue: GH-257
           - name: Direct APK Link
             issue: GH-257
             apk:
               sha256: 79a6627c546cdbc8b1890cd241bb85f251fc287cfddba76293846a08dd562d23
               link: https://dist.torproject.org/torbrowser/15.0.14/tor-browser-android-aarch64-15.0.14.apk
+          - name: Google Play
+            issue: GH-2808
+            apk:
+              sha256: 5dcbc33bac8a560d5fb17a1b62f5046eaaab861effa25409d042fe5553c5f76a
   - package: org.torproject.torbrowser_alpha
     signature:
       - fingerprint: 15:F7:60:B4:1A:CB:E4:78:3E:66:71:02:C9:F6:71:19:BE:2A:F6:2F:AB:07:76:3F:9D:57:F0:1E:5E:10:74:E1
