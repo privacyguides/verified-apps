@@ -36041,6 +36041,23 @@ packages:
             issue: GH-1098
             apk:
               sha256: 7e6e60c836bcbcc4a58f616fc2984477f94b86c487233261cdf9162edd4c144b
+  - package: org.lyrion.squeezelite
+    signature:
+      - fingerprint: 6A:67:60:9C:D0:5C:37:FA:1E:86:EE:D0:6E:EC:FB:6D:E7:B0:69:E4:21:00:05:BA:AB:A4:38:03:FE:60:85:33
+        sources:
+          - name: Direct APK Link
+            issue: GH-5355
+            apk:
+              sha256: 3b8fe047eb32e46a08e1f7a323356b89540b0fd16a0a1fb8f594b4cea1deab90
+              link: https://github.com/CDrummond/squeezelite/releases/download/0.9.0/squeezelite-0.9.0.apk
+          - name: F-Droid
+            issue: GH-5355
+            apk:
+              sha256: 1868f3507eef89b0f96e130167fdb785cb64ca439cf86caa1df21f437a6ea55b
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5355
+            apk:
+              sha256: 1868f3507eef89b0f96e130167fdb785cb64ca439cf86caa1df21f437a6ea55b
   - package: org.magicgrants.skylight
     signature:
       - fingerprint: 15:FA:52:78:85:F7:04:21:10:30:4D:1A:F0:08:81:07:27:09:BD:38:E9:84:2C:AF:9C:D8:9E:08:06:1C:5E:52
