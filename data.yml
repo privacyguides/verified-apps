@@ -22407,6 +22407,19 @@ packages:
             issue: GH-349
             apk:
               sha256: 163651fc4514e9bf15fa1eed8f36c7e97da571c3200f726e1a8dd472603275cc
+  - package: com.unprompted.tildefriends.fdroid
+    signature:
+      - fingerprint: 5A:42:7D:88:31:EB:FE:12:9F:2A:0C:1E:8A:6D:32:4A:2D:7D:6F:58:73:AB:3E:7D:88:34:2C:A7:AF:CC:C1:47
+        sources:
+          - name: Direct APK Link
+            issue: GH-5054
+            apk:
+              sha256: fa4bb1f51ebaa7da060793ec3d2b206c29534cb353d4a89e1d5ce6845aa3c778
+              link: https://dev.tildefriends.net/cory/tildefriends/releases/download/v0.2026.8/TildeFriends-0.2026.8.fdroid.apk
+          - name: F-Droid
+            issue: GH-5054
+            apk:
+              sha256: 20321ee0dc24249b60e2d49ec4a66f178f688bd0b0e6e38098a4a861bfd7b0f6
   - package: com.ups.mobile.android
     signature:
       - fingerprint: 18:6B:F3:89:70:3E:CD:05:60:20:08:3D:97:DC:F0:89:06:1B:58:19:6E:D7:20:8F:D9:C4:AC:F9:60:BD:19:FB
