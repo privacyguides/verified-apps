@@ -7425,6 +7425,23 @@ packages:
             issue: GH-1534
             apk:
               sha256: 136028d484e09d5e0f0eee52b653c4bdd26ec7bb06fd0b9d8af9a75be6427dda
+  - package: com.destructo.botox
+    signature:
+      - fingerprint: E4:1F:77:A2:63:8C:85:29:C4:31:1C:74:C5:B4:1B:40:4F:D7:FA:3C:56:74:CA:74:F7:C4:F1:B8:8F:0C:C7:33
+        sources:
+          - name: Direct APK Link
+            issue: GH-4445
+            apk:
+              sha256: 8ee140219d85293eb5afcea087fccc2efe42a60a49969cc640a52944ff2a17e7
+              link: https://github.com/devshield-tech/botox-android/releases/download/v1.0.43/app-release.apk
+          - name: F-Droid
+            issue: GH-4445
+            apk:
+              sha256: 02da947adef36216af8cedbb5be699ec5ae91cd44b90459e94ced6c97df3f8ff
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4445
+            apk:
+              sha256: 7692d59719f7e380e1deab1f2d8889c1e4b2f5f112758a40c2287191cdd74dfe
   - package: com.deutschebahn.bahnbonus
     signature:
       - fingerprint: 73:4A:18:E9:3E:C2:D1:A5:82:DD:7D:17:CB:92:4E:79:0A:A5:E2:A2:83:0B:02:03:B9:5E:D6:F7:5B:6D:88:9F
