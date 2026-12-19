@@ -29997,6 +29997,19 @@ packages:
             issue: GH-6612
             apk:
               sha256: c941775c9200514d7c2d4ccfc693ef9b3974dbc6be9893c22752a2f7ce07ad5f
+  - package: io.github.danxi_dev.dan_xi
+    signature:
+      - fingerprint: 8D:3A:9A:8E:C8:37:34:39:3C:78:88:0A:62:F8:56:BC:9F:E1:A3:8D:8E:80:E0:BC:15:15:D8:CB:F1:8D:C1:8A
+        sources:
+          - name: Direct APK Link
+            issue: GH-5726
+            apk:
+              sha256: b63eba4c01b398e4e482be4831e573face188a8da2c18b695da18d32efd8fb33
+              link: https://github.com/DanXi-Dev/DanXi/releases/download/v1.5.3/DanXi-1.5.3-release.android.apk
+          - name: Google Play
+            issue: GH-5726
+            apk:
+              sha256: 249879555a71b0eaf79381f7bd6bfe9ab01fb07cf0060a8259da8782164ba3bc
   - package: io.github.dcmcand.gymlog
     signature:
       - fingerprint: 65:74:C5:FD:76:58:26:57:92:B3:42:C5:32:46:20:5F:74:3F:DC:BF:A3:5D:DF:02:55:E0:88:5E:30:B9:E4:B7
