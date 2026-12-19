@@ -12985,6 +12985,19 @@ packages:
             issue: GH-2140
             apk:
               sha256: 5dd49af7d108088c438334680cadb67b500c2572e32fe14fc2556f7037541f72
+  - package: com.jvdegithub.aiscatcher
+    signature:
+      - fingerprint: 51:E6:6F:E8:8C:48:02:97:B5:45:D4:4C:0B:91:ED:B3:33:90:BF:87:5C:92:BA:2F:52:6C:74:CC:47:57:FE:D2
+        sources:
+          - name: Direct APK Link
+            issue: GH-4003
+            apk:
+              sha256: 9610eb1c98def9e48181e71333172455d6596ec8049cc3ff19f20f7ba1a12f46
+              link: https://github.com/jvde-github/AIS-catcher-for-Android/releases/download/v2026.08.04-abf25a6/app-release-signed.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4003
+            apk:
+              sha256: 6951cba3fcd93689b01b331df2c40119bfe5fe67b88d32fa8f803d259b612db3
   - package: com.jwscheduler.jws
     signature:
       - fingerprint: 37:59:5F:81:CC:7F:50:BF:2C:A4:BF:E3:53:36:95:2E:0C:ED:F6:38:77:DF:2D:D2:90:BF:D4:0B:2A:A3:58:61
