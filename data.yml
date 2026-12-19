@@ -9879,6 +9879,19 @@ packages:
             issue: CB-426
             apk:
               sha256: 233367ab9db5557cc7becebe28c5d8fec92cf4d9195481f1e09bab86592010e2
+  - package: com.gaurav.avnc
+    signature:
+      - fingerprint: C3:4E:6F:64:50:0F:87:3D:04:6B:6A:F2:02:91:A8:EC:D9:34:D1:62:E2:83:DA:65:22:1D:77:A0:79:99:57:0A
+        sources:
+          - name: Direct APK Link
+            issue: GH-4741
+            apk:
+              sha256: 61cb507e9f334f0276eacc8e9574bae6934d18e59c96b49f900a1183637d8f88
+              link: https://github.com/gujjwal00/avnc/releases/download/v3.3.1/AVNC-3.3.1.apk
+          - name: Google Play
+            issue: GH-4741
+            apk:
+              sha256: 15fa2d335cb50cc0f20f129f52b5110ddd61a1a93117634fb384ea4c4f6d0250
   - package: com.gbgames.mahjongunlimited
     signature:
       - fingerprint: FD:58:32:21:6B:BC:31:95:67:FF:87:97:3A:48:E5:EC:D7:1B:03:89:BD:8F:99:72:66:23:30:EC:EB:40:79:E6
