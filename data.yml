@@ -4390,6 +4390,19 @@ packages:
             issue: CB-118
             apk:
               sha256: 58000262bb6fcbab195501cc18d3f46685b06f0d65abb76e168ddf769b898e6a
+  - package: com.atharok.screentime
+    signature:
+      - fingerprint: E6:CF:16:29:D4:62:A3:68:6A:A4:BA:2D:37:E0:27:77:25:7F:D0:A3:BB:E5:54:0D:8C:70:F8:0E:12:D1:11:CD
+        sources:
+          - name: Direct APK Link
+            issue: GH-4474
+            apk:
+              sha256: eec49543052885d2784f9e245e3bb4282248f0c6b3cfceb3df4c1b417af8b5f9
+              link: https://gitlab.com/Atharok/ScreenTime/-/releases/1.4.0/downloads/screen-time-1.4.0.apk
+          - name: F-Droid
+            issue: GH-4474
+            apk:
+              sha256: 48fa67bda9f260d8edcc77e589646c3c749119b6ebd674011b09381e32324cae
   - package: com.att.mobilesecurity
     signature:
       - fingerprint: C7:F7:9A:BA:69:D3:A7:5C:FA:4F:A0:35:99:D0:8E:EB:C5:D1:C0:EE:B1:C3:90:CF:6C:A8:79:40:D4:F1:92:AD
