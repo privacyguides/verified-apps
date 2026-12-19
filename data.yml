@@ -21236,6 +21236,19 @@ packages:
             issue: GH-2542
             apk:
               sha256: db3f49d2547890ac20abc435d0a8568d22fce5fd6b70810b78b9225378ca091b
+  - package: com.tananaev.passportreader
+    signature:
+      - fingerprint: 4E:E4:1F:0E:EF:8C:C6:E6:30:E0:F7:34:46:85:BD:FE:55:55:7B:D4:50:E3:E7:77:82:69:93:CB:1D:7C:61:A6
+        sources:
+          - name: Direct APK Link
+            issue: GH-4940
+            apk:
+              sha256: e20a896ed69bb515ccdd6dcb1c8bfdbb897dee9812faa7ea0207b7ab1508e4e2
+              link: https://github.com/tananaev/passport-reader/releases/download/v3.4/app-regular-release.apk
+          - name: Google Play
+            issue: GH-4940
+            apk:
+              sha256: cb2b53d13ba92c53dc681d867cba032f2ab8726b30eb62bf9bbe1bfce016620f
   - package: com.taran.mybus
     signature:
       - fingerprint: 48:30:60:7F:D2:C4:2A:FD:77:6D:80:A7:76:22:D0:55:05:DB:BE:F4:FC:64:C6:24:5F:31:C1:84:58:F5:6D:4C
