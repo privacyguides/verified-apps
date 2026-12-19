@@ -11729,6 +11729,19 @@ packages:
             issue: GH-6595
             apk:
               sha256: d23f7847454e4f166e29f2845cdf7c3d6bfc24229c3e707c77789c9e7180f1b6
+  - package: com.grappim.taigamobile.fdroid
+    signature:
+      - fingerprint: 06:1F:82:A8:C2:95:8D:AF:CF:48:8F:DC:1C:FC:D4:67:6B:3D:75:1E:CF:4A:AC:01:48:55:12:3C:DB:EC:3A:F0
+        sources:
+          - name: Direct APK Link
+            issue: GH-5477
+            apk:
+              sha256: 10c80c2fa48a4cda7f9ded529bbb07907932f39d1845962969d03125433ad549
+              link: https://github.com/Grigoriym/TaigaMobileNova/releases/download/v2.2.0/app-fdroid-release.apk
+          - name: F-Droid
+            issue: GH-5477
+            apk:
+              sha256: 275c7c61ec082ffc1d3e727c237561a66be125422e80aca3475d28d40f9e6205
   - package: com.greenart7c3.nostrsigner
     signature:
       - fingerprint: 56:DC:63:19:96:A5:5C:22:84:79:04:48:C7:DC:9F:1D:D0:5D:F5:96:B2:CE:48:82:31:36:33:F5:60:2E:5F:E4
