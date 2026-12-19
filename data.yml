@@ -6253,6 +6253,23 @@ packages:
             issue: GH-7056
             apk:
               sha256: a101f746dd4e2858809a5b557f8dd1a119acf48c06950f3167e39dfbd352c1dd
+  - package: com.clearevo.bluetooth_gnss
+    signature:
+      - fingerprint: A7:78:85:92:BD:7F:E6:89:A0:A3:55:76:63:39:1B:86:F8:71:8C:33:B2:01:DD:04:5D:4B:A9:D7:A5:75:A7:94
+        sources:
+          - name: Direct APK Link
+            issue: GH-2655
+            apk:
+              sha256: 1ea432abd8c6f3a9ff9c27a533cd7d3f9a60dfa7fb608db811a5450f2efb15d4
+              link: https://github.com/ykasidit/bluetooth_gnss/releases/download/v2.1.6/app-release.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2655
+            apk:
+              sha256: 1ea432abd8c6f3a9ff9c27a533cd7d3f9a60dfa7fb608db811a5450f2efb15d4
+          - name: Google Play
+            issue: GH-2655
+            apk:
+              sha256: eac0a25ebb04e41f0fe28269a390db305eb3eddf2e677eb031d3ddd3e9602006
   - package: com.cleevio.ionity.android.app
     signature:
       - fingerprint: AE:F7:3D:58:BB:F1:64:8B:44:62:48:4B:55:C6:EF:35:B9:B0:D1:CB:45:D1:C0:BC:FB:8B:D4:37:F8:54:C9:0C
