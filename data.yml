@@ -28512,6 +28512,17 @@ packages:
               sha256: a2fe8b7c713fc7ff62d248b2d8608299a0eeaa2fa030e2c6bfb12c6f5d229928
   - package: eu.weblibre.gecko
     signature:
+      - fingerprint: 8F:52:6E:1E:53:D6:BD:4D:FB:F4:F4:B9:3C:2A:91:EC:B5:CB:8D:A5:E1:4A:D9:4C:25:70:E1:E3:C7:13:52:7F
+        sources:
+          - name: Direct APK Link
+            issue: GH-6135
+            apk:
+              sha256: 62917fc6c835d46468517f0397456ee11f16736b1b0502d229cc97440edb3ada
+              link: https://github.com/FaFre/WebLibre/releases/download/v0.30.0/app-stable-armeabi-v7a-release.apk
+          - name: Google Play
+            issue: GH-6135
+            apk:
+              sha256: 53eb5b283b79e8bb17ed2453e834fb1cc5651a42c2814a0854a00d94976f9018
       - fingerprint: BB:2A:97:F5:61:53:35:C9:E5:7C:86:6F:1C:30:ED:4F:D7:D7:BD:DC:BC:BC:06:68:FE:93:A5:79:17:3D:3D:2D
         sources:
           - name: F-Droid
