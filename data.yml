@@ -33417,6 +33417,19 @@ packages:
               sha256: affa10a5494aad9e31fe25973a3b865a4ad1a4b0ce0d0e8a5cb58966fb52fb5f
           - name: HTTPS Verified Domain
             issue: GH-8671
+  - package: net.kourlas.voipms_sms
+    signature:
+      - fingerprint: 38:53:55:B2:F8:F7:FC:CB:B5:EB:6C:97:A4:CB:8A:4E:B0:E8:B5:CC:D2:45:CE:F4:06:C1:49:5F:7B:B2:26:23
+        sources:
+          - name: Direct APK Link
+            issue: GH-5818
+            apk:
+              sha256: b12eedaae04e71faaae6b51c4da987375117e4a41d2ae991e3e4bf375ed8df99
+              link: https://github.com/michaelkourlas/voipms-sms-client/releases/download/v0.6.32/voipms-sms_0.6.32_release_primary.apk
+          - name: Google Play
+            issue: GH-5818
+            apk:
+              sha256: 13c451ea69c8c755cb4b2fddec1f1dd9d1147befb9c4ec1f78e3764dd2bfc8a7
   - package: net.leodesouza.blitz
     signature:
       - fingerprint: 6D:7F:D2:71:5E:D2:1C:FF:64:08:6D:C5:FC:F8:82:0A:68:5A:79:3E:BD:07:D9:72:16:3D:86:17:2B:AB:BA:75
