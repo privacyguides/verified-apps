@@ -39465,6 +39465,15 @@ packages:
             issue: GH-1428
             apk:
               sha256: d17c55a0ae869ca51fbbc9356e718f5329762be85582af4ea0f38e0d986ca7d5
+  - package: wseemann.media.romote
+    signature:
+      - fingerprint: B1:3D:1A:1B:81:A3:C7:7D:9C:C3:B9:7B:AC:58:28:F3:E9:8F:42:AA:81:4F:1B:CD:23:C7:CB:62:94:5E:92:E3
+        sources:
+          - name: Direct APK Link
+            issue: GH-5643
+            apk:
+              sha256: 32ffd84418863a2b2ef202849d063edd26cab49e512137d890e995414fa7a3ca
+              link: https://github.com/wseemann/RoMote/releases/download/v2.2.0/RoMote-2.2.0.apk
   - package: wsj.reader_sp
     signature:
       - fingerprint: 23:BB:0C:D3:B5:FB:C3:FD:D4:F8:69:B2:C4:23:EF:79:EA:25:FF:7C:54:B0:6E:A2:9C:CD:49:47:2F:66:45:1F
