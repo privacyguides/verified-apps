@@ -16278,6 +16278,17 @@ packages:
             issue: GH-1349
             apk:
               sha256: b14698c03ca6bc44c0e4504ecc80eff6df597ab5629b42f4dcce4f7393f38bba
+      - fingerprint: FB:00:95:22:F6:5E:25:80:22:61:B6:7B:10:A4:5F:D7:0E:61:00:31:97:6F:40:B2:8A:64:9E:15:2D:ED:03:73
+        sources:
+          - name: Direct APK Link
+            issue: GH-3391
+            apk:
+              sha256: 419da23d6317ec05a50dbb71b9a37df6d2a3239eafd8c895ac86bdbb41640a3f
+              link: https://github.com/nextcloud/talk-android/releases/download/v24.0.2/nextcloud-talk-24.0.2.apk
+          - name: Google Play
+            issue: GH-3391
+            apk:
+              sha256: e96d923c49a1e6f99592f04b4614ad49deccae65ea868bab271ae76a0aa5cd3e
   - package: com.nextspaceflight.android.nextspaceflight
     signature:
       - fingerprint: 51:2B:81:89:3B:13:FF:AD:9D:69:3C:EE:91:A4:16:0C:33:11:90:8F:36:95:29:F9:95:6E:7E:1D:E0:DE:10:F0
