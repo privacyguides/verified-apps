@@ -31729,6 +31729,17 @@ packages:
             issue: GH-4350
             apk:
               sha256: 5606e03804b6316c18b4412b9e87616da75a5c66e24b44e92412665b4ee6e29f
+      - fingerprint: B6:43:AC:79:12:72:FE:45:8C:51:58:24:A8:D3:28:88:B8:8C:AB:78:44:C2:7A:51:4D:6F:79:D6:FD:02:13:EF
+        sources:
+          - name: Direct APK Link
+            issue: GH-5220
+            apk:
+              sha256: 48212ec143c7958b843d0bcbc5bc7fca87cd97b0e086afac966327f78c3293d3
+              link: https://github.com/rignaneseleo/SlimSocial-for-Facebook/releases/download/26.08.29%2B125/SlimSocial_for_Facebook_v26.08.29+125.apk
+          - name: Google Play
+            issue: GH-5220
+            apk:
+              sha256: 9840849a7bfc0522bcb4dd2fe561cf2efb792696bc3d3cfc9827dd0f79ee5106
   - package: it.trenirt
     signature:
       - fingerprint: 6D:C3:22:4C:91:BF:51:B3:4B:9B:5C:9C:73:8A:1A:EC:9B:A0:05:CB:58:51:6D:0F:CB:91:B8:52:DA:9F:7B:EE
