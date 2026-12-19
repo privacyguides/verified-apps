@@ -11769,6 +11769,19 @@ packages:
               sha256: d1e140af83094aa2f205ee2c38674ad6d7d2944e7c3df4d295ae45c2918adbdc
           - name: HTTPS Verified Domain
             issue: GH-3265
+  - package: com.growse.android.io.github.hidroh.materialistic
+    signature:
+      - fingerprint: C4:B0:81:79:91:1B:33:66:5A:52:EC:A6:4A:2A:7A:A1:52:E8:B8:51:6D:28:B7:0D:C2:00:4F:C8:70:5E:4E:02
+        sources:
+          - name: Direct APK Link
+            issue: GH-5287
+            apk:
+              sha256: 91462e91268ed5e0432da16bb0efb90c46278fc703d89fc604a46553523d74eb
+              link: https://github.com/growse/materialistic-nouveau/releases/download/v4.0.6/materialistic-nouveau-v4.0.6.apk
+          - name: F-Droid
+            issue: GH-5287
+            apk:
+              sha256: 66a056cfcc2362f5d64eeb043b6bc04baff7aa623387994af7e4d3ef31261129
   - package: com.grppl.android.shell.CMBlloydsTSB73
     signature:
       - fingerprint: CD:5A:3E:3F:58:F2:08:58:96:B7:23:12:16:6D:D6:E3:3A:42:7B:AF:FA:5E:A7:3C:7B:A5:13:C9:FE:1B:91:E2
