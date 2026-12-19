@@ -31841,6 +31841,19 @@ packages:
             issue: GH-4913
             apk:
               sha256: 12bf89163f2505ebc458115151972d883c31ad68b3fcae51b3a2818b0baaafc8
+  - package: lu.knaff.alain.saf_sftp
+    signature:
+      - fingerprint: 9E:29:C6:F8:A7:AD:20:38:8B:18:10:E8:38:1B:38:FB:EB:9E:A5:98:F7:91:1F:C7:3A:EA:DB:7C:3C:DA:E6:E6
+        sources:
+          - name: Direct APK Link
+            issue: GH-4616
+            apk:
+              sha256: 3489f6f8c048e72fbc949ea1b1cdb6d874b68348a83f9c7286eb904f6354536d
+              link: https://github.com/AlainKnaff/Android-SFTP-Documents-Provider/releases/download/0.2.24/SFTP-SAF_0.2.24.apk
+          - name: F-Droid
+            issue: GH-4616
+            apk:
+              sha256: b98c9ac6264b4a12d758a02d3abc139aa99235ef0153172fc64748ce55361f7c
   - package: lu.knaff.alain.share_to_folder
     signature:
       - fingerprint: 9E:29:C6:F8:A7:AD:20:38:8B:18:10:E8:38:1B:38:FB:EB:9E:A5:98:F7:91:1F:C7:3A:EA:DB:7C:3C:DA:E6:E6
