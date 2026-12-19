@@ -31282,6 +31282,19 @@ packages:
             issue: GH-7553
             apk:
               sha256: c27eec8e6e63171f57dc33af75d2b1d57f5419e6ba4005426f9a71c5e57f831a
+  - package: io.gitlab.jrock902.cypherleaf
+    signature:
+      - fingerprint: 83:BF:99:BF:D1:5C:B6:A5:57:EC:6F:FB:7F:46:99:1A:DB:88:AF:6D:2E:C4:A1:E8:9B:59:EC:AE:EA:F6:4F:56
+        sources:
+          - name: Direct APK Link
+            issue: GH-5396
+            apk:
+              sha256: 873214be8ae15dca1313c9f47eebdbee70ce7b5bf0ead6b208838a5344161567
+              link: https://gitlab.com/Jrock-902/smart_notes/-/releases/1.0.1/downloads/app-32-release.apk
+          - name: F-Droid
+            issue: GH-5396
+            apk:
+              sha256: b51a1794d38aa001a75160c48cbadfcca38f55b3642efb09b345c055b203cd94
   - package: io.gitlab.libre_librivox_listener
     signature:
       - fingerprint: 5A:23:99:44:CC:A0:F2:45:13:03:BD:03:15:88:DD:0D:D0:BC:63:F1:17:83:E6:2F:39:B7:9A:A3:7B:D5:F0:7C
