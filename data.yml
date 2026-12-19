@@ -30617,6 +30617,23 @@ packages:
             issue: GH-6367
             apk:
               sha256: 9c7a65d021fd4046d9412ff9ad0bdedac87335db5f31eaa71b271b225647ca42
+  - package: io.github.quillpad
+    signature:
+      - fingerprint: 3C:2B:48:EE:CE:ED:98:E7:0A:33:D2:1D:3E:9F:F6:19:33:43:A1:DD:DC:BB:9C:C0:76:B8:59:D3:6C:DE:AE:6A
+        sources:
+          - name: Direct APK Link
+            issue: GH-5244
+            apk:
+              sha256: 4acd9c1dca1844ec941f336135988313346cd2117cbdf4e8b53b6acc8f02d307
+              link: https://github.com/quillpad/quillpad/releases/download/v1.5.13/quillpad-1.5.13.apk
+          - name: F-Droid
+            issue: GH-5244
+            apk:
+              sha256: 2a04f693f760084058896551f7cb1dd6b6c0149ea8ddfabde8a09aeb8960996d
+          - name: Google Play
+            issue: GH-5244
+            apk:
+              sha256: db50290cc37e0eb77941cfcca28d1981b061c756a9d1f77bc7d67544b66e40b5
   - package: io.github.rajnishkmehta.dhwanicontrol
     signature:
       - fingerprint: 05:0A:42:11:30:20:95:89:AC:72:BD:F2:56:49:FF:74:FA:14:87:20:A1:4E:8D:82:B9:5B:25:1A:D5:77:ED:03
