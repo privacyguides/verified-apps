@@ -25121,6 +25121,19 @@ packages:
             issue: GH-6378
             apk:
               sha256: 1bad8d831e7ee154f690c85f9e25e5782d75b1763b9d175993d01492176a7ca2
+  - package: de.godisch.potillus
+    signature:
+      - fingerprint: 75:06:F1:71:84:B3:1A:2D:67:62:13:05:D1:90:A7:3E:49:78:06:B3:9F:7D:64:46:3F:F5:DB:C0:AF:D8:31:7B
+        sources:
+          - name: Direct APK Link
+            issue: GH-5413
+            apk:
+              sha256: c15df95b792b1d544779022864ea1215d82a755570a3dffb4fe78adbef7e3924
+              link: https://gitlab.com/godisch/potillus/-/releases/v0.85.0/downloads/de.godisch.potillus_96.apk
+          - name: F-Droid
+            issue: GH-5413
+            apk:
+              sha256: c15df95b792b1d544779022864ea1215d82a755570a3dffb4fe78adbef7e3924
   - package: de.goork.mapflip
     signature:
       - fingerprint: 41:FF:BC:0C:AF:78:F9:8B:FA:9E:60:72:A2:D3:AF:83:AB:F0:6B:AD:02:33:10:9C:2B:FF:63:82:B3:51:F1:9B
