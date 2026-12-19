@@ -33668,6 +33668,19 @@ packages:
             issue: GH-8410
             apk:
               sha256: a80eeb0b2b8848c659f0d3efc381bc92b113107a884f7f6fdbbf878d5adc8f4c
+  - package: nl.renzit.emborg
+    signature:
+      - fingerprint: F2:36:AA:1E:DF:C6:B7:69:80:15:41:CC:94:6F:6A:8A:EC:7A:59:FD:40:27:D4:60:E0:29:14:0D:CE:22:5A:E0
+        sources:
+          - name: Direct APK Link
+            issue: GH-4708
+            apk:
+              sha256: 670bc62a94b85ae090557f7e8ae8dd8a15b01eef5b5615eb964507f21012f2fb
+              link: https://gitlab.com/JohnRenz/emborg/-/releases/v0.4.1/downloads/emborg-0.4.1.apk
+          - name: F-Droid
+            issue: GH-4708
+            apk:
+              sha256: 5ce83e2fbbf8d7faca32f0493539dc22d64f809daef5fa8e94b8ac93d1ff7662
   - package: nl.rijksoverheid.digid.pub
     signature:
       - fingerprint: 3B:90:85:EB:09:26:B0:11:1D:4E:62:2D:5A:5F:81:9F:6F:55:30:F4:F8:F7:84:9E:05:94:B2:CD:3C:AF:F1:7A
