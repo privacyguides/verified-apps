@@ -34223,6 +34223,21 @@ packages:
             issue: GH-7424
             apk:
               sha256: 054034a32db2e30d0c624327fc3d5e8b8750316d9c096846f3d5461b6b549baa
+  - package: org.comunes.tane
+    signature:
+      - fingerprint: DD:FA:E4:32:09:1B:82:48:A8:A4:A1:B3:53:48:7F:A6:26:30:1F:43:57:EF:83:5E:94:EC:31:2F:69:41:8E:38
+        sources:
+          - name: Direct APK Link
+            issue: GH-4464
+            apk:
+              sha256: 46e3943a69a51dc8331b8e2f15fbeb0afbd1cb2601de93c98efadb065995fcb5
+              link: https://git.comunes.org/comunes/tane/releases/download/v0.1.17/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-4464
+            apk:
+              sha256: 2a5bc7cd84aef3d41fa314b3bd9db6101a694b3b28f0060d9e138423ba04fa4a
+          - name: HTTPS Verified Domain
+            issue: GH-4464
   - package: org.connectbot
     signature:
       - fingerprint: 08:78:9B:AD:18:CE:8E:C7:B6:63:7B:5E:70:24:5A:76:3A:E5:02:4F:4D:49:AC:85:32:40:47:FB:06:B5:DA:8A

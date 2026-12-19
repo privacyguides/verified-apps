@@ -1583,6 +1583,16 @@ domains:
       - package: dk.tacit.android.foldersync.lite
         fingerprints:
           - 2D:20:10:1D:3A:40:63:16:AB:43:31:F7:5E:12:92:E6:1B:79:81:DC:36:E8:08:4B:2D:25:97:EC:40:7C:3E:05
+  - domain: tane.comunes.org
+    method: https
+    issue:
+      - GH-4464
+    checked: "2026-12-19T02:16:02Z"
+    packages:
+      - package: org.comunes.tane
+        fingerprints:
+          - 84:0F:22:7A:84:1F:1A:2F:36:38:B3:97:9A:D5:B3:B2:F6:BD:60:94:37:57:B4:9C:4E:29:CA:58:0D:A0:EF:9D
+          - DD:FA:E4:32:09:1B:82:48:A8:A4:A1:B3:53:48:7F:A6:26:30:1F:43:57:EF:83:5E:94:EC:31:2F:69:41:8E:38
   - domain: target.com
     method: https
     issue:
