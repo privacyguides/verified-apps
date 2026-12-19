@@ -8450,6 +8450,17 @@ packages:
               sha256: cff995c21caf94158e378a0661734574536160a4813eb2d5d8d3d912fbc56ed0
   - package: com.etesync.syncadapter
     signature:
+      - fingerprint: 16:E8:01:CA:2E:38:D0:A8:3F:2E:2D:A0:B6:C7:83:25:7F:2F:1D:93:17:97:0B:A5:9D:31:D0:80:E8:D3:06:9B
+        sources:
+          - name: Direct APK Link
+            issue: GH-4494
+            apk:
+              sha256: 50aebdb1895235397ca59bf3705a425bcad6f64d4ffa95540af25b4b28b4e367
+              link: https://github.com/etesync/android/releases/download/v2.6.0/app-release.apk
+          - name: Google Play
+            issue: GH-4494
+            apk:
+              sha256: 565800edbcde2c291d7b818bbddfc9ada66df91c35b3aa9138251212e01ee3cf
       - fingerprint: E3:A0:65:E5:4A:E1:D2:00:2D:31:0B:37:54:D0:0D:4E:66:CB:B7:1C:47:52:8A:08:9C:14:54:E1:70:69:17:80
         sources:
           - name: F-Droid
