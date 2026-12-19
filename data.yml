@@ -23050,6 +23050,17 @@ packages:
               sha256: 215f005994efed4a55e10708132ae41543ab7af48d5409d38c634090cfa15768
   - package: com.waist.line
     signature:
+      - fingerprint: 37:16:B3:9A:07:11:C9:19:79:3D:3D:39:D3:BD:F0:3D:BD:05:CF:4D:8F:36:86:5A:C4:D5:EB:AD:85:78:4B:E5
+        sources:
+          - name: Direct APK Link
+            issue: GH-4612
+            apk:
+              sha256: 7870e08d3e8ef07159549fece8378d2b4da3a98efbbd173a3c0f8128964d7bf1
+              link: https://github.com/davidhealey/waistline/releases/download/3.11.1/waistline-release.apk
+          - name: Google Play
+            issue: GH-4612
+            apk:
+              sha256: d14e02e1eee2de9dcda8a59ad7af2f860653416f8a0d69d2fee2f6e67904b671
       - fingerprint: B8:01:3A:1F:3F:02:E1:BB:5D:00:3F:25:4D:2D:27:48:E8:2A:52:EA:11:E7:66:F4:39:6D:FC:B8:E5:A0:C6:0D
         sources:
           - name: F-Droid
