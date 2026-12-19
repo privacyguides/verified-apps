@@ -24221,6 +24221,19 @@ packages:
             issue: GH-5785
             apk:
               sha256: 3e6821a8b69ede3ee5cb5540c966ed20810550903753c7978496adc78fbc1d21
+  - package: com.yinmik.waterquality
+    signature:
+      - fingerprint: 8D:1F:85:DF:F1:9A:53:EA:06:BA:DA:B8:4C:A4:94:CE:93:A5:0A:D0:3F:64:21:41:A1:42:4F:54:96:3D:32:27
+        sources:
+          - name: Direct APK Link
+            issue: GH-5883
+            apk:
+              sha256: d8b3df29f80157c9ddc00082388dc09777b1fb123c990ad2391d9e5503c88e5f
+              link: https://gitlab.com/hc51t/WaterQualityApp/-/releases/v1.0/downloads/app-release.apk
+          - name: F-Droid
+            issue: GH-5883
+            apk:
+              sha256: d8b3df29f80157c9ddc00082388dc09777b1fb123c990ad2391d9e5503c88e5f
   - package: com.yinzcam.nba.spurs
     signature:
       - fingerprint: |-
