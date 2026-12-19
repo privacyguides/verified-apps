@@ -25277,6 +25277,23 @@ packages:
             issue: GH-7563
             apk:
               sha256: 2cf860567c91353ab2c20629eb9b970d60c08feb5845eed79cb50bdf38831291
+  - package: de.kitshn.android
+    signature:
+      - fingerprint: 5D:1A:9A:D4:16:24:6D:76:75:3F:51:57:7E:00:CD:6D:72:DC:7C:3F:36:F5:F3:EC:1F:CB:DB:2B:C8:DD:31:7D
+        sources:
+          - name: Direct APK Link
+            issue: GH-4654
+            apk:
+              sha256: b76a907185c960ac3900dbc4da05d86fc267bbcb6ed3c091625181398f42ec04
+              link: https://github.com/aimok04/kitshn/releases/download/v2.1.1/android-release.apk
+          - name: F-Droid
+            issue: GH-4654
+            apk:
+              sha256: aef836c0d76f79218c05947ea5a5141becbc81b7b00b554fefebc86d32c8a6d2
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4654
+            apk:
+              sha256: aef836c0d76f79218c05947ea5a5141becbc81b7b00b554fefebc86d32c8a6d2
   - package: de.knollfrank.extensionsformaps
     signature:
       - fingerprint: 45:C5:B9:2E:10:78:76:F5:8F:02:03:E7:95:DD:FB:01:7D:1F:D3:D1:72:62:8E:E3:CB:C1:47:0E:25:39:98:8E
