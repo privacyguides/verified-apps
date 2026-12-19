@@ -24859,6 +24859,19 @@ packages:
             issue: GH-1613
             apk:
               sha256: b7ca5feeffd686468b0a0d23c236c15616664034ce474e6bc097faf9c5e229d1
+  - package: de.blinkt.openvpn
+    signature:
+      - fingerprint: B2:64:83:EA:68:FB:0A:B6:CD:51:42:0C:7E:5E:84:BB:28:B9:80:D8:70:36:22:2F:69:27:B3:61:C7:CB:A9:02
+        sources:
+          - name: Direct APK Link
+            issue: GH-5729
+            apk:
+              sha256: 9ef3ed90f7d0749df62977737034cb4435362e36b0567c6400ffd247b8a9483e
+              link: https://github.com/schwabe/ics-openvpn/releases/download/v0.7.65/ics-openvpn-0.7.65.apk
+          - name: Google Play
+            issue: GH-5729
+            apk:
+              sha256: db7a59a32f95bca3d0e945f6c749fabcca211f695a986181032db633b2181463
   - package: de.christinecoenen.code.zapp
     signature:
       - fingerprint: 3D:6D:0B:90:23:28:BE:2B:DD:A7:67:86:14:4E:EA:3E:35:32:2C:BD:31:CF:7F:47:B6:D9:DA:2E:39:88:B4:A0
