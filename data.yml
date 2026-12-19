@@ -4663,6 +4663,19 @@ packages:
               sha256: 996aa9095aafc7c066084089a712c0485d63800aae33e9e0c387a87bd3f800c7
           - name: HTTPS Verified Domain
             issue: GH-2686
+  - package: com.baldo.bob
+    signature:
+      - fingerprint: B9:98:FD:48:AD:4F:36:98:48:21:EF:2C:7D:69:BF:8C:61:CA:BA:58:0B:DF:68:4E:97:35:3A:70:FD:DC:7A:62
+        sources:
+          - name: Direct APK Link
+            issue: GH-2483
+            apk:
+              sha256: 4a8e0ed6476df501adf2eb408eb559c2a8639f46ae5fd4233b4f77d5dee4b34b
+              link: https://gitlab.com/LaBaude32/bob/-/releases/1.5.0/downloads/app-release.apk
+          - name: F-Droid
+            issue: GH-2483
+            apk:
+              sha256: d2de392c16a3cf40af8763700390d688abf8186f7bcd2447319bb80d5387edce
   - package: com.ballistiq.artstation
     signature:
       - fingerprint: 1E:33:D6:28:20:50:8A:18:ED:7E:A4:87:10:D9:7B:31:2C:72:08:BC:FC:01:9F:57:26:AB:A2:6F:94:1D:F7:55
