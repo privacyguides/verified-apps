@@ -30083,6 +30083,19 @@ packages:
             issue: GH-3520
             apk:
               sha256: c4441513da770dd82e042ec9c10361333ca82177a4eb668b1236992e1044b956
+  - package: io.github.herrerad85.tallybook
+    signature:
+      - fingerprint: 74:CA:7D:50:87:67:94:32:01:BC:9E:1E:FE:14:2F:61:8A:34:7D:57:16:8F:8D:87:83:5F:F9:A0:48:71:2D:E9
+        sources:
+          - name: Direct APK Link
+            issue: GH-5061
+            apk:
+              sha256: 2392f566ee957dc4ab03c4aa278bd03d7f8cdc3e730a18a7f54fce763b02aed7
+              link: https://github.com/herrerad85/moneywallet/releases/download/v1.6.0/Tallybook-1.6.0-floss-osm.apk
+          - name: F-Droid
+            issue: GH-5061
+            apk:
+              sha256: effa5f285224c26046c19028c5392feee786b06f93d59e077d018e2e918425b7
   - package: io.github.ifa.glancewidget
     signature:
       - fingerprint: 97:38:BF:53:13:43:04:D8:7B:F2:12:E4:45:C1:74:EC:25:36:5F:A4:43:16:B1:8B:88:63:0E:C7:B9:05:A4:EB
