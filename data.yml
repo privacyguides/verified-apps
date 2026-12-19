@@ -31381,6 +31381,19 @@ packages:
             issue: GH-7915
             apk:
               sha256: 4cede0e4b75390b76773bd8aea70a60ad69a830474c050e763d3ae3424029ae5
+  - package: io.gitlab.the_phoenix_project0.whisper_noise
+    signature:
+      - fingerprint: 79:E1:76:B9:5E:29:D2:D5:28:95:14:49:43:94:D8:0B:22:0B:D1:08:36:C1:8B:D4:28:F5:F4:08:41:BD:54:49
+        sources:
+          - name: Direct APK Link
+            issue: GH-5560
+            apk:
+              sha256: fbdc3365265043960b426fccb0b20581e082114439eb0483644a5a857c53d8c7
+              link: https://gitlab.com/the-phoenix-project0/whisper-noise/-/releases/v3.0.0/downloads/app-arm64-v8a-release.apk
+          - name: F-Droid
+            issue: GH-5560
+            apk:
+              sha256: e2fc5cc84547fa76ea5bd59c5abbf77b5aee4c387be4e42e180f50c469df7e99
   - package: io.heckel.ntfy
     signature:
       - fingerprint: 6E:14:5D:7A:E6:85:EF:F7:54:68:E5:06:7E:03:A6:C3:64:54:53:34:3E:4E:18:1D:AC:8B:6B:17:FF:67:48:9D
