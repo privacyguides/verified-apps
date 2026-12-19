@@ -1654,6 +1654,19 @@ packages:
             issue: CB-479
             apk:
               sha256: b2303d75a2ef40e5f3c84c44d2a758c64c0cb794a742dd7c34fa2c5b982e7a19
+  - package: be.casperverswijvelt.unifiedinternetqs
+    signature:
+      - fingerprint: A5:D7:46:AD:65:EC:E2:50:44:55:84:1C:05:27:0C:24:8C:5B:7E:38:4F:3D:EE:D5:AB:53:B9:37:F4:E5:06:51
+        sources:
+          - name: Direct APK Link
+            issue: GH-5097
+            apk:
+              sha256: cb2aa6daab911ab9228568c644bf6991b53ace88980f47b338f5200692ff646d
+              link: https://github.com/CasperVerswijvelt/Better-Internet-Tiles/releases/download/v3.1.2/app-release-github.apk
+          - name: Google Play
+            issue: GH-5097
+            apk:
+              sha256: 260e57360e8fcd9681e566f79e7992da7f5b8daca22f2f0a69dfc4d477faaca5
   - package: be.chvp.nanoledger
     signature:
       - fingerprint: 54:1F:AD:2A:B1:6C:1F:D8:D4:64:B2:8E:E7:03:18:49:EA:13:33:A8:E8:E3:01:6C:D4:60:FE:22:CB:DE:2B:61
