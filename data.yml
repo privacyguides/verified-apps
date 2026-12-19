@@ -28432,6 +28432,19 @@ packages:
             issue: GH-4731
             apk:
               sha256: c8d7f3fb4adec776d1d63cc58e654ecea97ad8471918e0ee44fbe462482ef4fa
+  - package: fr.kanis.foldio
+    signature:
+      - fingerprint: 0A:21:E9:7E:FE:B7:09:A5:BC:58:34:10:48:06:76:5D:56:61:A0:EE:1B:82:CB:17:7D:26:42:BF:07:C2:37:1A
+        sources:
+          - name: Direct APK Link
+            issue: GH-4660
+            apk:
+              sha256: 0c2db163812426edbe1cf5d6e64bf3d95bc88b58f2bb069306174b64ad787607
+              link: https://gitlab.com/api/v4/projects/82645338/packages/generic/foldio/v1.1.0/Foldio-1.1.0.apk
+          - name: F-Droid
+            issue: GH-4660
+            apk:
+              sha256: d9c042b210b952db6dd9d7dfea8d72fc62422b4b4439a794d46cb9df920de261
   - package: fr.kooksession.app
     signature:
       - fingerprint: C8:35:68:CF:12:E6:DD:03:81:FA:97:CD:64:17:27:44:FD:44:7B:50:76:76:E3:FD:60:4E:60:E1:26:D4:F3:0E
