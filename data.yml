@@ -2110,6 +2110,19 @@ packages:
             issue: GH-2476
             apk:
               sha256: 53319b1cfc7f0155e73d1b6a488d3c327ed6e9709824ae721c7f1e58cba11702
+  - package: ch.opengis.qfield
+    signature:
+      - fingerprint: 5A:7D:D9:46:A4:B7:00:C0:81:A5:BD:37:5D:BC:8F:0D:11:AA:89:D5:38:32:56:7C:E5:B8:A9:20:88:E0:E8:98
+        sources:
+          - name: Direct APK Link
+            issue: GH-5245
+            apk:
+              sha256: f7e3132a67b9f6c8eb76bbd4b1bf6d1ec31e7b26cd1bb11a5e2f1f23e2e4790c
+              link: https://github.com/opengisch/QField/releases/download/v4.3.0/qfield-v4.3.0-android-arm-neon.apk
+          - name: Google Play
+            issue: GH-5245
+            apk:
+              sha256: 0f66f149ef96b71a546da9cceebc9d1829ef61d10f7e8aba7fc8bf95276d874e
   - package: ch.pec0ra.suspension_setup
     signature:
       - fingerprint: 8C:25:BA:90:B6:1D:57:1F:EA:99:CC:B8:B7:93:53:43:CD:9D:75:A2:F7:20:AC:BA:A6:0F:5E:FB:BD:B5:E1:BE
