@@ -24311,6 +24311,17 @@ packages:
               sha256: dc0a2b4e7f158386b2665fcdb6b1fe354c5a8bf3215396d5fe0d50e023342000
   - package: de.arnowelzel.android.periodical
     signature:
+      - fingerprint: 06:1A:A3:E1:48:C6:3F:5B:43:3A:52:46:8B:B0:EC:14:0E:B6:77:7E:AA:04:A6:CA:CA:2B:4C:DB:39:23:A1:F8
+        sources:
+          - name: Direct APK Link
+            issue: GH-2472
+            apk:
+              sha256: 6f4fafa690c2837800e9e3d7306c2f17cef49ddcf80fb798bf4a94d181df4322
+              link: https://codeberg.org/askaaron/periodical/releases/download/1.94/Periodical.apk
+          - name: Google Play
+            issue: GH-2472
+            apk:
+              sha256: aefe928cd40acd823dcea5afbaebfdc74492b719e28808a5bd0cb9ac252b1809
       - fingerprint: EF:16:EF:5F:EE:58:B3:F0:96:4F:DD:69:32:70:52:4A:78:55:13:4E:B5:3C:13:D0:20:65:FF:C8:76:DB:AF:01
         sources:
           - name: F-Droid
