@@ -31199,6 +31199,19 @@ packages:
             issue: GH-6194
             apk:
               sha256: d6ebf47f6493404b5013238286c8f2b403ed592cd4687c44f7f8fcc688a76759
+  - package: io.paperterm.app
+    signature:
+      - fingerprint: A7:39:8F:BD:4C:39:D9:AB:DD:AB:06:E5:B3:B6:3D:A0:7E:AB:B0:24:68:A7:28:31:99:68:D4:31:D5:3D:8F:3E
+        sources:
+          - name: Direct APK Link
+            issue: GH-4742
+            apk:
+              sha256: 6f40ce89a3c7e4f0a292204d29285072fa946841ab253ddcdfefa50ed74f7cbd
+              link: https://gitlab.com/api/v4/projects/84814538/packages/generic/paperterm/0.1.2/paperterm-0.1.2.apk
+          - name: F-Droid
+            issue: GH-4742
+            apk:
+              sha256: 6f40ce89a3c7e4f0a292204d29285072fa946841ab253ddcdfefa50ed74f7cbd
   - package: io.pcontacts.app
     signature:
       - fingerprint: 39:21:A4:4B:D8:0B:B8:F4:A2:BA:E8:0A:1C:AB:D5:85:D0:83:53:CD:EB:54:D8:07:E4:D1:AC:A8:AB:09:93:66
