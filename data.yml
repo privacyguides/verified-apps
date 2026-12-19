@@ -33918,6 +33918,19 @@ packages:
             issue: GH-984
             apk:
               sha256: d01492218e64ddbb284e4bde71ecd28d261e975d345090642661af94da512801
+  - package: net.timelegend.chaka.viewer.app
+    signature:
+      - fingerprint: 79:6E:8A:D5:32:D0:BB:C9:C7:CA:0D:E3:90:FA:E0:2B:86:C3:73:10:7D:07:A8:69:06:FF:7F:3D:E6:F0:80:91
+        sources:
+          - name: Direct APK Link
+            issue: GH-6192
+            apk:
+              sha256: c4e841b78a83b60df2f190bdbeeb8fa1987f029e3b831dac3f8720af32df96dc
+              link: https://github.com/elementdavv/chaka/releases/download/v1.27.1a.27/app-armeabi-v7a-release.apk
+          - name: F-Droid
+            issue: GH-6192
+            apk:
+              sha256: 3d3b1ad05b46ce3e32b4887c8c83bce383beb1cef4f8c9029c64ae7e6a2954a6
   - package: net.typeblog.shelter
     signature:
       - fingerprint: 2D:48:37:13:4F:35:19:A1:1D:10:46:30:ED:42:A4:A7:95:F4:AB:23:27:E1:C9:89:9C:BE:BF:BF:89:AB:A4:83
