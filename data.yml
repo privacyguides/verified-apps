@@ -8002,6 +8002,19 @@ packages:
             issue: GH-7457
             apk:
               sha256: 39e9d45d98782b32e44d7f6062c157c4af27c87aaff2c01417004a82e33d6908
+  - package: com.droidrops.app
+    signature:
+      - fingerprint: 13:F3:70:D1:79:7D:D4:B2:03:62:74:27:2D:4B:D9:EF:74:85:25:5F:DD:3C:18:58:63:A8:9B:CA:14:F1:B9:8A
+        sources:
+          - name: Direct APK Link
+            issue: GH-4925
+            apk:
+              sha256: d993a3247fb859b167258c0da53ebda78722ee61a8ec523a49bd28db1db7938f
+              link: https://github.com/thekester/Droidrops/releases/download/v2.2.7/Droidrops-2.2.7-release.apk
+          - name: F-Droid
+            issue: GH-4925
+            apk:
+              sha256: 9334eb56d173aff527299db9218f29df1d6ffb8fd46904e85c1660a68129f677
   - package: com.druk.lmplayground
     signature:
       - fingerprint: C2:0F:81:71:07:A9:0B:C1:E0:D9:E1:30:93:B3:73:18:9E:13:B6:EF:20:4F:99:D4:28:78:C7:34:14:FA:94:F6
