@@ -28648,6 +28648,19 @@ packages:
             issue: GH-2804
             apk:
               sha256: 28cac8592eeda156b2c343d83daba87ed4deab9109e2365225b6f51371d95d80
+  - package: fr.framagit.jeromeo.etagere
+    signature:
+      - fingerprint: 12:7F:80:7D:D5:3B:0B:44:26:34:60:D4:5B:B4:AB:F0:10:C9:9E:93:E8:FD:D4:03:9C:4A:41:5A:98:D5:70:E4
+        sources:
+          - name: Direct APK Link
+            issue: GH-5508
+            apk:
+              sha256: ff589e0f3fdd5d0184bc8c455053c9c8ac8c74ef59be12b41240cc5e03ab3b1b
+              link: https://framagit.org/android1/etagere/-/releases/v1.0/downloads/etagere-release.apk
+          - name: F-Droid
+            issue: GH-5508
+            apk:
+              sha256: 5e70832895fbd6935ffa18f5f35cea44521b4baaed57780fd748f3694a2c129d
   - package: fr.free.nrw.commons
     signature:
       - fingerprint: 31:C2:60:36:78:DF:BB:B2:97:8B:22:32:5E:76:3C:10:43:6C:83:62:75:7D:26:4E:C2:DD:3E:21:DA:BD:3F:52
