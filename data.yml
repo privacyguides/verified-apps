@@ -36041,6 +36041,19 @@ packages:
             issue: GH-6929
             apk:
               sha256: 2f7a7daa7b3c5211f84143929e5cca7d7f77ae30bf7516a9b711e62f98f73f1d
+  - package: org.shano.assistral
+    signature:
+      - fingerprint: C1:25:52:91:60:E8:F8:49:A8:B7:16:51:64:B4:E0:6B:F3:EA:FB:BE:C3:E5:53:00:77:B8:E9:24:94:1D:83:9C
+        sources:
+          - name: Direct APK Link
+            issue: GH-2516
+            apk:
+              sha256: dfc51ce720ada40cf9229eced6a93dd838eeea31951575425cfb48fb4d4b646c
+              link: https://github.com/shano/assistral/releases/download/v3.2.4/assistral-release-3.2.4.apk
+          - name: F-Droid
+            issue: GH-2516
+            apk:
+              sha256: 3c29cd375e90f87255a4e80bdfdfa87296a449c50e33857d5424b3bbd7cf8975
   - package: org.sharkdroid
     signature:
       - fingerprint: 72:59:0F:32:38:29:68:85:B7:D1:A2:B9:B6:00:59:43:50:E5:EA:84:77:27:7E:45:FE:42:22:98:51:96:F1:57
