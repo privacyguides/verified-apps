@@ -33162,6 +33162,19 @@ packages:
             issue: GH-6738
             apk:
               sha256: 6885f957ea8571990691b96ae3665a02d9c60aedc45609239c874d5d9b0a23b8
+  - package: net.quietrebellion
+    signature:
+      - fingerprint: 58:67:E5:5F:06:B2:71:ED:44:40:86:5C:54:E6:4D:F6:6B:EA:1C:56:0A:63:B8:26:4D:FF:07:70:C7:17:FE:4D
+        sources:
+          - name: Direct APK Link
+            issue: GH-4246
+            apk:
+              sha256: 526dec958cc2f27f7501792079cd5b30122fedf438bbeeb7afced11faf717fa9
+              link: https://github.com/MadEyez/quietrebellion/releases/download/android-v0.7/quietrebellion-0.7.apk
+          - name: F-Droid
+            issue: GH-4246
+            apk:
+              sha256: 526dec958cc2f27f7501792079cd5b30122fedf438bbeeb7afced11faf717fa9
   - package: net.retiolus.natinfo
     signature:
       - fingerprint: 85:94:5C:40:3D:F0:7D:AD:13:5A:C1:2A:CC:5D:1C:31:BD:D8:8E:C2:80:9C:81:F7:2B:9E:63:C4:88:E0:DE:54
