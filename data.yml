@@ -25829,6 +25829,19 @@ packages:
             issue: GH-4734
             apk:
               sha256: 0b624134ce3ac72cfd0b296348a4469c34acaf6de07528a0cec98fd68bcdb156
+  - package: de.schwarz.boardgamepal
+    signature:
+      - fingerprint: 23:5B:37:1A:24:7F:B6:9C:F5:92:08:87:F8:26:B9:BE:34:FB:27:7B:08:F6:22:E0:2B:41:7E:F1:7F:E1:22:05
+        sources:
+          - name: Direct APK Link
+            issue: GH-4835
+            apk:
+              sha256: a98b1fcf2db09e60711e5628901b652b4f1eb11f2a9c37fe24dd108c171397d4
+              link: https://gitlab.com/api/v4/projects/85361330/packages/generic/boardgamepal/v1.1/boardgamepal.apk
+          - name: F-Droid
+            issue: GH-4835
+            apk:
+              sha256: 2df7495ef0ceffd0c18f570f718facd5138a419c00376db5f1d13580298d4599
   - package: de.sdirekt.carriertech.kundenportal
     signature:
       - fingerprint: C9:00:19:B4:4B:76:95:07:A6:DA:7B:B3:E7:09:12:EA:EE:D3:4F:6A:2E:47:82:1B:A0:F3:71:6D:81:36:EC:38
