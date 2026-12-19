@@ -1853,6 +1853,19 @@ packages:
             issue: GH-3518
             apk:
               sha256: afca902bb98e0644202bedb8f477b2e0d504e1a60f8a3e09124504f8a90bc99a
+  - package: ca.asmat.foggymaps
+    signature:
+      - fingerprint: CD:37:14:B7:84:53:75:65:91:CC:F6:ED:26:B6:91:E7:93:1F:F8:16:6F:21:59:48:65:51:D4:26:99:30:71:97
+        sources:
+          - name: Direct APK Link
+            issue: GH-5385
+            apk:
+              sha256: 7c6ebdde61bf7a748ee4ccba5c24fa4ca8a7c37846696ca2de1a2407f7992449
+              link: https://gitlab.com/api/v4/projects/82820309/packages/generic/foggy-maps/v1.7.0/foggy-maps-v1.7.0.apk
+          - name: F-Droid
+            issue: GH-5385
+            apk:
+              sha256: 0578b4741405f29b6a20f6ec613cf1c99610838acce5e61a411b3213c550af4c
   - package: ca.autotrader.userapp
     signature:
       - fingerprint: A6:57:EE:39:70:AD:F0:C8:CA:2D:1F:9D:96:7A:89:DF:65:74:08:6A:DF:5B:31:39:CA:E9:13:DE:65:C4:08:10
