@@ -36809,6 +36809,19 @@ packages:
             issue: GH-4000
             apk:
               sha256: cded938aeea7ccbb0249f8f70b097e037a156efed205e8306fa0b76ddc4b3f57
+  - package: pan.alexander.tordnscrypt
+    signature:
+      - fingerprint: 1E:A0:9E:90:62:28:59:84:FF:E8:96:56:05:ED:AB:8B:01:ED:19:DF:A0:19:C3:14:84:A3:38:2A:CC:C1:9A:CE
+        sources:
+          - name: Direct APK Link
+            issue: GH-2676
+            apk:
+              sha256: 41eb188926317c9c53c6205f0e27ab7b4a5c2b2d71f4a2aa927ecd4fd5077f95
+              link: https://github.com/Gedsh/InviZible/releases/download/v2.7.1-beta/Invizible_Pro__beta_ver.2.7.1_arm64.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-2676
+            apk:
+              sha256: 569b395e7d932eb70f994398cbf49389f39d7c0146c912c3a201d9db7fc92464
   - package: pan.alexander.tordnscrypt.stable
     signature:
       - fingerprint: 97:7D:4C:A0:2C:A0:B9:49:48:C5:8B:E8:7B:C3:4B:BD:D5:8E:12:35:0D:E0:78:E2:8B:17:FC:DA:17:6B:31:41
