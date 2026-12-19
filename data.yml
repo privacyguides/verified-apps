@@ -3823,6 +3823,19 @@ packages:
             issue: GH-3489
             apk:
               sha256: 8bf453ce79521ee1f1306c86df5751a99df0a8cca59d2447307a9705b205ae22
+  - package: com.android.gpstest
+    signature:
+      - fingerprint: 67:E0:43:83:A9:6A:83:47:64:26:AD:CB:DD:95:C4:C7:5D:78:02:8A:5C:4A:DA:75:C0:03:34:B1:C7:A5:D7:06
+        sources:
+          - name: Direct APK Link
+            issue: GH-5231
+            apk:
+              sha256: b83abdb1194d618637f4bba5e2e1900df80403e06f11aba444d4cfae84f167ae
+              link: https://github.com/barbeau/gpstest/releases/download/v3.10.6/googleRelease-v3.10.6.apk
+          - name: Google Play
+            issue: GH-5231
+            apk:
+              sha256: b5d09d162b5236bbc616a1517a14cb6c3931796740766f048d517d1a5dfa662e
   - package: com.android.gpstest.osmdroid
     signature:
       - fingerprint: 5D:72:EE:AF:8B:95:F4:45:E1:90:9E:92:CE:DD:39:95:4C:B1:29:F8:D1:D5:2D:C0:6A:1B:44:27:13:0A:4D:DA
