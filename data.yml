@@ -26351,6 +26351,19 @@ packages:
             issue: GH-2991
             apk:
               sha256: f84a2018608b28a0764a8b3b0599898a1974d289aad9be6766c7b195f5f61812
+  - package: dev.bikram.obtainx
+    signature:
+      - fingerprint: 64:37:E8:BE:94:51:BD:7D:02:21:55:11:D3:E5:04:A8:8C:50:BE:72:B6:DD:05:AC:4B:5B:87:F5:A2:05:B6:87
+        sources:
+          - name: Direct APK Link
+            issue: GH-2977
+            apk:
+              sha256: 8066964ca7034b962cbfb0f4578cd1d3a4c9d437fb9c9acb3053177c07521837
+              link: https://github.com/bikram-agarwal/ObtainX/releases/download/v2.9.1/ObtainX-v2.9.1-arm64-v8a.apk
+          - name: F-Droid
+            issue: GH-2977
+            apk:
+              sha256: 103b963d96095143529889749a62d43921cf7480f83ae98397d9256ef832b5da
   - package: dev.bikram.remember.gh
     signature:
       - fingerprint: 64:37:E8:BE:94:51:BD:7D:02:21:55:11:D3:E5:04:A8:8C:50:BE:72:B6:DD:05:AC:4B:5B:87:F5:A2:05:B6:87
