@@ -20749,6 +20749,19 @@ packages:
             issue: GH-1056
             apk:
               sha256: a7e882b96690c705a2f29f51cd5a065bea4496e2a99a298614f90309e15b4227
+  - package: com.srkovnar.legacyphotoframe
+    signature:
+      - fingerprint: AC:E3:BB:E1:0E:DA:2B:71:D9:00:66:7B:D9:CD:47:D8:54:98:FC:5B:3D:98:77:8A:F5:55:CC:4D:F3:A7:12:7F
+        sources:
+          - name: Direct APK Link
+            issue: GH-5735
+            apk:
+              sha256: cb8b86c19ba6f8048c06145369b1f72c9de9c6e7bd612861e05deb4fbda74555
+              link: https://gitlab.com/api/v4/projects/81736732/packages/generic/legacyphotoframe/1.3.1/legacyphotoframe-1.3.1.apk
+          - name: F-Droid
+            issue: GH-5735
+            apk:
+              sha256: 39d03eca5a0c3a4fdaf493a662c9c60988ff5e6593c7f51de2bf36ea27fe3f7a
   - package: com.srtc.source
     signature:
       - fingerprint: 80:40:9F:9F:6F:E1:D2:A3:B4:88:08:78:B6:5B:FD:C1:1C:06:6F:27:AA:41:33:16:5D:F4:25:3B:D7:41:90:6D
