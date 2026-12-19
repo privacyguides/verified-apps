@@ -21882,6 +21882,19 @@ packages:
             issue: GH-2079
             apk:
               sha256: d19f5e7e81c652d6afe19de9f86887dd7fbf024a8e05a109378e6cd810f1528b
+  - package: com.tortel.syslog
+    signature:
+      - fingerprint: B9:3A:6E:6E:DF:6C:0B:FC:38:AC:31:8C:1F:55:06:68:1A:1F:98:6B:58:53:4F:14:67:24:AD:0C:51:42:8F:AB
+        sources:
+          - name: Direct APK Link
+            issue: GH-5344
+            apk:
+              sha256: 9858cea57ea9e709fe67803d80e36ff06f54944e6b2b34b7236ccca8fbf66e60
+              link: https://github.com/Tortel/SysLog/releases/download/v2.6.0/app-release.apk
+          - name: Google Play
+            issue: GH-5344
+            apk:
+              sha256: a3f83fd72f1c8f6f893582fdfe087937732a7717bc58879b304f7ae150265076
   - package: com.totalwine.app.store
     signature:
       - fingerprint: 29:C0:9B:7F:E6:B0:41:32:20:A8:3A:6B:2C:F4:80:BE:AB:9E:7D:75:18:C6:D9:F9:F6:47:AD:11:37:0B:FC:70
