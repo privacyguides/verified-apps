@@ -34872,6 +34872,11 @@ packages:
     signature:
       - fingerprint: D7:FD:90:58:EF:94:17:6C:4B:F2:21:9A:10:61:8E:AE:57:2C:B7:9B:32:69:B5:A6:DE:C2:C3:76:D0:48:1E:1B
         sources:
+          - name: Direct APK Link
+            issue: GH-5350
+            apk:
+              sha256: 03f1000e4997273e6a90e103017178779a2355304617c5fa9cbb15ed0bdf1916
+              link: https://github.com/btimofeev/UniPatcher/releases/download/v0.17.3/UniPatcher-0.17.3.apk
           - name: Google Play
             issue: GH-7240
             apk:
