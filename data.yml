@@ -6132,6 +6132,19 @@ packages:
             issue: GH-6799
             apk:
               sha256: 1ef0bbda297b8674d0a3b1218a6a89b33b7ae92956a26befa34696d73bf784ce
+  - package: com.checkmk.unofficial_checkmk_monitoring
+    signature:
+      - fingerprint: 1C:00:0B:4D:92:37:B2:88:00:1F:14:13:DD:1F:01:95:8D:E4:0C:BC:1B:85:00:BD:9C:85:AC:02:05:26:22:8E
+        sources:
+          - name: Direct APK Link
+            issue: GH-5696
+            apk:
+              sha256: 984fca13c2703eb17bb261af57739175a2b6de5e95f5b6efc06a3efcb1a83a19
+              link: https://git.pabr.de/apps/unofficial_checkmk_monitoring/-/releases/v1.3.0/downloads/app-armeabi-v7a-release-v1.3.0.apk
+          - name: F-Droid
+            issue: GH-5696
+            apk:
+              sha256: ab505e5d080d753f30b86f31e0b8a94680744b2d27fc3d95bfe058e6784b98ad
   - package: com.chenyifaer.fafarunner
     signature:
       - fingerprint: C7:70:B9:72:29:E8:FE:D0:99:DA:09:16:4F:CD:0E:54:37:A6:2D:60:4A:DD:A9:1C:F4:A2:3F:16:ED:E5:37:24
