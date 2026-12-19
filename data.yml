@@ -25635,6 +25635,19 @@ packages:
             issue: GH-2861
             apk:
               sha256: d025acc9ad4efe02d1a405574aa0c22af2f9269628dcca8b4f50d08b0ff947ec
+  - package: de.metaviewsoft.chordprogressionhelper
+    signature:
+      - fingerprint: 3E:0F:C9:23:2A:3B:78:B0:6D:02:A9:84:D4:10:F0:F2:11:43:1B:19:F2:80:0C:8A:60:C6:92:9E:09:D6:8C:96
+        sources:
+          - name: Direct APK Link
+            issue: GH-5572
+            apk:
+              sha256: 176d3f8f9e7bfedb1626ad7e6e8522ac6e4b1d0f91cce09b22962c4bc289c31f
+              link: https://gitlab.com/metaview/ChordProgressionHelper/-/releases/v1.02/downloads/app-release.apk
+          - name: F-Droid
+            issue: GH-5572
+            apk:
+              sha256: 176d3f8f9e7bfedb1626ad7e6e8522ac6e4b1d0f91cce09b22962c4bc289c31f
   - package: de.michelinside.glucodatahandler
     signature:
       - fingerprint: 6B:D6:31:06:CC:91:CF:62:BF:0B:16:4A:28:E5:DB:23:A8:05:5E:87:D9:DB:DD:50:B2:DC:76:0B:B3:7B:33:71
