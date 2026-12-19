@@ -25661,6 +25661,13 @@ packages:
               sha256: 1650163916329cf61bd5350d6bbc20a43935d937c7fde345e997b8a4bee946f8
   - package: de.oeffisounds.app
     signature:
+      - fingerprint: 84:55:96:DD:44:23:67:22:A9:EC:8D:5B:E4:50:8E:6F:E2:78:87:CC:C3:5C:39:14:F5:75:F2:50:E1:8F:58:74
+        sources:
+          - name: Direct APK Link
+            issue: GH-2875
+            apk:
+              sha256: e63753de97ca0166479dfa58831d3282f9e1950474f6efc3b8b2ca2aa8fce38d
+              link: https://github.com/thrillfall/OeffiSounds/releases/download/2.8.3/app-free-release.apk
       - fingerprint: B7:72:65:AB:88:7A:80:E9:8E:8C:42:58:20:06:D5:DA:7E:AD:77:41:03:9A:EB:30:D0:39:17:8A:7D:2D:FB:66
         sources:
           - name: F-Droid
