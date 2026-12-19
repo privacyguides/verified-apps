@@ -38505,6 +38505,19 @@ packages:
             issue: GH-3574
             apk:
               sha256: b51e5d1271900d65dc4b2d05174ff1b8753d531f58d43748020bcb5bd78ce3ca
+  - package: space.ring0.airheadwaves
+    signature:
+      - fingerprint: DE:01:8A:89:46:87:CC:C2:6A:7E:78:3E:40:A4:A4:1D:08:74:BF:22:AB:44:C2:BA:35:B8:9B:49:B4:2D:6E:CB
+        sources:
+          - name: Direct APK Link
+            issue: GH-5332
+            apk:
+              sha256: d2a5e7b5e5bc187621506521345079bc09266fbf06ece839c9816b633c8234aa
+              link: https://gitlab.com/stephen.mk.brady-group/AirheadWaves/-/releases/v2.0/downloads/AirheadWaves-2.0-3.apk
+          - name: F-Droid
+            issue: GH-5332
+            apk:
+              sha256: d2a5e7b5e5bc187621506521345079bc09266fbf06ece839c9816b633c8234aa
   - package: space.subread.anki
     signature:
       - fingerprint: E4:6F:72:EF:28:C7:94:89:CA:D0:F1:EE:E6:0C:BF:7F:D3:F2:9B:5B:FF:1B:B1:D8:2B:AB:1E:30:42:7F:F4:4F
