@@ -20534,6 +20534,23 @@ packages:
               sha256: 6a8a0d169fe62602d54ef5a7e79ac287e56bbc5efb6a7b29c50c6f5a9ab0a43a
           - name: HTTPS Verified Domain
             issue: GH-3446
+  - package: com.sobuumedia.sobuu
+    signature:
+      - fingerprint: B5:6C:63:B6:BD:0B:F3:11:14:44:77:48:B7:81:AD:1B:DE:4B:10:DB:F9:C0:FC:6E:61:B3:DC:71:55:0F:63:A9
+        sources:
+          - name: Direct APK Link
+            issue: GH-5667
+            apk:
+              sha256: fa9d9a41a3fff623979db2b38427e585bedbfba8fcb2de03efd38a64bf6e351c
+              link: https://gitlab.com/sobuu/sobuu/-/releases/1.5.0/downloads/Sobuu-1.5.0.apk
+          - name: F-Droid
+            issue: GH-5667
+            apk:
+              sha256: a08835d2be938ae97c5bab244de2e257f1bfb71bc3090d0cf4662f30cc438b0d
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5667
+            apk:
+              sha256: a08835d2be938ae97c5bab244de2e257f1bfb71bc3090d0cf4662f30cc438b0d
   - package: com.soc.mycolorado
     signature:
       - fingerprint: 38:20:F9:0A:3B:8E:DF:26:66:67:D4:01:5C:69:AC:74:B8:10:DA:36:71:2C:44:3D:99:74:EF:86:B6:CE:82:53
