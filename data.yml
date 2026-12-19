@@ -36123,10 +36123,15 @@ packages:
     signature:
       - fingerprint: 7E:54:67:45:82:B3:DA:8A:2C:0F:B5:58:10:06:E6:1C:25:2E:10:24:02:8F:C6:AB:60:9C:28:A4:C3:83:D8:08
         sources:
-          - name: F-Droid
-            issue: GH-6387
+          - name: Direct APK Link
+            issue: GH-5226
             apk:
               sha256: eb5c652c5862e7e44acba51904977ad696fb55a87db692b63c2c91aaa02bf1c1
+              link: https://github.com/pass-with-high-score/ANeko/releases/download/v2.4.4/app-release.apk
+          - name: F-Droid
+            issue: GH-5226
+            apk:
+              sha256: ef4de2a5c7778d0c074087b8ae4d83b288e103bce212c3f57f3a325b4d71ba9b
   - package: org.nsh07.pomodoro
     signature:
       - fingerprint: 07:BE:F3:05:81:BA:EE:8F:45:EC:93:E4:7E:E6:8E:F2:08:74:E5:0E:F5:70:9C:78:B2:EE:67:AC:86:BE:4C:3D
