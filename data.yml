@@ -16971,6 +16971,23 @@ packages:
             apk:
               sha256: 7880bc2187ff8d4e5dc2562941354b0598686b5a62420994c168252a09382528
               link: https://github.com/NuvioMedia/NuvioMobile/releases/download/0.1.24/composeApp-full-release.apk
+  - package: com.nvllz.piggsy
+    signature:
+      - fingerprint: 92:42:B9:2C:7D:F8:0E:47:4B:09:1D:60:83:B2:73:BE:49:12:B4:AC:A8:7E:53:DA:E7:FF:C8:53:04:13:87:6E
+        sources:
+          - name: Direct APK Link
+            issue: GH-5751
+            apk:
+              sha256: b3704f0a48fa792688d4b707af8156baaa29eb15f6abe50a2e0b5727e1f0250b
+              link: https://github.com/nvllz/piggsy/releases/download/1.12/app-release.apk
+          - name: F-Droid
+            issue: GH-5751
+            apk:
+              sha256: 08568074bb0dc16a706329f3e9a4648d1f9aa5067222a101f37e5064ed96de51
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5751
+            apk:
+              sha256: 08568074bb0dc16a706329f3e9a4648d1f9aa5067222a101f37e5064ed96de51
   - package: com.nvllz.stepsy
     signature:
       - fingerprint: 91:E4:CD:09:9C:31:AE:AF:1B:C5:ED:40:29:46:7E:B7:18:1D:5A:7D:D8:93:FD:98:83:27:13:CE:3B:E5:88:16
