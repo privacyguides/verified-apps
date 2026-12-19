@@ -30630,6 +30630,19 @@ packages:
             issue: GH-7895
             apk:
               sha256: 988b136573a7d0376ed79d379f962b1c0971a5fc1f81023c3a1f5d7895057a95
+  - package: io.github.picocrypt_ng.picocrypt_ng
+    signature:
+      - fingerprint: E2:F2:A9:71:23:1A:A0:B8:68:82:C6:3B:87:B6:89:C7:16:32:C6:D5:51:68:B1:CE:85:69:52:D0:7F:61:72:B7
+        sources:
+          - name: Direct APK Link
+            issue: GH-5342
+            apk:
+              sha256: d84d18f67501ccb204985a844ed51cbc882e0314d78c3970afaf0daa177c6c0c
+              link: https://github.com/Picocrypt-NG/Picocrypt-NG/releases/download/2.18/Picocrypt-NG-android-arm64-v8a.apk
+          - name: F-Droid
+            issue: GH-5342
+            apk:
+              sha256: c43e8d61a8f4dbd17248417e8296f057887f049cae7e4f217ac8fdfbef47623e
   - package: io.github.pintofi.beanbook.expert
     signature:
       - fingerprint: D7:03:9D:79:B2:AF:A3:FF:C8:1A:EB:A7:BC:8D:BF:45:A7:3B:07:B9:4F:98:2C:A9:13:D6:50:28:B9:B2:FF:55
