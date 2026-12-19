@@ -26034,6 +26034,19 @@ packages:
             issue: GH-8338
             apk:
               sha256: 86add9418665be520d5980a8e2286c7326543ca2ef1c668c8ca365fb3c2c6744
+  - package: de.syss.MifareClassicTool
+    signature:
+      - fingerprint: 5E:03:81:AC:F0:B2:A7:7C:A0:BF:88:D5:6E:39:F6:2E:71:86:31:BF:F2:64:4F:36:F0:0D:8A:CD:A6:5A:5C:E2
+        sources:
+          - name: Direct APK Link
+            issue: GH-4939
+            apk:
+              sha256: 63f1623e620864caa4134c509e08c9ec0d948b748cdedc8740fe4afd5cb19252
+              link: https://github.com/ikarus23/MifareClassicTool/releases/download/v4.3.1/MifareClassicTool-4.3.1.apk
+          - name: Google Play
+            issue: GH-4939
+            apk:
+              sha256: d97fbd7e6fe0c5d004e64b46559ef5d2019c7fb66a07fbb98996bad9a180d121
   - package: de.szalkowski.activitylauncher
     signature:
       - fingerprint: 20:15:70:9D:51:9F:D6:86:B1:E3:7B:33:4F:12:08:2C:BA:FC:B9:F5:12:6A:68:A2:5B:17:20:43:EB:B5:81:DE
