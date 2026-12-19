@@ -27041,6 +27041,19 @@ packages:
             issue: GH-6125
             apk:
               sha256: e69e34190c31b8a302527cfa416e2cf73f01edeee5b7d9198671e82f1ec931de
+  - package: dev.hloth.zaragoza_tarjeta_bus
+    signature:
+      - fingerprint: 91:2F:05:28:EE:3B:F5:FB:4E:18:BA:1A:07:EC:E9:88:69:98:E0:3B:5A:FA:3F:9C:80:64:31:CF:57:E3:B0:F3
+        sources:
+          - name: Direct APK Link
+            issue: GH-5298
+            apk:
+              sha256: bc8e5d75db99ad141bc76a6c4a8130a2c9455a48183cb1e9458d01b773648843
+              link: https://git.hloth.dev/hloth/zaragoza-tarjeta-bus-android/releases/download/v1.2/zaragoza-tarjeta-bus-android-v1.2.apk
+          - name: F-Droid
+            issue: GH-5298
+            apk:
+              sha256: 0a44d03695fdfc3af75172ef8c7e1b8d13553994c26985b412f116868fac2120
   - package: dev.imranr.obtainium
     signature:
       - fingerprint: B3:53:60:1F:6A:1D:5F:D6:60:3A:E2:F5:0B:E8:0C:F3:01:36:7B:86:B6:AB:8B:1F:66:24:3D:A9:6C:D5:73:62
