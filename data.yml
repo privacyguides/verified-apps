@@ -20735,6 +20735,19 @@ packages:
             issue: GH-4745
             apk:
               sha256: 32959e66698c7e330a49b13830c0542cdd8c7f7d9ec66f4702bfff689449f422
+  - package: com.stefdp.zipline
+    signature:
+      - fingerprint: 18:CE:5E:CB:C7:D3:A3:C5:91:BC:BB:E9:90:0D:14:BE:CD:BB:91:61:73:00:19:8C:9C:CA:07:D7:37:DD:1E:26
+        sources:
+          - name: Direct APK Link
+            issue: GH-4733
+            apk:
+              sha256: 3a8dbf2501e659ac9ebe1e71ba16035a24c20a17a6469d844559570fb19bc7b1
+              link: https://git.stefdp.com/Stef/Zipline-Android-App/releases/download/v2.1.10/app-apk-release-signed.apk
+          - name: F-Droid
+            issue: GH-4733
+            apk:
+              sha256: a06ac7df4c118bd5d4cc5cc4184ac4e6b4844402db8a687f32de446a9077db6e
   - package: com.stickify.stickermaker
     signature:
       - fingerprint: 81:52:5D:2F:07:F2:D8:9E:75:A3:72:06:68:02:9A:38:C1:F3:62:B2:B2:E1:EC:FA:8F:66:54:BD:61:60:A7:BC
