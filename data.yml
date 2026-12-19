@@ -26928,6 +26928,19 @@ packages:
             issue: GH-211
             apk:
               sha256: fbab1c450c807f44e45e90f02b95ed8733866faaa6df33d54bdaae3fb59d1856
+  - package: dev.ioanm.fissh
+    signature:
+      - fingerprint: 23:AA:15:15:2D:E3:B3:AE:61:0E:27:35:67:BA:22:0F:5D:B3:D6:CD:FF:0F:EB:0A:27:5C:DF:9F:AC:D6:38:33
+        sources:
+          - name: Direct APK Link
+            issue: GH-4746
+            apk:
+              sha256: 9ad918d780e3b95e043e064d4eb9e015ceea29c84632550d4acc7debd9598e5b
+              link: https://www.ioanm.dev/Get-FiSSH/FiSSH-7.1.apk
+          - name: F-Droid
+            issue: GH-4746
+            apk:
+              sha256: b0c31cc794de239b38e7b7844610697108eab916d44d2641b0de2a57440d6404
   - package: dev.itsvic.parceltracker
     signature:
       - fingerprint: 35:87:8A:7B:D1:03:9F:1D:8D:FE:6B:1F:D4:ED:5D:F2:9A:FC:93:1B:3E:56:1C:D0:65:44:8D:5E:E0:BD:77:62
