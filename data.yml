@@ -2278,6 +2278,23 @@ packages:
             apk:
               sha256: 5d3662328f51d04630445e1dc998a94431ac9c4e668680357a81fd698eaaac6d
               link: https://github.com/krille-chan/fluffychat/releases/download/v2.6.0/fluffychat.apk
+  - package: chat.jmp.simmanager
+    signature:
+      - fingerprint: 57:BE:CC:26:B3:73:A6:47:5D:09:3D:33:B0:EA:1C:5E:2B:F2:73:8E:C0:23:36:80:09:4C:CB:BC:B5:00:A1:3E
+        sources:
+          - name: Direct APK Link
+            issue: GH-3762
+            apk:
+              sha256: f11c352511a398a935c3d7acde73cb1fe3d55782d9939beab8485a48965ebcaa
+              link: https://gitea.angry.im/jmp-sim/jmp-sim-manager/releases/download/jmp-v1.6.2/app-unpriv-jmp-release.apk
+          - name: F-Droid
+            issue: GH-3762
+            apk:
+              sha256: a59ac1ca1fd7613ee52b619a65a2a3489dfd2492e8d16b8e11b4a163ed8c09d6
+          - name: Google Play
+            issue: GH-3762
+            apk:
+              sha256: 4f82322014b2bc5a322f47ab7b700e313cb67de6528c051589e544b88086f168
   - package: chat.revolt
     signature:
       - fingerprint: 69:9B:25:62:92:14:95:E8:F6:11:C4:1E:95:80:BC:83:47:24:08:65:E9:5A:84:35:7F:02:3F:39:D8:33:0C:66
