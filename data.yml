@@ -36848,6 +36848,19 @@ packages:
               sha256: 23c1d44a281ab093d4c1396849428cc28afd43749d6a9d719a9f8741833bb3de
           - name: HTTPS Verified Domain
             issue: GH-1886
+  - package: org.wisso.newpipematerial
+    signature:
+      - fingerprint: 67:73:BA:29:4B:81:12:85:4F:51:32:F9:12:A0:51:5F:E1:D4:3E:A8:61:B6:E6:01:6A:BE:97:04:1A:76:42:B5
+        sources:
+          - name: Direct APK Link
+            issue: GH-4724
+            apk:
+              sha256: 87e4a0fe8ec4b98b6fd0eea01f31c061d29f010161d6223b2ca2a51fec4bb7bf
+              link: https://github.com/wizdom13/WizeStream/releases/download/v1.9.1/wizestream_v1.9.1.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4724
+            apk:
+              sha256: 8138828e0a2a381938edb11eca6f0ec2b08443d0299add956ac6161c86f3dcfd
   - package: org.withouthat.acalendar
     signature:
       - fingerprint: 6E:34:34:74:69:12:53:42:81:A9:7D:9D:B0:C0:5D:02:B7:C8:7B:9C:44:86:AA:53:46:58:BD:42:FD:A4:3A:1D
