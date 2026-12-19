@@ -21182,6 +21182,19 @@ packages:
             issue: GH-445
             apk:
               sha256: 1e888c9b565aa9839680d9aefe6b411c4dc4e9608eabfa928a5fd7ee80440d38
+  - package: com.symeonchen.wakeupscreen
+    signature:
+      - fingerprint: 70:44:DC:B7:B2:0E:DC:EF:DB:22:92:3E:64:9C:84:18:7E:3A:A8:18:FC:3A:58:DF:CB:2E:CC:C9:2C:DD:EF:1C
+        sources:
+          - name: Direct APK Link
+            issue: GH-5235
+            apk:
+              sha256: e4eef080d51c8aafd1d97a3cda92e090a99073a444bd20d6d9c0a1518523d6a6
+              link: https://github.com/riko2chen/WakeUpScreen/releases/download/v4.1.1/WakeUpScreen-v4.1.1.apk
+          - name: Google Play
+            issue: GH-5235
+            apk:
+              sha256: 33fdd277f930c3b9f91db312210fbe7318279317d918ee651a03cd8aed2fff89
   - package: com.synology.dsdrive
     signature:
       - fingerprint: F2:45:DB:5C:F9:FB:6C:4E:F6:9F:1C:24:8C:0E:8D:78:AA:24:0C:A5:78:99:19:F8:1B:26:E2:EA:46:92:86:22
