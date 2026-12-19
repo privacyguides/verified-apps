@@ -32784,6 +32784,17 @@ packages:
               sha256: 7395b9a971f4663aa67dc4e74dd9b0b2d2ac37951f0331b7e845c7daccd108f2
   - package: net.minetest.minetest
     signature:
+      - fingerprint: 53:23:D1:A1:B4:F6:8B:E9:76:39:EE:C6:67:ED:F7:E4:E1:74:1A:8C:F5:22:3D:17:92:DA:5D:1F:1D:6E:41:A7
+        sources:
+          - name: Direct APK Link
+            issue: GH-3460
+            apk:
+              sha256: 5d2952a36c25fe2513d6b72612f2742d645c63452293e7ed13a8bf0e9baf912f
+              link: https://github.com/luanti-org/luanti/releases/download/5.16.1/luanti-5.16.1-armeabi-v7a.apk
+          - name: Google Play
+            issue: GH-3460
+            apk:
+              sha256: a271d73a9f07bdf573f0647712c3c00be20237483a0ff9d2fbc4970ef641a6fc
       - fingerprint: E7:D6:04:7C:1D:75:71:98:11:B3:17:96:4A:4A:B1:C0:AD:3B:00:3B:C3:B8:B3:D7:29:25:B4:D6:05:CA:45:EE
         sources:
           - name: F-Droid
