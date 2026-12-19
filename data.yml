@@ -34771,6 +34771,15 @@ packages:
             issue: CB-139
             apk:
               sha256: bf2ac2125f9233aef1d83c53859101e403670cea99f85c9eb621cbe2e993c0cc
+  - package: org.frknkrc44.hma_oss
+    signature:
+      - fingerprint: 35:CA:F9:C5:E4:85:9A:36:A7:5A:06:45:B5:E8:FA:F1:6A:DB:DC:48:E2:8A:E3:93:67:1E:6B:85:9E:DF:3D:43
+        sources:
+          - name: Direct APK Link
+            issue: GH-2643
+            apk:
+              sha256: dd5f995a223eac038b0b5147b5cfc69ae911ebcc04e2af5fb0e8a4eb68dbb9de
+              link: https://github.com/frknkrc44/HMA-OSS/releases/download/oss-162/HMA-OSS-oss-162-release.apk
   - package: org.fsociety.vernet
     signature:
       - fingerprint: B0:47:18:2C:87:24:CB:48:DD:0B:87:83:6C:25:B2:9A:9C:87:63:E7:3C:9E:05:30:AC:96:F4:30:5B:FD:DE:AC
