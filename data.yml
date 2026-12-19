@@ -434,6 +434,23 @@ packages:
             issue: GH-8257
             apk:
               sha256: 6e6adcf6df3ba05fd1cc06e83bb712d4a0ca1a73bff10664632e91a157f21e46
+  - package: app.familygem
+    signature:
+      - fingerprint: 06:31:31:95:3D:EA:4E:D2:76:23:D5:D5:E7:E4:7C:D9:9A:0C:90:D1:F5:46:1D:0F:09:B7:4D:08:F1:5E:34:96
+        sources:
+          - name: Direct APK Link
+            issue: GH-5700
+            apk:
+              sha256: 61d55af25f6584664fee985f1bb65aa0d0f4d0211a13eabb554c1aed3bc51ff7
+              link: https://github.com/michelesalvador/FamilyGem/releases/download/v1.3/Family_Gem_1.3.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-5700
+            apk:
+              sha256: 61d55af25f6584664fee985f1bb65aa0d0f4d0211a13eabb554c1aed3bc51ff7
+          - name: Google Play
+            issue: GH-5700
+            apk:
+              sha256: e0ddc7debc93f1a070996af289fb3e6c4b663ee2d647823562ff20bcae54fd94
   - package: app.fayaz.otgmaster
     signature:
       - fingerprint: FA:2A:19:B4:54:9D:AE:6C:8F:71:36:2A:0D:74:BE:39:6B:ED:A8:70:D9:C6:FE:E3:27:EE:29:09:76:38:8F:3A
