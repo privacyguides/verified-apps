@@ -38623,6 +38623,19 @@ packages:
             issue: GH-7543
             apk:
               sha256: 88af0e4ab48d02d08c51f701f224a051edced85eb31abb8d57e50d5e20869f24
+  - package: space.celestia.mobilecelestia
+    signature:
+      - fingerprint: B9:74:D0:E6:8E:03:D9:43:E6:90:9D:46:5A:81:A2:FE:41:DE:76:E3:12:E7:02:92:9D:C8:98:EA:34:75:D5:C1
+        sources:
+          - name: Direct APK Link
+            issue: GH-5464
+            apk:
+              sha256: 5b15ee7b9a0fb72987879dcb230978046c38f8bb52de88a309af3162336f6d23
+              link: https://github.com/celestiamobile/AndroidCelestia/releases/download/26_8_1_rc1/celestia-26.8.1-rc1.apk
+          - name: Google Play
+            issue: GH-5464
+            apk:
+              sha256: 7876980357f41cc55426ee62c56bc717b81c4412721eef70ce1f9b407a0bd539
   - package: space.o4bit.projectasteria.foss
     signature:
       - fingerprint: 93:24:2A:01:77:D9:2D:25:F8:3C:E4:30:06:B8:08:90:0F:08:28:43:00:DC:A3:5C:89:55:09:F7:82:3E:DE:19
