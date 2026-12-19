@@ -7530,6 +7530,19 @@ packages:
             issue: GH-8726
             apk:
               sha256: 86b4773171c923371645dd39b1f262da98db766a6794496c20a2645e5e2614ee
+  - package: com.divinelink.scenepeek
+    signature:
+      - fingerprint: 3A:73:14:A1:29:8A:2D:CA:F3:DA:D1:24:B7:65:0C:96:37:DC:AE:FB:5F:57:90:04:9F:D4:76:A3:51:8E:A1:F1
+        sources:
+          - name: Direct APK Link
+            issue: GH-2734
+            apk:
+              sha256: 1af22839544b8c8cca2a90aef3228907d5afe20af6e9fc58cee1991c0b46ef82
+              link: https://github.com/Divinelink/scenepeek-android/releases/download/v0.34.0/scenepeek-fdroid-0.34.0.apk
+          - name: F-Droid
+            issue: GH-2734
+            apk:
+              sha256: 639f59527b4a3768a72fdcf3733bda1e97d1277060a876bacd82e2acf7f81544
   - package: com.dkbcodefactory.banking
     signature:
       - fingerprint: 5D:05:DB:A0:59:56:18:C0:39:D9:60:BA:75:DA:3E:10:78:51:DC:3D:2F:AE:E4:C8:C0:C6:20:94:17:51:E5:F7
