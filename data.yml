@@ -3097,6 +3097,19 @@ packages:
             issue: GH-9785
             apk:
               sha256: ddc90527912496f39db5d95ec69ec02b79480dbff379989e4786a35c2cf12890
+  - package: com.adpa1013.kompanion
+    signature:
+      - fingerprint: 53:83:19:15:68:3F:F0:2F:84:3F:31:0C:54:A4:F1:44:F2:F4:81:54:31:BF:BE:A3:92:CB:FF:84:1A:CF:55:F9
+        sources:
+          - name: Direct APK Link
+            issue: GH-6253
+            apk:
+              sha256: eb86142c60aaf67a249d9a6a07aadff8f5591dc1704a54c1766790aebc876faa
+              link: https://github.com/adpa1013/kompanion/releases/download/v1.4.5/kompanion-v1.4.5-armeabi-v7a.apk
+          - name: F-Droid
+            issue: GH-6253
+            apk:
+              sha256: c75e1377ca2ff07cc2a776da04fab62ea41226f4f50ed42eab4a3de2f339bbd3
   - package: com.adt.adtcontrolalarm
     signature:
       - fingerprint: 5F:CD:C6:E1:B0:20:D4:F0:52:17:F0:5C:BB:1D:AC:F4:35:5D:D9:9B:FB:A4:18:B9:F7:EB:B1:02:0B:30:43:75
