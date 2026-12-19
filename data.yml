@@ -15626,6 +15626,23 @@ packages:
             issue: GH-330
             apk:
               sha256: 9f853added0b832160833dc7f6c7be90856b7349da829d1a1854f7275b5e168c
+  - package: com.mubarak.mbcompass
+    signature:
+      - fingerprint: 5A:79:10:E2:2A:BE:3E:F9:D1:FD:42:C6:4F:DD:15:1F:7A:2D:DC:38:AC:AC:5F:1F:94:CA:F9:D7:9B:70:A6:9A
+        sources:
+          - name: Direct APK Link
+            issue: GH-4843
+            apk:
+              sha256: 0170819bba40e28414daaaca9f1efa04098fcdebfe929a179bbf82453d586ccd
+              link: https://github.com/CompassMB/MBCompass/releases/download/v1.1.18/MBCompass_v1.1.18_signed_release.apk
+          - name: F-Droid
+            issue: GH-4843
+            apk:
+              sha256: 95ad7a3ec211fe6c48dd09b2e03555c2562eed4884cf402ce250cb142e17c8cb
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-4843
+            apk:
+              sha256: 95ad7a3ec211fe6c48dd09b2e03555c2562eed4884cf402ce250cb142e17c8cb
   - package: com.musheer360.swiftslate
     signature:
       - fingerprint: 5E:07:46:F5:19:87:07:19:69:18:33:33:D0:77:EA:40:1F:A7:6B:A1:2F:7D:69:8D:37:BA:AC:50:C7:6C:22:1C
