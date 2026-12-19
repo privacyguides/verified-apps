@@ -12613,6 +12613,19 @@ packages:
             issue: CB-85
             apk:
               sha256: b5edea35c0b3cb22675aa79fa0f920e17e2c35d31e19d8121d7e0e68c9c0e5d8
+  - package: com.jarsilio.android.sotification
+    signature:
+      - fingerprint: 24:06:CA:D9:83:B1:C5:A1:D9:9C:5C:D5:06:4F:D3:D7:83:E9:85:02:7A:1C:4C:E9:CE:87:9B:50:ED:3C:08:B6
+        sources:
+          - name: Direct APK Link
+            issue: GH-3627
+            apk:
+              sha256: 67820d72ca3dfd899f479a66d51a52aef3126c4381eaada5807214a08d922d4a
+              link: https://gitlab.com/-/project/30379104/uploads/bcd6ad4c3e0fad1676fe5d809ec8935e/sotification-release-0.1.2.apk
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-3627
+            apk:
+              sha256: 67820d72ca3dfd899f479a66d51a52aef3126c4381eaada5807214a08d922d4a
   - package: com.jarsilio.android.waveup
     signature:
       - fingerprint: 24:06:CA:D9:83:B1:C5:A1:D9:9C:5C:D5:06:4F:D3:D7:83:E9:85:02:7A:1C:4C:E9:CE:87:9B:50:ED:3C:08:B6
