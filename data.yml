@@ -31945,6 +31945,19 @@ packages:
             issue: GH-4755
             apk:
               sha256: 63bd6a76ae499155bc05741c90705e18f1d64c2deac220207f83c3be45369b36
+  - package: is.tutu.app
+    signature:
+      - fingerprint: FC:FC:B7:B1:CD:C0:51:33:17:53:81:31:0D:DB:40:86:47:AF:BB:0A:DF:E1:28:1E:FD:4B:CB:58:9C:D3:5A:D8
+        sources:
+          - name: Direct APK Link
+            issue: GH-8877
+            apk:
+              sha256: 5968718e587e922c65e341ace4956d1f27cf4742fc5d091fcf003b5fd4a646f1
+              link: https://tutu.is/downloads/latest.apk
+          - name: Google Play
+            issue: GH-8877
+            apk:
+              sha256: ba821c4ed7118d1a841243c17515c4d67c202bdc980bfdaf3fd0c721888699f7
   - package: is.walt.app
     signature:
       - fingerprint: |-
