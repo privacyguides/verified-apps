@@ -2668,6 +2668,10 @@ packages:
             issue: GH-2732
             apk:
               sha256: e3721bf8764e7d41b760173048f1485e9492be9c252fffa46c8f8383e65f9373
+          - name: Google Play
+            issue: GH-10504
+            apk:
+              sha256: d9a0e6280c3ea8dfce94055370b7d96fa810441cd37a68e8a72b45c76e7326fd
   - package: com.DevExtras.VoiceTools
     signature:
       - fingerprint: 8C:9B:D2:CB:4D:4D:45:9E:20:AA:A7:B5:F7:7C:7B:AD:94:86:E3:19:8C:18:A2:38:79:92:A7:D9:36:0B:63:6B
