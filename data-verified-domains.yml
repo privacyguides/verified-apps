@@ -327,12 +327,10 @@ domains:
     method: https
     issue:
       - GH-2686
-    checked: "2026-06-30T05:45:06Z"
+    checked: "2026-12-22T05:36:42Z"
     packages:
       - package: com.badoo.mobile
         fingerprints:
-          - 43:2C:60:B3:F8:84:9E:A0:EA:93:B8:50:D2:68:EC:EB:5D:C4:0E:E2:27:0C:08:45:B5:5B:6E:70:9D:A8:24:D1
-          - 44:A1:04:DA:00:F0:3A:7B:BE:A9:83:7A:DE:54:F7:BF:F9:7C:34:B7:DC:46:DA:13:10:CC:EA:FE:AF:A6:83:2F
           - 54:80:4A:91:1A:6A:E3:EE:64:C3:18:A4:28:3D:DF:3C:A2:A9:45:A4:16:A9:A7:AA:11:DA:86:B7:80:2E:B7:75
   - domain: bahnvorhersage.de
     method: https
