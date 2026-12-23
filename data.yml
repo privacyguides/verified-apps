@@ -538,6 +538,10 @@ packages:
             apk:
               sha256: 0247e7ad3f244cf7d79a00b1bc5780cbf195da6484ad6545b4940223ddb24e52
               link: https://github.com/GrapheneOS/AppStore/releases/download/36/AppStore-36.apk
+          - name: Triplebit Apps
+            issue: GH-10537
+            apk:
+              sha256: 23dc49313d2ff508b0249f767a81ed48892e57b90ed1094a8d094fd41f6df3b7
   - package: app.grapheneos.camera.play
     signature:
       - fingerprint: 24:B4:EB:FB:58:2B:56:1F:BC:C4:56:6E:AA:92:58:F2:30:27:B0:37:A9:48:A7:86:9F:91:7F:9C:4C:1D:27:DF
