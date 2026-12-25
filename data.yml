@@ -36169,6 +36169,10 @@ packages:
             apk:
               sha256: 62a9910be260030e642465c17d642537e6ee4ee5f2d4596c248267c2766a88b8
               link: https://github.com/kiwix/kiwix-android/releases/download/v3.14.1/v3.14.1-arm64-v8a-standalone.apk
+          - name: F-Droid
+            issue: GH-10625
+            apk:
+              sha256: 1492b07b7982608f3a702c88fa6b963e2a0293291ebd73c0ad6cee564fb0f200
           - name: F-Droid (IzzyOnDroid)
             issue: GH-2727
             apk:
@@ -39643,6 +39647,10 @@ packages:
             issue: GH-7257
             apk:
               sha256: 06f7752bf587c6e5c43039b39cb95b9bd508d2f4c3bb8812ab13860de0242b4c
+          - name: Google Play
+            issue: GH-10625
+            apk:
+              sha256: aa884dca4c3b3a97478082e7ddbef9b11a2fd0cf4496b4fcb2f6c4154190a817
   - package: ws.xsoh.etar
     signature:
       - fingerprint: 3F:31:76:C3:CE:18:9C:98:05:4F:F9:E1:D3:2D:AE:CF:00:A4:15:72:F4:C7:BD:2B:2F:80:60:72:52:DD:B0:6E
