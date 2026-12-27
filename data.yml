@@ -12070,6 +12070,8 @@ packages:
             issue: GH-7174
             apk:
               sha256: e63a71ed0e1e00fcab167231e4e88b8842d004a37333409b1f8b0d3102109186
+          - name: HTTPS Verified Domain
+            issue: GH-10713
   - package: com.hcom.android
     signature:
       - fingerprint: 67:89:E6:13:40:28:F3:A8:01:D2:9C:A5:C2:C4:7B:B9:CA:EE:A7:9C:84:8F:C9:0C:89:29:90:A5:98:63:94:2E
