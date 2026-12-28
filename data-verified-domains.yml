@@ -618,8 +618,12 @@ domains:
     method: https
     issue:
       - GH-10713
-    checked: "2026-12-27T02:41:15Z"
+      - GH-10825
+    checked: "2026-12-28T21:33:29Z"
     packages:
+      - package: com.hazelhope.dubster.hamtest
+        fingerprints:
+          - E2:04:02:A2:A1:33:23:4E:29:1F:BF:7D:96:2E:3A:9A:09:2C:68:A6:7B:DB:AF:DC:E6:51:0C:AA:01:4F:C2:FA
       - package: com.hazelhope.dubster.nightblast
         fingerprints:
           - E2:04:02:A2:A1:33:23:4E:29:1F:BF:7D:96:2E:3A:9A:09:2C:68:A6:7B:DB:AF:DC:E6:51:0C:AA:01:4F:C2:FA
