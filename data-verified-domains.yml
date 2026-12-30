@@ -58,6 +58,16 @@ domains:
       - package: co.adityarajput.notifilter
         fingerprints:
           - 56:0A:30:9B:4F:01:AC:3D:28:65:EA:C6:E3:C3:35:59:EC:C7:E9:AD:8E:A7:9E:CD:58:D2:56:B4:B6:45:8A:0E
+  - domain: advanced.datapavan.visadahyu.org
+    method: dns
+    issue:
+      - GH-10880
+    checked: "2026-12-30T14:22:05Z"
+    packages:
+      - package: org.visadahyu.datapavan.advanced
+        fingerprints:
+          - 73:D9:D0:8A:38:26:3D:DC:0A:9C:7C:B2:F1:13:BD:28:F7:4B:E2:F1:14:76:BE:BC:58:E4:CC:51:F2:BA:94:03
+    dnssec: false
   - domain: affirm.com
     method: https
     issue:
