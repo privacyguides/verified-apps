@@ -586,6 +586,16 @@ domains:
           - 0D:C9:87:ED:BB:16:27:61:1B:65:4B:3A:F2:D5:20:2B:B1:11:0F:9D:F8:31:7F:5F:CC:D7:45:6A:E5:A4:94:44
           - 4C:1E:7D:F5:2C:FB:D6:03:14:C2:0B:E4:AA:7E:9E:7D:30:19:1C:50:24:3B:F5:09:1A:21:F4:B1:30:98:A6:DC
           - D8:D4:02:6F:49:6F:3C:21:54:F1:38:E8:17:10:33:2E:A5:28:8A:AA:B8:56:7A:2F:8D:0E:71:3D:E1:D5:93:E8
+  - domain: datapavan.visadahyu.org
+    method: dns
+    issue:
+      - GH-10879
+    checked: "2026-12-30T14:22:01Z"
+    packages:
+      - package: org.visadahyu.datapavan
+        fingerprints:
+          - FA:6A:24:04:2A:BC:AC:8B:D0:09:01:10:F7:04:FF:EF:E7:DA:D3:AD:F5:DB:38:FB:07:38:90:AB:4C:B1:FA:84
+    dnssec: false
   - domain: dictcc.dict.cc
     method: https
     issue:
