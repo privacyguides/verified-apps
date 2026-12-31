@@ -435,6 +435,19 @@ domains:
           - 07:59:D7:9A:D4:2C:83:76:40:69:3E:FF:61:B7:66:45:C8:AA:9C:2C:BB:08:C0:67:23:89:B3:0A:B9:74:3F:4C
           - 97:75:9F:60:C7:8F:DF:80:91:51:0F:3F:8F:FB:E3:D5:C3:6D:FB:26:AA:1F:F6:FE:00:43:89:19:04:B9:BA:7D
           - 9B:59:03:6F:9E:2B:C6:29:E5:F1:05:15:1E:A4:F8:77:E0:F2:7D:26:E8:F9:4E:8D:C2:5F:1F:6E:70:3F:A6:B4
+  - domain: bringyour.com
+    method: https
+    issue:
+      - GH-10722
+    checked: "2026-12-27T05:00:34Z"
+    packages:
+      - package: com.bringyour.network
+        fingerprints:
+          - 12:8F:C9:CF:48:CF:C3:38:25:5D:B7:0A:5F:8E:0D:75:99:44:DC:14:F1:77:51:24:8E:86:94:28:4A:5E:56:8B
+          - 14:40:32:06:53:BE:D2:EE:65:A4:8D:84:A5:58:FA:78:DE:65:C1:12:DA:F0:BC:E8:4D:3D:75:00:1A:32:27:F9
+          - 4B:B1:1E:A6:5A:B6:A6:84:D4:F0:F7:6B:A2:85:26:69:65:D6:36:2B:62:33:F8:58:A4:63:F9:03:EB:4E:B1:7C
+          - 77:78:38:77:01:94:47:C1:F1:6C:EA:6F:AF:D8:27:46:DF:57:F4:F4:82:30:4E:08:0F:9C:C6:08:CF:B2:E0:97
+          - 9D:A6:E7:F8:F4:40:7C:79:3E:01:20:4C:1F:5A:EF:47:F9:8B:FD:10:CC:E1:99:2E:F0:42:E3:A2:BF:5B:25:CC
   - domain: bru.works
     method: https
     issue:

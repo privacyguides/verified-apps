@@ -5631,6 +5631,8 @@ packages:
             issue: GH-3067
             apk:
               sha256: e137dc4bf99adba15f5012e90ce56e0d01452fbcb7cb8de0c3d3d8e7fa49529a
+          - name: HTTPS Verified Domain
+            issue: GH-10722
   - package: com.brokenpip3.fatto
     signature:
       - fingerprint: 61:BE:3C:72:53:48:A5:CD:F0:27:E9:A1:22:D8:31:9D:1E:BD:AE:0D:39:C8:22:4F:43:6A:8B:9F:F0:47:54:34
