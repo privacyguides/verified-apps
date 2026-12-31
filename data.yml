@@ -22539,6 +22539,10 @@ packages:
             issue: GH-1528
             apk:
               sha256: ccde93a8fcd201a98c133ecba4a17937fc8f5bdaefa5160d3599bf62988b22a8
+          - name: Google Play
+            issue: GH-10912
+            apk:
+              sha256: f3756c5b125a9197c3b1ae4eccf2f76663ba400947cbdaec0b21c4db1a464eef
   - package: com.uli.bokyfivavahana2
     signature:
       - fingerprint: 04:18:CE:4C:99:08:76:96:90:35:E7:BA:E5:2E:C7:B1:D9:A5:AD:FD:38:14:72:26:87:88:8C:55:5F:CF:02:DD
