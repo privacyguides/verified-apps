@@ -1380,10 +1380,12 @@ domains:
     method: https
     issue:
       - GH-4510
-    checked: "2026-11-28T08:36:46Z"
+    checked: "2027-01-01T05:02:39Z"
     packages:
       - package: net.primal.android
         fingerprints:
+          - 14:BC:1D:D8:B5:26:3E:37:D6:A2:9F:21:8E:54:81:9E:C7:4D:C3:36:9C:D0:54:BF:00:A5:B2:5E:D2:2F:B3:4F
+          - 22:DD:83:35:3C:5F:76:FF:E1:E8:97:18:CA:EF:CE:3D:12:6D:E2:53:42:F2:CD:1B:5E:0B:B1:4B:75:60:73:80
           - FC:8B:0F:A9:D8:37:AB:BF:CE:25:A1:D6:54:9E:B3:67:6B:CA:EA:AD:E2:9E:28:53:D3:B3:FD:5F:28:A0:5C:95
   - domain: privacyguides.org
     method: dns
