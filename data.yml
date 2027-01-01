@@ -27857,6 +27857,10 @@ packages:
             issue: GH-7921
             apk:
               sha256: da460d5c3ffcad7cb3e4cdcb738ba7704a5862172d135eccda33d4039c5f1032
+          - name: Google Play
+            issue: GH-10951
+            apk:
+              sha256: 6f57fdb94a898b4b485a6e4bddbe70de51d57b88dcf541890bdce059e5d63fee
   - package: dev.xitee.sleeptimer
     signature:
       - fingerprint: 87:E5:FE:65:C5:8D:5B:84:06:D2:39:D6:8E:7A:9D:6D:7F:40:24:5E:E6:C3:A1:F4:58:E6:70:94:B0:A6:7F:B0
@@ -32568,10 +32572,6 @@ packages:
         sources:
           - name: AppVerifier
             issue: GH-1085
-          - name: F-Droid
-            issue: GH-1085
-            apk:
-              sha256: 4105e0f1f8e53893d6294729c39f974ee9248f3a8caede5b6e1192d475888a17
       - fingerprint: 75:FD:99:1B:AC:EA:84:8E:5A:BF:F1:4A:01:D9:60:9B:76:50:CF:03:06:B3:7A:60:ED:56:15:67:8C:B3:64:07
         sources:
           - name: AppVerifier
