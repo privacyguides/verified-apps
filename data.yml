@@ -8739,6 +8739,10 @@ packages:
             issue: GH-6428
             apk:
               sha256: 455cad67f7326c515f9773a536e5fc5b3b00c384bb4c22d583b3f066d3937331
+          - name: F-Droid (IzzyOnDroid)
+            issue: GH-10673
+            apk:
+              sha256: b2778f1903472146b3c017a1fd2776d0e229b1a7adf7786600f822ae807c5b65
   - package: com.exner.tools.gymbott
     signature:
       - fingerprint: 3F:15:74:55:61:AF:AE:58:A2:F7:3F:F9:7A:51:73:03:EB:A0:59:B7:C6:08:AA:C5:76:FA:B7:46:5D:F2:78:43
